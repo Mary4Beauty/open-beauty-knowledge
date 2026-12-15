@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.5.0 · 15.12.2026**
+
+- Zehn Kapitel zu INCI, Glycerin, Hyaluronsäure, Ceramiden, Niacinamid, Vitamin C, Retinoiden, AHA und BHA, Duftstoffen und Peptiden. Die Lesepfade und ältere Kapitel verweisen auf die neuen Themen.
+
 **0.4.0 · 15.12.2026**
 
 - Zehn neue Kapitel zur täglichen Pflege. Themen sind Reinigung, Abschminken, Texturen, Pflegeschichten, ein begrenztes Budget, Produkttests, Pilling, Hygiene, Haltbarkeit und Reisen.
@@ -23,6 +27,10 @@
 
 ## English
 
+**0.5.0 · 15 December 2026**
+
+- Ten chapters on INCI, glycerin, hyaluronic acid, ceramides, niacinamide, vitamin C, retinoids, AHA and BHA, fragrance and peptides. Reading paths and earlier chapters link to the new topics.
+
 **0.4.0 · 15 December 2026**
 
 - Ten chapters on everyday skincare, including cleansing, make-up removal, product texture, layering, a limited budget, introducing products, pilling, hygiene, shelf life and travel.
@@ -41,6 +49,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.5.0 · 15 декабря 2026**
+
+- Десять глав об INCI, глицерине, гиалуроновой кислоте, церамидах, ниацинамиде, витамине C, ретиноидах, AHA и BHA, отдушках и пептидах. Маршруты чтения и ранние главы ведут к новым темам.
 
 **0.4.0 · 15 декабря 2026**
 

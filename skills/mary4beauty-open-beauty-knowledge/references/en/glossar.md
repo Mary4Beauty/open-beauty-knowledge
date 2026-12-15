@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.4.0
+glossar · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -46,7 +46,7 @@ Little water held in the outer skin layer. How much is present differs from how 
 
 [Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Source language en)
 
-[Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
+[Glycerin: what binding water in the stratum corneum means](glycerin.md)
 
 <a id="sebum"></a>
 
@@ -106,7 +106,7 @@ Loosening or removing part of the outer layer of dead skin cells. A cleanser doe
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[AHA and BHA: what to ask before an acid treatment](aha.md)
 
 <a id="hydra"></a>
 
@@ -233,3 +233,7 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 [Sebaceous filaments or blackheads: which spots need attention?](filamente.md)
 
 [Evening cleansing without overloading your skin](reinigung.md)
+
+[AHA and BHA: what to ask before an acid treatment](aha.md)
+
+[Glycerin: what binding water in the stratum corneum means](glycerin.md)

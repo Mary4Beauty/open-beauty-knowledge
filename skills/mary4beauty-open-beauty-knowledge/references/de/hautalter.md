@@ -2,7 +2,7 @@
 
 Wählen Sie ein Ziel, das sich einer bestimmten Stelle und einer beobachtbaren Veränderung zuordnen lässt. Weniger Spannungsgefühl, geringerer Farbkontrast und eine andere Sichtbarkeit feiner Linien sind drei verschiedene Ziele. Sie erfordern unterschiedliche Beobachtungen.
 
-hautalter · de · 0.4.0
+hautalter · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,7 @@ Lassen Sie sich sagen, welches Merkmal sich mit der vorgeschlagenen Pflege verä
 [Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](minimal.md)
 
 [Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?](schichten.md)
+
+[Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden](retinol.md)
+
+[Peptide in der Hautpflege: wie weit reicht das Versprechen?](peptide.md)

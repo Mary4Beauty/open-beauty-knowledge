@@ -2,7 +2,7 @@
 
 Definitionen und Beispiele für häufig verwechselte Begriffe.
 
-glossar · de · 0.4.0
+glossar · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -46,7 +46,7 @@ Wenig gebundenes Wasser in der äußeren Hautschicht. Die Menge und der Wasserfl
 
 [Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Quellsprache en)
 
-[Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
+[Glycerin: Was Wasserbindung in der Hornschicht bedeutet](glycerin.md)
 
 <a id="sebum"></a>
 
@@ -106,7 +106,7 @@ Ablösen von Teilen der obersten Hornschicht. Ein Produkt, das nur reinigt, muss
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)
 
 <a id="hydra"></a>
 
@@ -233,3 +233,7 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 [Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?](filamente.md)
 
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
+
+[AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)
+
+[Glycerin: Was Wasserbindung in der Hornschicht bedeutet](glycerin.md)

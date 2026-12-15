@@ -2,7 +2,7 @@
 
 Eine hilfreiche Beratung macht die Empfehlung prüfbar. Sie können erklären, welches Anliegen besprochen wurde, warum ein Schritt infrage kommt, welches Risiko besteht und ob Abwarten sinnvoll ist. Prüfen Sie das an einem konkreten Vorschlag.
 
-beratung · de · 0.4.0
+beratung · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

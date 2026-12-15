@@ -2,7 +2,7 @@
 
 Ein zweiter Schritt kann sinnvoll sein, wenn nach der ersten Reinigung noch Make-up oder ein störender Film zurückbleibt. Wählen Sie zunächst ein Mittel, das das konkrete Produkt löst. Bei einem milden Reiniger, der die Rückstände schon entfernt, ist kein zweiter Waschgang vorgeschrieben.
 
-abschminken · de · 0.4.0
+abschminken · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

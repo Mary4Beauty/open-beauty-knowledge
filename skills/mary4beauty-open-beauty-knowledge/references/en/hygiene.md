@@ -2,7 +2,7 @@
 
 Store clean tools separately from used ones. Clean brushes and sponges according to the material and how you use them, and let them dry fully. Use your own clean cosmetics and tools around the eyes.
 
-hygiene · en · 0.4.0
+hygiene · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

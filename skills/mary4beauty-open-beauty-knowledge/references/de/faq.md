@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.4.0
+faq · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

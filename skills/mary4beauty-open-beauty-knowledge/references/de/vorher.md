@@ -2,7 +2,7 @@
 
 Bringen Sie eine kurze Übersicht mit: welche Mittel Sie regelmäßig verwenden, welche Sie zuletzt geändert haben und was in der betreffenden Hautregion kürzlich gemacht wurde. Mit Datum und Zone ist eine Angabe leichter einzuordnen als ein Produktname allein.
 
-vorher · de · 0.4.0
+vorher · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

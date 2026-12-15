@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.4.0
+0.5.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -61,6 +61,26 @@
 - [Was bedeutet der offene Tiegel auf Kosmetik?](haltbarkeit.md)
 
 - [Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört](reise.md)
+
+- [Was eine INCI-Liste über Kosmetik verrät und was offen bleibt](inci.md)
+
+- [Glycerin: Was Wasserbindung in der Hornschicht bedeutet](glycerin.md)
+
+- [Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?](hyaluron.md)
+
+- [Ceramide und Lipide: Was bedeutet „stärkt die Hautbarriere“?](ceramide.md)
+
+- [Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen](niacinamid.md)
+
+- [Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](vitaminc.md)
+
+- [Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden](retinol.md)
+
+- [AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)
+
+- [Duftstoffe und ätherische Öle: das Kosmetiketikett lesen](duft.md)
+
+- [Peptide in der Hautpflege: wie weit reicht das Versprechen?](peptide.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

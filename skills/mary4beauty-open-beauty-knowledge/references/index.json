@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "locales": [
     "de",
     "en",
@@ -1535,6 +1535,554 @@
         ]
       }
     },
+    "inci": {
+      "de": {
+        "file": "de/inci.md",
+        "title": "Was eine INCI-Liste über Kosmetik verrät und was offen bleibt",
+        "synonyms": [
+          "INCI lesen",
+          "Inhaltsstoffliste",
+          "Kosmetikbestandteile",
+          "Rezeptur verstehen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/inci/",
+        "sections": [
+          "find",
+          "order",
+          "claims",
+          "compare"
+        ]
+      },
+      "en": {
+        "file": "en/inci.md",
+        "title": "What an INCI list can tell you about cosmetics",
+        "synonyms": [
+          "read INCI",
+          "ingredient label",
+          "cosmetic ingredients",
+          "formula information"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/inci/",
+        "sections": [
+          "find",
+          "order",
+          "claims",
+          "compare"
+        ]
+      },
+      "ru": {
+        "file": "ru/inci.md",
+        "title": "Что список INCI говорит о косметике и что остаётся неизвестным",
+        "synonyms": [
+          "как читать INCI",
+          "состав косметики",
+          "список ингредиентов",
+          "формула средства"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/inci/",
+        "sections": [
+          "find",
+          "order",
+          "claims",
+          "compare"
+        ]
+      }
+    },
+    "glycerin": {
+      "de": {
+        "file": "de/glycerin.md",
+        "title": "Glycerin: Was Wasserbindung in der Hornschicht bedeutet",
+        "synonyms": [
+          "Glycerin",
+          "Glycerol",
+          "Feuchthaltemittel",
+          "Hornschicht"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/glycerin/",
+        "sections": [
+          "role",
+          "metrics",
+          "trial",
+          "label"
+        ]
+      },
+      "en": {
+        "file": "en/glycerin.md",
+        "title": "Glycerin: what binding water in the stratum corneum means",
+        "synonyms": [
+          "glycerin",
+          "glycerol",
+          "humectants",
+          "outer skin layer"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/glycerin/",
+        "sections": [
+          "role",
+          "metrics",
+          "trial",
+          "label"
+        ]
+      },
+      "ru": {
+        "file": "ru/glycerin.md",
+        "title": "Глицерин: что значит удерживать воду в роговом слое",
+        "synonyms": [
+          "глицерин",
+          "глицерол",
+          "влагоудерживающие вещества",
+          "роговой слой"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/glycerin/",
+        "sections": [
+          "role",
+          "metrics",
+          "trial",
+          "label"
+        ]
+      }
+    },
+    "hyaluron": {
+      "de": {
+        "file": "de/hyaluron.md",
+        "title": "Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?",
+        "synonyms": [
+          "Hyaluron",
+          "Hyaluronsäure",
+          "Molekulargewicht",
+          "Feuchtigkeit"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hyaluron/",
+        "sections": [
+          "difference",
+          "trial",
+          "goal"
+        ]
+      },
+      "en": {
+        "file": "en/hyaluron.md",
+        "title": "Hyaluronic acid in creams: what can topical application do?",
+        "synonyms": [
+          "hyaluronic acid",
+          "hyaluronan",
+          "molecular weight",
+          "skin hydration"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hyaluron/",
+        "sections": [
+          "difference",
+          "trial",
+          "goal"
+        ]
+      },
+      "ru": {
+        "file": "ru/hyaluron.md",
+        "title": "Гиалуроновая кислота в креме: чего ждать от наружного применения",
+        "synonyms": [
+          "гиалуроновая кислота",
+          "гиалуронат",
+          "молекулярная масса",
+          "увлажнение кожи"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hyaluron/",
+        "sections": [
+          "difference",
+          "trial",
+          "goal"
+        ]
+      }
+    },
+    "ceramide": {
+      "de": {
+        "file": "de/ceramide.md",
+        "title": "Ceramide und Lipide: Was bedeutet „stärkt die Hautbarriere“?",
+        "synonyms": [
+          "Ceramide",
+          "Lipide",
+          "Barriereschutz",
+          "Ceramide NP"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/ceramide/",
+        "sections": [
+          "lipids",
+          "claim",
+          "trial",
+          "compare"
+        ]
+      },
+      "en": {
+        "file": "en/ceramide.md",
+        "title": "Ceramides and lipids: what does “supports the skin barrier” mean?",
+        "synonyms": [
+          "ceramides",
+          "skin lipids",
+          "barrier support",
+          "Ceramide NP"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/ceramide/",
+        "sections": [
+          "lipids",
+          "claim",
+          "trial",
+          "compare"
+        ]
+      },
+      "ru": {
+        "file": "ru/ceramide.md",
+        "title": "Церамиды и липиды: что означает «поддерживает кожный барьер»",
+        "synonyms": [
+          "церамиды",
+          "липиды кожи",
+          "поддержка барьера",
+          "Ceramide NP"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/ceramide/",
+        "sections": [
+          "lipids",
+          "claim",
+          "trial",
+          "compare"
+        ]
+      }
+    },
+    "niacinamid": {
+      "de": {
+        "file": "de/niacinamid.md",
+        "title": "Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen",
+        "synonyms": [
+          "Niacinamid",
+          "Vitamin B3",
+          "Konzentration",
+          "Serum vertragen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/niacinamid/",
+        "sections": [
+          "number",
+          "trials",
+          "routine"
+        ]
+      },
+      "en": {
+        "file": "en/niacinamid.md",
+        "title": "Niacinamide: what the concentration and tolerance can tell you",
+        "synonyms": [
+          "niacinamide",
+          "vitamin B3",
+          "percentage",
+          "serum tolerance"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/niacinamid/",
+        "sections": [
+          "number",
+          "trials",
+          "routine"
+        ]
+      },
+      "ru": {
+        "file": "ru/niacinamid.md",
+        "title": "Ниацинамид: что означают концентрация и переносимость",
+        "synonyms": [
+          "ниацинамид",
+          "витамин B3",
+          "процент",
+          "переносимость сыворотки"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/niacinamid/",
+        "sections": [
+          "number",
+          "trials",
+          "routine"
+        ]
+      }
+    },
+    "vitaminc": {
+      "de": {
+        "file": "de/vitaminc.md",
+        "title": "Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen",
+        "synonyms": [
+          "Ascorbinsäure",
+          "Vitamin-C-Derivate",
+          "Verpackung",
+          "Stabilität"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/vitaminc/",
+        "sections": [
+          "label",
+          "experiment",
+          "pack",
+          "questions"
+        ]
+      },
+      "en": {
+        "file": "en/vitaminc.md",
+        "title": "Vitamin C skincare: compare the form, stability and packaging",
+        "synonyms": [
+          "ascorbic acid",
+          "vitamin C derivatives",
+          "packaging",
+          "stability"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/vitaminc/",
+        "sections": [
+          "label",
+          "experiment",
+          "pack",
+          "questions"
+        ]
+      },
+      "ru": {
+        "file": "ru/vitaminc.md",
+        "title": "Витамин C в косметике: как сравнивать форму, стабильность и упаковку",
+        "synonyms": [
+          "аскорбиновая кислота",
+          "производные витамина C",
+          "упаковка",
+          "стабильность"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/vitaminc/",
+        "sections": [
+          "label",
+          "experiment",
+          "pack",
+          "questions"
+        ]
+      }
+    },
+    "retinol": {
+      "de": {
+        "file": "de/retinol.md",
+        "title": "Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden",
+        "synonyms": [
+          "Retinol",
+          "Retinoide",
+          "Vitamin A",
+          "Tretinoin",
+          "Adapalen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/retinol/",
+        "sections": [
+          "identify",
+          "limits",
+          "medicine",
+          "consult"
+        ]
+      },
+      "en": {
+        "file": "en/retinol.md",
+        "title": "Cosmetic retinol and prescribed retinoids: how to tell them apart",
+        "synonyms": [
+          "retinol",
+          "retinoids",
+          "vitamin A",
+          "tretinoin",
+          "adapalene"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/retinol/",
+        "sections": [
+          "identify",
+          "limits",
+          "medicine",
+          "consult"
+        ]
+      },
+      "ru": {
+        "file": "ru/retinol.md",
+        "title": "Косметический ретинол и назначенные ретиноиды: в чём разница",
+        "synonyms": [
+          "ретинол",
+          "ретиноиды",
+          "витамин A",
+          "третиноин",
+          "адапален"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/retinol/",
+        "sections": [
+          "identify",
+          "limits",
+          "medicine",
+          "consult"
+        ]
+      }
+    },
+    "aha": {
+      "de": {
+        "file": "de/aha.md",
+        "title": "AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind",
+        "synonyms": [
+          "AHA",
+          "BHA",
+          "Glykolsäure",
+          "Salicylsäure",
+          "professionelles Peeling"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/aha/",
+        "sections": [
+          "names",
+          "scope",
+          "questions",
+          "reschedule"
+        ]
+      },
+      "en": {
+        "file": "en/aha.md",
+        "title": "AHA and BHA: what to ask before an acid treatment",
+        "synonyms": [
+          "AHA",
+          "BHA",
+          "glycolic acid",
+          "salicylic acid",
+          "professional peel"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/aha/",
+        "sections": [
+          "names",
+          "scope",
+          "questions",
+          "reschedule"
+        ]
+      },
+      "ru": {
+        "file": "ru/aha.md",
+        "title": "AHA и BHA: что спросить перед кислотной процедурой",
+        "synonyms": [
+          "AHA",
+          "BHA",
+          "гликолевая кислота",
+          "салициловая кислота",
+          "профессиональный пилинг"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/aha/",
+        "sections": [
+          "names",
+          "scope",
+          "questions",
+          "reschedule"
+        ]
+      }
+    },
+    "duft": {
+      "de": {
+        "file": "de/duft.md",
+        "title": "Duftstoffe und ätherische Öle: das Kosmetiketikett lesen",
+        "synonyms": [
+          "Duftstoffe",
+          "ätherische Öle",
+          "Parfum",
+          "Duftallergene",
+          "Konservierung",
+          "Kontaktallergie",
+          "Limonene",
+          "Linalool"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/duft/",
+        "sections": [
+          "label",
+          "thresholds",
+          "different-jobs",
+          "reaction"
+        ]
+      },
+      "en": {
+        "file": "en/duft.md",
+        "title": "Fragrance and essential oils: reading a cosmetics label",
+        "synonyms": [
+          "fragrance",
+          "essential oils",
+          "parfum",
+          "fragrance allergens",
+          "preservatives",
+          "contact allergy",
+          "limonene",
+          "linalool"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/duft/",
+        "sections": [
+          "label",
+          "thresholds",
+          "different-jobs",
+          "reaction"
+        ]
+      },
+      "ru": {
+        "file": "ru/duft.md",
+        "title": "Отдушки и эфирные масла: как читать этикетку",
+        "synonyms": [
+          "отдушки",
+          "эфирные масла",
+          "парфюмерная композиция",
+          "аллергены отдушек",
+          "консерванты",
+          "контактная аллергия",
+          "лимонен",
+          "линалоол"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/duft/",
+        "sections": [
+          "label",
+          "thresholds",
+          "different-jobs",
+          "reaction"
+        ]
+      }
+    },
+    "peptide": {
+      "de": {
+        "file": "de/peptide.md",
+        "title": "Peptide in der Hautpflege: wie weit reicht das Versprechen?",
+        "synonyms": [
+          "Peptide",
+          "Palmityl-Pentapeptid",
+          "Pal-KTTKS",
+          "Palmitoyl Pentapeptide-4",
+          "Fältchen",
+          "Studienvergleich"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/peptide/",
+        "sections": [
+          "sequence",
+          "study",
+          "application",
+          "decision"
+        ]
+      },
+      "en": {
+        "file": "en/peptide.md",
+        "title": "Peptides in skincare: what does the evidence support?",
+        "synonyms": [
+          "peptides",
+          "palmitoyl pentapeptide",
+          "pal-KTTKS",
+          "Palmitoyl Pentapeptide-4",
+          "fine lines",
+          "comparative study"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/peptide/",
+        "sections": [
+          "sequence",
+          "study",
+          "application",
+          "decision"
+        ]
+      },
+      "ru": {
+        "file": "ru/peptide.md",
+        "title": "Пептиды в уходе за кожей: что подтверждают исследования",
+        "synonyms": [
+          "пептиды",
+          "пальмитоилпентапептид",
+          "pal-KTTKS",
+          "Palmitoyl Pentapeptide-4",
+          "мелкие морщины",
+          "сравнительное исследование"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/peptide/",
+        "sections": [
+          "sequence",
+          "study",
+          "application",
+          "decision"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -1630,7 +2178,8 @@
           "observe",
           "method",
           "after",
-          "home-care"
+          "home-care",
+          "ingredients"
         ]
       },
       "en": {
@@ -1645,7 +2194,8 @@
           "observe",
           "method",
           "after",
-          "home-care"
+          "home-care",
+          "ingredients"
         ]
       },
       "ru": {
@@ -1660,7 +2210,8 @@
           "observe",
           "method",
           "after",
-          "home-care"
+          "home-care",
+          "ingredients"
         ]
       }
     },

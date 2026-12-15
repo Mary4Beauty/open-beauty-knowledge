@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.4.0
+wege · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -48,6 +48,14 @@ Start with evening cleansing. Compare the jobs your moisturisers do, then choose
 
 [Evening cleansing without overloading your skin](reinigung.md)
 
+<a id="ingredients"></a>
+
+## If you want to understand the label
+
+Start with the ingredients list. Compare humectants before weighing claims about retinol, acids or peptides. The fragrance guide explains when allergens have to be listed separately.
+
+[What an INCI list can tell you about cosmetics](inci.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -77,3 +85,11 @@ Start with evening cleansing. Compare the jobs your moisturisers do, then choose
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
 
 [Packing skincare for a change of climate](reise.md)
+
+[What an INCI list can tell you about cosmetics](inci.md)
+
+[Hyaluronic acid in creams: what can topical application do?](hyaluron.md)
+
+[Cosmetic retinol and prescribed retinoids: how to tell them apart](retinol.md)
+
+[Fragrance and essential oils: reading a cosmetics label](duft.md)

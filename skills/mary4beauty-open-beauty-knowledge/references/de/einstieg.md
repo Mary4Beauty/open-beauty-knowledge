@@ -2,7 +2,7 @@
 
 Ändern Sie möglichst nur ein Kosmetikprodukt auf einmal. Halten Sie fest, wo, wann und wie Sie es verwendet haben. Dann können Sie eine Reaktion zeitlich zuordnen und bei Bedarf verständlich beschreiben.
 
-einstieg · de · 0.4.0
+einstieg · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -57,3 +57,7 @@ Eine nützliche Zeile ist: „Montag abends, Produktname, Wange, nach der Reinig
 [Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?](schichten.md)
 
 [Was bedeutet der offene Tiegel auf Kosmetik?](haltbarkeit.md)
+
+[Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden](retinol.md)
+
+[AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)

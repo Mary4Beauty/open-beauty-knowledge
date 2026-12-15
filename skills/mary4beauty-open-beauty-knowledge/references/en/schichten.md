@@ -2,7 +2,7 @@
 
 Compare what each layer is meant to do. If both products are there for moisturising and one tolerated product already meets that goal, try leaving out the other layer.
 
-schichten · en · 0.4.0
+schichten · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -51,3 +51,7 @@ If the remaining product does the same job for you, you can keep the shorter rou
 [When morning skincare pills under make-up: what to check first](morgen.md)
 
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+[Niacinamide: what the concentration and tolerance can tell you](niacinamid.md)
+
+[Vitamin C skincare: compare the form, stability and packaging](vitaminc.md)

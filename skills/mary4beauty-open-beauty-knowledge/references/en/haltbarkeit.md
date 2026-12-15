@@ -2,7 +2,7 @@
 
 The number beside the open jar counts from the first time you open it. “6M” means 6 months after opening. A printed date of minimum durability is a calendar date based on appropriate storage conditions.
 
-haltbarkeit · en · 0.4.0
+haltbarkeit · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -53,3 +53,7 @@ Follow the storage instructions and avoid leaving cosmetics in a hot car. An unu
 [Skincare on a budget: which jobs should come first?](minimal.md)
 
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+[What an INCI list can tell you about cosmetics](inci.md)
+
+[Vitamin C skincare: compare the form, stability and packaging](vitaminc.md)

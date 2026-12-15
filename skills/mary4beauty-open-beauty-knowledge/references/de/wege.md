@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.4.0
+wege · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -48,6 +48,14 @@ Beginnen Sie mit der Abendreinigung. Vergleichen Sie dann die Aufgaben Ihrer Feu
 
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
+<a id="ingredients"></a>
+
+## Wenn Sie wissen wollen, was auf dem Etikett steht
+
+Beginnen Sie mit der Zutatenliste. Vergleichen Sie dann feuchtigkeitsbindende Stoffe, bevor Sie Aussagen zu Retinol, Säuren oder Peptiden einordnen. Bei einer Frage zu Duftallergenen hilft die Anleitung zur Einzelkennzeichnung.
+
+[Was eine INCI-Liste über Kosmetik verrät und was offen bleibt](inci.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -77,3 +85,11 @@ Beginnen Sie mit der Abendreinigung. Vergleichen Sie dann die Aufgaben Ihrer Feu
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
 
 [Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört](reise.md)
+
+[Was eine INCI-Liste über Kosmetik verrät und was offen bleibt](inci.md)
+
+[Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?](hyaluron.md)
+
+[Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden](retinol.md)
+
+[Duftstoffe und ätherische Öle: das Kosmetiketikett lesen](duft.md)

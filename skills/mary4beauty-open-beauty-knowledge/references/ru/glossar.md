@@ -2,7 +2,7 @@
 
 Определения и различия между понятиями, которые легко перепутать.
 
-glossar · ru · 0.4.0
+glossar · ru · 0.5.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -46,7 +46,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Язык источника en)
 
-[Сухая или обезвоженная кожа? Как понимать два похожих описания](feuchte.md)
+[Глицерин: что значит удерживать воду в роговом слое](glycerin.md)
 
 <a id="sebum"></a>
 
@@ -106,7 +106,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[AHA и BHA: что спросить перед кислотной процедурой](aha.md)
 
 <a id="hydra"></a>
 
@@ -233,3 +233,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Сальные нити или чёрные точки: какие изменения требуют внимания](filamente.md)
 
 [Вечернее очищение без перегрузки кожи](reinigung.md)
+
+[AHA и BHA: что спросить перед кислотной процедурой](aha.md)
+
+[Глицерин: что значит удерживать воду в роговом слое](glycerin.md)

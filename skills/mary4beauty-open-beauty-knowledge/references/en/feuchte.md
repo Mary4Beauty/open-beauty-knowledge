@@ -2,7 +2,7 @@
 
 “Dry” can describe flaking, roughness or tightness. “Dehydrated” draws attention to water. Neither label identifies a diagnosis or a particular cause. Where it happens, how long it lasts and what other symptoms are present matter for your next skincare question.
 
-feuchte · en · 0.4.0
+feuchte · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,7 @@ If symptoms persist or your skin is painful, significantly itchy, inflamed or we
 [Cream, emulsion or gel: choosing a texture for your routine](creme.md)
 
 [Serum and moisturiser: when do the layers do the same job?](schichten.md)
+
+[Glycerin: what binding water in the stratum corneum means](glycerin.md)
+
+[Hyaluronic acid in creams: what can topical application do?](hyaluron.md)

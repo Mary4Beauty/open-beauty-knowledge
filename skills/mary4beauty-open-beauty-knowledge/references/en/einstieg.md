@@ -2,7 +2,7 @@
 
 Change one cosmetic product at a time where possible. Record where, when and how you used it. That makes a reaction easier to place in time and explain if you need advice.
 
-einstieg · en · 0.4.0
+einstieg · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -57,3 +57,7 @@ A useful line reads, “Monday evening, product name, cheek, after cleansing, it
 [Serum and moisturiser: when do the layers do the same job?](schichten.md)
 
 [What does the open jar on cosmetics mean?](haltbarkeit.md)
+
+[Cosmetic retinol and prescribed retinoids: how to tell them apart](retinol.md)
+
+[AHA and BHA: what to ask before an acid treatment](aha.md)

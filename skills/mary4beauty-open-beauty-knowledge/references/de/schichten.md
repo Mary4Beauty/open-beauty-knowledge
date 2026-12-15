@@ -2,7 +2,7 @@
 
 Vergleichen Sie, was jede Schicht in Ihrer Routine leisten soll. Wenn Serum und Creme jeweils nur für mehr Feuchtigkeit gewählt wurden und eine gut verträgliche Pflege dieses Ziel bereits erfüllt, lässt sich die zweite Schicht versuchsweise weglassen.
 
-schichten · de · 0.4.0
+schichten · de · 0.5.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -51,3 +51,7 @@ Wenn die verbliebene Pflege dieselbe Aufgabe erfüllt, können Sie den kürzeren
 [Wenn Morgenpflege unter Make-up krümelt: Wo Sie zuerst nachsehen können](morgen.md)
 
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+[Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen](niacinamid.md)
+
+[Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](vitaminc.md)

@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "date": "2026-12-15",
   "categories": {
     "consultation": {
@@ -31,6 +31,11 @@
       "de": "Tägliche Hautpflege",
       "en": "Everyday skincare",
       "ru": "Ежедневный уход"
+    },
+    "ingredients": {
+      "de": "Inhaltsstoffe und Formulierungen",
+      "en": "Ingredients and formulations",
+      "ru": "Ингредиенты и формулы"
     }
   },
   "chapters": [
@@ -275,7 +280,9 @@
         "talg",
         "sensibel",
         "creme",
-        "reinigung"
+        "reinigung",
+        "glycerin",
+        "ceramide"
       ],
       "locales": {
         "de": {
@@ -486,7 +493,8 @@
         "barriere",
         "poren",
         "filamente",
-        "abschminken"
+        "abschminken",
+        "aha"
       ],
       "locales": {
         "de": {
@@ -2003,7 +2011,8 @@
       "related": [
         "nachher",
         "micro",
-        "termin"
+        "termin",
+        "duft"
       ],
       "role": "editorial",
       "locales": {
@@ -2470,7 +2479,9 @@
         "talg",
         "sensibel",
         "creme",
-        "schichten"
+        "schichten",
+        "glycerin",
+        "hyaluron"
       ],
       "role": "editorial",
       "locales": {
@@ -3406,7 +3417,9 @@
         "roetung",
         "reaktion",
         "einstieg",
-        "reinigung"
+        "reinigung",
+        "duft",
+        "aha"
       ],
       "role": "editorial",
       "locales": {
@@ -3875,7 +3888,9 @@
         "aknespuren",
         "roetung",
         "hautalter",
-        "sensibel"
+        "sensibel",
+        "niacinamid",
+        "vitaminc"
       ],
       "role": "editorial",
       "locales": {
@@ -4367,7 +4382,9 @@
         "poren",
         "hauttyp",
         "minimal",
-        "schichten"
+        "schichten",
+        "retinol",
+        "peptide"
       ],
       "role": "editorial",
       "locales": {
@@ -5081,7 +5098,9 @@
         "barriere",
         "minimal",
         "schichten",
-        "reise"
+        "reise",
+        "hyaluron",
+        "ceramide"
       ],
       "role": "editorial",
       "locales": {
@@ -5280,7 +5299,9 @@
         "creme",
         "minimal",
         "morgen",
-        "einstieg"
+        "einstieg",
+        "niacinamid",
+        "vitaminc"
       ],
       "role": "editorial",
       "locales": {
@@ -5670,7 +5691,9 @@
         "sensibel",
         "minimal",
         "schichten",
-        "haltbarkeit"
+        "haltbarkeit",
+        "retinol",
+        "aha"
       ],
       "role": "editorial",
       "locales": {
@@ -6305,7 +6328,9 @@
         "hygiene",
         "reise",
         "minimal",
-        "einstieg"
+        "einstieg",
+        "inci",
+        "vitaminc"
       ],
       "role": "editorial",
       "locales": {
@@ -6770,6 +6795,2323 @@
         }
       },
       "reviewed": "2026-12-15"
+    },
+    {
+      "id": "inci",
+      "category": "ingredients",
+      "sections": [
+        "find",
+        "order",
+        "claims",
+        "compare"
+      ],
+      "related": [
+        "haltbarkeit",
+        "duft",
+        "niacinamid",
+        "glycerin",
+        "creme"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Was eine INCI-Liste über Kosmetik verrät und was offen bleibt",
+          "summary": "Mit der Zutatenliste können Sie einen Stoffnamen finden und zwei Packungen grob vergleichen. Sie zeigt meist keine genauen Konzentrationen, kein vollständiges Herstellungsverfahren und keine gemessene Wirkung des fertigen Produkts. Beginnen Sie deshalb mit einer konkreten Frage.",
+          "synonyms": [
+            "INCI lesen",
+            "Inhaltsstoffliste",
+            "Kosmetikbestandteile",
+            "Rezeptur verstehen"
+          ],
+          "sections": [
+            {
+              "id": "find",
+              "heading": "Finden Sie den genauen Namen",
+              "paragraphs": [
+                "Suchen Sie die Liste mit der Überschrift „Ingredients“ auf der Packung. In der EU nutzt die Kennzeichnung die gemeinsamen Bezeichnungen aus dem einschlägigen Glossar. Glycerin und Niacinamide sind beispielsweise Namen, die Sie so in der Liste suchen können. Wenn Sie eine bekannte Kontaktallergie haben, vergleichen Sie den Fachbegriff aus dem Befund mit der ganzen Liste, einschließlich einzelner Duftallergene.",
+                "Notieren Sie die genaue Variante, denn Produkte mit ähnlicher Vorderseite können verschiedene Rezepturen haben. Ein Bild der aktuellen Verpackung ist dafür nützlicher als eine alte Einkaufsliste."
+              ],
+              "citations": [
+                "eu",
+                "glossary"
+              ]
+            },
+            {
+              "id": "order",
+              "heading": "Lesen Sie die Reihenfolge mit der Ein-Prozent-Regel",
+              "paragraphs": [
+                "Nach Artikel 19 der EU-Kosmetikverordnung werden Inhaltsstoffe nach ihrem Gewicht bei der Zugabe absteigend aufgeführt. Stoffe unter 1 % dürfen hinter den höher konzentrierten Bestandteilen in anderer Reihenfolge stehen. Für bestimmte Farbstoffe gelten zusätzliche Regeln.",
+                "Wenn Niacinamide in zwei Listen unterschiedlich weit vorne steht, können Sie daraus keine konkrete Prozentdifferenz berechnen. Die Liste zeigt auch nicht, welche Stoffe während der Herstellung wie verarbeitet wurden."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "claims",
+              "heading": "Fragen Sie für eine Wirkung nach anderen Daten",
+              "paragraphs": [
+                "Eine Formulierung hat Eigenschaften, die die Zutatenliste nicht ausdrückt, darunter der pH-Wert und die Stabilität der fertigen Mischung. Eine Studie zu einem einzelnen Stoff kann eine Frage zur Funktion beantworten. Sie belegt nicht automatisch, dass ein bestimmtes Produkt dasselbe Ergebnis erreicht.",
+                "Wenn eine Verpackung verspricht, den sichtbaren Hautton zu verändern, fragen Sie nach Belegen für die Rezeptur oder einem nachvollziehbaren Bezug zum untersuchten Produkt. Der EU-Rahmen für Werbeaussagen verlangt eine angemessene Grundlage für kosmetische Aussagen."
+              ],
+              "citations": [
+                "eu",
+                "claims"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Vergleichen Sie Packungen anhand Ihres Ziels",
+              "paragraphs": [
+                "Suchen Sie bei Bedarf zuerst einen Stoff, den Sie vermeiden sollen. Wenn Sie zwei Produkte vergleichen und das Ziel die Verträglichkeit ist, berücksichtigen Sie auch Gebrauchsanweisung, Anwendungshäufigkeit und Ihre bisherigen Erfahrungen. Für eine Frage zu einer konkreten Menge oder zum pH-Wert können Sie den Hersteller fragen, statt die fehlende Zahl aus der Position in der Liste zu schätzen."
+              ],
+              "citations": [
+                "eu",
+                "glossary"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19",
+              "language": "en",
+              "label": "EU Cosmetics Regulation 1223/2009 · Articles 19 and 33"
+            },
+            "glossary": {
+              "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en",
+              "language": "en",
+              "label": "European Commission · Glossary of cosmetic ingredients"
+            },
+            "claims": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj",
+              "language": "en",
+              "label": "Commission Regulation 655/2013 · Common criteria for cosmetic claims"
+            }
+          }
+        },
+        "en": {
+          "title": "What an INCI list can tell you about cosmetics",
+          "summary": "An ingredient list lets you look up a name and make a broad comparison between packages. It usually does not show exact concentrations, the full manufacturing process or measured effects of the finished product. Start with a specific question.",
+          "synonyms": [
+            "read INCI",
+            "ingredient label",
+            "cosmetic ingredients",
+            "formula information"
+          ],
+          "sections": [
+            {
+              "id": "find",
+              "heading": "Find the exact ingredient name",
+              "paragraphs": [
+                "Look for the section headed “Ingredients” on the package. EU labels use common names from the relevant glossary. Glycerin and Niacinamide are examples of names you can look for there. If you have a known contact allergy, compare the name on your medical report with the whole list, including any separately named fragrance allergens.",
+                "Record the exact version, because products with similar packaging can have different formulas. A photo of the current package is more useful than an old shopping list."
+              ],
+              "citations": [
+                "eu",
+                "glossary"
+              ]
+            },
+            {
+              "id": "order",
+              "heading": "Read the order with the one-percent rule in mind",
+              "paragraphs": [
+                "Under Article 19 of the EU Cosmetics Regulation, ingredients are listed in descending order of weight at the time they are added. Ingredients below 1% may be listed in a different order after the more concentrated ingredients. Certain colourants have additional rules.",
+                "If Niacinamide appears at different points on two lists, you cannot calculate a percentage difference. The list also cannot tell you how ingredients were processed during manufacture."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "claims",
+              "heading": "Look for different evidence when evaluating an effect",
+              "paragraphs": [
+                "A finished formula has properties the list does not express, such as pH and stability. A study of one ingredient can help answer a question about its function. It cannot automatically establish that another finished product achieves the same result.",
+                "If packaging claims to change the appearance of skin tone, ask for evidence for the formula or a clear link to the tested product. The EU framework for claims requires an appropriate basis for cosmetic claims."
+              ],
+              "citations": [
+                "eu",
+                "claims"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Compare packages according to your goal",
+              "paragraphs": [
+                "If relevant, start by checking for any substance you were advised to avoid. When comparing two products for tolerance, include instructions, frequency of use and reactions you have had before. For a particular amount or pH, ask the manufacturer instead of guessing from the ingredient's position."
+              ],
+              "citations": [
+                "eu",
+                "glossary"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19",
+              "language": "en",
+              "label": "EU Cosmetics Regulation 1223/2009 · Articles 19 and 33"
+            },
+            "glossary": {
+              "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en",
+              "language": "en",
+              "label": "European Commission · Glossary of cosmetic ingredients"
+            },
+            "claims": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj",
+              "language": "en",
+              "label": "Commission Regulation 655/2013 · Common criteria for cosmetic claims"
+            }
+          }
+        },
+        "ru": {
+          "title": "Что список INCI говорит о косметике и что остаётся неизвестным",
+          "summary": "По списку ингредиентов можно найти название вещества и в общих чертах сравнить две упаковки. Обычно список не показывает точных концентраций, полного процесса изготовления и измеренного эффекта готового продукта. Начните с конкретного вопроса.",
+          "synonyms": [
+            "как читать INCI",
+            "состав косметики",
+            "список ингредиентов",
+            "формула средства"
+          ],
+          "sections": [
+            {
+              "id": "find",
+              "heading": "Найдите точное название вещества",
+              "paragraphs": [
+                "Ищите список с пометкой Ingredients. В ЕС для маркировки применяют общие названия из соответствующего глоссария. Например, в перечне можно искать Glycerin и Niacinamide. Если известна контактная аллергия, сопоставьте термин из заключения со всем списком, включая отдельно названные ароматические аллергены.",
+                "Запишите точную версию средства. У продуктов с похожими упаковками могут быть разные формулы. Фотография текущей этикетки полезнее старого списка покупок."
+              ],
+              "citations": [
+                "eu",
+                "glossary"
+              ]
+            },
+            {
+              "id": "order",
+              "heading": "Учитывайте правило одного процента",
+              "paragraphs": [
+                "По статье 19 Регламента ЕС о косметике ингредиенты перечисляют по убыванию массы на момент добавления. Компоненты с содержанием менее 1% могут перечисляться в ином порядке после более концентрированных. Для некоторых красителей действуют отдельные правила.",
+                "Если Niacinamide находится на разных местах в двух списках, подсчитать разницу в процентах по этим позициям нельзя. Порядок также не показывает, как обрабатывались компоненты при изготовлении."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "claims",
+              "heading": "Для вывода об эффекте ищите другие сведения",
+              "paragraphs": [
+                "У готовой формулы есть параметры, которые не видны из перечня, например pH и стабильность. Исследование отдельного ингредиента может помочь понять его функцию. Оно не подтверждает, что другое готовое средство даст тот же результат.",
+                "Если упаковка обещает изменить внешний вид тона кожи, спросите о данных для этой формулы или о связи с исследованным продуктом. В ЕС для косметических заявлений предусмотрено требование о надлежащем обосновании."
+              ],
+              "citations": [
+                "eu",
+                "claims"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Сравнивайте упаковки по своей задаче",
+              "paragraphs": [
+                "При необходимости сначала ищите вещество, которого вам рекомендовали избегать. Если сравниваете переносимость двух продуктов, учитывайте инструкцию, частоту применения и прежние реакции. Если важны конкретная концентрация или pH, спросите производителя, не оценивая недостающую цифру по месту ингредиента в списке."
+              ],
+              "citations": [
+                "eu",
+                "glossary"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19",
+              "language": "en",
+              "label": "EU Cosmetics Regulation 1223/2009 · Articles 19 and 33"
+            },
+            "glossary": {
+              "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en",
+              "language": "en",
+              "label": "European Commission · Glossary of cosmetic ingredients"
+            },
+            "claims": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj",
+              "language": "en",
+              "label": "Commission Regulation 655/2013 · Common criteria for cosmetic claims"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "glycerin",
+      "category": "ingredients",
+      "sections": [
+        "role",
+        "metrics",
+        "trial",
+        "label"
+      ],
+      "related": [
+        "inci",
+        "barriere",
+        "creme",
+        "ceramide",
+        "hyaluron"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Glycerin: Was Wasserbindung in der Hornschicht bedeutet",
+          "summary": "Glycerin ist ein Feuchthaltemittel. Eine glycerinhaltige Rezeptur kann den Wassergehalt der Hornschicht erhöhen. Eine Messung dieses Wassergehalts beantwortet eine andere Frage als die nach dem Wasserverlust über die Haut.",
+          "synonyms": [
+            "Glycerin",
+            "Glycerol",
+            "Feuchthaltemittel",
+            "Hornschicht"
+          ],
+          "sections": [
+            {
+              "id": "role",
+              "heading": "Wofür Glycerin in einer Creme steht",
+              "paragraphs": [
+                "Glycerin und Glycerol bezeichnen denselben Stoff. In Kosmetik übernimmt er häufig die Aufgabe, Wasser in der äußeren Hautschicht verfügbar zu halten. Ein Produkt kann Glycerin zusammen mit anderen Feuchthaltemitteln, Fetten oder filmbildenden Stoffen enthalten. Die Gesamtwirkung hängt von dieser Mischung ab."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            },
+            {
+              "id": "metrics",
+              "heading": "Vergleichen Sie Wassergehalt und Wasserverlust getrennt",
+              "paragraphs": [
+                "Eine Feuchtigkeitsmessung mit dem Corneometer reagiert auf die elektrischen Eigenschaften der äußeren Hautschicht. Die Messung des transepidermalen Wasserverlusts, kurz TEWL, bezieht sich auf den Wasserfluss nach außen. Ein veränderter Wert in einer dieser Messungen bedeutet nicht automatisch eine gleichgerichtete Veränderung in der anderen.",
+                "In einer Untersuchung mit Glycerin und Petrolatum wurden diese Aufgaben getrennt betrachtet. Die Ergebnisse unterstützen, dass verschiedene Rezepturbestandteile unterschiedliche Messgrößen beeinflussen können."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Was der direkte Vergleich einer Creme zeigte",
+              "paragraphs": [
+                "Lodén und Kollegen verglichen eine Creme mit 20 % Glycerin mit der zugehörigen Basiscreme. Nach der Anwendung stieg die gemessene Feuchtigkeit, ohne dass die Arbeit eine Veränderung des TEWL oder der gemessenen Empfindlichkeit gegenüber dem dort verwendeten Reizstoff nachweisen konnte.",
+                "Das ist ein Vergleich zwischen zwei definierten Rezepturen. Er liefert keine allgemeine Mindestkonzentration für Pflege und sagt nicht voraus, wie sich ein anderes Produkt oder eine Anwendung auf gereizter Haut anfühlt."
+              ],
+              "citations": [
+                "study"
+              ]
+            },
+            {
+              "id": "label",
+              "heading": "So prüfen Sie eine Aussage auf der Packung",
+              "paragraphs": [
+                "Wenn ein Produkt mit Glycerin „mehr Feuchtigkeit“ verspricht, fragen Sie nach der Messung und dem Zeitpunkt der Auswertung. Für die eigene Routine wählen Sie ein einfaches Ziel: etwa weniger Spannungsgefühl an den Wangen nach dem Waschen. Beurteilen Sie Produkt und Gefühl zusammen. Die Zutatenliste allein reicht für diesen Vergleich nicht aus."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            }
+          ],
+          "sources": {
+            "study": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x",
+              "language": "en",
+              "label": "Lodén et al. · Glycerin cream and barrier properties"
+            },
+            "compare": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+              "language": "en",
+              "label": "Combined effects of glycerol and petrolatum"
+            }
+          }
+        },
+        "en": {
+          "title": "Glycerin: what binding water in the stratum corneum means",
+          "summary": "Glycerin is a humectant. A glycerin-containing formula can increase water content in the outer skin layer. Measuring that water content answers a different question from measuring water loss through the skin.",
+          "synonyms": [
+            "glycerin",
+            "glycerol",
+            "humectants",
+            "outer skin layer"
+          ],
+          "sections": [
+            {
+              "id": "role",
+              "heading": "What glycerin does in a moisturiser",
+              "paragraphs": [
+                "Glycerin and glycerol are names for the same substance. In cosmetics it often helps keep water available in the outer skin layer. A product can combine glycerin with other humectants, lipids or film-forming ingredients. Its overall effect depends on that combination."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            },
+            {
+              "id": "metrics",
+              "heading": "Compare water content and water loss separately",
+              "paragraphs": [
+                "A corneometer reading responds to electrical properties of the outer layer. A transepidermal water loss measurement, or TEWL, relates to water moving out through the skin. A change in one measurement does not automatically imply a change in the same direction in the other.",
+                "A study involving glycerol and petrolatum examined the jobs separately. Its results support the possibility that different parts of a formula influence different measurements."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "What one direct cream comparison found",
+              "paragraphs": [
+                "Lodén and colleagues compared a cream containing 20% glycerin with its base cream. Skin hydration readings increased, while the study did not demonstrate a change in TEWL or in the measured response to the irritant used in that study.",
+                "This was a comparison of two defined formulas. It does not set a minimum concentration for skincare or predict how a different product or use on irritated skin will feel."
+              ],
+              "citations": [
+                "study"
+              ]
+            },
+            {
+              "id": "label",
+              "heading": "Check what a label claims",
+              "paragraphs": [
+                "If a glycerin-containing product promises “more hydration”, ask what was measured and when. For your own routine, choose a simple aim, such as less tightness on your cheeks after washing. Take the product and your skin's response into account. The ingredient name alone cannot settle the comparison."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            }
+          ],
+          "sources": {
+            "study": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x",
+              "language": "en",
+              "label": "Lodén et al. · Glycerin cream and barrier properties"
+            },
+            "compare": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+              "language": "en",
+              "label": "Combined effects of glycerol and petrolatum"
+            }
+          }
+        },
+        "ru": {
+          "title": "Глицерин: что значит удерживать воду в роговом слое",
+          "summary": "Глицерин — влагоудерживающий компонент. Формула с глицерином может повышать содержание воды в наружном слое кожи. Измерение содержания воды и измерение её потери через кожу отвечают на разные вопросы.",
+          "synonyms": [
+            "глицерин",
+            "глицерол",
+            "влагоудерживающие вещества",
+            "роговой слой"
+          ],
+          "sections": [
+            {
+              "id": "role",
+              "heading": "Зачем в крем добавляют глицерин",
+              "paragraphs": [
+                "Глицерин и глицерол — названия одного вещества. В косметике он часто помогает удерживать воду в наружном слое кожи. В средстве он может сочетаться с другими влагоудерживающими компонентами, липидами или плёнкообразователями. Общий эффект зависит от сочетания."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            },
+            {
+              "id": "metrics",
+              "heading": "Сравнивайте количество и потерю воды отдельно",
+              "paragraphs": [
+                "Корнеометр реагирует на электрические свойства наружного слоя кожи. Измерение трансэпидермальной потери воды, или TEWL, связано с движением воды наружу. Изменение одного показателя не означает автоматически изменение другого в ту же сторону.",
+                "В исследовании с глицерином и вазелином эти задачи оценивали отдельно. Результаты показывают, что разные части формулы могут влиять на разные измеряемые показатели."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Что показало прямое сравнение кремов",
+              "paragraphs": [
+                "Лоден и коллеги сравнили крем с 20% глицерина и его основу. После применения показатель увлажнённости вырос. При этом исследование не подтвердило изменения TEWL или измеренной чувствительности к использованному в работе раздражителю.",
+                "Сравнение касается двух определённых формул. Оно не задаёт минимальную концентрацию для ухода и не предсказывает ощущения от другого продукта или его применения на раздражённой коже."
+              ],
+              "citations": [
+                "study"
+              ]
+            },
+            {
+              "id": "label",
+              "heading": "Как проверить заявление на упаковке",
+              "paragraphs": [
+                "Если средство с глицерином обещает «больше увлажнения», уточните, что и когда измеряли. Для своего ухода выберите простую цель, например уменьшение стянутости щёк после умывания. Учитывайте конкретное средство и ощущения кожи. Одного названия ингредиента для сравнения недостаточно."
+              ],
+              "citations": [
+                "study",
+                "compare"
+              ]
+            }
+          ],
+          "sources": {
+            "study": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x",
+              "language": "en",
+              "label": "Lodén et al. · Glycerin cream and barrier properties"
+            },
+            "compare": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+              "language": "en",
+              "label": "Combined effects of glycerol and petrolatum"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "hyaluron",
+      "category": "ingredients",
+      "sections": [
+        "difference",
+        "trial",
+        "goal"
+      ],
+      "related": [
+        "glycerin",
+        "creme",
+        "ceramide",
+        "hautalter"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?",
+          "summary": "Hyaluronsäure in kosmetischer Pflege kann Wasser an der Hautoberfläche binden und das Hautgefühl beeinflussen. Daraus lässt sich keine Wirkung wie bei einem injizierten Filler ableiten. Für sichtbare Veränderungen kommt es auf die geprüfte Rezeptur und den Messwert an.",
+          "synonyms": [
+            "Hyaluron",
+            "Hyaluronsäure",
+            "Molekulargewicht",
+            "Feuchtigkeit"
+          ],
+          "sections": [
+            {
+              "id": "difference",
+              "heading": "Trennen Sie Creme und Injektion",
+              "paragraphs": [
+                "Auf der Packung einer Creme können etwa Hyaluronic Acid oder Sodium Hyaluronate stehen. Die Liste zeigt damit eine Stoffform, aber normalerweise weder das Molekulargewicht noch das genaue Verhalten der fertigen Rezeptur. Bei einem Filler wird ein Material unter die Oberfläche gebracht. Eine Creme auf der Haut ist eine andere Anwendung und erfüllt nicht dieselbe Aufgabe."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Lesen Sie die Daten zur konkreten Fertigformulierung",
+              "paragraphs": [
+                "Pavicic und Kollegen untersuchten bei 76 Frauen nach 60 Tagen Cremes mit 0,1 % Hyaluronan verschiedener Molekulargewichte im Bereich um die Augen. Die Arbeit berichtet Verbesserungen bei Messwerten der Hautfeuchtigkeit. Bei einigen Formulierungen niedrigeren Molekulargewichts wurden auch Veränderungen der gemessenen Faltentiefe berichtet.",
+                "Das Ergebnis betrifft die untersuchten Cremes, die Augenregion und den Beobachtungszeitraum. Es ist kein allgemeiner Vergleich aller Seren und kein Beleg dafür, dass ein niedrigeres Molekulargewicht in jedem Produkt besser wirkt."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Wählen Sie eine beobachtbare Frage",
+              "paragraphs": [
+                "Wenn es Ihnen vor allem um weniger Spannungsgefühl geht, beobachten Sie die entsprechende Stelle unter ähnlichen Alltagsbedingungen. Wenn ein Produkt mit weniger Falten wirbt, fragen Sie, ob der Hersteller sichtbare Linien, ein instrumentelles Profil oder ein subjektives Hautgefühl meint. Die Antworten sind verschieden.",
+                "Beurteilen Sie das fertige Produkt auch danach, ob es sich angenehm auftragen lässt und sich mit den übrigen Schritten verträgt. Ein zusätzliches Serum kann entbehrlich sein, wenn eine vorhandene Creme bereits denselben Wunsch erfüllt."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037",
+              "language": "de",
+              "label": "Hautwissen · Hyaluronsäure in der Hautpflege: Was Formeln und Messwerte zeigen"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Hyaluronic acid formulations"
+            }
+          }
+        },
+        "en": {
+          "title": "Hyaluronic acid in creams: what can topical application do?",
+          "summary": "Hyaluronic acid in skincare can bind water near the skin surface and affect how it feels. You cannot infer the effect of an injected filler from a cream. Visible changes depend on the formula tested and the outcome measured.",
+          "synonyms": [
+            "hyaluronic acid",
+            "hyaluronan",
+            "molecular weight",
+            "skin hydration"
+          ],
+          "sections": [
+            {
+              "id": "difference",
+              "heading": "Distinguish a cream from an injection",
+              "paragraphs": [
+                "A cream label might say Hyaluronic Acid or Sodium Hyaluronate. This identifies a form of the substance, but generally gives neither the molecular weight nor the behaviour of the finished formula. A filler is placed beneath the surface. A topical cream is applied differently and does not serve the same purpose."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Read the data for the finished product",
+              "paragraphs": [
+                "Pavicic and colleagues studied creams with 0.1% hyaluronan of different molecular weights around the eyes in 76 women over 60 days. They reported improvements in skin hydration measurements. Some lower molecular weight formulas also showed changes in measured wrinkle depth.",
+                "The result relates to the tested creams, the area around the eyes and the observation period. It cannot rank all serums or establish that a lower molecular weight works better in every product."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Choose an outcome you can observe",
+              "paragraphs": [
+                "If less tightness is your goal, check the relevant skin area under similar everyday conditions. If a product claims to reduce wrinkles, ask whether the manufacturer investigated visible lines, an instrument reading or how the skin feels. Those outcomes answer different questions.",
+                "Consider also how easily the finished product applies and how it fits your other steps. You may not need an additional serum if your current moisturiser already addresses the same concern."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037",
+              "language": "en",
+              "label": "Hautwissen · Hyaluronic Acid in Skincare: Formulas and Measurements"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Hyaluronic acid formulations"
+            }
+          }
+        },
+        "ru": {
+          "title": "Гиалуроновая кислота в креме: чего ждать от наружного применения",
+          "summary": "Гиалуроновая кислота в косметике может связывать воду у поверхности кожи и менять ощущения. Из этого нельзя вывести эффект инъекционного филлера. Видимые изменения зависят от исследованной формулы и измеренного результата.",
+          "synonyms": [
+            "гиалуроновая кислота",
+            "гиалуронат",
+            "молекулярная масса",
+            "увлажнение кожи"
+          ],
+          "sections": [
+            {
+              "id": "difference",
+              "heading": "Различайте крем и инъекцию",
+              "paragraphs": [
+                "На этикетке крема могут быть названия Hyaluronic Acid или Sodium Hyaluronate. Так указывают форму вещества, но обычно не его молекулярную массу и не поведение готовой формулы. Филлер вводят под поверхность кожи. Нанесение крема снаружи — другое применение с другой задачей."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Смотрите на данные конкретной готовой формулы",
+              "paragraphs": [
+                "Павичич и коллеги обследовали 76 женщин в течение 60 дней. В области вокруг глаз применяли кремы с 0,1% гиалуронана разной молекулярной массы. Авторы сообщили об улучшении показателей увлажнённости. У некоторых формул с меньшей молекулярной массой изменялась и измеренная глубина морщин.",
+                "Результат относится к исследованным кремам, области вокруг глаз и сроку наблюдения. Он не ранжирует все сыворотки и не доказывает, что в любой формуле меньшая молекулярная масса даст лучший эффект."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Выберите результат, который можно наблюдать",
+              "paragraphs": [
+                "Если хочется уменьшить стянутость, наблюдайте за нужным участком в схожих повседневных условиях. Если средство обещает уменьшение морщин, спросите, что оценивали: видимые линии, показания прибора или субъективное ощущение кожи. Это разные вопросы.",
+                "Оцените также, удобно ли наносить продукт и как он сочетается с остальным уходом. Дополнительная сыворотка может не понадобиться, если привычный крем уже решает ту же задачу."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037",
+              "language": "ru",
+              "label": "Hautwissen · Гиалуроновая кислота: формулы и измерения в уходе"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Hyaluronic acid formulations"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "ceramide",
+      "category": "ingredients",
+      "sections": [
+        "lipids",
+        "claim",
+        "trial",
+        "compare"
+      ],
+      "related": [
+        "barriere",
+        "glycerin",
+        "hyaluron",
+        "creme",
+        "inci"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Ceramide und Lipide: Was bedeutet „stärkt die Hautbarriere“?",
+          "summary": "Ceramide gehören zu den Lipiden der Hornschicht. In einem Pflegeprodukt sind sie Teil einer Rezeptur. Ein Versprechen zur Barriere lässt sich besser einordnen, wenn bekannt ist, welche Formel getestet wurde und welcher Messwert sich verändert hat.",
+          "synonyms": [
+            "Ceramide",
+            "Lipide",
+            "Barriereschutz",
+            "Ceramide NP"
+          ],
+          "sections": [
+            {
+              "id": "lipids",
+              "heading": "Was zwischen den Hornzellen liegt",
+              "paragraphs": [
+                "Die äußerste Hautschicht enthält Hornzellen und Lipide in den Zwischenräumen. Ceramide bilden eine Gruppe dieser Lipide. Auch Cholesterin und freie Fettsäuren tragen zur Struktur bei. So hilft das Zusammenwirken mehrerer Bestandteile, den Wasserverlust zu begrenzen. Ein in einer Liste genannter Stoff beschreibt noch nicht diese gesamte Struktur."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "claim",
+              "heading": "Fragen Sie nach dem gemeinten Ergebnis",
+              "paragraphs": [
+                "„Unterstützt die Barriere“ kann sich auf einen Messwert für Wasserverlust, auf Feuchtigkeit der Hornschicht oder auf das Hautgefühl beziehen. Formulieren Sie die Frage genauer: „Wurde nach der Anwendung weniger Wasserverlust gemessen oder hat sich die Haut einfach angenehmer angefühlt?“ Beide Beobachtungen können nützlich sein. Sie beantworten aber verschiedene Fragen."
+              ],
+              "citations": [
+                "studio",
+                "danby"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Was eine Untersuchung einer Kombination aussagt",
+              "paragraphs": [
+                "Danby und Kollegen verglichen in einer randomisierten, innerhalb derselben Personen kontrollierten Studie eine Rezeptur mit Ceramiden, Triglyceriden und Cholesterin mit einem Referenzprodukt. Bei den 34 Erwachsenen mit trockener und zu Ekzemen neigender Haut zeigten sich unter dem getesteten Vorgehen unter anderem Unterschiede beim Wasserverlust und bei der Reaktion auf einen Reizstoff.",
+                "Die getestete Rezeptur enthielt mehrere Bestandteile. Der Vergleich erlaubt keine Aussage, dass Ceramide allein die Unterschiede verursacht haben, und er untersucht keine beliebige Creme mit dem gleichen Wort auf der Vorderseite."
+              ],
+              "citations": [
+                "danby"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Treffen Sie eine Entscheidung anhand der ganzen Pflege",
+              "paragraphs": [
+                "Fragen Sie, ob die Ergebnisse zu Ihrer Situation passen und ob sich die fertige Rezeptur im Alltag gut anwenden lässt. Wenn Sie eine Pflege für trockene Stellen suchen, können Komfort und Verträglichkeit wichtiger für Ihre Wahl sein als eine lange Liste von Lipidnamen. Anhaltende oder entzündete Beschwerden brauchen eine geeignete medizinische Abklärung."
+              ],
+              "citations": [
+                "studio",
+                "danby"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/ceramide-und-lipide-1067",
+              "language": "de",
+              "label": "Hautwissen · Ceramide und Lipide in der Hautpflege"
+            },
+            "danby": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/34921679/",
+              "language": "en",
+              "label": "Danby et al. · Stratum corneum lipids and barrier function"
+            }
+          }
+        },
+        "en": {
+          "title": "Ceramides and lipids: what does “supports the skin barrier” mean?",
+          "summary": "Ceramides are part of the lipid mixture in the stratum corneum. In a skincare product they are part of a formula. A barrier claim is easier to assess when you know which formula was tested and what changed.",
+          "synonyms": [
+            "ceramides",
+            "skin lipids",
+            "barrier support",
+            "Ceramide NP"
+          ],
+          "sections": [
+            {
+              "id": "lipids",
+              "heading": "What sits between the outer skin cells",
+              "paragraphs": [
+                "The outer skin layer contains cells with lipids between them. Ceramides are one group of those lipids. Cholesterol and free fatty acids also contribute to the structure. Several components work together to help limit water loss. Naming one ingredient on a label does not describe that structure as a whole."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "claim",
+              "heading": "Ask which result the claim refers to",
+              "paragraphs": [
+                "“Supports the barrier” may refer to a measure of water loss, hydration of the outer layer or how the skin feels. Ask, “Did you measure lower water loss after use, or did the skin feel more comfortable?” Both observations can be useful. They answer different questions."
+              ],
+              "citations": [
+                "studio",
+                "danby"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "What one study of a combination can tell us",
+              "paragraphs": [
+                "In a randomised comparison within the same participants, Danby and colleagues compared a formulation containing ceramides, triglycerides and cholesterol with a reference product. Among 34 adults with dry, eczema-prone skin, the tested approach produced differences including in water loss and response to an irritant.",
+                "The formula contained several ingredients. The comparison cannot show that ceramides alone produced the differences, and it did not test every cream with the word on the front."
+              ],
+              "citations": [
+                "danby"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Decide based on the complete product",
+              "paragraphs": [
+                "Ask whether the study applies to your situation and consider whether you can use the finished product comfortably. If you want care for dry areas, comfort and tolerance may be more helpful than a long list of lipid names. Persistent or inflamed areas warrant appropriate medical assessment."
+              ],
+              "citations": [
+                "studio",
+                "danby"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/ceramide-und-lipide-1067",
+              "language": "en",
+              "label": "Hautwissen · Ceramides and Lipids in Skincare"
+            },
+            "danby": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/34921679/",
+              "language": "en",
+              "label": "Danby et al. · Stratum corneum lipids and barrier function"
+            }
+          }
+        },
+        "ru": {
+          "title": "Церамиды и липиды: что означает «поддерживает кожный барьер»",
+          "summary": "Церамиды входят в состав липидов рогового слоя. В косметике они составляют часть формулы. Заявление о барьере легче оценить, если известно, какую формулу проверяли и какой показатель изменился.",
+          "synonyms": [
+            "церамиды",
+            "липиды кожи",
+            "поддержка барьера",
+            "Ceramide NP"
+          ],
+          "sections": [
+            {
+              "id": "lipids",
+              "heading": "Что находится между клетками рогового слоя",
+              "paragraphs": [
+                "Наружный слой кожи состоит из клеток, между которыми расположены липиды. Церамиды — одна из групп этих липидов. В структуре также участвуют холестерин и свободные жирные кислоты. Совместное действие нескольких компонентов помогает ограничить потерю воды. Название одного ингредиента не описывает всю структуру."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "claim",
+              "heading": "Уточните, какой результат имеется в виду",
+              "paragraphs": [
+                "«Поддерживает барьер» может относиться к измерению потери воды, увлажнённости рогового слоя или ощущениям. Спросите точнее: «После применения измерили уменьшение потери воды или кожа ощущалась более комфортной?» Оба наблюдения могут быть полезны. Они отвечают на разные вопросы."
+              ],
+              "citations": [
+                "studio",
+                "danby"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Что показывает исследование сочетания компонентов",
+              "paragraphs": [
+                "Дэнби и коллеги в рандомизированном исследовании со сравнением участков у одних и тех же людей сопоставили формулу с церамидами, триглицеридами и холестерином с референсным продуктом. У 34 взрослых с сухой кожей, склонной к экземе, при исследованном применении выявили различия, в том числе в потере воды и реакции на раздражитель.",
+                "В составе было несколько компонентов. Сравнение не показывает, что эффект объясняется только церамидами, и ничего не доказывает о каждом креме с таким названием на упаковке."
+              ],
+              "citations": [
+                "danby"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Оцените средство в целом",
+              "paragraphs": [
+                "Уточните, относятся ли данные к вашей ситуации и удобно ли применять готовый продукт. Если нужен уход за сухими участками, комфорт и переносимость могут значить больше, чем длинный перечень липидов. При стойких жалобах или воспалении обратитесь за медицинской оценкой."
+              ],
+              "citations": [
+                "studio",
+                "danby"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/ceramide-und-lipide-1067",
+              "language": "ru",
+              "label": "Hautwissen · Церамиды и липиды в уходе за кожей"
+            },
+            "danby": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/34921679/",
+              "language": "en",
+              "label": "Danby et al. · Stratum corneum lipids and barrier function"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "niacinamid",
+      "category": "ingredients",
+      "sections": [
+        "number",
+        "trials",
+        "routine"
+      ],
+      "related": [
+        "inci",
+        "talg",
+        "pigment",
+        "einstieg",
+        "schichten"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen",
+          "summary": "Eine Prozentangabe hilft beim Wiedererkennen einer untersuchten Rezeptur. Höhere Prozentwerte garantieren keine stärkere Wirkung. Vergleichen Sie Ziel, Formulierung, Studiendauer und Verträglichkeit, bevor Sie Produkte nach einer Zahl sortieren.",
+          "synonyms": [
+            "Niacinamid",
+            "Vitamin B3",
+            "Konzentration",
+            "Serum vertragen"
+          ],
+          "sections": [
+            {
+              "id": "number",
+              "heading": "Fragen Sie, wofür die Konzentration angegeben ist",
+              "paragraphs": [
+                "Niacinamid, auch Nicotinamid, ist eine Form von Vitamin B3. Wenn auf einem Serum eine Prozentzahl steht, prüfen Sie, ob sie den einzelnen Stoff oder einen beworbenen Wirkstoffkomplex meint. Die Prozentzahl allein sagt nicht, wie sich das Produkt auf Ihrer Haut verteilt und welche anderen Zutaten für das Hautgefühl verantwortlich sind."
+              ],
+              "citations": [
+                "studio",
+                "study2"
+              ]
+            },
+            {
+              "id": "trials",
+              "heading": "Vergleichen Sie passende Fragestellungen",
+              "paragraphs": [
+                "Draelos und Kollegen untersuchten eine Pflege mit 2 % Niacinamid im Zusammenhang mit Talgmessungen. Bissett und Kollegen verglichen über 12 Wochen eine Creme mit 5 % Niacinamid mit ihrer Basiscreme auf gegenüberliegenden Gesichtshälften. Dort ging es unter anderem um feine Linien, Pigmentflecken und Textur. Die Autoren gehörten zu einem Kosmetikunternehmen.",
+                "Die Arbeiten untersuchten unterschiedliche Fragen. Man kann daraus nicht ableiten, dass 5 % auf einer Skala von schwächer zu stärker über 2 % stehen. Für einen direkten Konzentrationsvergleich wären gleiche Formulierung, gleiche Zielgröße und vergleichbare Teilnehmende erforderlich."
+              ],
+              "citations": [
+                "study2",
+                "study5"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Prüfen Sie den Platz in Ihrer Routine",
+              "paragraphs": [
+                "Wenn Ihre Creme bereits Niacinamid enthält, klären Sie den zusätzlichen Zweck eines Serums. Notieren Sie eine konkrete Beobachtung, etwa sichtbaren Glanz unter ähnlichen Bedingungen, und führen Sie möglichst nur ein neues Produkt ein. Falls Reizung oder Brennen auffällt, lassen Sie das neue Produkt vorerst weg und klären die Situation bei anhaltenden Beschwerden fachlich."
+              ],
+              "citations": [
+                "studio",
+                "study5"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/niacinamid-in-der-hautpflege-1065",
+              "language": "de",
+              "label": "Hautwissen · Niacinamid in der Hautpflege"
+            },
+            "study2": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+              "language": "en",
+              "label": "Draelos et al. · Niacinamide and sebum"
+            },
+            "study5": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+              "language": "en",
+              "label": "Bissett et al. · Niacinamide and skin appearance"
+            }
+          }
+        },
+        "en": {
+          "title": "Niacinamide: what the concentration and tolerance can tell you",
+          "summary": "A percentage can help you identify a formula studied in research. A higher number does not guarantee a stronger result. Compare the purpose, formula, study duration and tolerance before ranking products by concentration.",
+          "synonyms": [
+            "niacinamide",
+            "vitamin B3",
+            "percentage",
+            "serum tolerance"
+          ],
+          "sections": [
+            {
+              "id": "number",
+              "heading": "Ask what the number applies to",
+              "paragraphs": [
+                "Niacinamide, also called nicotinamide, is a form of vitamin B3. If a serum lists a percentage, check whether it refers to niacinamide itself or a marketed mixture. The percentage alone does not tell you how the product spreads or which other ingredients affect how it feels."
+              ],
+              "citations": [
+                "studio",
+                "study2"
+              ]
+            },
+            {
+              "id": "trials",
+              "heading": "Compare studies that ask the same question",
+              "paragraphs": [
+                "Draelos and colleagues studied a moisturiser with 2% niacinamide in relation to sebum measurements. Over 12 weeks, Bissett and colleagues compared a cream with 5% niacinamide with its base cream on opposite sides of the face. Their outcomes included fine lines, dark spots and texture. The authors worked for a cosmetics company.",
+                "These were separate questions. The results cannot put 5% and 2% on a general scale from weaker to stronger. A direct dose comparison needs a matching formula, outcome and study population."
+              ],
+              "citations": [
+                "study2",
+                "study5"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Check what the product adds to your routine",
+              "paragraphs": [
+                "If your moisturiser already contains niacinamide, identify what you want an extra serum to do. Record a concrete observation, such as shine under similar conditions, and introduce one new product where possible. If you notice irritation or stinging, pause the new product and seek suitable advice if symptoms persist."
+              ],
+              "citations": [
+                "studio",
+                "study5"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/niacinamid-in-der-hautpflege-1065",
+              "language": "en",
+              "label": "Hautwissen · Niacinamide in Skincare"
+            },
+            "study2": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+              "language": "en",
+              "label": "Draelos et al. · Niacinamide and sebum"
+            },
+            "study5": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+              "language": "en",
+              "label": "Bissett et al. · Niacinamide and skin appearance"
+            }
+          }
+        },
+        "ru": {
+          "title": "Ниацинамид: что означают концентрация и переносимость",
+          "summary": "Процент помогает сопоставить продукт с исследованной формулой. Большее значение не гарантирует более сильного действия. Прежде чем ранжировать средства по числу, сравните задачу, состав, срок исследования и переносимость.",
+          "synonyms": [
+            "ниацинамид",
+            "витамин B3",
+            "процент",
+            "переносимость сыворотки"
+          ],
+          "sections": [
+            {
+              "id": "number",
+              "heading": "Уточните, к чему относится число",
+              "paragraphs": [
+                "Ниацинамид, или никотинамид, — одна из форм витамина B3. Если на сыворотке указан процент, выясните, относится ли он к одному ниацинамиду или к смеси компонентов. По проценту нельзя узнать, как средство распределяется и какие другие ингредиенты влияют на ощущение кожи."
+              ],
+              "citations": [
+                "studio",
+                "study2"
+              ]
+            },
+            {
+              "id": "trials",
+              "heading": "Сравнивайте исследования с одинаковым вопросом",
+              "paragraphs": [
+                "Дрейлос и коллеги изучали увлажняющее средство с 2% ниацинамида и измеряли кожное сало. Биссетт и коллеги в течение 12 недель сравнивали крем с 5% ниацинамида и основу крема на разных половинах лица. Среди показателей были мелкие линии, пигментные пятна и рельеф. Авторы работали в косметической компании.",
+                "Это разные исследовательские задачи. Результаты не позволяют поставить 5% и 2% на единую шкалу от слабого эффекта к сильному. Для прямого сравнения концентраций нужны сопоставимые формулы, показатели и группы участников."
+              ],
+              "citations": [
+                "study2",
+                "study5"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Проверьте, какую задачу средство добавляет",
+              "paragraphs": [
+                "Если привычный крем уже содержит ниацинамид, уточните, что должна сделать дополнительная сыворотка. Отметьте конкретное наблюдение, например блеск при одинаковых условиях, и по возможности вводите только одно новое средство. При раздражении или жжении пока прекратите применение и обратитесь за профессиональным советом, если жалобы сохраняются."
+              ],
+              "citations": [
+                "studio",
+                "study5"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/niacinamid-in-der-hautpflege-1065",
+              "language": "ru",
+              "label": "Hautwissen · Ниацинамид в уходе за кожей"
+            },
+            "study2": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+              "language": "en",
+              "label": "Draelos et al. · Niacinamide and sebum"
+            },
+            "study5": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+              "language": "en",
+              "label": "Bissett et al. · Niacinamide and skin appearance"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "vitaminc",
+      "category": "ingredients",
+      "sections": [
+        "label",
+        "experiment",
+        "pack",
+        "questions"
+      ],
+      "related": [
+        "inci",
+        "haltbarkeit",
+        "pigment",
+        "einstieg",
+        "peptide"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen",
+          "summary": "„Vitamin C“ auf der Vorderseite benennt noch keine genaue Substanz oder Rezeptur. Prüfen Sie die in der Zutatenliste angegebene Form, die empfohlenen Lagerbedingungen und ob es Daten für das konkrete Produkt gibt.",
+          "synonyms": [
+            "Ascorbinsäure",
+            "Vitamin-C-Derivate",
+            "Verpackung",
+            "Stabilität"
+          ],
+          "sections": [
+            {
+              "id": "label",
+              "heading": "Lesen Sie die chemische Form auf der Rückseite",
+              "paragraphs": [
+                "Ascorbic Acid und beispielsweise Magnesium Ascorbyl Phosphate sind verschiedene Formen. Eine Angabe zum Anteil einer Form lässt sich nicht ohne Weiteres auf die andere übertragen. Unterschiede bei Stabilität, Anwendung und Transport in die Haut können mit der ganzen Rezeptur zusammenhängen."
+              ],
+              "citations": [
+                "studio",
+                "review"
+              ]
+            },
+            {
+              "id": "experiment",
+              "heading": "Lesen Sie ein Modell als Modell",
+              "paragraphs": [
+                "Pinnell und Kollegen trugen L-Ascorbinsäure und einige Derivate auf Schweinehaut auf und ermittelten Stoffmengen in der Haut. Bei der untersuchten L-Ascorbinsäure ging der pH-Wert mit unterschiedlichen Mengen in der Haut einher. Das war ein Modell mit einem Aufnahme-Endpunkt. Es verglich weder die tägliche Verträglichkeit auf menschlicher Gesichtshaut noch den sichtbaren Effekt verschiedener frei verkäuflicher Produkte."
+              ],
+              "citations": [
+                "pinnell"
+              ]
+            },
+            {
+              "id": "pack",
+              "heading": "Stellen Sie Fragen zur Verpackung",
+              "paragraphs": [
+                "Ascorbinsäure kann in Formulierungen an Stabilität verlieren. Ob ein bestimmtes Produkt während der vorgesehenen Nutzung stabil bleibt, hängt von der Rezeptur, der Verpackung und der Lagerung ab. Eine undurchsichtige Flasche ist ein Hinweis auf Lichtschutz der Verpackung. Sie ist kein veröffentlichter Stabilitätstest.",
+                "Schauen Sie auf Hinweise zu Licht, Wärme und Nutzungszeit nach dem Öffnen. Wenn Farbe, Geruch oder Konsistenz deutlich von der Produktbeschreibung oder dem Anfangszustand abweichen, fragen Sie beim Hersteller nach, bevor Sie weiterverwenden. Farbe allein lässt keine verbleibende Konzentration berechnen."
+              ],
+              "citations": [
+                "review",
+                "studio"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Vergleichen Sie Produkte mit derselben Frage",
+              "paragraphs": [
+                "Fragen Sie: „Welche Form ist enthalten, wie wurde die fertige Mischung geprüft und für welchen sichtbaren oder messbaren Effekt?“ Wenn Sie vor allem einen besser verträglichen Routinebaustein suchen, vergleichen Sie zudem Brennen oder Reizung bei der vorgesehenen Anwendung. Die Anzahl der Prozent auf der Vorderseite reicht für keine dieser Entscheidungen allein aus."
+              ],
+              "citations": [
+                "studio",
+                "review"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066",
+              "language": "de",
+              "label": "Hautwissen · Vitamin C in der Hautpflege"
+            },
+            "review": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23174055/",
+              "language": "en",
+              "label": "Stability, transdermal penetration and cutaneous effects of ascorbic acid"
+            },
+            "pinnell": {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1524-4725.2001.00264.x",
+              "language": "en",
+              "label": "Pinnell et al. · Percutaneous absorption studies"
+            }
+          }
+        },
+        "en": {
+          "title": "Vitamin C skincare: compare the form, stability and packaging",
+          "summary": "“Vitamin C” on the front does not identify a precise substance or formula. Check the form named in the ingredient list, the recommended storage conditions and whether there is evidence for the specific product.",
+          "synonyms": [
+            "ascorbic acid",
+            "vitamin C derivatives",
+            "packaging",
+            "stability"
+          ],
+          "sections": [
+            {
+              "id": "label",
+              "heading": "Read the chemical form on the back",
+              "paragraphs": [
+                "Ascorbic Acid and, for example, Magnesium Ascorbyl Phosphate are different forms. You cannot directly transfer a claim about the amount of one to the other. Differences in stability, use and delivery into skin can depend on the complete formula."
+              ],
+              "citations": [
+                "studio",
+                "review"
+              ]
+            },
+            {
+              "id": "experiment",
+              "heading": "Treat a model as a model",
+              "paragraphs": [
+                "Pinnell and colleagues applied L-ascorbic acid and some derivatives to pig skin and measured levels in the skin. With the tested L-ascorbic acid, different pH conditions were associated with different levels in the skin. The model measured uptake. It did not compare everyday tolerance on human facial skin or visible effects of different retail products."
+              ],
+              "citations": [
+                "pinnell"
+              ]
+            },
+            {
+              "id": "pack",
+              "heading": "Ask how the package protects the formula",
+              "paragraphs": [
+                "Ascorbic acid can lose stability in formulations. Whether a particular product stays stable in use depends on the formula, package and storage. An opaque bottle signals that the container blocks light, but it does not demonstrate a completed stability test.",
+                "Look for directions on light, heat and use after opening. If the colour, smell or texture differs markedly from the product description or from how it was when opened, ask the manufacturer before continuing. Colour alone cannot quantify the remaining concentration."
+              ],
+              "citations": [
+                "review",
+                "studio"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Ask the same question about each product",
+              "paragraphs": [
+                "Ask, “Which form is present, how was the finished mixture tested and what visible or measurable outcome was assessed?” If you want a product you can use comfortably, also compare stinging or irritation when you follow the directions. A single percentage on the front cannot answer those questions."
+              ],
+              "citations": [
+                "studio",
+                "review"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066",
+              "language": "en",
+              "label": "Hautwissen · Vitamin C in Skincare"
+            },
+            "review": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23174055/",
+              "language": "en",
+              "label": "Stability, transdermal penetration and cutaneous effects of ascorbic acid"
+            },
+            "pinnell": {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1524-4725.2001.00264.x",
+              "language": "en",
+              "label": "Pinnell et al. · Percutaneous absorption studies"
+            }
+          }
+        },
+        "ru": {
+          "title": "Витамин C в косметике: как сравнивать форму, стабильность и упаковку",
+          "summary": "Надпись «витамин C» на лицевой стороне не указывает точное вещество или формулу. Проверьте форму в перечне ингредиентов, условия хранения и наличие данных для конкретного средства.",
+          "synonyms": [
+            "аскорбиновая кислота",
+            "производные витамина C",
+            "упаковка",
+            "стабильность"
+          ],
+          "sections": [
+            {
+              "id": "label",
+              "heading": "Найдите химическую форму на этикетке",
+              "paragraphs": [
+                "Ascorbic Acid и, например, Magnesium Ascorbyl Phosphate — разные формы вещества. Утверждение о содержании одной формы нельзя напрямую перенести на другую. Различия в стабильности, применении и проникновении в кожу могут зависеть от формулы целиком."
+              ],
+              "citations": [
+                "studio",
+                "review"
+              ]
+            },
+            {
+              "id": "experiment",
+              "heading": "Читайте исследование модели с учётом её границ",
+              "paragraphs": [
+                "Пиннелл и коллеги наносили L-аскорбиновую кислоту и некоторые производные на свиную кожу и измеряли количество вещества в коже. При изучении L-аскорбиновой кислоты разные условия pH соответствовали разному содержанию в коже. В модели измеряли проникновение. Авторы не сравнивали переносимость при ежедневном применении на лице человека и видимый эффект разных средств из магазина."
+              ],
+              "citations": [
+                "pinnell"
+              ]
+            },
+            {
+              "id": "pack",
+              "heading": "Уточните, как упаковка защищает формулу",
+              "paragraphs": [
+                "Аскорбиновая кислота может терять стабильность в составе средства. Сохраняет ли конкретный продукт заявленные свойства при обычном использовании, зависит от формулы, упаковки и хранения. Непрозрачный флакон указывает на защиту от света, но сам по себе не подтверждает испытание стабильности.",
+                "Проверьте указания о свете, тепле и сроке после вскрытия. Если цвет, запах или консистенция заметно отличаются от описания или исходного состояния, уточните вопрос у производителя перед дальнейшим применением. По одному цвету нельзя рассчитать оставшуюся концентрацию."
+              ],
+              "citations": [
+                "review",
+                "studio"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Задайте обоим средствам одинаковые вопросы",
+              "paragraphs": [
+                "Спросите: «Какая форма содержится, как проверили готовую смесь и какой видимый или измеримый результат оценили?» Если вам важна переносимость, также учитывайте жжение и раздражение при использовании по инструкции. Одного процента на лицевой стороне упаковки для этих выводов недостаточно."
+              ],
+              "citations": [
+                "studio",
+                "review"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066",
+              "language": "ru",
+              "label": "Hautwissen · Витамин C в уходе за кожей"
+            },
+            "review": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23174055/",
+              "language": "en",
+              "label": "Stability, transdermal penetration and cutaneous effects of ascorbic acid"
+            },
+            "pinnell": {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1524-4725.2001.00264.x",
+              "language": "en",
+              "label": "Pinnell et al. · Percutaneous absorption studies"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "retinol",
+      "category": "ingredients",
+      "sections": [
+        "identify",
+        "limits",
+        "medicine",
+        "consult"
+      ],
+      "related": [
+        "inci",
+        "aha",
+        "einstieg",
+        "hautalter"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden",
+          "summary": "Retinol auf einer Kosmetikpackung und ein verordnetes Retinoid sind unterschiedliche Produkte mit eigenen Regeln. Lesen Sie den exakten Stoffnamen und klären Sie bei einem Arzneimittel Fragen zur Anwendung mit der verschreibenden Praxis.",
+          "synonyms": [
+            "Retinol",
+            "Retinoide",
+            "Vitamin A",
+            "Tretinoin",
+            "Adapalen"
+          ],
+          "sections": [
+            {
+              "id": "identify",
+              "heading": "Benennen Sie das Produkt eindeutig",
+              "paragraphs": [
+                "Retinol, Retinyl Acetate und Retinyl Palmitate sind Bezeichnungen aus dem Kosmetikbereich. Retinoid ist der weitere Begriff. Er umfasst auch ärztlich verordnete Wirkstoffe wie Tretinoin oder Adapalen. Wenn beide Produkte „Vitamin-A-Pflege“ genannt werden, kann diese Sammelbezeichnung entscheidende Unterschiede bei Zweck, Warnungen und Gebrauch verdecken."
+              ],
+              "citations": [
+                "studio",
+                "eu"
+              ]
+            },
+            {
+              "id": "limits",
+              "heading": "Ordnen Sie die EU-Angaben richtig ein",
+              "paragraphs": [
+                "Eintrag 376 in Anhang III der EU-Kosmetikverordnung nennt für die drei genannten kosmetischen Vitamin-A-Formen Höchstwerte von 0,05 % Retinoläquivalent in Körperlotion und 0,3 % in anderen auf der Haut verbleibenden oder abzuspülenden Produkten. Vorgesehen ist auch ein Hinweis zur Vitamin-A-Aufnahme. Für nicht konforme Produkte unterscheidet die Verordnung zwischen dem Inverkehrbringen ab 1. November 2025 und der weiteren Bereitstellung ab 1. Mai 2027.",
+                "Die Grenzen gelten für die genannten kosmetischen Stoffe und Kategorien. Sie sind keine persönliche Dosierungsanweisung und lassen sich nicht mit der Stärke eines Arzneimittels gleichsetzen."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "medicine",
+              "heading": "Besprechen Sie verordnete Produkte gesondert",
+              "paragraphs": [
+                "Die Europäische Arzneimittel-Agentur weist für die von ihr geprüften äußerlich angewendeten Retinoid-Arzneimittel darauf hin, dass sie in der Schwangerschaft und bei geplanter Schwangerschaft vorsorglich nicht angewendet werden dürfen. Diese Arzneimittelinformation ist keine Sicherheitsfreigabe für kosmetisches Retinol. Bei Schwangerschaft oder Kinderwunsch klären Sie ein konkretes Produkt medizinisch. Verordnete Mittel ändern Sie nur in Absprache mit der behandelnden Stelle."
+              ],
+              "citations": [
+                "ema",
+                "studio"
+              ]
+            },
+            {
+              "id": "consult",
+              "heading": "Nehmen Sie die Packungen mit",
+              "paragraphs": [
+                "Bei einer kosmetischen Beratung ist die Liste hilfreicher als „Ich benutze Retinol“. Notieren Sie den Namen, ob das Produkt verschrieben ist und welche Hautstelle damit behandelt wird. Wenn ein Peeling oder ein weiterer reizender Schritt geplant ist, lassen Sie prüfen, ob er zum aktuellen Pflegeplan passt. Verträglichkeit in der Vergangenheit schließt eine Reizung durch eine neue Kombination nicht aus."
+              ],
+              "citations": [
+                "ema",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034",
+              "language": "de",
+              "label": "Hautwissen · Retinol und Retinoide: Namen, Formeln und Studien"
+            },
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7",
+              "language": "en",
+              "label": "Commission Regulation (EU) 2024/996 · Annex III, entry 376"
+            },
+            "ema": {
+              "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+              "language": "en",
+              "label": "EMA · Retinoid-containing medicines"
+            }
+          }
+        },
+        "en": {
+          "title": "Cosmetic retinol and prescribed retinoids: how to tell them apart",
+          "summary": "Retinol on a cosmetic package and a prescribed retinoid are different products with their own rules. Read the exact ingredient name. For a prescribed medicine, discuss use with the prescribing clinician.",
+          "synonyms": [
+            "retinol",
+            "retinoids",
+            "vitamin A",
+            "tretinoin",
+            "adapalene"
+          ],
+          "sections": [
+            {
+              "id": "identify",
+              "heading": "Identify the product precisely",
+              "paragraphs": [
+                "Retinol, Retinyl Acetate and Retinyl Palmitate are ingredient names used in cosmetics. Retinoid is the broader category. It includes prescribed medicines such as tretinoin or adapalene. Calling both “vitamin A skincare” can obscure differences in purpose, warnings and use."
+              ],
+              "citations": [
+                "studio",
+                "eu"
+              ]
+            },
+            {
+              "id": "limits",
+              "heading": "Understand what the EU limits apply to",
+              "paragraphs": [
+                "Entry 376 in Annex III to the EU Cosmetics Regulation sets maximums of 0.05% retinol equivalent in body lotion and 0.3% in other leave-on or rinse-off products for those three cosmetic vitamin A forms. It also requires an intake warning. For non-compliant products the regulation distinguishes placing on the market from 1 November 2025 and continued availability from 1 May 2027.",
+                "These limits apply to the specified cosmetic substances and categories. They are not dosing instructions and cannot be equated to the strength of a medicine."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "medicine",
+              "heading": "Discuss prescribed products separately",
+              "paragraphs": [
+                "For the topical retinoid medicines it reviewed, the European Medicines Agency states that they must not be used during pregnancy or when planning pregnancy as a precaution. That guidance on medicines does not establish that cosmetic retinol is safe. If pregnant or planning pregnancy, discuss the exact product with a clinician. Discuss changes to prescribed use with the professional managing your treatment."
+              ],
+              "citations": [
+                "ema",
+                "studio"
+              ]
+            },
+            {
+              "id": "consult",
+              "heading": "Bring the packages to the conversation",
+              "paragraphs": [
+                "“I use retinol” is less useful than a list. Record the names, whether a product was prescribed and where you apply it. If a peel or another potentially irritating step is proposed, ask whether it fits your current routine. Tolerating a product in the past does not rule out irritation from a new combination."
+              ],
+              "citations": [
+                "ema",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034",
+              "language": "en",
+              "label": "Hautwissen · Retinol and Retinoids: Names, Formulas and Research"
+            },
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7",
+              "language": "en",
+              "label": "Commission Regulation (EU) 2024/996 · Annex III, entry 376"
+            },
+            "ema": {
+              "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+              "language": "en",
+              "label": "EMA · Retinoid-containing medicines"
+            }
+          }
+        },
+        "ru": {
+          "title": "Косметический ретинол и назначенные ретиноиды: в чём разница",
+          "summary": "Ретинол на косметической упаковке и назначенный ретиноид — разные средства с разными правилами. Прочтите точное название вещества. Применение назначенного лекарства обсуждайте со специалистом, который его назначил.",
+          "synonyms": [
+            "ретинол",
+            "ретиноиды",
+            "витамин A",
+            "третиноин",
+            "адапален"
+          ],
+          "sections": [
+            {
+              "id": "identify",
+              "heading": "Определите, какое у вас средство",
+              "paragraphs": [
+                "Retinol, Retinyl Acetate и Retinyl Palmitate — названия ингредиентов косметики. «Ретиноид» — более широкая категория. Она включает и назначаемые препараты, например третиноин или адапален. Общее название «уход с витамином A» может скрывать различия в назначении, предупреждениях и правилах использования."
+              ],
+              "citations": [
+                "studio",
+                "eu"
+              ]
+            },
+            {
+              "id": "limits",
+              "heading": "Уточните, к чему относятся ограничения ЕС",
+              "paragraphs": [
+                "Позиция 376 приложения III к Регламенту ЕС о косметике устанавливает для этих трёх форм витамина A пределы в пересчёте на ретинол: 0,05% в лосьонах для тела и 0,3% в других несмываемых и смываемых продуктах. Предусмотрено предупреждение о потреблении витамина A. Для несоответствующей продукции регламент различает размещение на рынке с 1 ноября 2025 года и дальнейшее предоставление на рынке с 1 мая 2027 года.",
+                "Эти пределы относятся к указанным веществам и категориям косметики. Их нельзя использовать как индивидуальную дозировку или сопоставлять с концентрацией лекарства."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "medicine",
+              "heading": "Обсудите назначенные средства отдельно",
+              "paragraphs": [
+                "Европейское агентство лекарственных средств указывает, что рассмотренные им наружные препараты с ретиноидами в качестве меры предосторожности нельзя применять при беременности и её планировании. Рекомендация для лекарств не подтверждает безопасность косметического ретинола. При беременности или её планировании обсудите конкретное средство с медицинским специалистом. Изменения назначенного лечения согласуйте с тем, кто его ведёт."
+              ],
+              "citations": [
+                "ema",
+                "studio"
+              ]
+            },
+            {
+              "id": "consult",
+              "heading": "Возьмите упаковки на консультацию",
+              "paragraphs": [
+                "Вместо «я пользуюсь ретинолом» назовите конкретное средство, участок нанесения и назначил ли его специалист. Если предлагают пилинг или другой потенциально раздражающий этап, попросите сверить его с текущим уходом. Прошлая хорошая переносимость не исключает раздражения от нового сочетания."
+              ],
+              "citations": [
+                "ema",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034",
+              "language": "ru",
+              "label": "Hautwissen · Ретинол и ретиноиды: названия, формулы и исследования"
+            },
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7",
+              "language": "en",
+              "label": "Commission Regulation (EU) 2024/996 · Annex III, entry 376"
+            },
+            "ema": {
+              "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+              "language": "en",
+              "label": "EMA · Retinoid-containing medicines"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "aha",
+      "category": "ingredients",
+      "sections": [
+        "names",
+        "scope",
+        "questions",
+        "reschedule"
+      ],
+      "related": [
+        "inci",
+        "retinol",
+        "sensibel",
+        "nachher",
+        "einstieg"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind",
+          "summary": "Fragen Sie, welche Säureformulierung für welchen Zweck vorgesehen ist, wie Ihre Eignung beurteilt wird und welche Nachpflege Sie erhalten. Die Begriffe AHA und BHA allein bestimmen weder die Wirkungstiefe noch Ihre individuelle Reaktion.",
+          "synonyms": [
+            "AHA",
+            "BHA",
+            "Glykolsäure",
+            "Salicylsäure",
+            "professionelles Peeling"
+          ],
+          "sections": [
+            {
+              "id": "names",
+              "heading": "Lesen Sie die Namen als Ausgangspunkt",
+              "paragraphs": [
+                "Alpha-Hydroxysäuren, kurz AHA, umfassen etwa Glykolsäure und Milchsäure. Salicylsäure wird in kosmetischen Zusammenhängen häufig unter BHA eingeordnet. Diese Namen helfen beim Gespräch darüber, welcher Stoff gemeint ist. Zwei Produkte mit demselben Namen können sich durch Rezeptur, Anwendungsbedingungen und Aufgabe unterscheiden."
+              ],
+              "citations": [
+                "studio",
+                "bha"
+              ]
+            },
+            {
+              "id": "scope",
+              "heading": "Unterscheiden Sie Produktkategorien",
+              "paragraphs": [
+                "Ein für regelmäßige kosmetische Anwendung formuliertes Produkt und ein professionelles chemisches Peeling erfüllen verschiedene Aufgaben. Die FDA warnt vor bestimmten stark konzentrierten Peelingprodukten ohne professionelle Aufsicht. Das ist eine Sicherheitsinformation aus den USA. Sie ersetzt keine rechtliche Einordnung der angebotenen Behandlung in Deutschland."
+              ],
+              "citations": [
+                "peels",
+                "aha"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Fragen Sie nach Eignung und geplantem Ablauf",
+              "paragraphs": [
+                "Sagen Sie, ob Ihre Haut aktuell brennt, entzündet ist oder vor Kurzem behandelt wurde. Nennen Sie verordnete Produkte und andere wirksame Kosmetika. Fragen Sie: „Was möchten Sie mit diesem Schritt erreichen? Welche Reaktionen sind möglich? Wie entscheiden Sie, ob Sie die Anwendung verändern oder abbrechen? Was steht danach auf meiner Pflegeanleitung?“",
+                "Auch die bisherige Verträglichkeit einer milderen Kosmetik beantwortet diese Fragen nicht für eine andere Formulierung."
+              ],
+              "citations": [
+                "peels",
+                "studio"
+              ]
+            },
+            {
+              "id": "reschedule",
+              "heading": "Planen Sie Pflege oder einen späteren Termin ein",
+              "paragraphs": [
+                "Bei einem für Sie ungeeigneten Zustand oder einem unklaren Ablauf können Sie nach einer Beratung ohne Peeling fragen. Besprechen Sie vorab, welchen Sonnenschutz und welche Nachpflege der tatsächliche Ablauf erfordert. Die FDA weist bei AHA-Kosmetik auf mögliche erhöhte Sonnenempfindlichkeit hin. Für genaue Zeiten und Produkte gilt die Anleitung zum konkreten Verfahren."
+              ],
+              "citations": [
+                "aha",
+                "peels"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048",
+              "language": "de",
+              "label": "Hautwissen · AHA, BHA und PHA: Unterschiede in Kosmetik"
+            },
+            "bha": {
+              "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/beta-hydroxy-acids",
+              "language": "en",
+              "label": "FDA · Beta hydroxy acids"
+            },
+            "aha": {
+              "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids",
+              "language": "en",
+              "label": "FDA · Alpha hydroxy acids"
+            },
+            "peels": {
+              "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision",
+              "language": "en",
+              "label": "FDA · Safety advisory on chemical peels"
+            }
+          }
+        },
+        "en": {
+          "title": "AHA and BHA: what to ask before an acid treatment",
+          "summary": "Ask which acid formula is proposed for which purpose, how suitability will be assessed and what aftercare applies. The labels AHA and BHA alone cannot determine treatment depth or your individual response.",
+          "synonyms": [
+            "AHA",
+            "BHA",
+            "glycolic acid",
+            "salicylic acid",
+            "professional peel"
+          ],
+          "sections": [
+            {
+              "id": "names",
+              "heading": "Use the names as a starting point",
+              "paragraphs": [
+                "Alpha hydroxy acids, or AHAs, include glycolic and lactic acid. In skincare, salicylic acid is often described as a BHA. These names help clarify which substance you are discussing. Products carrying the same ingredient name can differ in formula, conditions of use and purpose."
+              ],
+              "citations": [
+                "studio",
+                "bha"
+              ]
+            },
+            {
+              "id": "scope",
+              "heading": "Distinguish the categories of product",
+              "paragraphs": [
+                "A product made for routine cosmetic use and a professional chemical peel have different purposes. The FDA warns against using certain high-strength peel products without professional supervision. This is US safety information. It does not determine the legal position of a service offered in Germany."
+              ],
+              "citations": [
+                "peels",
+                "aha"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Ask how the provider decides whether to proceed",
+              "paragraphs": [
+                "Say if your skin currently stings, is inflamed or has recently been treated. Tell the provider about prescribed products and other active cosmetics. Ask, “What do you expect this step to do? What reactions are possible? How would you decide to change or stop it? Which instructions would I receive afterwards?”",
+                "Having tolerated a milder cosmetic product in the past does not settle those questions for a different formulation."
+              ],
+              "citations": [
+                "peels",
+                "studio"
+              ]
+            },
+            {
+              "id": "reschedule",
+              "heading": "Plan for aftercare or a later appointment",
+              "paragraphs": [
+                "If your current skin condition makes the procedure unsuitable or the plan remains unclear, ask about a consultation without a peel. Discuss what sun protection and aftercare the actual procedure calls for. The FDA notes that cosmetics containing AHAs may increase sun sensitivity. For timings and products, use the instructions for your specific procedure."
+              ],
+              "citations": [
+                "aha",
+                "peels"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048",
+              "language": "en",
+              "label": "Hautwissen · AHA, BHA and PHA in skincare: key differences"
+            },
+            "bha": {
+              "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/beta-hydroxy-acids",
+              "language": "en",
+              "label": "FDA · Beta hydroxy acids"
+            },
+            "aha": {
+              "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids",
+              "language": "en",
+              "label": "FDA · Alpha hydroxy acids"
+            },
+            "peels": {
+              "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision",
+              "language": "en",
+              "label": "FDA · Safety advisory on chemical peels"
+            }
+          }
+        },
+        "ru": {
+          "title": "AHA и BHA: что спросить перед кислотной процедурой",
+          "summary": "Уточните, какую формулу предлагают, для какой цели, как оценят пригодность процедуры и каким будет дальнейший уход. Одни обозначения AHA и BHA не определяют глубину воздействия и индивидуальную реакцию.",
+          "synonyms": [
+            "AHA",
+            "BHA",
+            "гликолевая кислота",
+            "салициловая кислота",
+            "профессиональный пилинг"
+          ],
+          "sections": [
+            {
+              "id": "names",
+              "heading": "Используйте названия как отправную точку",
+              "paragraphs": [
+                "К альфа-гидроксикислотам, или AHA, относят, например, гликолевую и молочную кислоты. Салициловую кислоту в косметике часто называют BHA. Эти обозначения помогают выяснить, о каком веществе идёт речь. Средства с одинаковым названием ингредиента могут отличаться формулой, условиями применения и задачей."
+              ],
+              "citations": [
+                "studio",
+                "bha"
+              ]
+            },
+            {
+              "id": "scope",
+              "heading": "Различайте категории средств",
+              "paragraphs": [
+                "Средство для регулярного косметического ухода и профессиональный химический пилинг решают разные задачи. FDA предостерегает от использования некоторых концентрированных пилингов без профессионального наблюдения. Это информация о безопасности из США. Она не устанавливает правовой статус конкретной услуги в Германии."
+              ],
+              "citations": [
+                "peels",
+                "aha"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Уточните, как специалист решит, можно ли проводить процедуру",
+              "paragraphs": [
+                "Расскажите, если кожа сейчас жжёт, воспалена или недавно подвергалась процедуре. Назовите назначенные препараты и другую активную косметику. Спросите: «Какова цель этого шага? Какие реакции возможны? Когда вы измените или остановите процедуру? Какие указания я получу после неё?»",
+                "Хорошая переносимость более мягкого средства в прошлом не отвечает на эти вопросы для другой формулы."
+              ],
+              "citations": [
+                "peels",
+                "studio"
+              ]
+            },
+            {
+              "id": "reschedule",
+              "heading": "Обсудите уход после процедуры или перенос",
+              "paragraphs": [
+                "Если состояние кожи не подходит или план остаётся непонятным, можно спросить о консультации без пилинга. Заранее обсудите солнцезащиту и уход после фактического воздействия. FDA указывает, что AHA в косметике могут повышать чувствительность к солнцу. Сроки и средства уточняйте в памятке к конкретной процедуре."
+              ],
+              "citations": [
+                "aha",
+                "peels"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048",
+              "language": "ru",
+              "label": "Hautwissen · AHA, BHA и PHA: чем отличаются кислоты"
+            },
+            "bha": {
+              "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/beta-hydroxy-acids",
+              "language": "en",
+              "label": "FDA · Beta hydroxy acids"
+            },
+            "aha": {
+              "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids",
+              "language": "en",
+              "label": "FDA · Alpha hydroxy acids"
+            },
+            "peels": {
+              "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision",
+              "language": "en",
+              "label": "FDA · Safety advisory on chemical peels"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "duft",
+      "category": "ingredients",
+      "sections": [
+        "label",
+        "thresholds",
+        "different-jobs",
+        "reaction"
+      ],
+      "related": [
+        "inci",
+        "sensibel",
+        "reaktion",
+        "haltbarkeit"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Duftstoffe und ätherische Öle: das Kosmetiketikett lesen",
+          "summary": "„Parfum“ kann eine Duftmischung bezeichnen. Bestimmte Duftallergene stehen unter den EU-Regeln zusätzlich mit ihrem eigenen Namen in der Zutatenliste.",
+          "synonyms": [
+            "Duftstoffe",
+            "ätherische Öle",
+            "Parfum",
+            "Duftallergene",
+            "Konservierung",
+            "Kontaktallergie",
+            "Limonene",
+            "Linalool"
+          ],
+          "sections": [
+            {
+              "id": "label",
+              "heading": "Was steht neben „Parfum“?",
+              "paragraphs": [
+                "„Parfum“ und „Aroma“ können Duft- oder Aromakompositionen zusammenfassen. Namen wie Limonene und Linalool können zusätzlich in der Zutatenliste stehen. Solche Stoffe kommen auch in pflanzlichen Duftrohstoffen vor. Ein ätherisches Zitrusöl auf der Liste ist deshalb ein Grund, den Rest des Etiketts mitzulesen, auch wenn vorn auf der Packung mit einer pflanzlichen Rezeptur geworben wird."
+              ],
+              "citations": [
+                "eu",
+                "commission"
+              ]
+            },
+            {
+              "id": "thresholds",
+              "heading": "Ab wann nennt das Etikett ein Duftallergen?",
+              "paragraphs": [
+                "Für die nach Anhang III erfassten Duftallergene gilt die Einzelkennzeichnung oberhalb von 0,001 % in Produkten, die auf der Haut bleiben, und 0,01 % in Produkten zum Abspülen. Vergleichen Sie beispielsweise die Liste einer Gesichtscreme mit der eines Reinigungsgels. Die Angabe hängt sowohl von der Konzentration als auch von der Art des Produkts ab. Die Werte regeln die Deklaration. Sie geben keine persönliche Verträglichkeitsgrenze vor.",
+                "Die EU erweiterte die Kennzeichnung mit Verordnung 2023/1545. Für Ware nach den bisherigen Vorgaben nennt die Europäische Kommission den 31. Juli 2026 für das Inverkehrbringen und den 31. Juli 2028 für die weitere Bereitstellung. In der Übergangszeit können daher Etiketten mit unterschiedlich vielen einzeln aufgeführten Namen im Handel sein. Prüfen Sie beim Nachkauf das Etikett der konkreten Packung."
+              ],
+              "citations": [
+                "eu",
+                "commission"
+              ]
+            },
+            {
+              "id": "different-jobs",
+              "heading": "Duft und Haltbarkeit haben verschiedene Aufgaben",
+              "paragraphs": [
+                "Ein Duft prägt, wie ein Produkt riecht. Konservierende Bestandteile können das Wachstum von Mikroorganismen in einem Produkt begrenzen. Auch eine Creme ohne zugesetzten Duft kann Konservierungsmittel enthalten. Wenn Sie einen bereits ärztlich bestimmten Stoff meiden, vergleichen Sie den dokumentierten Namen mit der vollständigen Zutatenliste. Die Geruchsprobe hilft bei dieser Frage kaum."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "reaction",
+              "heading": "Was nach einer auffälligen Reaktion hilft",
+              "paragraphs": [
+                "Notieren Sie, welches Produkt Sie wann und wo angewendet haben, und fotografieren Sie die Zutatenliste. Eine Liste ist nützlich, wenn die Beschwerden anhalten oder wiederkehren und Sie sie ärztlich abklären lassen. Brennen oder Juckreiz allein verrät nicht, welcher Stoff beteiligt war. Bei Verdacht auf Kontaktallergie kann eine dermatologische Untersuchung mit gezieltem Epikutantest die weitere Abklärung unterstützen. Testen Sie ein bereits verdächtiges Produkt nicht absichtlich erneut."
+              ],
+              "citations": [
+                "commission",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) 2023/1545"
+            },
+            "commission": {
+              "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en",
+              "language": "en",
+              "label": "European Commission · Fragrance allergen labelling"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/duftstoffe-konservierung-und-kontaktallergien-1050",
+              "language": "de",
+              "label": "Hautwissen · Duftstoffe, Konservierung und Kontaktallergie"
+            }
+          }
+        },
+        "en": {
+          "title": "Fragrance and essential oils: reading a cosmetics label",
+          "summary": "“Parfum” can refer to a fragrance blend. Under EU rules, certain fragrance allergens also appear under their own names in the ingredients list.",
+          "synonyms": [
+            "fragrance",
+            "essential oils",
+            "parfum",
+            "fragrance allergens",
+            "preservatives",
+            "contact allergy",
+            "limonene",
+            "linalool"
+          ],
+          "sections": [
+            {
+              "id": "label",
+              "heading": "What appears alongside “parfum”?",
+              "paragraphs": [
+                "“Parfum” and “aroma” can group fragrance or flavour compositions under one name. Names such as Limonene and Linalool can also appear separately on the ingredients list. Some of these substances occur naturally in plant-derived fragrance materials. If the list includes a citrus essential oil, continue reading the rest of the label, even if the front of the pack emphasises a plant-based formula."
+              ],
+              "citations": [
+                "eu",
+                "commission"
+              ]
+            },
+            {
+              "id": "thresholds",
+              "heading": "When does the label name a fragrance allergen?",
+              "paragraphs": [
+                "Individual labelling is required for the fragrance allergens covered by Annex III above 0.001% in leave-on products and 0.01% in rinse-off products. Compare a face cream with a cleansing gel, for example. Both the concentration and the product type matter. These are disclosure thresholds. They do not predict what an individual will tolerate.",
+                "The EU extended the labelling requirements in Regulation 2023/1545. For products that meet the earlier requirements, the European Commission gives 31 July 2026 as the deadline for placing them on the market and 31 July 2028 for continuing to make them available. Packs with different numbers of individually named ingredients can coexist during the transition. When you buy again, read the label on the pack you are actually taking home."
+              ],
+              "citations": [
+                "eu",
+                "commission"
+              ]
+            },
+            {
+              "id": "different-jobs",
+              "heading": "Fragrance and preservation serve different purposes",
+              "paragraphs": [
+                "Fragrance contributes to how a product smells. Preservative ingredients can limit microbial growth in the product. A cream without added fragrance may still contain preservatives. If a clinician has already identified a substance for you to avoid, compare the documented name with the complete ingredients list. Smelling the product tells you little about whether it contains that substance."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "reaction",
+              "heading": "What helps after a noticeable reaction?",
+              "paragraphs": [
+                "Record which product you used, when you used it and where you applied it. Photograph its ingredients list. This information is useful if the symptoms persist or recur and you seek medical advice. Stinging or itching alone cannot identify the ingredient involved. When contact allergy is suspected, a dermatologist may use targeted patch testing as part of the assessment. Avoid deliberately reapplying a product that already caused a suspected reaction."
+              ],
+              "citations": [
+                "commission",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) 2023/1545"
+            },
+            "commission": {
+              "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en",
+              "language": "en",
+              "label": "European Commission · Fragrance allergen labelling"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/duftstoffe-konservierung-und-kontaktallergien-1050",
+              "language": "en",
+              "label": "Hautwissen · Fragrance, preservatives and contact allergy"
+            }
+          }
+        },
+        "ru": {
+          "title": "Отдушки и эфирные масла: как читать этикетку",
+          "summary": "Слово Parfum может обозначать ароматическую композицию. По правилам ЕС некоторые аллергены отдушек дополнительно указывают в составе под собственными названиями.",
+          "synonyms": [
+            "отдушки",
+            "эфирные масла",
+            "парфюмерная композиция",
+            "аллергены отдушек",
+            "консерванты",
+            "контактная аллергия",
+            "лимонен",
+            "линалоол"
+          ],
+          "sections": [
+            {
+              "id": "label",
+              "heading": "Что может стоять рядом с Parfum?",
+              "paragraphs": [
+                "Обозначения Parfum и Aroma могут объединять компоненты ароматической композиции. Такие названия, как Limonene и Linalool, иногда стоят в списке отдельно. Эти вещества встречаются и в ароматических компонентах растительного происхождения. Если видите в составе цитрусовое эфирное масло, прочитайте список до конца, даже когда на лицевой стороне подчёркивают растительное происхождение формулы."
+              ],
+              "citations": [
+                "eu",
+                "commission"
+              ]
+            },
+            {
+              "id": "thresholds",
+              "heading": "Когда аллерген отдушки указывают отдельно?",
+              "paragraphs": [
+                "Для аллергенов отдушек из приложения III индивидуальная маркировка нужна при содержании свыше 0,001 % в несмываемых средствах и свыше 0,01 % в смываемых. Возьмём крем для лица и очищающий гель. На обязательность маркировки влияют и концентрация, и тип продукта. Эти пороги регулируют маркировку. Переносимость конкретным человеком по ним определить нельзя.",
+                "Регламент 2023/1545 расширил требования ЕС. Для средств, соответствующих прежним требованиям, Еврокомиссия указывает 31 июля 2026 года как срок ввода на рынок и 31 июля 2028 года как срок дальнейшего предоставления на рынке. В переходный период в продаже могут быть упаковки с разным числом отдельно названных компонентов. При повторной покупке прочитайте этикетку именно той упаковки, которую собираетесь взять."
+              ],
+              "citations": [
+                "eu",
+                "commission"
+              ]
+            },
+            {
+              "id": "different-jobs",
+              "heading": "У отдушек и консервантов разные задачи",
+              "paragraphs": [
+                "Отдушка участвует в создании запаха. Консервирующие компоненты могут сдерживать рост микроорганизмов в средстве. Даже в креме без добавленной отдушки могут быть консерванты. Если врач уже определил, какого вещества следует избегать, проверьте его документированное название по полному составу. По запаху средства это выяснить трудно."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "reaction",
+              "heading": "Что пригодится после заметной реакции",
+              "paragraphs": [
+                "Запишите, каким средством вы пользовались, когда и куда нанесли его. Сфотографируйте список ингредиентов. Эти сведения пригодятся, если симптомы сохраняются или повторяются и вы обратитесь к врачу. По одному жжению или зуду нельзя установить виновный компонент. При подозрении на контактную аллергию дерматолог может использовать аппликационные кожные пробы. Не наносите повторно средство, которое уже вызвало подозрительную реакцию."
+              ],
+              "citations": [
+                "commission",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) 2023/1545"
+            },
+            "commission": {
+              "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en",
+              "language": "en",
+              "label": "European Commission · Fragrance allergen labelling"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/duftstoffe-konservierung-und-kontaktallergien-1050",
+              "language": "ru",
+              "label": "Hautwissen · Отдушки, консерванты и контактная аллергия"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "peptide",
+      "category": "ingredients",
+      "sections": [
+        "sequence",
+        "study",
+        "application",
+        "decision"
+      ],
+      "related": [
+        "inci",
+        "hautalter",
+        "creme",
+        "retinol",
+        "vitaminc"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Peptide in der Hautpflege: wie weit reicht das Versprechen?",
+          "summary": "„Peptide“ bezeichnet eine Gruppe kurzer Aminosäureketten. Ob ein Produkt sichtbare Veränderungen bewirkt, hängt vom konkreten Peptid, der Formulierung und der untersuchten Zielgröße ab.",
+          "synonyms": [
+            "Peptide",
+            "Palmityl-Pentapeptid",
+            "Pal-KTTKS",
+            "Palmitoyl Pentapeptide-4",
+            "Fältchen",
+            "Studienvergleich"
+          ],
+          "sections": [
+            {
+              "id": "sequence",
+              "heading": "Welches Peptid ist gemeint?",
+              "paragraphs": [
+                "Die Reihenfolge der Aminosäuren unterscheidet Peptide voneinander. Auch Zusätze an der Kette können ihre Eigenschaften verändern. Bei einem Serum mit „Peptid-Komplex“ hilft daher die Zutatenliste weiter. Suchen Sie nach einem Namen wie Palmitoyl Pentapeptide-4. Damit lässt sich gezielter zur Substanz recherchieren. Aus dem Namen allein erfahren Sie noch nicht, in welcher Menge sie enthalten ist oder wie sich das Serum auf der Haut verhält."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "study",
+              "heading": "Was wurde mit Pal-KTTKS beobachtet?",
+              "paragraphs": [
+                "In einer doppelblinden Untersuchung von Robinson und Kollegen nutzten 93 weiße Frauen im Alter von 35 bis 55 Jahren zwei Formeln 12 Wochen lang. Auf eine zufällig zugewiesene Gesichtshälfte kam eine Feuchtigkeitscreme, auf die andere dieselbe Grundlage mit 3 ppm Pal-KTTKS. Die Autoren berichteten Verbesserungen im Erscheinungsbild von feinen Linien und Falten mit der peptidhaltigen Formulierung. Der Vergleich bezieht sich auf diese Rezeptur und diese Gruppe. Die Forschungsgruppe arbeitete bei Procter & Gamble."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "application",
+              "heading": "Welche Frage beantwortet welche Messung?",
+              "paragraphs": [
+                "Eine Reaktion in einer Zellkultur zeigt, was unter den jeweiligen Laborbedingungen passieren kann. Für eine Creme kommt hinzu, wie stabil der Stoff in seiner Grundlage ist und wo er nach der Anwendung verfügbar wird. Eine Untersuchung, die sichtbare Fältchen auf einer Gesichtshälfte beurteilt, liefert eine andere Art von Nachweis als eine Messung des Kollagengehalts im Gewebe. Lesen Sie bei einer Aussage zu „mehr Kollagen“ nach, ob Kollagen am Menschen gemessen oder eine andere Frage untersucht wurde."
+              ],
+              "citations": [
+                "trial",
+                "studio"
+              ]
+            },
+            {
+              "id": "decision",
+              "heading": "Ist ein Peptidserum für mich sinnvoll?",
+              "paragraphs": [
+                "Beginnen Sie mit dem Anliegen. Für Spannungsgefühl ist die Grundlage einer Feuchtigkeitscreme ein naheliegender Vergleich. Wenn es um sichtbare feine Linien geht, suchen Sie nach Daten zur angebotenen Formulierung und prüfen Sie, ob der beobachtete Unterschied im Alltag für Sie relevant wäre. Vergleichen Sie möglichst unter ähnlichen Lichtbedingungen und führen Sie neue Produkte einzeln ein. So können Sie sichtbare Veränderungen und Verträglichkeit leichter zuordnen."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Palmitoyl pentapeptide in a split-face study"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/peptide-in-der-hautpflege-1068",
+              "language": "de",
+              "label": "Hautwissen · Peptide in der Hautpflege"
+            }
+          }
+        },
+        "en": {
+          "title": "Peptides in skincare: what does the evidence support?",
+          "summary": "“Peptides” is a family name for short chains of amino acids. Any visible effect depends on the specific peptide, the formula and the outcome studied.",
+          "synonyms": [
+            "peptides",
+            "palmitoyl pentapeptide",
+            "pal-KTTKS",
+            "Palmitoyl Pentapeptide-4",
+            "fine lines",
+            "comparative study"
+          ],
+          "sections": [
+            {
+              "id": "sequence",
+              "heading": "Which peptide is in the product?",
+              "paragraphs": [
+                "The amino-acid sequence distinguishes one peptide from another. Chemical additions to the chain can also change its properties. For a serum that advertises a “peptide complex”, start with the ingredients list. A specific name, such as Palmitoyl Pentapeptide-4, gives you something to look up. The name alone tells you little about the quantity in the product or how the serum behaves on skin."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "study",
+              "heading": "What did a study of pal-KTTKS find?",
+              "paragraphs": [
+                "In a double-blind study by Robinson and colleagues, 93 white women aged 35 to 55 used two formulas for 12 weeks. They applied a moisturiser to one randomly assigned side of the face and the same base with 3 ppm pal-KTTKS to the other. The authors reported improvements in the appearance of fine lines and wrinkles with the peptide formula. The comparison applies to the formula and group studied. The research team worked for Procter & Gamble."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "application",
+              "heading": "What can each type of measurement tell you?",
+              "paragraphs": [
+                "A response in a cell culture shows what can happen under the stated laboratory conditions. For a cream, further questions include how stable the substance is in its base and where it becomes available after application. A study assessing visible fine lines on one side of the face produces a different kind of evidence from a measurement of collagen in tissue. When you see a “more collagen” claim, check whether the study measured collagen in people or examined a different outcome."
+              ],
+              "citations": [
+                "trial",
+                "studio"
+              ]
+            },
+            {
+              "id": "decision",
+              "heading": "Is a peptide serum worth trying?",
+              "paragraphs": [
+                "Start with what you want to address. For tightness, the moisturising base is a sensible point of comparison. For visible fine lines, look for data on the product being sold and consider whether the observed difference would matter in everyday life. Compare in similar lighting and introduce products one at a time so that changes in appearance and tolerability are easier to trace."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Palmitoyl pentapeptide in a split-face study"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/peptide-in-der-hautpflege-1068",
+              "language": "en",
+              "label": "Hautwissen · Peptides in Skincare"
+            }
+          }
+        },
+        "ru": {
+          "title": "Пептиды в уходе за кожей: что подтверждают исследования",
+          "summary": "Пептидами называют целую группу коротких цепочек аминокислот. Видимый результат зависит от конкретного пептида, формулы средства и того, какой показатель оценивали в исследовании.",
+          "synonyms": [
+            "пептиды",
+            "пальмитоилпентапептид",
+            "pal-KTTKS",
+            "Palmitoyl Pentapeptide-4",
+            "мелкие морщины",
+            "сравнительное исследование"
+          ],
+          "sections": [
+            {
+              "id": "sequence",
+              "heading": "О каком пептиде идёт речь?",
+              "paragraphs": [
+                "Пептиды различаются последовательностью аминокислот. Дополнительные химические группы в цепочке тоже могут менять её свойства. Когда сыворотку описывают как «пептидный комплекс», начните со списка ингредиентов. По конкретному названию, например Palmitoyl Pentapeptide-4, проще найти исследования. По одному названию нельзя узнать, сколько вещества добавили и как сыворотка ведёт себя на коже."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "study",
+              "heading": "Что наблюдали в исследовании pal-KTTKS?",
+              "paragraphs": [
+                "В двойном слепом исследовании Робинсона и коллег 93 белые женщины от 35 до 55 лет применяли два состава 12 недель. На случайно выбранную половину лица наносили увлажняющий крем, на другую — ту же основу с 3 ppm pal-KTTKS. Авторы сообщили, что с пептидной формулой мелкие линии и морщины стали менее заметны. Сравнение относится к изученным составу и группе. Исследователи работали в Procter & Gamble."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "application",
+              "heading": "На какой вопрос отвечает каждое измерение?",
+              "paragraphs": [
+                "Реакция клеточной культуры показывает, что возможно в заданных лабораторных условиях. Для крема возникают дополнительные вопросы: насколько вещество стабильно в основе и где оно оказывается доступным после нанесения. Визуальная оценка мелких линий на половине лица даёт другой тип данных, чем измерение содержания коллагена в ткани. Если обещание звучит как «больше коллагена», проверьте, измеряли ли коллаген у людей или исследовали другой показатель."
+              ],
+              "citations": [
+                "trial",
+                "studio"
+              ]
+            },
+            {
+              "id": "decision",
+              "heading": "Стоит ли пробовать сыворотку с пептидами?",
+              "paragraphs": [
+                "Начните с задачи. При стянутости разумно сравнить действие увлажняющей основы. Если вас беспокоят заметные мелкие линии, найдите данные именно по предлагаемой формуле и оцените, будет ли описанная разница важна для вас в повседневной жизни. Сравнивайте при похожем освещении и вводите средства по одному. Так проще заметить изменения внешнего вида и понять, как кожа переносит конкретный продукт."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Palmitoyl pentapeptide in a split-face study"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/peptide-in-der-hautpflege-1068",
+              "language": "ru",
+              "label": "Hautwissen · Пептиды в уходе за кожей"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
     }
   ],
   "support": {
@@ -7144,7 +9486,8 @@
         "observe",
         "method",
         "after",
-        "home-care"
+        "home-care",
+        "ingredients"
       ],
       "role": "editorial",
       "related": [
@@ -7161,7 +9504,11 @@
         "reinigung",
         "minimal",
         "einstieg",
-        "reise"
+        "reise",
+        "inci",
+        "hyaluron",
+        "retinol",
+        "duft"
       ],
       "locales": {
         "de": {
@@ -7218,6 +9565,15 @@
               ],
               "citations": [],
               "read_next": "reinigung"
+            },
+            {
+              "id": "ingredients",
+              "heading": "Wenn Sie wissen wollen, was auf dem Etikett steht",
+              "paragraphs": [
+                "Beginnen Sie mit der Zutatenliste. Vergleichen Sie dann feuchtigkeitsbindende Stoffe, bevor Sie Aussagen zu Retinol, Säuren oder Peptiden einordnen. Bei einer Frage zu Duftallergenen hilft die Anleitung zur Einzelkennzeichnung."
+              ],
+              "citations": [],
+              "read_next": "inci"
             }
           ],
           "sources": {
@@ -7287,6 +9643,15 @@
               ],
               "citations": [],
               "read_next": "reinigung"
+            },
+            {
+              "id": "ingredients",
+              "heading": "If you want to understand the label",
+              "paragraphs": [
+                "Start with the ingredients list. Compare humectants before weighing claims about retinol, acids or peptides. The fragrance guide explains when allergens have to be listed separately."
+              ],
+              "citations": [],
+              "read_next": "inci"
             }
           ],
           "sources": {
@@ -7356,6 +9721,15 @@
               ],
               "citations": [],
               "read_next": "reinigung"
+            },
+            {
+              "id": "ingredients",
+              "heading": "Если хотите разобраться в составе на этикетке",
+              "paragraphs": [
+                "Начните со списка ингредиентов. Сравните влагоудерживающие компоненты, затем разберите заявления о ретиноле, кислотах или пептидах. В главе об отдушках описано, когда у аллергенов должна быть отдельная маркировка."
+              ],
+              "citations": [],
+              "read_next": "inci"
             }
           ],
           "sources": {
@@ -8094,7 +10468,9 @@
         "talg",
         "poren",
         "filamente",
-        "reinigung"
+        "reinigung",
+        "aha",
+        "glycerin"
       ],
       "locales": {
         "de": {
@@ -8146,7 +10522,7 @@
               "citations": [
                 "tewl"
               ],
-              "read_next": "feuchte"
+              "read_next": "glycerin"
             },
             {
               "id": "sebum",
@@ -8212,7 +10588,7 @@
               "citations": [
                 "razi"
               ],
-              "read_next": "aqua"
+              "read_next": "aha"
             },
             {
               "id": "hydra",
@@ -8417,7 +10793,7 @@
               "citations": [
                 "tewl"
               ],
-              "read_next": "feuchte"
+              "read_next": "glycerin"
             },
             {
               "id": "sebum",
@@ -8483,7 +10859,7 @@
               "citations": [
                 "razi"
               ],
-              "read_next": "aqua"
+              "read_next": "aha"
             },
             {
               "id": "hydra",
@@ -8688,7 +11064,7 @@
               "citations": [
                 "tewl"
               ],
-              "read_next": "feuchte"
+              "read_next": "glycerin"
             },
             {
               "id": "sebum",
@@ -8754,7 +11130,7 @@
               "citations": [
                 "razi"
               ],
-              "read_next": "aqua"
+              "read_next": "aha"
             },
             {
               "id": "hydra",

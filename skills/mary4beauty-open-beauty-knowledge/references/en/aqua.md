@@ -2,7 +2,7 @@
 
 An Aquafacial combines cleansing, a vacuum step and finishing skincare. Products and add-ons vary with the service booked. Ask what will happen at your appointment and which aftercare instructions apply to it.
 
-aqua · en · 0.4.0
+aqua · en · 0.5.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,5 @@ A small study of one device cannot set a universal waiting period for exercise, 
 [Sebaceous filaments or blackheads: which spots need attention?](filamente.md)
 
 [Removing make-up and water-resistant sunscreen: when a second step helps](abschminken.md)
+
+[AHA and BHA: what to ask before an acid treatment](aha.md)

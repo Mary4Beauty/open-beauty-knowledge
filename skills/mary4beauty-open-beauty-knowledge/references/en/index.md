@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.4.0
+0.5.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -61,6 +61,26 @@
 - [What does the open jar on cosmetics mean?](haltbarkeit.md)
 
 - [Packing skincare for a change of climate](reise.md)
+
+- [What an INCI list can tell you about cosmetics](inci.md)
+
+- [Glycerin: what binding water in the stratum corneum means](glycerin.md)
+
+- [Hyaluronic acid in creams: what can topical application do?](hyaluron.md)
+
+- [Ceramides and lipids: what does “supports the skin barrier” mean?](ceramide.md)
+
+- [Niacinamide: what the concentration and tolerance can tell you](niacinamid.md)
+
+- [Vitamin C skincare: compare the form, stability and packaging](vitaminc.md)
+
+- [Cosmetic retinol and prescribed retinoids: how to tell them apart](retinol.md)
+
+- [AHA and BHA: what to ask before an acid treatment](aha.md)
+
+- [Fragrance and essential oils: reading a cosmetics label](duft.md)
+
+- [Peptides in skincare: what does the evidence support?](peptide.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 
