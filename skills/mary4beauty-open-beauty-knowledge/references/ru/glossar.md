@@ -2,7 +2,7 @@
 
 Определения и различия между понятиями, которые легко перепутать.
 
-glossar · ru · 0.5.0
+glossar · ru · 0.6.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -166,7 +166,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
-[После визита: подходит ли памятка к вашей процедуре](nachher.md)
+[UVA, UVB и SPF: как сравнивать маркировку солнцезащитных средств](uv.md)
 
 <a id="uvb"></a>
 
@@ -176,7 +176,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
-[После визита: подходит ли памятка к вашей процедуре](nachher.md)
+[UVA, UVB и SPF: как сравнивать маркировку солнцезащитных средств](uv.md)
 
 <a id="spf"></a>
 
@@ -186,7 +186,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
-[После визита: подходит ли памятка к вашей процедуре](nachher.md)
+[Как наносить солнцезащитное средство: количество и равномерность](menge.md)
 
 <a id="contra"></a>
 
@@ -237,3 +237,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [AHA и BHA: что спросить перед кислотной процедурой](aha.md)
 
 [Глицерин: что значит удерживать воду в роговом слое](glycerin.md)
+
+[UVA, UVB и SPF: как сравнивать маркировку солнцезащитных средств](uv.md)
+
+[Как наносить солнцезащитное средство: количество и равномерность](menge.md)

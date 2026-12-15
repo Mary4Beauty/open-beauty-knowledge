@@ -2,7 +2,7 @@
 
 Klären Sie vor der Buchung, was bei der konkreten Behandlung sichtbar oder spürbar sein kann und wie viel Unsicherheit Sie akzeptieren. Wenn Ihr Termin praktisch keinen Spielraum lässt, kommen eine Beratung oder ein späterer Behandlungstermin infrage.
 
-termin · de · 0.5.0
+termin · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -49,3 +49,7 @@ Schreiben Sie die Antwort neben den Veranstaltungszeitpunkt. Wenn der Plan nur a
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
 
 [Wenn Morgenpflege unter Make-up krümelt: Wo Sie zuerst nachsehen können](morgen.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+[Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](sonnenbrand.md)

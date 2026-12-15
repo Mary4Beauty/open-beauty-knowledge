@@ -2,7 +2,7 @@
 
 Bring a short overview of what you use regularly, what you recently changed and which procedures you had on the area in question. A date and location make the information easier to use than a product name on its own.
 
-vorher · en · 0.5.0
+vorher · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -57,3 +57,7 @@ Finish by choosing one question to have answered. For example, “What would you
 [Persistent facial redness: where a cosmetic consultation reaches its limit](roetung.md)
 
 [What does the open jar on cosmetics mean?](haltbarkeit.md)
+
+[Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+[Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)

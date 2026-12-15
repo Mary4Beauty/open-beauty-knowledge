@@ -2,7 +2,7 @@
 
 Beim mechanischen Microneedling setzen feine Nadeln kleine Verletzungen in der Haut. Für bestimmte eingesunkene Aknenarben gibt es Studien. Ob die Methode für Ihr Ziel infrage kommt, hängt unter anderem von der Art der Veränderung, dem Gerät und Ihrem Risiko für unerwünschte Reaktionen ab.
 
-micro · de · 0.5.0
+micro · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,5 @@ Bitten Sie um eine konkrete Anleitung zu erster Reinigung, Pflege, Sonnenschutz 
 [Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind](aknespuren.md)
 
 [Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten](pigment.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)

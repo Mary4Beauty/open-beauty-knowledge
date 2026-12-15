@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.5.0
+0.6.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -81,6 +81,26 @@
 - [Fragrance and essential oils: reading a cosmetics label](duft.md)
 
 - [Peptides in skincare: what does the evidence support?](peptide.md)
+
+- [UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
+
+- [Applying sunscreen: amount and even coverage](menge.md)
+
+- [When to reapply sunscreen after water, exercise and towel drying](erneuern.md)
+
+- [Mineral and organic UV filters: choosing a sunscreen that suits you](filter.md)
+
+- [UV by windows and in cars: what glass changes](fenster.md)
+
+- [Shade, clothing and a hat: combining sun protection outdoors](schatten.md)
+
+- [Visible light and pigmentation: what tinted sunscreen may contribute](licht.md)
+
+- [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+- [Winter skincare: what to review in freezing weather and heated rooms](winter.md)
+
+- [Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

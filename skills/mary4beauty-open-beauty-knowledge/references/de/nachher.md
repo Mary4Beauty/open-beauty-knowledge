@@ -2,7 +2,7 @@
 
 Die richtige Anleitung richtet sich nach dem, was tatsächlich gemacht wurde. Prüfen Sie vor dem Gehen die behandelte Stelle, den Ablauf, die erste Pflege und die Anlaufstelle bei Beschwerden. Wenn es nur eine Beratung war, halten Sie die vereinbarten nächsten Schritte fest.
 
-nachher · de · 0.5.0
+nachher · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -51,3 +51,7 @@ Bewahren Sie das Merkblatt zusammen mit dem Datum und der Kontaktnummer auf. Wen
 [Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
 
 [Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein](termin.md)
+
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)

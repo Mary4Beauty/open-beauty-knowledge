@@ -2,7 +2,7 @@
 
 Side lighting casts shadows around shallow depressions and raised areas. More even light may make the same skin look smoother. For a useful comparison, keep the lighting, distance and area of skin consistent.
 
-poren · en · 0.5.0
+poren · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

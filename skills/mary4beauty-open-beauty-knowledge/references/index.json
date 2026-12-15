@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "locales": [
     "de",
     "en",
@@ -2083,6 +2083,599 @@
         ]
       }
     },
+    "uv": {
+      "de": {
+        "file": "de/uv.md",
+        "title": "UVA, UVB und LSF: Sonnenschutzetiketten vergleichen",
+        "synonyms": [
+          "UVA",
+          "UVB",
+          "LSF",
+          "SPF",
+          "UVA-Kreis",
+          "Breitbandschutz",
+          "Sonnenschutz"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/uv/",
+        "sections": [
+          "measures",
+          "eu",
+          "packages",
+          "context"
+        ]
+      },
+      "en": {
+        "file": "en/uv.md",
+        "title": "UVA, UVB and SPF: how to compare sunscreen labels",
+        "synonyms": [
+          "UVA",
+          "UVB",
+          "SPF",
+          "UVA circle",
+          "broad spectrum",
+          "sunscreen labelling",
+          "sun protection"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/uv/",
+        "sections": [
+          "measures",
+          "eu",
+          "packages",
+          "context"
+        ]
+      },
+      "ru": {
+        "file": "ru/uv.md",
+        "title": "UVA, UVB и SPF: как сравнивать маркировку солнцезащитных средств",
+        "synonyms": [
+          "UVA",
+          "UVB",
+          "SPF",
+          "UVA в кружке",
+          "широкий спектр",
+          "маркировка солнцезащитного средства",
+          "защита от солнца"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/uv/",
+        "sections": [
+          "measures",
+          "eu",
+          "packages",
+          "context"
+        ]
+      }
+    },
+    "menge": {
+      "de": {
+        "file": "de/menge.md",
+        "title": "Sonnencreme auftragen: Menge und gleichmäßige Verteilung",
+        "synonyms": [
+          "Sonnencrememenge",
+          "Sonnenschutz auftragen",
+          "2 mg/cm²",
+          "zwei Durchgänge",
+          "unbedeckte Haut",
+          "gleichmäßiger Auftrag"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/menge/",
+        "sections": [
+          "test-layer",
+          "two-passes",
+          "missed",
+          "makeup"
+        ]
+      },
+      "en": {
+        "file": "en/menge.md",
+        "title": "Applying sunscreen: amount and even coverage",
+        "synonyms": [
+          "sunscreen amount",
+          "applying sunscreen",
+          "2 mg/cm²",
+          "two passes",
+          "missed spots",
+          "even application"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/menge/",
+        "sections": [
+          "test-layer",
+          "two-passes",
+          "missed",
+          "makeup"
+        ]
+      },
+      "ru": {
+        "file": "ru/menge.md",
+        "title": "Как наносить солнцезащитное средство: количество и равномерность",
+        "synonyms": [
+          "количество солнцезащитного средства",
+          "как наносить SPF",
+          "2 мг/см²",
+          "нанесение в два прохода",
+          "пропуски",
+          "равномерность"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/menge/",
+        "sections": [
+          "test-layer",
+          "two-passes",
+          "missed",
+          "makeup"
+        ]
+      }
+    },
+    "erneuern": {
+      "de": {
+        "file": "de/erneuern.md",
+        "title": "Sonnenschutz nach Wasser, Sport und Abtrocknen erneuern",
+        "synonyms": [
+          "Sonnencreme nachcremen",
+          "wasserresistent",
+          "Sport",
+          "Schwimmen",
+          "Handtuch",
+          "Sonnenschutz erneuern"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/erneuern/",
+        "sections": [
+          "film",
+          "water-claim",
+          "scenario",
+          "routine"
+        ]
+      },
+      "en": {
+        "file": "en/erneuern.md",
+        "title": "When to reapply sunscreen after water, exercise and towel drying",
+        "synonyms": [
+          "reapply sunscreen",
+          "water resistance",
+          "exercise",
+          "swimming",
+          "towel drying",
+          "sunscreen after sweat"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/erneuern/",
+        "sections": [
+          "film",
+          "water-claim",
+          "scenario",
+          "routine"
+        ]
+      },
+      "ru": {
+        "file": "ru/erneuern.md",
+        "title": "Когда обновлять солнцезащиту после воды, спорта и вытирания",
+        "synonyms": [
+          "обновлять солнцезащиту",
+          "водостойкость",
+          "спорт",
+          "купание",
+          "вытирание полотенцем",
+          "повторное нанесение SPF"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/erneuern/",
+        "sections": [
+          "film",
+          "water-claim",
+          "scenario",
+          "routine"
+        ]
+      }
+    },
+    "filter": {
+      "de": {
+        "file": "de/filter.md",
+        "title": "Mineralische und organische UV-Filter: welches Produkt passt?",
+        "synonyms": [
+          "mineralische UV-Filter",
+          "organische UV-Filter",
+          "Zinkoxid",
+          "Titandioxid",
+          "Sonnenschutz",
+          "weißer Film"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/filter/",
+        "sections": [
+          "mechanism",
+          "label",
+          "trade-offs",
+          "choose"
+        ]
+      },
+      "en": {
+        "file": "en/filter.md",
+        "title": "Mineral and organic UV filters: choosing a sunscreen that suits you",
+        "synonyms": [
+          "mineral UV filters",
+          "organic UV filters",
+          "zinc oxide",
+          "titanium dioxide",
+          "sunscreen",
+          "white cast"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/filter/",
+        "sections": [
+          "mechanism",
+          "label",
+          "trade-offs",
+          "choose"
+        ]
+      },
+      "ru": {
+        "file": "ru/filter.md",
+        "title": "Минеральные и органические УФ-фильтры: как выбрать средство",
+        "synonyms": [
+          "минеральные УФ-фильтры",
+          "органические УФ-фильтры",
+          "оксид цинка",
+          "диоксид титана",
+          "солнцезащитное средство",
+          "белый след"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/filter/",
+        "sections": [
+          "mechanism",
+          "label",
+          "trade-offs",
+          "choose"
+        ]
+      }
+    },
+    "fenster": {
+      "de": {
+        "file": "de/fenster.md",
+        "title": "UV-Schutz am Fenster und im Auto: Was Glas verändert",
+        "synonyms": [
+          "UVA durch Glas",
+          "Fensterplatz",
+          "Sonnenschutz im Auto",
+          "Windschutzscheibe",
+          "Seitenscheibe",
+          "UV-Schutz drinnen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/fenster/",
+        "sections": [
+          "glass",
+          "vehicles",
+          "desk",
+          "choices"
+        ]
+      },
+      "en": {
+        "file": "en/fenster.md",
+        "title": "UV by windows and in cars: what glass changes",
+        "synonyms": [
+          "UVA through glass",
+          "window seat",
+          "sunscreen in a car",
+          "windshield",
+          "side window",
+          "indoor UV protection"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/fenster/",
+        "sections": [
+          "glass",
+          "vehicles",
+          "desk",
+          "choices"
+        ]
+      },
+      "ru": {
+        "file": "ru/fenster.md",
+        "title": "Ультрафиолет у окна и в машине: что меняет стекло",
+        "synonyms": [
+          "UVA через стекло",
+          "место у окна",
+          "солнцезащита в машине",
+          "лобовое стекло",
+          "боковое стекло",
+          "УФ-защита в помещении"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/fenster/",
+        "sections": [
+          "glass",
+          "vehicles",
+          "desk",
+          "choices"
+        ]
+      }
+    },
+    "schatten": {
+      "de": {
+        "file": "de/schatten.md",
+        "title": "Schatten, Kleidung und Hut: Sonnenschutz praktisch kombinieren",
+        "synonyms": [
+          "Schatten",
+          "UV-Schutzkleidung",
+          "UPF",
+          "Sonnenhut",
+          "Krempe",
+          "UV-Index"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/schatten/",
+        "sections": [
+          "shade",
+          "textiles",
+          "hat",
+          "plan"
+        ]
+      },
+      "en": {
+        "file": "en/schatten.md",
+        "title": "Shade, clothing and a hat: combining sun protection outdoors",
+        "synonyms": [
+          "shade",
+          "UV protective clothing",
+          "UPF",
+          "sun hat",
+          "broad brim",
+          "UV index"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/schatten/",
+        "sections": [
+          "shade",
+          "textiles",
+          "hat",
+          "plan"
+        ]
+      },
+      "ru": {
+        "file": "ru/schatten.md",
+        "title": "Тень, одежда и головной убор: как сочетать меры защиты от солнца",
+        "synonyms": [
+          "тень",
+          "одежда с УФ-защитой",
+          "UPF",
+          "головной убор",
+          "широкие поля",
+          "УФ-индекс"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/schatten/",
+        "sections": [
+          "shade",
+          "textiles",
+          "hat",
+          "plan"
+        ]
+      }
+    },
+    "licht": {
+      "de": {
+        "file": "de/licht.md",
+        "title": "Sichtbares Licht und Pigment: was getönte Sonnencreme beitragen kann",
+        "synonyms": [
+          "sichtbares Licht",
+          "Pigmentierung",
+          "Melasma",
+          "getönter Sonnenschutz",
+          "Eisenoxide",
+          "MASI"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/licht/",
+        "sections": [
+          "spectrum",
+          "designs",
+          "tint",
+          "when"
+        ]
+      },
+      "en": {
+        "file": "en/licht.md",
+        "title": "Visible light and pigmentation: what tinted sunscreen may contribute",
+        "synonyms": [
+          "visible light",
+          "pigmentation",
+          "melasma",
+          "tinted sunscreen",
+          "iron oxides",
+          "MASI"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/licht/",
+        "sections": [
+          "spectrum",
+          "designs",
+          "tint",
+          "when"
+        ]
+      },
+      "ru": {
+        "file": "ru/licht.md",
+        "title": "Видимый свет и пигментация: чем может помочь тонированная солнцезащита",
+        "synonyms": [
+          "видимый свет",
+          "пигментация",
+          "мелазма",
+          "тонированное солнцезащитное средство",
+          "оксиды железа",
+          "MASI"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/licht/",
+        "sections": [
+          "spectrum",
+          "designs",
+          "tint",
+          "when"
+        ]
+      }
+    },
+    "sommer": {
+      "de": {
+        "file": "de/sommer.md",
+        "title": "Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen",
+        "synonyms": [
+          "Sonnenurlaub",
+          "Termin vor der Reise",
+          "Sommerpflege",
+          "Microneedling und Sonne",
+          "Peeling vor dem Urlaub",
+          "Nachpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/sommer/",
+        "sections": [
+          "calendar",
+          "procedure",
+          "two-options",
+          "message"
+        ]
+      },
+      "en": {
+        "file": "en/sommer.md",
+        "title": "Professional skincare before a sunny holiday: plan backwards from the trip",
+        "synonyms": [
+          "sunny holiday",
+          "appointment before travel",
+          "summer skincare",
+          "microneedling and sun",
+          "peel before holiday",
+          "aftercare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/sommer/",
+        "sections": [
+          "calendar",
+          "procedure",
+          "two-options",
+          "message"
+        ]
+      },
+      "ru": {
+        "file": "ru/sommer.md",
+        "title": "Профессиональный уход перед солнечным отпуском: считайте от даты поездки",
+        "synonyms": [
+          "солнечный отпуск",
+          "визит до поездки",
+          "летний уход",
+          "микронидлинг и солнце",
+          "пилинг перед отпуском",
+          "уход после процедуры"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/sommer/",
+        "sections": [
+          "calendar",
+          "procedure",
+          "two-options",
+          "message"
+        ]
+      }
+    },
+    "winter": {
+      "de": {
+        "file": "de/winter.md",
+        "title": "Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt",
+        "synonyms": [
+          "Winterhaut",
+          "Kälte",
+          "Heizungsluft",
+          "trockene Haut",
+          "Hautbarriere",
+          "Winterpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/winter/",
+        "sections": [
+          "pattern",
+          "measure",
+          "first-change",
+          "outdoor"
+        ]
+      },
+      "en": {
+        "file": "en/winter.md",
+        "title": "Winter skincare: what to review in freezing weather and heated rooms",
+        "synonyms": [
+          "winter skincare",
+          "cold weather",
+          "indoor heating",
+          "dry skin",
+          "skin barrier",
+          "winter dryness"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/winter/",
+        "sections": [
+          "pattern",
+          "measure",
+          "first-change",
+          "outdoor"
+        ]
+      },
+      "ru": {
+        "file": "ru/winter.md",
+        "title": "Уход зимой: что пересмотреть при морозе и отоплении",
+        "synonyms": [
+          "зимний уход",
+          "мороз",
+          "отопление",
+          "сухая кожа",
+          "кожный барьер",
+          "сухость зимой"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/winter/",
+        "sections": [
+          "pattern",
+          "measure",
+          "first-change",
+          "outdoor"
+        ]
+      }
+    },
+    "sonnenbrand": {
+      "de": {
+        "file": "de/sonnenbrand.md",
+        "title": "Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?",
+        "synonyms": [
+          "Sonnenbrand",
+          "Termin verschieben",
+          "Blasen nach Sonne",
+          "gereizte Haut",
+          "Sonnenbrand vor Peeling",
+          "wann Hilfe holen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/sonnenbrand/",
+        "sections": [
+          "recognise",
+          "pause",
+          "help",
+          "rebook"
+        ]
+      },
+      "en": {
+        "file": "en/sonnenbrand.md",
+        "title": "Sunburn before a skincare appointment: when to reschedule and seek help",
+        "synonyms": [
+          "sunburn",
+          "reschedule skincare appointment",
+          "sunburn blisters",
+          "irritated skin",
+          "sunburn before a peel",
+          "when to seek help"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/sonnenbrand/",
+        "sections": [
+          "recognise",
+          "pause",
+          "help",
+          "rebook"
+        ]
+      },
+      "ru": {
+        "file": "ru/sonnenbrand.md",
+        "title": "Солнечный ожог перед уходом: когда перенести визит и обратиться за помощью",
+        "synonyms": [
+          "солнечный ожог",
+          "перенос визита",
+          "пузыри после солнца",
+          "раздражённая кожа",
+          "ожог перед пилингом",
+          "когда нужна помощь"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/sonnenbrand/",
+        "sections": [
+          "recognise",
+          "pause",
+          "help",
+          "rebook"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -2179,7 +2772,8 @@
           "method",
           "after",
           "home-care",
-          "ingredients"
+          "ingredients",
+          "sun-and-seasons"
         ]
       },
       "en": {
@@ -2195,7 +2789,8 @@
           "method",
           "after",
           "home-care",
-          "ingredients"
+          "ingredients",
+          "sun-and-seasons"
         ]
       },
       "ru": {
@@ -2211,7 +2806,8 @@
           "method",
           "after",
           "home-care",
-          "ingredients"
+          "ingredients",
+          "sun-and-seasons"
         ]
       }
     },

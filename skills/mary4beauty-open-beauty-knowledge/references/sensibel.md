@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.5.0
+# Mary4Beauty · 0.6.0
 
 - [Empfindlich oder gereizt? Welche Umstände etwas erklären können](de/sensibel.md)
 - [Sensitive or irritated skin? Which details are worth recording](en/sensibel.md)

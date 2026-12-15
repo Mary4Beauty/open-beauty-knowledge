@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.6.0 · 15.12.2026**
+
+- Zehn Kapitel zu Sonnenschutz und Jahreszeiten. Sie behandeln UVA/UVB und LSF, Auftragsmenge, Nachcremen, Filtertypen, Fensterglas, Kleidung und Schatten, getönte Formeln, Reiseplanung, Winterpflege und Sonnenbrand.
+
 **0.5.0 · 15.12.2026**
 
 - Zehn Kapitel zu INCI, Glycerin, Hyaluronsäure, Ceramiden, Niacinamid, Vitamin C, Retinoiden, AHA und BHA, Duftstoffen und Peptiden. Die Lesepfade und ältere Kapitel verweisen auf die neuen Themen.
@@ -27,6 +31,10 @@
 
 ## English
 
+**0.6.0 · 15 December 2026**
+
+- Ten chapters on sun protection and seasonal skincare cover UVA/UVB and SPF, application amounts, reapplication, filters, window glass, clothing and shade, tinted formulas, travel planning, winter skincare and sunburn.
+
 **0.5.0 · 15 December 2026**
 
 - Ten chapters on INCI, glycerin, hyaluronic acid, ceramides, niacinamide, vitamin C, retinoids, AHA and BHA, fragrance and peptides. Reading paths and earlier chapters link to the new topics.
@@ -49,6 +57,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.6.0 · 15 декабря 2026**
+
+- Десять глав о солнцезащите и сезонном уходе освещают UVA/UVB и SPF, количество средства, повторное нанесение, фильтры, оконное стекло, одежду и тень, тонированные средства, поездки, зимний уход и солнечные ожоги.
 
 **0.5.0 · 15 декабря 2026**
 

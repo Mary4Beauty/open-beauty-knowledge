@@ -2,7 +2,7 @@
 
 First identify the area, how long it has been visible and whether it is changing. Have a new, unusual or changing mark medically assessed before trying to lighten it.
 
-pigment · en · 0.5.0
+pigment · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,7 @@ Discuss sun protection as part of the plan, especially if sun exposure seems to 
 [Niacinamide: what the concentration and tolerance can tell you](niacinamid.md)
 
 [Vitamin C skincare: compare the form, stability and packaging](vitaminc.md)
+
+[Visible light and pigmentation: what tinted sunscreen may contribute](licht.md)
+
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)

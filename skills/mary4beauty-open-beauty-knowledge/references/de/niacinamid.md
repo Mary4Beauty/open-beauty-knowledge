@@ -2,7 +2,7 @@
 
 Eine Prozentangabe hilft beim Wiedererkennen einer untersuchten Rezeptur. Höhere Prozentwerte garantieren keine stärkere Wirkung. Vergleichen Sie Ziel, Formulierung, Studiendauer und Verträglichkeit, bevor Sie Produkte nach einer Zahl sortieren.
 
-niacinamid · de · 0.5.0
+niacinamid · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

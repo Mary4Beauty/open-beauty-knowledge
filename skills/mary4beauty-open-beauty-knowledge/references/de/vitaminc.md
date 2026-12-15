@@ -2,7 +2,7 @@
 
 „Vitamin C“ auf der Vorderseite benennt noch keine genaue Substanz oder Rezeptur. Prüfen Sie die in der Zutatenliste angegebene Form, die empfohlenen Lagerbedingungen und ob es Daten für das konkrete Produkt gibt.
 
-vitaminc · de · 0.5.0
+vitaminc · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,5 @@ Fragen Sie: „Welche Form ist enthalten, wie wurde die fertige Mischung geprüf
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
 
 [Peptide in der Hautpflege: wie weit reicht das Versprechen?](peptide.md)
+
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)

@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.5.0
+0.6.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -81,6 +81,26 @@
 - [Duftstoffe und ätherische Öle: das Kosmetiketikett lesen](duft.md)
 
 - [Peptide in der Hautpflege: wie weit reicht das Versprechen?](peptide.md)
+
+- [UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
+
+- [Sonnencreme auftragen: Menge und gleichmäßige Verteilung](menge.md)
+
+- [Sonnenschutz nach Wasser, Sport und Abtrocknen erneuern](erneuern.md)
+
+- [Mineralische und organische UV-Filter: welches Produkt passt?](filter.md)
+
+- [UV-Schutz am Fenster und im Auto: Was Glas verändert](fenster.md)
+
+- [Schatten, Kleidung und Hut: Sonnenschutz praktisch kombinieren](schatten.md)
+
+- [Sichtbares Licht und Pigment: was getönte Sonnencreme beitragen kann](licht.md)
+
+- [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+- [Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)
+
+- [Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](sonnenbrand.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

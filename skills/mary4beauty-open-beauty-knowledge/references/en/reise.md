@@ -2,7 +2,7 @@
 
 Pack for the conditions at your destination and the jobs your usual routine needs to do. Bring a cleanser you tolerate, moisturiser if needed and suitable sun protection. Consider how heat, dry air or swimming will actually change your routine.
 
-reise · en · 0.5.0
+reise · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,9 @@ Look for leaks, an unusual smell or a change in consistency. If you see these ch
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
 
 [Keeping brushes, sponges and towels clean in everyday use](hygiene.md)
+
+[Winter skincare: what to review in freezing weather and heated rooms](winter.md)
+
+[When to reapply sunscreen after water, exercise and towel drying](erneuern.md)
+
+[Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)

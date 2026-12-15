@@ -2,7 +2,7 @@
 
 Definitionen und Beispiele für häufig verwechselte Begriffe.
 
-glossar · de · 0.5.0
+glossar · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -166,7 +166,7 @@ Teil des ultravioletten Sonnenlichts. Ein hoher Lichtschutzfaktor allein beschre
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
-[Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
 
 <a id="uvb"></a>
 
@@ -176,7 +176,7 @@ Teil des ultravioletten Sonnenlichts, der wesentlich zum Sonnenbrand beiträgt. 
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
-[Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
 
 <a id="spf"></a>
 
@@ -186,7 +186,7 @@ Kennzahl für den unter Testbedingungen gemessenen Schutz vor Sonnenbrand. Sie e
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
-[Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+[Sonnencreme auftragen: Menge und gleichmäßige Verteilung](menge.md)
 
 <a id="contra"></a>
 
@@ -237,3 +237,7 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 [AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)
 
 [Glycerin: Was Wasserbindung in der Hornschicht bedeutet](glycerin.md)
+
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
+
+[Sonnencreme auftragen: Menge und gleichmäßige Verteilung](menge.md)

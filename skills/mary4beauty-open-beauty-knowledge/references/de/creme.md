@@ -2,7 +2,7 @@
 
 Wählen Sie nach Hautstelle, gewünschtem Hautgefühl und Alltag. Ein Gel lässt sich oft leicht verteilen, eine Creme kann sich reichhaltiger anfühlen. Der Produktname allein sagt wenig darüber aus, wie gut die gesamte Rezeptur für Sie funktioniert.
 
-creme · de · 0.5.0
+creme · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,7 @@ Wenn ein Produkt brennt oder Beschwerden ausgelöst hat, setzen Sie den Versuch 
 [Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?](hyaluron.md)
 
 [Ceramide und Lipide: Was bedeutet „stärkt die Hautbarriere“?](ceramide.md)
+
+[Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)
+
+[Mineralische und organische UV-Filter: welches Produkt passt?](filter.md)

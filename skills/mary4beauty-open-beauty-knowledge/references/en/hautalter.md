@@ -2,7 +2,7 @@
 
 Choose one goal tied to a specific area and an observable change. Less tightness, less colour contrast and a change in how visible fine lines are represent three different goals. Each calls for a different observation.
 
-hautalter · en · 0.5.0
+hautalter · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,5 @@ Ask which feature the proposed skincare could affect, how that was studied and w
 [Cosmetic retinol and prescribed retinoids: how to tell them apart](retinol.md)
 
 [Peptides in skincare: what does the evidence support?](peptide.md)
+
+[UV by windows and in cars: what glass changes](fenster.md)

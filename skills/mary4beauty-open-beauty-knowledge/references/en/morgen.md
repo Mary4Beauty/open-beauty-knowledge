@@ -2,7 +2,7 @@
 
 Notice which application step produces little rolls or flakes. Pilling can depend on skin, formula and application technique. Start with one optional layer or how you apply it, while keeping sun protection in place.
 
-morgen · en · 0.5.0
+morgen · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,3 +47,7 @@ If the protective layer looks visibly patchy, try a simpler combination next tim
 [Skincare on a budget: which jobs should come first?](minimal.md)
 
 [Keeping brushes, sponges and towels clean in everyday use](hygiene.md)
+
+[Applying sunscreen: amount and even coverage](menge.md)
+
+[Mineral and organic UV filters: choosing a sunscreen that suits you](filter.md)

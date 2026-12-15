@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.5.0
+# Mary4Beauty · 0.6.0
 
 - [Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?](de/hyaluron.md)
 - [Hyaluronic acid in creams: what can topical application do?](en/hyaluron.md)

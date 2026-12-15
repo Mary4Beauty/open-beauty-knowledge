@@ -2,7 +2,7 @@
 
 Short answers with a starting point for further reading.
 
-faq · en · 0.5.0
+faq · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -140,7 +140,7 @@ Ask what product is planned and when first to apply it after the specific proced
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[After your visit: do the instructions match the procedure you had?](nachher.md)
+[Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
 
 <a id="makeup"></a>
 
@@ -191,3 +191,5 @@ Seek medical advice if symptoms increase or spread. In a life-threatening emerge
 [Visible pores: how lighting changes a comparison](poren.md)
 
 [Evening cleansing without overloading your skin](reinigung.md)
+
+[Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)

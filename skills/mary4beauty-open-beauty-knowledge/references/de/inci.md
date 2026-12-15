@@ -2,7 +2,7 @@
 
 Mit der Zutatenliste können Sie einen Stoffnamen finden und zwei Packungen grob vergleichen. Sie zeigt meist keine genauen Konzentrationen, kein vollständiges Herstellungsverfahren und keine gemessene Wirkung des fertigen Produkts. Beginnen Sie deshalb mit einer konkreten Frage.
 
-inci · de · 0.5.0
+inci · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

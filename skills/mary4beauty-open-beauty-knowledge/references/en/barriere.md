@@ -2,7 +2,7 @@
 
 Water content tells you how much water is in the outermost layer of skin. Transepidermal water loss, or TEWL, describes how much water moves out through the skin per unit of area and time. The two measurements answer different questions.
 
-barriere · en · 0.5.0
+barriere · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ If discomfort persists, or an area looks markedly inflamed or is weeping, seek m
 [Glycerin: what binding water in the stratum corneum means](glycerin.md)
 
 [Ceramides and lipids: what does “supports the skin barrier” mean?](ceramide.md)
+
+[Winter skincare: what to review in freezing weather and heated rooms](winter.md)

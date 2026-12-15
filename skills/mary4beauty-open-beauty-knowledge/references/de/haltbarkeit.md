@@ -2,7 +2,7 @@
 
 Die Zahl neben dem offenen Tiegel zählt ab dem ersten Öffnen. „6M“ bedeutet 6 Monate nach Öffnung. Ein aufgedrucktes Mindesthaltbarkeitsdatum ist dagegen ein Kalenderdatum, das für angemessene Lagerbedingungen gilt.
 
-haltbarkeit · de · 0.5.0
+haltbarkeit · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -57,3 +57,5 @@ Beachten Sie die Lagervorgaben und lassen Sie Kosmetik nicht in einem heißen Au
 [Was eine INCI-Liste über Kosmetik verrät und was offen bleibt](inci.md)
 
 [Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](vitaminc.md)
+
+[Sonnenschutz nach Wasser, Sport und Abtrocknen erneuern](erneuern.md)

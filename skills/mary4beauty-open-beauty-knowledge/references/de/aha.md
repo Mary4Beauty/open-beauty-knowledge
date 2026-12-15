@@ -2,7 +2,7 @@
 
 Fragen Sie, welche Säureformulierung für welchen Zweck vorgesehen ist, wie Ihre Eignung beurteilt wird und welche Nachpflege Sie erhalten. Die Begriffe AHA und BHA allein bestimmen weder die Wirkungstiefe noch Ihre individuelle Reaktion.
 
-aha · de · 0.5.0
+aha · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,7 @@ Bei einem für Sie ungeeigneten Zustand oder einem unklaren Ablauf können Sie n
 [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
 
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+[Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](sonnenbrand.md)

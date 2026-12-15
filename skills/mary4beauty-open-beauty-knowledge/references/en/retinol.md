@@ -2,7 +2,7 @@
 
 Retinol on a cosmetic package and a prescribed retinoid are different products with their own rules. Read the exact ingredient name. For a prescribed medicine, discuss use with the prescribing clinician.
 
-retinol · en · 0.5.0
+retinol · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

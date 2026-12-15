@@ -2,7 +2,7 @@
 
 Notieren Sie, bei welchem Auftragsschritt sich Krümel bilden. Beim sogenannten Pilling können Hautmerkmale, Rezeptur und Auftragstechnik zusammenspielen. Prüfen Sie zuerst eine optionale Schicht oder die Anwendung, ohne den Sonnenschutz zu verringern.
 
-morgen · de · 0.5.0
+morgen · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -47,3 +47,7 @@ Wenn der Schutzfilm sichtbar ungleichmäßig geworden ist, wählen Sie für den 
 [Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](minimal.md)
 
 [Pinsel, Schwämmchen und Handtücher im Alltag sauber halten](hygiene.md)
+
+[Sonnencreme auftragen: Menge und gleichmäßige Verteilung](menge.md)
+
+[Mineralische und organische UV-Filter: welches Produkt passt?](filter.md)

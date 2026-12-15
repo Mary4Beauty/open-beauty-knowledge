@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.5.0
+wege · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -56,6 +56,14 @@ Start with the ingredients list. Compare humectants before weighing claims about
 
 [What an INCI list can tell you about cosmetics](inci.md)
 
+<a id="sun-and-seasons"></a>
+
+## If you are planning time in the sun
+
+Start with the sunscreen label. Read about application, reapplication and shade as you prepare. If you have an appointment, check whether you can follow the planned aftercare on the trip.
+
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -93,3 +101,13 @@ Start with the ingredients list. Compare humectants before weighing claims about
 [Cosmetic retinol and prescribed retinoids: how to tell them apart](retinol.md)
 
 [Fragrance and essential oils: reading a cosmetics label](duft.md)
+
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
+
+[Applying sunscreen: amount and even coverage](menge.md)
+
+[Shade, clothing and a hat: combining sun protection outdoors](schatten.md)
+
+[Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+[Winter skincare: what to review in freezing weather and heated rooms](winter.md)

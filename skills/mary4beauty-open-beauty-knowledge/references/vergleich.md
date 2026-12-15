@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.5.0
+# Mary4Beauty · 0.6.0
 
 - [Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?](de/vergleich.md)
 - [Aquafacial or microneedling: what problem are you trying to solve?](en/vergleich.md)

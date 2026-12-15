@@ -2,7 +2,7 @@
 
 Klären Sie zuerst, welche Stelle Sie meinen, seit wann sie sichtbar ist und ob sie sich verändert. Ein neuer, auffälliger oder sich verändernder Fleck gehört ärztlich beurteilt, bevor Sie versuchen, ihn aufzuhellen.
 
-pigment · de · 0.5.0
+pigment · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -65,3 +65,7 @@ Besprechen Sie Sonnenschutz als Teil des Plans, besonders wenn sich ein Verlauf 
 [Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen](niacinamid.md)
 
 [Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](vitaminc.md)
+
+[Sichtbares Licht und Pigment: was getönte Sonnencreme beitragen kann](licht.md)
+
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)

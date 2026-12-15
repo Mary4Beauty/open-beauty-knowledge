@@ -2,7 +2,7 @@
 
 Ask which acid formula is proposed for which purpose, how suitability will be assessed and what aftercare applies. The labels AHA and BHA alone cannot determine treatment depth or your individual response.
 
-aha · en · 0.5.0
+aha · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,7 @@ If your current skin condition makes the procedure unsuitable or the plan remain
 [After your visit: do the instructions match the procedure you had?](nachher.md)
 
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+[Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+[Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)

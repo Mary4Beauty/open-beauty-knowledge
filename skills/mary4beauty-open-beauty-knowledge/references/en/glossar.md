@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.5.0
+glossar · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -166,7 +166,7 @@ Part of ultraviolet sunlight. A high sun protection factor alone does not fully 
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
-[After your visit: do the instructions match the procedure you had?](nachher.md)
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
 
 <a id="uvb"></a>
 
@@ -176,7 +176,7 @@ Part of ultraviolet sunlight that plays a major role in sunburn. UVA is also par
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
-[After your visit: do the instructions match the procedure you had?](nachher.md)
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
 
 <a id="spf"></a>
 
@@ -186,7 +186,7 @@ A figure for protection against sunburn measured under test conditions. It does 
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
-[After your visit: do the instructions match the procedure you had?](nachher.md)
+[Applying sunscreen: amount and even coverage](menge.md)
 
 <a id="contra"></a>
 
@@ -237,3 +237,7 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 [AHA and BHA: what to ask before an acid treatment](aha.md)
 
 [Glycerin: what binding water in the stratum corneum means](glycerin.md)
+
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
+
+[Applying sunscreen: amount and even coverage](menge.md)

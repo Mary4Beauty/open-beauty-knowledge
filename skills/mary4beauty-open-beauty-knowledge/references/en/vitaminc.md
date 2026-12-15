@@ -2,7 +2,7 @@
 
 “Vitamin C” on the front does not identify a precise substance or formula. Check the form named in the ingredient list, the recommended storage conditions and whether there is evidence for the specific product.
 
-vitaminc · en · 0.5.0
+vitaminc · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,5 @@ Ask, “Which form is present, how was the finished mixture tested and what visi
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
 
 [Peptides in skincare: what does the evidence support?](peptide.md)
+
+[UVA, UVB and SPF: how to compare sunscreen labels](uv.md)

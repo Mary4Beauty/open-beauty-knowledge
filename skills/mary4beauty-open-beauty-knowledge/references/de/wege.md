@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.5.0
+wege · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -56,6 +56,14 @@ Beginnen Sie mit der Zutatenliste. Vergleichen Sie dann feuchtigkeitsbindende St
 
 [Was eine INCI-Liste über Kosmetik verrät und was offen bleibt](inci.md)
 
+<a id="sun-and-seasons"></a>
+
+## Wenn Sie Sonne oder einen Urlaub einplanen
+
+Lesen Sie zuerst das Etikett Ihres Sonnenschutzmittels. Die Kapitel zu Auftrag, Nachcremen und Schatten helfen bei der Vorbereitung. Wenn ein Kosmetiktermin ansteht, prüfen Sie, ob Nachpflege und Reise zusammenpassen.
+
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -93,3 +101,13 @@ Beginnen Sie mit der Zutatenliste. Vergleichen Sie dann feuchtigkeitsbindende St
 [Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden](retinol.md)
 
 [Duftstoffe und ätherische Öle: das Kosmetiketikett lesen](duft.md)
+
+[UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
+
+[Sonnencreme auftragen: Menge und gleichmäßige Verteilung](menge.md)
+
+[Schatten, Kleidung und Hut: Sonnenschutz praktisch kombinieren](schatten.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+[Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)

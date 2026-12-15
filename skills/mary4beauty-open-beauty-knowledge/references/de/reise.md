@@ -2,7 +2,7 @@
 
 Packen Sie nach den Bedingungen vor Ort und nach den Aufgaben Ihrer gewohnten Pflege. Nehmen Sie gut verträgliche Reinigung, bei Bedarf Feuchtigkeitspflege und geeigneten Sonnenschutz mit. Überlegen Sie, was Hitze, trockene Luft oder Schwimmen am tatsächlichen Ablauf ändern.
 
-reise · de · 0.5.0
+reise · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,9 @@ Prüfen Sie, ob eine Verpackung undicht war, ein Produkt ungewöhnlich riecht od
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
 
 [Pinsel, Schwämmchen und Handtücher im Alltag sauber halten](hygiene.md)
+
+[Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)
+
+[Sonnenschutz nach Wasser, Sport und Abtrocknen erneuern](erneuern.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)

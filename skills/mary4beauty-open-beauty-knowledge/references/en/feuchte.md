@@ -2,7 +2,7 @@
 
 “Dry” can describe flaking, roughness or tightness. “Dehydrated” draws attention to water. Neither label identifies a diagnosis or a particular cause. Where it happens, how long it lasts and what other symptoms are present matter for your next skincare question.
 
-feuchte · en · 0.5.0
+feuchte · en · 0.6.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "date": "2026-12-15",
   "categories": {
     "consultation": {
@@ -36,6 +36,11 @@
       "de": "Inhaltsstoffe und Formulierungen",
       "en": "Ingredients and formulations",
       "ru": "Ингредиенты и формулы"
+    },
+    "sun": {
+      "de": "Sonne und Jahreszeiten",
+      "en": "Sun and seasons",
+      "ru": "Солнце и сезонный уход"
     }
   },
   "chapters": [
@@ -282,7 +287,8 @@
         "creme",
         "reinigung",
         "glycerin",
-        "ceramide"
+        "ceramide",
+        "winter"
       ],
       "locales": {
         "de": {
@@ -721,7 +727,8 @@
         "reaktion",
         "vorher",
         "aknespuren",
-        "pigment"
+        "pigment",
+        "sommer"
       ],
       "role": "editorial",
       "locales": {
@@ -1219,7 +1226,9 @@
         "reaktion",
         "aqua",
         "micro",
-        "termin"
+        "termin",
+        "uv",
+        "sommer"
       ],
       "role": "editorial",
       "locales": {
@@ -1617,7 +1626,9 @@
         "termin",
         "hauttyp",
         "roetung",
-        "haltbarkeit"
+        "haltbarkeit",
+        "sommer",
+        "sonnenbrand"
       ],
       "role": "editorial",
       "locales": {
@@ -1822,7 +1833,9 @@
         "vergleich",
         "nachher",
         "reaktion",
-        "morgen"
+        "morgen",
+        "sommer",
+        "sonnenbrand"
       ],
       "role": "editorial",
       "locales": {
@@ -3419,7 +3432,9 @@
         "einstieg",
         "reinigung",
         "duft",
-        "aha"
+        "aha",
+        "winter",
+        "filter"
       ],
       "role": "editorial",
       "locales": {
@@ -3890,7 +3905,9 @@
         "hautalter",
         "sensibel",
         "niacinamid",
-        "vitaminc"
+        "vitaminc",
+        "licht",
+        "uv"
       ],
       "role": "editorial",
       "locales": {
@@ -4135,7 +4152,8 @@
         "pigment",
         "micro",
         "poren",
-        "filamente"
+        "filamente",
+        "licht"
       ],
       "role": "editorial",
       "locales": {
@@ -4384,7 +4402,8 @@
         "minimal",
         "schichten",
         "retinol",
-        "peptide"
+        "peptide",
+        "fenster"
       ],
       "role": "editorial",
       "locales": {
@@ -5100,7 +5119,9 @@
         "schichten",
         "reise",
         "hyaluron",
-        "ceramide"
+        "ceramide",
+        "winter",
+        "filter"
       ],
       "role": "editorial",
       "locales": {
@@ -5913,7 +5934,9 @@
         "schichten",
         "creme",
         "minimal",
-        "hygiene"
+        "hygiene",
+        "menge",
+        "filter"
       ],
       "role": "editorial",
       "locales": {
@@ -6330,7 +6353,8 @@
         "minimal",
         "einstieg",
         "inci",
-        "vitaminc"
+        "vitaminc",
+        "erneuern"
       ],
       "role": "editorial",
       "locales": {
@@ -6549,7 +6573,10 @@
         "haltbarkeit",
         "creme",
         "einstieg",
-        "hygiene"
+        "hygiene",
+        "winter",
+        "erneuern",
+        "sommer"
       ],
       "role": "editorial",
       "locales": {
@@ -7908,7 +7935,8 @@
         "haltbarkeit",
         "pigment",
         "einstieg",
-        "peptide"
+        "peptide",
+        "uv"
       ],
       "role": "editorial",
       "locales": {
@@ -8390,7 +8418,9 @@
         "retinol",
         "sensibel",
         "nachher",
-        "einstieg"
+        "einstieg",
+        "sommer",
+        "sonnenbrand"
       ],
       "role": "editorial",
       "locales": {
@@ -9112,6 +9142,2646 @@
         }
       },
       "reviewed": "2026-12-15"
+    },
+    {
+      "id": "uv",
+      "category": "sun",
+      "sections": [
+        "measures",
+        "eu",
+        "packages",
+        "context"
+      ],
+      "related": [
+        "menge",
+        "filter",
+        "schatten",
+        "licht",
+        "pigment"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "UVA, UVB und LSF: Sonnenschutzetiketten vergleichen",
+          "summary": "Der Lichtschutzfaktor beschreibt den unter Testbedingungen gemessenen Schutz vor sonnenbrandwirksamer UV-Strahlung. Lesen Sie zusätzlich die Angabe zum UVA-Schutz und berücksichtigen Sie, für welchen Markt die Packung beschriftet ist.",
+          "synonyms": [
+            "UVA",
+            "UVB",
+            "LSF",
+            "SPF",
+            "UVA-Kreis",
+            "Breitbandschutz",
+            "Sonnenschutz"
+          ],
+          "sections": [
+            {
+              "id": "measures",
+              "heading": "Welche Frage beantwortet der LSF?",
+              "paragraphs": [
+                "Der Lichtschutzfaktor vergleicht im Test, welche UV-Dosis eine bestimmte Hautrötung mit und ohne Produkt auslöst. UVB trägt zu dieser Rötung besonders stark bei. UVA wird mit anderen Messgrößen beurteilt. Beide Strahlungsbereiche spielen bei UV-bedingten Hautschäden eine Rolle. Eine LSF-Zahl lässt sich weder in persönliche Sonnenminuten umrechnen noch als vollständige Aussage zum UVA-Schutz lesen."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "eu",
+              "heading": "Welche Orientierungswerte nennt die EU?",
+              "paragraphs": [
+                "Die Europäische Kommission empfiehlt einen UVA-Schutzfaktor von mindestens einem Drittel des auf der Packung angegebenen LSF und eine kritische Wellenlänge von mindestens 370 nm. Das Drittel beschreibt das Verhältnis zweier Schutzfaktoren. Die kritische Wellenlänge gibt Auskunft darüber, wie weit das gemessene Absorptionsspektrum in den UVA-Bereich reicht. Die beiden Werte beantworten verschiedene Fragen."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "packages",
+              "heading": "Was tun, wenn zwei Packungen unterschiedlich aussehen?",
+              "paragraphs": [
+                "Bei einem europäischen Produkt können Sie nach einer ausdrücklichen UVA-Angabe wie „UVA“ im Kreis suchen. Bei einem US-Produkt ist „Broad Spectrum“ eine Kennzeichnung nach dem Verfahren der FDA. Übertragen Sie die europäischen Zahlenkriterien nicht automatisch auf eine Packung, die nach einem anderen Verfahren gekennzeichnet ist. Wenn Vorderseiten wenig sagen, lesen Sie zusätzlich die Hinweise auf der Rückseite und die Produktinformation für den jeweiligen Markt."
+              ],
+              "citations": [
+                "fda",
+                "eu"
+              ]
+            },
+            {
+              "id": "context",
+              "heading": "Wann ist das Ergebnis im Alltag brauchbar?",
+              "paragraphs": [
+                "Die im Test aufgetragene Schicht, die Menge im Alltag und die Verteilung sind drei Punkte, die beim Vergleich leicht durcheinandergeraten. Stellen Sie sich eine Mittagspause im Freien vor. Eine Formel, die sich gleichmäßig auf die freien Stellen verteilen lässt, ist praktisch, wenn Sie zusätzlich Schatten und Kleidung nutzen. Für eine lange Aktivität am Wasser kommt die Frage hinzu, wann Sie die Schicht erneuern können. Der LSF ist eines dieser Auswahlmerkmale."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
+              "language": "en",
+              "label": "FDA · OTC sunscreen labelling questions and answers"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "UVA, UVB and SPF: how to compare sunscreen labels",
+          "summary": "SPF describes protection from sunburn-producing UV radiation measured under test conditions. Also look for the UVA information and check which market the pack was labelled for.",
+          "synonyms": [
+            "UVA",
+            "UVB",
+            "SPF",
+            "UVA circle",
+            "broad spectrum",
+            "sunscreen labelling",
+            "sun protection"
+          ],
+          "sections": [
+            {
+              "id": "measures",
+              "heading": "What question does SPF answer?",
+              "paragraphs": [
+                "A sun protection factor test compares the UV doses needed to produce a defined skin redness with and without the product. UVB contributes strongly to that redness. UVA is assessed with other measures. Both parts of the spectrum play a role in UV-related skin damage. The SPF number cannot tell you how many minutes you can spend in the sun or describe UVA protection in full."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "eu",
+              "heading": "What benchmarks does the EU give?",
+              "paragraphs": [
+                "The European Commission recommends a UVA protection factor of at least one third of the SPF stated on the pack and a critical wavelength of at least 370 nm. The first figure gives a relationship between two protection factors. The critical wavelength indicates how far the measured absorption spectrum extends into the UVA region. The two values answer different questions."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "packages",
+              "heading": "What if two packs use different symbols?",
+              "paragraphs": [
+                "On a European product, look for a specific UVA indication, such as the letters “UVA” inside a circle. On a US product, “Broad Spectrum” is a label based on the FDA test. Check the rules that apply to each pack before assuming the European numerical criteria apply to a product labelled under a different system. If the front gives little detail, read the instructions on the back and the product information for that market."
+              ],
+              "citations": [
+                "fda",
+                "eu"
+              ]
+            },
+            {
+              "id": "context",
+              "heading": "What matters when you actually use it?",
+              "paragraphs": [
+                "The layer applied in the test, the amount you use and how evenly you spread it are three separate considerations. Think of a lunch break outdoors. A formula you can spread evenly over exposed areas is practical alongside shade and clothing. During a long activity on the water, also consider when you will be able to reapply it. SPF is one of the criteria in that choice."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
+              "language": "en",
+              "label": "FDA · OTC sunscreen labelling questions and answers"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "UVA, UVB и SPF: как сравнивать маркировку солнцезащитных средств",
+          "summary": "SPF описывает измеренную в тесте защиту от ультрафиолета, вызывающего солнечный ожог. Проверьте также указание на защиту от UVA и учтите, для какого рынка выпущена упаковка.",
+          "synonyms": [
+            "UVA",
+            "UVB",
+            "SPF",
+            "UVA в кружке",
+            "широкий спектр",
+            "маркировка солнцезащитного средства",
+            "защита от солнца"
+          ],
+          "sections": [
+            {
+              "id": "measures",
+              "heading": "На какой вопрос отвечает SPF?",
+              "paragraphs": [
+                "В тесте сравнивают дозы ультрафиолета, необходимые для заданного покраснения кожи со средством и без него. В это покраснение особенно большой вклад вносит UVB. Для оценки UVA используют другие показатели. Оба диапазона участвуют в повреждении кожи ультрафиолетом. По числу SPF нельзя рассчитать, сколько минут вам можно провести на солнце, или исчерпывающе судить о защите от UVA."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "eu",
+              "heading": "Какие ориентиры приводит Еврокомиссия?",
+              "paragraphs": [
+                "Еврокомиссия рекомендует фактор защиты от UVA не ниже одной трети указанного на упаковке SPF и критическую длину волны не меньше 370 нм. Первый показатель описывает соотношение двух факторов защиты. Критическая длина волны показывает, насколько далеко измеренный спектр поглощения простирается в область UVA. Это ответы на разные вопросы."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "packages",
+              "heading": "Что делать, если на двух упаковках разные обозначения?",
+              "paragraphs": [
+                "На средстве для европейского рынка поищите отдельное обозначение UVA, например буквы «UVA» в кружке. На упаковке для рынка США надпись «Broad Spectrum» связана с испытанием FDA. Прежде чем переносить европейские численные критерии на упаковку с другой системой маркировки, сверьтесь с правилами для соответствующего рынка. Если на лицевой стороне мало информации, прочитайте инструкцию на обороте и карточку продукта для этого рынка."
+              ],
+              "citations": [
+                "fda",
+                "eu"
+              ]
+            },
+            {
+              "id": "context",
+              "heading": "Что имеет значение при нанесении?",
+              "paragraphs": [
+                "Слой, который наносят в испытании, количество средства в обычной жизни и равномерность распределения — три отдельных вопроса. Представьте обеденный перерыв на улице. Формулу, которую удобно распределить по открытой коже, проще использовать вместе с тенью и одеждой. Если предстоит долгое занятие на воде, важно ещё понимать, когда получится обновить слой. SPF остаётся одним из нескольких критериев выбора."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
+              "language": "en",
+              "label": "FDA · OTC sunscreen labelling questions and answers"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "menge",
+      "category": "sun",
+      "sections": [
+        "test-layer",
+        "two-passes",
+        "missed",
+        "makeup"
+      ],
+      "related": [
+        "uv",
+        "erneuern",
+        "schatten",
+        "filter",
+        "morgen"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Sonnencreme auftragen: Menge und gleichmäßige Verteilung",
+          "summary": "Der aufgedruckte LSF beruht auf einer festgelegten Auftragsmenge. Im Alltag zählen eine ausreichende Menge und die Frage, ob alle freien Hautstellen erreicht werden.",
+          "synonyms": [
+            "Sonnencrememenge",
+            "Sonnenschutz auftragen",
+            "2 mg/cm²",
+            "zwei Durchgänge",
+            "unbedeckte Haut",
+            "gleichmäßiger Auftrag"
+          ],
+          "sections": [
+            {
+              "id": "test-layer",
+              "heading": "Was bedeutet die Testmenge auf der Haut?",
+              "paragraphs": [
+                "Bei der Bestimmung des LSF werden 2 mg pro cm² verwendet. Ein sparsamer Auftrag kann die gemessene Schutzwirkung erheblich verändern. Aus der halben Menge lässt sich kein verlässlicher „halber LSF“ errechnen. Menge und Gleichmäßigkeit lassen sich ebenfalls nicht gleichsetzen. Ein dicker Klecks auf der Wange gleicht eine freie Stelle zwischen Wange und Ohr nicht aus."
+              ],
+              "citations": [
+                "eu",
+                "dose"
+              ]
+            },
+            {
+              "id": "two-passes",
+              "heading": "Warum kann ein zweiter Durchgang helfen?",
+              "paragraphs": [
+                "Heerfordt und Kollegen untersuchten, wie sich zwei direkt aufeinanderfolgende Aufträge auf Menge und Verteilung auswirken. Bei Gesicht, Hals und Unterschenkeln sank der Median der ausgelassenen Fläche von unter 6 % nach einem Auftrag auf unter 2 % nach zwei Aufträgen. Das Team untersuchte die Verteilung mit Aufnahmen bei UV-Beleuchtung. Diese Messung prüft die Hautabdeckung, sie weist keinen erreichten LSF für einzelne Personen nach. Nutzen Sie einen zweiten Durchgang, wenn Sie Stellen beim ersten Verteilen leicht übersehen."
+              ],
+              "citations": [
+                "passes"
+              ]
+            },
+            {
+              "id": "missed",
+              "heading": "Wie finde ich ausgelassene Stellen?",
+              "paragraphs": [
+                "Folgen Sie beim Verteilen einer festen Reihenfolge, etwa Stirn und Haaransatz, seitliches Gesicht, Ohren, Hals und Nacken. Schauen Sie danach auf die freien Stellen an Kleidungskanten: ein offener Kragen oder hochgekrempelte Ärmel verändern die Fläche. Prüfen Sie beim Auftragen in Augennähe die Hinweise des Produkts. Eine Sonnenbrille schützt die Augen und deckt einen Teil der Umgebung ab."
+              ],
+              "citations": [
+                "passes",
+                "studio"
+              ]
+            },
+            {
+              "id": "makeup",
+              "heading": "Was ändert Make-up am Auftrag?",
+              "paragraphs": [
+                "Wenn Pflege, Sonnenschutz und Make-up zusammen abrollen, prüfen Sie zuerst, ob Sie alle Schichten brauchen und wie sich die Sonnencreme auf trockener Haut verteilen lässt. Für das Sonnenschutzprodukt bleibt die Gebrauchsanweisung maßgeblich. Eine dünne Schicht getöntes Make-up mit LSF erreicht nicht automatisch die Menge aus dem Test. Nach dem Abtrocknen, dem Baden oder bei längerer Zeit draußen kommt die Frage des erneuten Auftrags hinzu."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "dose": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23050556/",
+              "language": "en",
+              "label": "Teramura et al. · Application thickness and tested SPF"
+            },
+            "passes": {
+              "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916",
+              "language": "en",
+              "label": "Heerfordt et al. · Two consecutive sunscreen applications"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "Applying sunscreen: amount and even coverage",
+          "summary": "The SPF on the pack is based on a specified test amount. In everyday use, both the amount and whether you cover all exposed areas matter.",
+          "synonyms": [
+            "sunscreen amount",
+            "applying sunscreen",
+            "2 mg/cm²",
+            "two passes",
+            "missed spots",
+            "even application"
+          ],
+          "sections": [
+            {
+              "id": "test-layer",
+              "heading": "What does the test amount mean on skin?",
+              "paragraphs": [
+                "SPF testing uses 2 mg per cm². Applying a small amount can substantially change the protection the test measured. Half the amount does not reliably give half the SPF. Quantity and evenness also differ. A thick dab on the cheek cannot cover a bare patch between cheek and ear."
+              ],
+              "citations": [
+                "eu",
+                "dose"
+              ]
+            },
+            {
+              "id": "two-passes",
+              "heading": "Why might a second pass help?",
+              "paragraphs": [
+                "Heerfordt and colleagues examined how two consecutive applications affected amount and coverage. On the face, neck and lower legs, median missed areas were below 6% after one pass and below 2% after two. The team examined coverage using UV photography. That technique shows how much skin is covered and does not establish an individual’s achieved SPF. A second pass can help if some areas are easy to miss the first time."
+              ],
+              "citations": [
+                "passes"
+              ]
+            },
+            {
+              "id": "missed",
+              "heading": "How can I spot gaps?",
+              "paragraphs": [
+                "Follow a regular route, for example forehead and hairline, sides of the face, ears, throat and back of the neck. Then check exposed skin along the edges of your clothes. An open collar or rolled sleeves change the area you need to cover. Follow the product’s instructions when applying near the eyes. UV-protective sunglasses protect your eyes and cover some surrounding skin."
+              ],
+              "citations": [
+                "passes",
+                "studio"
+              ]
+            },
+            {
+              "id": "makeup",
+              "heading": "What does make-up change?",
+              "paragraphs": [
+                "If skincare, sunscreen and make-up pill when layered, begin by checking which layers you need and how evenly sunscreen spreads on dry skin. Follow the instructions on the sunscreen. A thin layer of tinted make-up with SPF will not necessarily reach the tested amount. Wiping yourself down, swimming and spending longer outdoors raise a further question about reapplication."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "dose": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23050556/",
+              "language": "en",
+              "label": "Teramura et al. · Application thickness and tested SPF"
+            },
+            "passes": {
+              "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916",
+              "language": "en",
+              "label": "Heerfordt et al. · Two consecutive sunscreen applications"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "Как наносить солнцезащитное средство: количество и равномерность",
+          "summary": "Указанный на упаковке SPF измеряют при заданном количестве средства. При обычном нанесении важно и количество, и покрытие всех открытых участков.",
+          "synonyms": [
+            "количество солнцезащитного средства",
+            "как наносить SPF",
+            "2 мг/см²",
+            "нанесение в два прохода",
+            "пропуски",
+            "равномерность"
+          ],
+          "sections": [
+            {
+              "id": "test-layer",
+              "heading": "Что означает количество из испытания?",
+              "paragraphs": [
+                "При определении SPF используют 2 мг на см². Если нанести мало средства, защита может существенно отличаться от измеренной. Половину количества нельзя надёжно пересчитать в половину SPF. Нужно также различать количество и равномерность. Густой слой на щеке не закроет пропущенную полоску между щекой и ухом."
+              ],
+              "citations": [
+                "eu",
+                "dose"
+              ]
+            },
+            {
+              "id": "two-passes",
+              "heading": "Чем может помочь второй проход?",
+              "paragraphs": [
+                "Херфордт и коллеги посмотрели, как два последовательных нанесения меняют количество и распределение средства. Для лица, шеи и голеней медианная доля пропущенной площади была ниже 6 % после одного прохода и ниже 2 % после двух. Распределение оценивали по снимкам при УФ-освещении. Такой метод показывает покрытие, но не измеряет достигнутый SPF у конкретного человека. Второй проход помогает проверить места, которые легко пропустить в первый раз."
+              ],
+              "citations": [
+                "passes"
+              ]
+            },
+            {
+              "id": "missed",
+              "heading": "Как найти пропущенные участки?",
+              "paragraphs": [
+                "Наносите средство в привычном порядке, например лоб и линия волос, боковые части лица, уши, передняя и задняя стороны шеи. Затем проверьте границы одежды. Расстёгнутый воротник или закатанные рукава открывают дополнительные участки кожи. Если наносите средство рядом с глазами, следуйте инструкции. Очки с УФ-защитой берегут глаза и закрывают часть кожи вокруг."
+              ],
+              "citations": [
+                "passes",
+                "studio"
+              ]
+            },
+            {
+              "id": "makeup",
+              "heading": "Что меняется при макияже?",
+              "paragraphs": [
+                "Если уход, солнцезащитное средство и макияж вместе скатываются, сначала проверьте, все ли слои нужны и насколько равномерно защита распределяется по сухой коже. Следуйте инструкции к солнцезащитному средству. Тонкий слой тонального средства с SPF необязательно соответствует количеству из испытания. После вытирания полотенцем, купания или долгого пребывания на улице возникает отдельный вопрос о повторном нанесении."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "dose": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23050556/",
+              "language": "en",
+              "label": "Teramura et al. · Application thickness and tested SPF"
+            },
+            "passes": {
+              "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916",
+              "language": "en",
+              "label": "Heerfordt et al. · Two consecutive sunscreen applications"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "erneuern",
+      "category": "sun",
+      "sections": [
+        "film",
+        "water-claim",
+        "scenario",
+        "routine"
+      ],
+      "related": [
+        "uv",
+        "menge",
+        "filter",
+        "schatten",
+        "sommer",
+        "reise"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Sonnenschutz nach Wasser, Sport und Abtrocknen erneuern",
+          "summary": "Bei längerer Zeit draußen, nach Schwimmen, starkem Schwitzen oder Abtrocknen braucht die Schutzschicht Aufmerksamkeit. Planen Sie den erneuten Auftrag anhand der Anleitung und der konkreten Aktivität.",
+          "synonyms": [
+            "Sonnencreme nachcremen",
+            "wasserresistent",
+            "Sport",
+            "Schwimmen",
+            "Handtuch",
+            "Sonnenschutz erneuern"
+          ],
+          "sections": [
+            {
+              "id": "film",
+              "heading": "Was verändert sich an der Schutzschicht?",
+              "paragraphs": [
+                "Der Schutz eines aufgetragenen Mittels hängt davon ab, wie es auf der Haut verteilt ist. Wasser, starkes Schwitzen und Abreiben können die Schicht verändern. Wo Sie ein Handtuch, einen Helmriemen oder einen Ärmel über die Haut reiben, lohnt sich eine gezielte Kontrolle. Nachcremen hilft, die Abdeckung wiederherzustellen. Bereits aufgenommene UV-Strahlung bleibt davon unberührt."
+              ],
+              "citations": [
+                "eu",
+                "fda"
+              ]
+            },
+            {
+              "id": "water-claim",
+              "heading": "Was bedeutet eine Zeitangabe zur Wasserresistenz?",
+              "paragraphs": [
+                "Bei US-Etiketten bedeutet „Water Resistant 40 minutes“ oder „80 minutes“, dass das Produkt die entsprechende standardisierte Wasserresistenzprüfung bestanden hat. Die FDA verlangt Hinweise zum erneuten Auftrag und unmittelbar nach dem Abtrocknen. Eine Zeitangabe im Test ist ein Anhaltspunkt für die Anwendung. Sie ersetzt nicht die Anleitung auf der Packung, und sie garantiert keine gleichmäßige Schicht während einer bestimmten Trainingseinheit."
+              ],
+              "citations": [
+                "fda"
+              ]
+            },
+            {
+              "id": "scenario",
+              "heading": "Wie sieht die Pause am See aus?",
+              "paragraphs": [
+                "Lesen Sie vor dem ersten Auftrag, wie viel Vorlauf die Packung nennt. Nach dem Schwimmen und Abtrocknen können Sie im Schatten nachcremen. Achten Sie auf Stellen, an denen das Handtuch besonders stark gerieben hat, etwa Schultern und Nacken. Wer bei längerer Sonne draußen bleibt, findet in Behördenhinweisen häufig einen Abstand von etwa zwei Stunden. Nach Baden, stärkerem Schwitzen oder Abtrocknen kann der erneute Auftrag früher anstehen. Prüfen Sie die Anleitung Ihres Mittels."
+              ],
+              "citations": [
+                "who",
+                "fda"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Wie mache ich es unterwegs einfach?",
+              "paragraphs": [
+                "Packen Sie das Mittel dort ein, wo Sie es in der Pause erreichen. Ein Ersatzoberteil, Schatten und Kopfbedeckung helfen, wenn Sie den Auftrag nicht sofort erneuern können. Wenn die Tube fast leer ist, prüfen Sie vor dem Aufbruch, ob die Menge für alle offenen Hautflächen und den erneuten Auftrag reicht."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
+              "language": "en",
+              "label": "FDA · OTC sunscreen labelling and water resistance"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "When to reapply sunscreen after water, exercise and towel drying",
+          "summary": "After time outdoors, swimming, heavy sweating or towel drying, give the protective layer some attention. Use the instructions on the pack and the activity you have planned to decide when to reapply.",
+          "synonyms": [
+            "reapply sunscreen",
+            "water resistance",
+            "exercise",
+            "swimming",
+            "towel drying",
+            "sunscreen after sweat"
+          ],
+          "sections": [
+            {
+              "id": "film",
+              "heading": "What changes in the layer?",
+              "paragraphs": [
+                "The protection of an applied product depends on how it is distributed on the skin. Water, heavy sweating and rubbing can disturb that layer. Check areas where a towel, helmet strap or sleeve rubs against the skin. Reapplication helps restore coverage. It cannot undo UV exposure that has already occurred."
+              ],
+              "citations": [
+                "eu",
+                "fda"
+              ]
+            },
+            {
+              "id": "water-claim",
+              "heading": "What does a water-resistance time mean?",
+              "paragraphs": [
+                "On US packs, “Water Resistant 40 minutes” or “80 minutes” means the product passed the corresponding standardised water-resistance test. The FDA requires reapplication instructions, including directions to reapply immediately after towel drying. A time measured in a test guides use. Follow the directions on the pack and bear in mind that a test does not guarantee even coverage throughout a particular training session."
+              ],
+              "citations": [
+                "fda"
+              ]
+            },
+            {
+              "id": "scenario",
+              "heading": "What might a break by the lake look like?",
+              "paragraphs": [
+                "Before the first application, read the instructions to see how far in advance to apply. After swimming and towel drying, find some shade to reapply. Pay attention to places where you rubbed hard, such as your shoulders and the back of your neck. For a longer stretch outdoors, public-health guidance commonly gives an interval of about two hours. Reapply sooner after swimming, heavy sweating or towel drying when directed. Check the instructions for your product."
+              ],
+              "citations": [
+                "who",
+                "fda"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "How can I make this easier on the go?",
+              "paragraphs": [
+                "Put the sunscreen where you can reach it during the break. A spare shirt, shade and a hat help when you cannot immediately reapply. If the tube is nearly empty, check before you head out that you have enough to cover all exposed areas and to reapply later."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
+              "language": "en",
+              "label": "FDA · OTC sunscreen labelling and water resistance"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "Когда обновлять солнцезащиту после воды, спорта и вытирания",
+          "summary": "Защитный слой требует внимания после долгого пребывания на улице, купания, сильного потоотделения или вытирания. Выбирайте время повторного нанесения по инструкции и условиям занятия.",
+          "synonyms": [
+            "обновлять солнцезащиту",
+            "водостойкость",
+            "спорт",
+            "купание",
+            "вытирание полотенцем",
+            "повторное нанесение SPF"
+          ],
+          "sections": [
+            {
+              "id": "film",
+              "heading": "Что происходит с защитным слоем?",
+              "paragraphs": [
+                "Защита зависит от того, как средство распределено по коже. Вода, обильный пот и трение могут нарушить слой. Проверьте участки, которые тёрли полотенцем или которых касались ремешок шлема или рукав. Повторное нанесение помогает восстановить покрытие. Оно не отменяет ультрафиолетовое воздействие, которое уже произошло."
+              ],
+              "citations": [
+                "eu",
+                "fda"
+              ]
+            },
+            {
+              "id": "water-claim",
+              "heading": "Что означает время рядом с обозначением водостойкости?",
+              "paragraphs": [
+                "На упаковках для США обозначение Water Resistant 40 minutes или 80 minutes означает, что средство прошло соответствующее стандартизированное испытание на водостойкость. FDA требует указывать, когда наносить средство повторно, в том числе сразу после вытирания полотенцем. Время из теста помогает ориентироваться при использовании. Следуйте инструкции на упаковке. Испытание не гарантирует, что покрытие будет равномерным на протяжении конкретной тренировки."
+              ],
+              "citations": [
+                "fda"
+              ]
+            },
+            {
+              "id": "scenario",
+              "heading": "Как обновить защиту во время отдыха у озера?",
+              "paragraphs": [
+                "Перед первым нанесением прочитайте, за сколько времени инструкция предлагает нанести средство. После купания и вытирания зайдите в тень, чтобы обновить слой. Уделите внимание местам, которые сильно тёрли полотенцем, например плечам и задней поверхности шеи. Если долго находитесь на улице, в рекомендациях органов здравоохранения часто встречается интервал около двух часов. После купания, сильного потоотделения или вытирания обновление может понадобиться раньше. Сверьтесь с инструкцией к вашему средству."
+              ],
+              "citations": [
+                "who",
+                "fda"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Как упростить обновление в дороге?",
+              "paragraphs": [
+                "Уберите средство туда, откуда удобно достать его на остановке. Если сразу обновить слой не получится, пригодятся сменная футболка, тень и головной убор. Если тюбик почти пуст, перед выходом проверьте, хватит ли средства на все открытые участки и на повторное нанесение."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
+              "language": "en",
+              "label": "FDA · OTC sunscreen labelling and water resistance"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "filter",
+      "category": "sun",
+      "sections": [
+        "mechanism",
+        "label",
+        "trade-offs",
+        "choose"
+      ],
+      "related": [
+        "uv",
+        "menge",
+        "erneuern",
+        "licht",
+        "sensibel",
+        "inci"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Mineralische und organische UV-Filter: welches Produkt passt?",
+          "summary": "Die Filterklasse beschreibt die verwendeten Stoffe. Für die Wahl sind der ausgewiesene UVA- und UVB-Schutz, die Verträglichkeit der fertigen Rezeptur und ein gleichmäßiger Auftrag entscheidend.",
+          "synonyms": [
+            "mineralische UV-Filter",
+            "organische UV-Filter",
+            "Zinkoxid",
+            "Titandioxid",
+            "Sonnenschutz",
+            "weißer Film"
+          ],
+          "sections": [
+            {
+              "id": "mechanism",
+              "heading": "Was machen mineralische Filter mit UV-Strahlung?",
+              "paragraphs": [
+                "Zinkoxid und Titandioxid sind mineralische, also anorganische Filter. Eine optische Untersuchung von Cole und Kollegen fand, dass die untersuchten Metalloxid-Rezepturen UV vor allem durch Absorption abschwächten. Streuung und Reflexion trugen weniger zum UV-Schutz bei. Ein weißlicher Film entsteht im sichtbaren Bereich und zeigt deshalb nicht direkt die Höhe des UV-Schutzes an. Auch organische UV-Filter absorbieren UV-Strahlung."
+              ],
+              "citations": [
+                "cole"
+              ]
+            },
+            {
+              "id": "label",
+              "heading": "Was verrät die Zutatenliste?",
+              "paragraphs": [
+                "Sie zeigt, welche Filter in der Rezeptur vorkommen. Eine Formulierung kann unterschiedliche Filter kombinieren. Die einzelnen Namen geben für sich weder den ermittelten LSF noch den UVA-Schutz der gesamten Mischung an. Vergleichen Sie auf der Packung den LSF und die UVA-Kennzeichnung. Wenn Sie eine wasserresistente Formulierung brauchen, lesen Sie zusätzlich die Angabe zur Wasserresistenz und die Gebrauchsanweisung."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "trade-offs",
+              "heading": "Welche Unterschiede merkt man beim Auftragen?",
+              "paragraphs": [
+                "Ein Produkt kann weißeln, glänzen, sich schwer verteilen oder in Augennähe unangenehm sein. Auch Zusammensetzung und Textur jenseits der UV-Filter beeinflussen diese Erfahrung. Wer bei einem Sonnenschutz Brennen bemerkt hat, kann den konkreten Produktnamen, den Auftrag und die Zutatenliste festhalten. Eine pauschale Zuordnung zur ganzen Filterklasse lässt sich daraus nicht ableiten."
+              ],
+              "citations": [
+                "bfr",
+                "cole"
+              ]
+            },
+            {
+              "id": "choose",
+              "heading": "Wie vergleiche ich zwei geeignete Formeln?",
+              "paragraphs": [
+                "Nehmen wir ein Fluid für den Arbeitsweg und eine Creme für einen Tag am See. Für den Arbeitsweg kann die Kombination mit Make-up wichtig sein. Am See zählen ein praktikabler Nachauftrag und die Wasserresistenz. Prüfen Sie in beiden Fällen die Schutzangaben und ob sich das Mittel in ausreichender Menge verteilen lässt. Eine Tönung kann den sichtbaren Film angenehmer machen. Eine zusätzliche Leistung gegen sichtbares Licht braucht eine eigene Begründung."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "cole": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/phpp.12214",
+              "language": "en",
+              "label": "Cole et al. · Optical measurements of zinc oxide and titanium dioxide"
+            },
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "bfr": {
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/",
+              "language": "de",
+              "label": "Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "Mineral and organic UV filters: choosing a sunscreen that suits you",
+          "summary": "The filter class describes the substances used. For your choice, look at the stated UVA and UVB protection, how your skin tolerates the finished formula and whether you can apply it evenly.",
+          "synonyms": [
+            "mineral UV filters",
+            "organic UV filters",
+            "zinc oxide",
+            "titanium dioxide",
+            "sunscreen",
+            "white cast"
+          ],
+          "sections": [
+            {
+              "id": "mechanism",
+              "heading": "What do mineral filters do to UV radiation?",
+              "paragraphs": [
+                "Zinc oxide and titanium dioxide are mineral, or inorganic, filters. In an optical study by Cole and colleagues, the tested metal-oxide formulas mainly attenuated UV by absorbing it. Scattering and reflection contributed less to UV protection. A white cast occurs in the visible range, so it does not directly show how much UV protection you are getting. Organic UV filters also absorb UV."
+              ],
+              "citations": [
+                "cole"
+              ]
+            },
+            {
+              "id": "label",
+              "heading": "What can the ingredients list tell you?",
+              "paragraphs": [
+                "It shows which filters are in the formula. One product may combine different filters. The individual names cannot tell you the measured SPF or the UVA protection of the finished mix. Compare the SPF and the UVA label on the pack. If you need a water-resistant formula, also read the water-resistance claim and the directions for use."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "trade-offs",
+              "heading": "What differences might you notice on skin?",
+              "paragraphs": [
+                "A sunscreen can leave a white cast, look shiny, spread unevenly or feel uncomfortable near the eyes. Other ingredients and the overall texture influence those experiences too. If a sunscreen stings, keep a record of the specific product, how you applied it and its ingredients list. One experience cannot establish that an entire filter class would have the same effect."
+              ],
+              "citations": [
+                "bfr",
+                "cole"
+              ]
+            },
+            {
+              "id": "choose",
+              "heading": "How can I compare two suitable formulas?",
+              "paragraphs": [
+                "Consider a fluid for commuting and a cream for a day at the lake. For the commute, how the product wears under make-up might matter. At the lake, water resistance and being able to reapply it matter. In both cases, check the protection on the label and whether you can spread enough product evenly. A tint may make the visible finish easier to wear. Any claim about additional protection from visible light needs its own evidence."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "cole": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/phpp.12214",
+              "language": "en",
+              "label": "Cole et al. · Optical measurements of zinc oxide and titanium dioxide"
+            },
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "bfr": {
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/",
+              "language": "de",
+              "label": "Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "Минеральные и органические УФ-фильтры: как выбрать средство",
+          "summary": "Класс фильтров описывает вещества в составе. При выборе нужны сведения о защите от UVA и UVB, переносимости готовой формулы и возможности равномерно распределить средство.",
+          "synonyms": [
+            "минеральные УФ-фильтры",
+            "органические УФ-фильтры",
+            "оксид цинка",
+            "диоксид титана",
+            "солнцезащитное средство",
+            "белый след"
+          ],
+          "sections": [
+            {
+              "id": "mechanism",
+              "heading": "Что минеральные фильтры делают с ультрафиолетом?",
+              "paragraphs": [
+                "Оксид цинка и диоксид титана — минеральные, то есть неорганические фильтры. В оптическом исследовании Коула и коллег проверенные формулы с оксидами металлов ослабляли ультрафиолет главным образом за счёт поглощения. Рассеяние и отражение вносили меньший вклад в УФ-защиту. Белёсый след относится к видимому диапазону и сам по себе не показывает уровень защиты от ультрафиолета. Органические фильтры тоже поглощают ультрафиолет."
+              ],
+              "citations": [
+                "cole"
+              ]
+            },
+            {
+              "id": "label",
+              "heading": "Что можно узнать из состава?",
+              "paragraphs": [
+                "Из списка видно, какие фильтры вошли в формулу. В одном средстве могут сочетаться разные фильтры. По отдельным названиям нельзя узнать измеренный SPF или уровень защиты готовой смеси от UVA. Сравните SPF и маркировку UVA на упаковке. Если нужна водостойкость, прочитайте соответствующее обозначение и инструкцию по применению."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            },
+            {
+              "id": "trade-offs",
+              "heading": "Что можно заметить при нанесении?",
+              "paragraphs": [
+                "Средство может белить, блестеть, тяжело распределяться или вызывать дискомфорт рядом с глазами. На эти ощущения влияют и остальные ингредиенты, и общая текстура. Если средство вызвало жжение, запишите его точное название, как вы его нанесли и что указано в составе. По одному случаю нельзя сделать вывод о переносимости всего класса фильтров."
+              ],
+              "citations": [
+                "bfr",
+                "cole"
+              ]
+            },
+            {
+              "id": "choose",
+              "heading": "Как сравнить две подходящие формулы?",
+              "paragraphs": [
+                "Представьте флюид на дорогу до работы и крем для дня у озера. В первом случае может быть важно сочетание с макияжем, во втором — водостойкость и удобство повторного нанесения. В обоих случаях проверьте заявленную защиту и возможность равномерно нанести достаточное количество. Оттенок может сделать покрытие менее заметным. Для заявления о дополнительной защите от видимого света нужны отдельные данные."
+              ],
+              "citations": [
+                "eu",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "cole": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/phpp.12214",
+              "language": "en",
+              "label": "Cole et al. · Optical measurements of zinc oxide and titanium dioxide"
+            },
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "bfr": {
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/",
+              "language": "de",
+              "label": "Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "fenster",
+      "category": "sun",
+      "sections": [
+        "glass",
+        "vehicles",
+        "desk",
+        "choices"
+      ],
+      "related": [
+        "uv",
+        "licht",
+        "schatten",
+        "filter",
+        "pigment"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "UV-Schutz am Fenster und im Auto: Was Glas verändert",
+          "summary": "Glas kann UVB stark abschwächen, während je nach Verglasung weiterhin UVA hindurchkommt. Entscheidend für den Alltag sind die konkrete Scheibe, der Platz und die Zeit in direkter Sonne.",
+          "synonyms": [
+            "UVA durch Glas",
+            "Fensterplatz",
+            "Sonnenschutz im Auto",
+            "Windschutzscheibe",
+            "Seitenscheibe",
+            "UV-Schutz drinnen"
+          ],
+          "sections": [
+            {
+              "id": "glass",
+              "heading": "Welche Strahlung kann durch die Scheibe gelangen?",
+              "paragraphs": [
+                "Duarte und Kollegen verglichen experimentell die Durchlässigkeit unterschiedlicher Glassorten für UVA und UVB. In ihrem Aufbau hielten die geprüften Scheiben UVB zurück, während die UVA-Messung Unterschiede zeigte. Glattes gewöhnliches Glas ließ in dieser Auswahl am meisten UVA durch. Die Werte hängen vom Aufbau, vom Glas und von den gemessenen Wellenlängen ab. Die Helligkeit im Raum verrät deshalb wenig darüber, wie viel UVA gerade ankommt."
+              ],
+              "citations": [
+                "glass"
+              ]
+            },
+            {
+              "id": "vehicles",
+              "heading": "Was zeigen Messungen im Auto?",
+              "paragraphs": [
+                "In einer Untersuchung von 29 Fahrzeugen hielt die Frontscheibe im Mittel 96 % der gemessenen UVA-Strahlung zurück. Für die Seitenscheibe auf der Fahrerseite waren es im Mittel 71 %, bei einer Spanne von 44 bis 96 %. Weitere Messungen fanden ebenfalls Unterschiede zwischen Fenstern. Die Werte beschreiben jeweils die untersuchten Fahrzeuge und sind kein Datenblatt für das eigene Auto. Fragen Sie bei Bedarf nach technischen Angaben zu genau dieser Scheibe und einer vorhandenen Folie."
+              ],
+              "citations": [
+                "auto",
+                "newauto"
+              ]
+            },
+            {
+              "id": "desk",
+              "heading": "Ist ein Fensterplatz mit jedem Innenraum vergleichbar?",
+              "paragraphs": [
+                "Ein Schreibtisch in direkter Mittagssonne an einer großen Scheibe unterscheidet sich von einem Tisch weiter hinten im Raum. Achten Sie darauf, wann direkte Sonne auf Gesicht oder Hände fällt und wie lange Sie dort sitzen. Sie können den Arbeitsplatz seitlich versetzen oder die direkte Sonne mit einem Rollo begrenzen. Aus einem sonnigen Fensterplatz lässt sich keine allgemeine Regel für jeden Aufenthalt in Innenräumen ableiten."
+              ],
+              "citations": [
+                "glass",
+                "studio"
+              ]
+            },
+            {
+              "id": "choices",
+              "heading": "Was lässt sich ohne Messgerät entscheiden?",
+              "paragraphs": [
+                "Für wiederkehrende lange Fahrten oder einen festen Sonnenplatz können Kleidung, Abschattung und auf freier Haut ein Produkt mit ausgewiesenem UVA-Schutz praktische Optionen sein. Bei einer Erkrankung oder einem Medikament mit besonderer Lichtempfindlichkeit sind die ärztlichen Hinweise wichtiger als Schätzungen anhand der Lichtstärke oder Fensterfarbe."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "glass": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/19614895/",
+              "language": "en",
+              "label": "Duarte et al. · Experimental UV transmission through different types of glass"
+            },
+            "auto": {
+              "url": "https://jamanetwork.com/journals/jamaophthalmology/fullarticle/2522190",
+              "language": "en",
+              "label": "Boxer Wachler · UVA protection in windshields and side windows"
+            },
+            "newauto": {
+              "url": "https://link.springer.com/article/10.1007/s00403-024-03771-x",
+              "language": "en",
+              "label": "UVA and UVB transmission through windows in different vehicles"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "UV by windows and in cars: what glass changes",
+          "summary": "Glass can substantially reduce UVB while still transmitting UVA, depending on the glazing. The pane, your position and the time you spend in direct sun all matter.",
+          "synonyms": [
+            "UVA through glass",
+            "window seat",
+            "sunscreen in a car",
+            "windshield",
+            "side window",
+            "indoor UV protection"
+          ],
+          "sections": [
+            {
+              "id": "glass",
+              "heading": "What can pass through the pane?",
+              "paragraphs": [
+                "Duarte and colleagues compared the UVA and UVB transmission of different types of glass in an experiment. The tested panes blocked UVB in their setup, while measured UVA transmission varied. Smooth ordinary glass let through the most UVA among their samples. Results depend on the setup, the glass and the wavelengths measured. The brightness of a room gives little information about the UVA reaching your position."
+              ],
+              "citations": [
+                "glass"
+              ]
+            },
+            {
+              "id": "vehicles",
+              "heading": "What did the car measurements show?",
+              "paragraphs": [
+                "In a study of 29 vehicles, the windshield blocked an average of 96% of the UVA measured. The driver’s side window blocked an average of 71%, with values ranging from 44 to 96%. Further measurements have also found differences between windows. These figures describe the vehicles tested. For your own car, ask for technical information on the specific window and on any film fitted to it if you need to know about UVA transmission."
+              ],
+              "citations": [
+                "auto",
+                "newauto"
+              ]
+            },
+            {
+              "id": "desk",
+              "heading": "Are all indoor positions comparable?",
+              "paragraphs": [
+                "A desk in direct midday sun next to a large pane is different from a table farther into the room. Notice when direct sun falls on your face or hands and how long you spend there. Moving the desk to one side or drawing a blind can reduce direct exposure. Conditions at a sunny window do not give you a general rule for all time spent indoors."
+              ],
+              "citations": [
+                "glass",
+                "studio"
+              ]
+            },
+            {
+              "id": "choices",
+              "heading": "What can I decide without a meter?",
+              "paragraphs": [
+                "For regular long drives or a seat in direct sun, practical options can include clothing, shading and a product with stated UVA protection on exposed skin. If a medical condition or medication makes you especially sensitive to light, follow clinical advice ahead of any estimate based on brightness or the colour of the glass."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "glass": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/19614895/",
+              "language": "en",
+              "label": "Duarte et al. · Experimental UV transmission through different types of glass"
+            },
+            "auto": {
+              "url": "https://jamanetwork.com/journals/jamaophthalmology/fullarticle/2522190",
+              "language": "en",
+              "label": "Boxer Wachler · UVA protection in windshields and side windows"
+            },
+            "newauto": {
+              "url": "https://link.springer.com/article/10.1007/s00403-024-03771-x",
+              "language": "en",
+              "label": "UVA and UVB transmission through windows in different vehicles"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "Ультрафиолет у окна и в машине: что меняет стекло",
+          "summary": "Стекло может сильно ослаблять UVB и при этом пропускать часть UVA. В быту имеют значение конструкция стекла, ваше положение и время под прямым солнцем.",
+          "synonyms": [
+            "UVA через стекло",
+            "место у окна",
+            "солнцезащита в машине",
+            "лобовое стекло",
+            "боковое стекло",
+            "УФ-защита в помещении"
+          ],
+          "sections": [
+            {
+              "id": "glass",
+              "heading": "Что проходит через стекло?",
+              "paragraphs": [
+                "Дуарте и коллеги экспериментально сравнили пропускание UVA и UVB разными видами стекла. В условиях эксперимента исследованные стёкла задерживали UVB, а результаты для UVA различались. Обычное гладкое стекло пропустило больше всего UVA среди проверенных образцов. Результаты зависят от устройства эксперимента, вида стекла и измеряемых длин волн. По яркости комнаты трудно судить о том, сколько UVA доходит до вашего места."
+              ],
+              "citations": [
+                "glass"
+              ]
+            },
+            {
+              "id": "vehicles",
+              "heading": "Что показали замеры в автомобилях?",
+              "paragraphs": [
+                "В исследовании 29 автомобилей лобовое стекло задерживало в среднем 96 % измеренного UVA. Боковое стекло водителя задерживало в среднем 71 %, а результаты отдельных автомобилей лежали в диапазоне от 44 до 96 %. В других измерениях тоже нашли различия между стёклами. Эти цифры относятся к проверенным машинам. Если нужны характеристики своей машины, уточните данные для конкретного стекла и установленной на нём плёнки."
+              ],
+              "citations": [
+                "auto",
+                "newauto"
+              ]
+            },
+            {
+              "id": "desk",
+              "heading": "Сопоставимы ли все места в помещении?",
+              "paragraphs": [
+                "Рабочий стол у большого окна с прямым полуденным солнцем отличается от стола в глубине комнаты. Отметьте, в какое время прямые лучи попадают на лицо или руки и как долго вы там находитесь. Можно переставить стол в сторону или закрыть жалюзи, чтобы уменьшить прямое воздействие. Условия у солнечного окна не дают общего правила для любого пребывания внутри здания."
+              ],
+              "citations": [
+                "glass",
+                "studio"
+              ]
+            },
+            {
+              "id": "choices",
+              "heading": "Что можно решить без измерений?",
+              "paragraphs": [
+                "Если вы регулярно подолгу ездите или сидите на солнечном месте, практичными вариантами могут быть одежда, затенение и средство с указанной защитой от UVA для открытой кожи. Когда заболевание или лекарство повышает чувствительность к свету, ориентируйтесь прежде всего на рекомендации врача, а не на яркость света или цвет стекла."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "glass": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/19614895/",
+              "language": "en",
+              "label": "Duarte et al. · Experimental UV transmission through different types of glass"
+            },
+            "auto": {
+              "url": "https://jamanetwork.com/journals/jamaophthalmology/fullarticle/2522190",
+              "language": "en",
+              "label": "Boxer Wachler · UVA protection in windshields and side windows"
+            },
+            "newauto": {
+              "url": "https://link.springer.com/article/10.1007/s00403-024-03771-x",
+              "language": "en",
+              "label": "UVA and UVB transmission through windows in different vehicles"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "schatten",
+      "category": "sun",
+      "sections": [
+        "shade",
+        "textiles",
+        "hat",
+        "plan"
+      ],
+      "related": [
+        "uv",
+        "menge",
+        "erneuern",
+        "sommer",
+        "fenster",
+        "sonnenbrand"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Schatten, Kleidung und Hut: Sonnenschutz praktisch kombinieren",
+          "summary": "Schatten verringert direkte Sonne, Kleidung deckt Haut ab und eine breite Krempe beschattet Gesicht, Ohren und Nacken. Sonnenschutzmittel ergänzt die offenen Stellen.",
+          "synonyms": [
+            "Schatten",
+            "UV-Schutzkleidung",
+            "UPF",
+            "Sonnenhut",
+            "Krempe",
+            "UV-Index"
+          ],
+          "sections": [
+            {
+              "id": "shade",
+              "heading": "Wie viel hilft der Schatten am Strand?",
+              "paragraphs": [
+                "Ein Schirm kann direkte Strahlung abfangen. Unter dem Schirm können weiterhin gestreute Strahlung und Reflexionen ankommen. In einer randomisierten Studie an einem See in Texas hatten nach 3,5 Stunden 78 % in der Gruppe mit Strandschirm und 25 % in der Gruppe mit LSF 100 einen Sonnenbrand an mindestens einer geprüften Stelle. Das waren zwei einzelne Maßnahmen in einer bestimmten Umgebung. Die Zahlen geben keine allgemeine Rangfolge für jeden Schattenplatz oder jedes Sonnenschutzmittel vor."
+              ],
+              "citations": [
+                "umbrella",
+                "who"
+              ]
+            },
+            {
+              "id": "textiles",
+              "heading": "Welche Haut deckt die Kleidung tatsächlich ab?",
+              "paragraphs": [
+                "Die tatsächliche Abdeckung hängt von Schnitt und Bewegung ab. Ein langes Oberteil schützt beim Gehen andere Flächen als mit hochgeschobenen Ärmeln beim Sport. Ein UPF auf dem Etikett beschreibt den geprüften UV-Schutz des Textils. Bei gewöhnlicher Kleidung können Gewebe, Dehnung und Nässe das Ergebnis beeinflussen. Eine Messung verschiedener Stoffe zeigte, dass Nässe den UV-Schutz je nach Textil verändern kann."
+              ],
+              "citations": [
+                "upf",
+                "who"
+              ]
+            },
+            {
+              "id": "hat",
+              "heading": "Was bleibt neben der Krempe frei?",
+              "paragraphs": [
+                "Eine breite, umlaufende Krempe kann mehr Partien beschatten als ein Schild vorn. Kontrollieren Sie, ob Ohren, Schläfen und Nacken noch Sonne bekommen, wenn der Kopf seitlich gedreht ist. Eine Sonnenbrille mit UV-Schutz gehört zur Planung dazu. Auf noch freie Haut kommt Sonnenschutzmittel entsprechend der Gebrauchsanweisung."
+              ],
+              "citations": [
+                "who",
+                "bfr"
+              ]
+            },
+            {
+              "id": "plan",
+              "heading": "Wie plane ich einen längeren Aufenthalt?",
+              "paragraphs": [
+                "Schauen Sie vor dem Ausflug auf den örtlichen UV-Index und die Zeit der höchsten UV-Belastung. Legen Sie Pausen möglichst an einen Ort mit gutem Schatten. Bei einem Tag am Wasser kann die Reihenfolge so aussehen: trockenes Oberteil nach dem Baden, Sitzplatz im Schatten, Sonnenschutz auf freie Haut erneuern. Prüfen Sie beim Wechsel des Ortes und im Lauf des Tages, wo der Schatten tatsächlich liegt."
+              ],
+              "citations": [
+                "who",
+                "bfr"
+              ]
+            }
+          ],
+          "sources": {
+            "umbrella": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28114650/",
+              "language": "en",
+              "label": "Ou-Yang et al. · Randomized trial of beach umbrella and SPF 100 sunscreen"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "upf": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11982919/",
+              "language": "en",
+              "label": "Gambichler et al. · Wetness and textile ultraviolet protection factor"
+            },
+            "bfr": {
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/",
+              "language": "de",
+              "label": "Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme"
+            }
+          }
+        },
+        "en": {
+          "title": "Shade, clothing and a hat: combining sun protection outdoors",
+          "summary": "Shade cuts direct sunlight, clothing covers skin and a broad brim shades the face, ears and neck. Sunscreen complements protection on areas that stay exposed.",
+          "synonyms": [
+            "shade",
+            "UV protective clothing",
+            "UPF",
+            "sun hat",
+            "broad brim",
+            "UV index"
+          ],
+          "sections": [
+            {
+              "id": "shade",
+              "heading": "How much does shade help at the beach?",
+              "paragraphs": [
+                "An umbrella can stop direct rays. Scattered and reflected radiation can still reach skin under it. In a randomised trial at a Texas lake, after 3.5 hours, 78% of the umbrella group and 25% of the SPF 100 group had sunburn on at least one assessed site. The study compared two individual measures in one setting. Those figures cannot rank every kind of shade or every sunscreen."
+              ],
+              "citations": [
+                "umbrella",
+                "who"
+              ]
+            },
+            {
+              "id": "textiles",
+              "heading": "What skin does your clothing actually cover?",
+              "paragraphs": [
+                "Coverage depends on cut and movement. A long-sleeved shirt covers different areas when you walk than when the sleeves are pushed up for sport. A UPF label describes tested UV protection from the textile. For ordinary clothes, weave, stretch and wetness can affect the result. A study of several fabrics found that wetness could change UV protection, with the result depending on the material."
+              ],
+              "citations": [
+                "upf",
+                "who"
+              ]
+            },
+            {
+              "id": "hat",
+              "heading": "Which areas does the brim leave exposed?",
+              "paragraphs": [
+                "A brim that runs all the way around can shade more areas than a peak at the front. Check whether the ears, temples and back of the neck still get sun when you turn your head. Include UV-protective sunglasses in your plan. Apply sunscreen as directed to skin that remains exposed."
+              ],
+              "citations": [
+                "who",
+                "bfr"
+              ]
+            },
+            {
+              "id": "plan",
+              "heading": "How can I plan for a longer outing?",
+              "paragraphs": [
+                "Check the local UV index and when UV levels are expected to peak. Arrange breaks somewhere with good shade. On a day at the water, that could mean putting on a dry shirt after swimming, sitting in the shade and reapplying sunscreen to exposed skin. Check where the shade falls as you change location and as the day goes on."
+              ],
+              "citations": [
+                "who",
+                "bfr"
+              ]
+            }
+          ],
+          "sources": {
+            "umbrella": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28114650/",
+              "language": "en",
+              "label": "Ou-Yang et al. · Randomized trial of beach umbrella and SPF 100 sunscreen"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "upf": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11982919/",
+              "language": "en",
+              "label": "Gambichler et al. · Wetness and textile ultraviolet protection factor"
+            },
+            "bfr": {
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/",
+              "language": "de",
+              "label": "Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme"
+            }
+          }
+        },
+        "ru": {
+          "title": "Тень, одежда и головной убор: как сочетать меры защиты от солнца",
+          "summary": "Тень уменьшает прямое воздействие солнца, одежда закрывает кожу, а широкие поля затеняют лицо, уши и шею. Солнцезащитное средство дополняет защиту открытых участков.",
+          "synonyms": [
+            "тень",
+            "одежда с УФ-защитой",
+            "UPF",
+            "головной убор",
+            "широкие поля",
+            "УФ-индекс"
+          ],
+          "sections": [
+            {
+              "id": "shade",
+              "heading": "Насколько помогает тень на пляже?",
+              "paragraphs": [
+                "Зонт может задержать прямые лучи, но под него всё равно может попадать рассеянное и отражённое излучение. В рандомизированном исследовании у озера в Техасе через 3,5 часа ожог хотя бы на одном из проверенных участков обнаружили у 78 % участников под зонтом и у 25 % участников, применявших средство с SPF 100. Сравнивали две отдельные меры в конкретной обстановке. Из этих чисел нельзя вывести рейтинг всех видов затенения или всех солнцезащитных средств."
+              ],
+              "citations": [
+                "umbrella",
+                "who"
+              ]
+            },
+            {
+              "id": "textiles",
+              "heading": "Какие участки действительно закрывает одежда?",
+              "paragraphs": [
+                "Покрытие зависит от кроя и движений. Рубашка с длинными рукавами закрывает одни участки при ходьбе и другие, если на тренировке закатать рукава. Маркировка UPF описывает измеренную защиту ткани от ультрафиолета. У обычной одежды на результат могут повлиять плетение, растяжение и намокание. Измерения на разных тканях показали, что при намокании защита может меняться в зависимости от материала."
+              ],
+              "citations": [
+                "upf",
+                "who"
+              ]
+            },
+            {
+              "id": "hat",
+              "heading": "Какие участки остаются за пределами полей?",
+              "paragraphs": [
+                "Поля по всей окружности могут затенять больше участков, чем козырёк спереди. Проверьте, падает ли солнце на уши, виски и заднюю поверхность шеи, если повернуть голову. Очки с УФ-защитой тоже входят в набор мер. На открытые участки наносите солнцезащитное средство по инструкции."
+              ],
+              "citations": [
+                "who",
+                "bfr"
+              ]
+            },
+            {
+              "id": "plan",
+              "heading": "Как спланировать долгое пребывание на улице?",
+              "paragraphs": [
+                "Перед выходом посмотрите местный УФ-индекс и время ожидаемого пика. По возможности запланируйте паузы в хорошей тени. Если проводите день у воды, после купания можно надеть сухую футболку, сесть в тени и обновить средство на открытых участках. Проверяйте, куда падает тень, при смене места и с течением дня."
+              ],
+              "citations": [
+                "who",
+                "bfr"
+              ]
+            }
+          ],
+          "sources": {
+            "umbrella": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28114650/",
+              "language": "en",
+              "label": "Ou-Yang et al. · Randomized trial of beach umbrella and SPF 100 sunscreen"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "upf": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11982919/",
+              "language": "en",
+              "label": "Gambichler et al. · Wetness and textile ultraviolet protection factor"
+            },
+            "bfr": {
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/",
+              "language": "de",
+              "label": "Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "licht",
+      "category": "sun",
+      "sections": [
+        "spectrum",
+        "designs",
+        "tint",
+        "when"
+      ],
+      "related": [
+        "uv",
+        "filter",
+        "pigment",
+        "menge",
+        "fenster",
+        "schatten"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Sichtbares Licht und Pigment: was getönte Sonnencreme beitragen kann",
+          "summary": "Bei Melasma wurden bestimmte getönte Formeln mit Eisenoxiden untersucht. Der Effekt auf die untersuchte Pigmentierung lässt sich aus einem Farbton oder einer LSF-Zahl allein nicht ablesen.",
+          "synonyms": [
+            "sichtbares Licht",
+            "Pigmentierung",
+            "Melasma",
+            "getönter Sonnenschutz",
+            "Eisenoxide",
+            "MASI"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "Welche Frage bleibt beim LSF offen?",
+              "paragraphs": [
+                "Sichtbares Licht umfasst andere Wellenlängen als UV. Der LSF beantwortet eine Frage zum sonnenbrandwirksamen UV. Auch eine UVA-Kennzeichnung beschreibt einen Teil des UV-Bereichs. Wenn Sie eine Aussage zu sichtbarem Licht prüfen, suchen Sie nach Daten zu diesen Wellenlängen oder nach einer Untersuchung derselben Rezeptur mit einem passenden Pigment-Endpunkt."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            },
+            {
+              "id": "designs",
+              "heading": "Welche zwei Studienfragen wurden gestellt?",
+              "paragraphs": [
+                "Castanedo-Cazares und Kollegen verglichen über acht Wochen eine UV-Schutzformel mit Eisenoxid und eine Formel mit UV-Schutz ohne diesen sichtbares Licht absorbierenden Zusatz. Beide Gruppen waren wegen Melasma in Behandlung. Die Studie fand in der ersten Gruppe größere Änderungen bei mehreren Pigment-Messgrößen. Aus dem Versuch lässt sich keine Wirkung für eine getönte Formulierung ohne die begleitende Behandlung ablesen.",
+                "Boukari und Kollegen untersuchten eine andere Frage. Sie verglichen über sechs Monate getönten und ungetönten Schutz bei Personen mit Melasma. Der Melasma-Schweregrad stieg mit der untersuchten getönten Formel weniger an. Beide Studien verglichen konkrete Rezepturen bei diagnostiziertem Melasma. Andere Arten von Pigmentflecken waren damit nicht untersucht."
+              ],
+              "citations": [
+                "trial",
+                "relapse",
+                "abstract"
+              ]
+            },
+            {
+              "id": "tint",
+              "heading": "Worauf kommt es bei der Auswahl an?",
+              "paragraphs": [
+                "Ein Hinweis wie „enthält Eisenoxide“ nennt einen Bestandteil. Er belegt noch nicht, wie viel sichtbares Licht ein fertiger Film abschwächt. Fragen Sie gegebenenfalls nach Daten zu der konkreten Variante, die Sie kaufen. Testen Sie den Farbton bei Tageslicht und prüfen Sie, ob Sie ihn auch bei ausreichend dickem, gleichmäßigem Auftrag tragen möchten. Die UV-Angaben auf dem Produkt bleiben für die UV-Frage maßgeblich."
+              ],
+              "citations": [
+                "relapse",
+                "eu"
+              ]
+            },
+            {
+              "id": "when",
+              "heading": "Wann zuerst klären, was der Fleck ist?",
+              "paragraphs": [
+                "Flecken können unterschiedliche Ursachen haben. Lassen Sie eine neue oder auffällig veränderte Stelle medizinisch beurteilen, bevor Sie daraus eine kosmetische Aufgabe machen. Bei bereits diagnostiziertem Melasma können Sie die Auswahl des Produkts anhand der konkreten UV-Angaben, der Daten zu sichtbarem Licht und Ihrer Alltagstauglichkeit besprechen."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+              "language": "en",
+              "label": "Castanedo-Cazares et al. · UV and visible-light photoprotection in melasma"
+            },
+            "relapse": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25443629/",
+              "language": "en",
+              "label": "Boukari et al. · Randomized comparison in melasma relapse prevention"
+            },
+            "abstract": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/pcmr.12292",
+              "language": "en",
+              "label": "Boukari et al. · Conference abstract on the randomized comparison"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "Visible light and pigmentation: what tinted sunscreen may contribute",
+          "summary": "Some tinted formulas containing iron oxides have been studied in melasma. The shade or SPF number alone cannot tell you what they do for the pigmentation measured in those studies.",
+          "synonyms": [
+            "visible light",
+            "pigmentation",
+            "melasma",
+            "tinted sunscreen",
+            "iron oxides",
+            "MASI"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "What question does SPF leave open?",
+              "paragraphs": [
+                "Visible light covers different wavelengths from UV. SPF addresses sunburn-producing UV, and a UVA label describes another aspect of UV protection. If you are assessing a claim about visible light, look for tests at those wavelengths or for research on the same formula using a relevant pigmentation outcome."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            },
+            {
+              "id": "designs",
+              "heading": "What questions did two trials address?",
+              "paragraphs": [
+                "Over eight weeks, Castanedo-Cazares and colleagues compared a UV sunscreen containing iron oxide with a UV sunscreen without the added visible-light-absorbing ingredient. Both groups were receiving treatment for melasma. The researchers found larger changes in several pigmentation measures in the first group. This trial does not establish what a tinted formula would do without the accompanying treatment.",
+                "Boukari and colleagues asked a different question. They compared tinted and untinted protection over six months in people with melasma. An index of melasma severity increased less with the tinted formula they studied. Both trials compared specific formulas in people with diagnosed melasma. Other kinds of pigmented marks were outside their scope."
+              ],
+              "citations": [
+                "trial",
+                "relapse",
+                "abstract"
+              ]
+            },
+            {
+              "id": "tint",
+              "heading": "What can I check when choosing one?",
+              "paragraphs": [
+                "“Contains iron oxides” identifies an ingredient. It cannot tell you how much visible light the finished layer attenuates. If that matters for your choice, look for data on the exact variant you plan to buy. Check the shade in daylight and whether you would wear a sufficiently generous, even layer. Use the product’s UV labels to assess its UV protection."
+              ],
+              "citations": [
+                "relapse",
+                "eu"
+              ]
+            },
+            {
+              "id": "when",
+              "heading": "When should I find out what the mark is first?",
+              "paragraphs": [
+                "Pigmented marks can have different causes. Get a new or noticeably changing mark medically assessed before treating it as a skincare concern. If you already have a melasma diagnosis, you can discuss product choice using its particular UV claims, any visible-light evidence and what is practical for you to wear."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+              "language": "en",
+              "label": "Castanedo-Cazares et al. · UV and visible-light photoprotection in melasma"
+            },
+            "relapse": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25443629/",
+              "language": "en",
+              "label": "Boukari et al. · Randomized comparison in melasma relapse prevention"
+            },
+            "abstract": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/pcmr.12292",
+              "language": "en",
+              "label": "Boukari et al. · Conference abstract on the randomized comparison"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "Видимый свет и пигментация: чем может помочь тонированная солнцезащита",
+          "summary": "Некоторые тонированные формулы с оксидами железа исследовали при мелазме. По оттенку и числу SPF нельзя узнать, как средство повлияет на изучавшиеся показатели пигментации.",
+          "synonyms": [
+            "видимый свет",
+            "пигментация",
+            "мелазма",
+            "тонированное солнцезащитное средство",
+            "оксиды железа",
+            "MASI"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "На какой вопрос SPF не отвечает?",
+              "paragraphs": [
+                "Видимый свет охватывает другие длины волн, чем ультрафиолет. SPF отвечает на вопрос о солнечном ожоге от УФ-излучения. Обозначение UVA тоже относится к ультрафиолету. Если оцениваете заявление о видимом свете, поищите данные для этих длин волн или исследование той же формулы, в котором измеряли подходящий показатель пигментации."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            },
+            {
+              "id": "designs",
+              "heading": "Какие вопросы решали в двух испытаниях?",
+              "paragraphs": [
+                "Кастанедо-Касарес и коллеги восемь недель сравнивали средство с УФ-фильтрами и оксидом железа со средством с УФ-фильтрами без этой добавки, поглощающей видимый свет. Обе группы получали лечение мелазмы. В первой группе исследователи заметили более выраженные изменения по нескольким показателям пигментации. По этому исследованию нельзя судить о действии тонированной формулы без сопутствующего лечения.",
+                "Букари и коллеги поставили другой вопрос. Шесть месяцев они сравнивали тонированное и нетонированное средство у людей с мелазмой. Показатель выраженности мелазмы меньше вырос с изученной тонированной формулой. Оба испытания сопоставляли конкретные средства у людей с диагностированной мелазмой. Другие виды пигментных пятен в этих работах не изучали."
+              ],
+              "citations": [
+                "trial",
+                "relapse",
+                "abstract"
+              ]
+            },
+            {
+              "id": "tint",
+              "heading": "Что проверить при выборе средства?",
+              "paragraphs": [
+                "Надпись «содержит оксиды железа» указывает на ингредиент. По ней нельзя узнать, насколько готовое покрытие ослабляет видимый свет. Если это важно для выбора, найдите данные о конкретном варианте, который собираетесь купить. Посмотрите на оттенок при дневном свете и оцените, сможете ли наносить средство достаточно щедро и равномерно. Для оценки защиты от ультрафиолета используйте УФ-маркировку средства."
+              ],
+              "citations": [
+                "relapse",
+                "eu"
+              ]
+            },
+            {
+              "id": "when",
+              "heading": "Когда сначала выяснить, что это за пятно?",
+              "paragraphs": [
+                "У пигментных пятен разные причины. Если пятно появилось недавно или заметно меняется, покажите его врачу до того, как подбирать косметический уход. При уже диагностированной мелазме можно обсуждать выбор средства с учётом его УФ-маркировки, данных о видимом свете и удобства ежедневного нанесения."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
+              "language": "en",
+              "label": "European Commission Recommendation 2006/647/EC"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+              "language": "en",
+              "label": "Castanedo-Cazares et al. · UV and visible-light photoprotection in melasma"
+            },
+            "relapse": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25443629/",
+              "language": "en",
+              "label": "Boukari et al. · Randomized comparison in melasma relapse prevention"
+            },
+            "abstract": {
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/pcmr.12292",
+              "language": "en",
+              "label": "Boukari et al. · Conference abstract on the randomized comparison"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "sommer",
+      "category": "sun",
+      "sections": [
+        "calendar",
+        "procedure",
+        "two-options",
+        "message"
+      ],
+      "related": [
+        "termin",
+        "vorher",
+        "nachher",
+        "micro",
+        "aha",
+        "schatten",
+        "sonnenbrand"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen",
+          "summary": "Berücksichtigen Sie geplante Sonne, Wasser und Sport, bevor Sie einen Behandlungstermin buchen. Entscheidend sind das konkrete Verfahren und ob Sie die dazugehörige Nachpflege auf der Reise umsetzen können.",
+          "synonyms": [
+            "Sonnenurlaub",
+            "Termin vor der Reise",
+            "Sommerpflege",
+            "Microneedling und Sonne",
+            "Peeling vor dem Urlaub",
+            "Nachpflege"
+          ],
+          "sections": [
+            {
+              "id": "calendar",
+              "heading": "Was steht im Kalender außer dem Abflug?",
+              "paragraphs": [
+                "Notieren Sie den ersten Tag mit längerer Zeit im Freien. Oft ist er wichtiger als der Tag der Anreise. Dazu gehören auch Bootsausflüge, Wanderungen, Schwimmen und Zeit ohne verlässlichen Schatten. Prüfen Sie den UV-Index für den Zielort kurz vor der Reise. Zu Hause eingeübte Pausen oder Routinen lassen sich auf einem anderen Tagesprogramm womöglich nicht einhalten."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            },
+            {
+              "id": "procedure",
+              "heading": "Warum kommt es auf den tatsächlichen Ablauf an?",
+              "paragraphs": [
+                "Unter demselben Namen können Angebote unterschiedliche Schritte enthalten. Fragen Sie bei einer Reinigung, ob ein Säurepeeling oder ein anderer Zusatz vorgesehen ist. Falls Microneedling geplant ist, beachten Sie, dass die US-FDA geplante Sonne in den zwei folgenden Wochen als einen Umstand nennt, der gegen die Eignung sprechen kann. Das ist keine universelle Wartezeit für jede kosmetische Anwendung. Bei chemischen Peelings unterscheiden sich die Hinweise für die Abheilphase je nach Tiefe."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "two-options",
+              "heading": "Wie entscheide ich bei engem Abstand?",
+              "paragraphs": [
+                "Ein Termin vor einer Woche am Meer ist nur sinnvoll, wenn die gemeinsam geklärte Nachpflege und die Reise zusammenpassen. Fragen Sie frühzeitig, ob sich das Anliegen zunächst mit einer Beratung oder einer schonenderen Option bearbeiten lässt. Wenn Sie zum Beispiel lange Segeltage geplant haben und die erforderliche Schonung nicht einhalten können, kommt eine Verschiebung infrage. Besprechen Sie auch, wann nach der Reise die Haut erneut beurteilt werden kann, besonders nach Sonnenbrand oder ungewöhnlicher Reizung."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "message",
+              "heading": "Welche Angaben gehören in die Nachricht?",
+              "paragraphs": [
+                "Nennen Sie Behandlung, Reisedatum und konkrete Aktivitäten, zum Beispiel: „Drei Tage später bin ich mehrere Stunden am Wasser. Ist ein Peeling im Ablauf vorgesehen? Mit welcher Einschränkung für Sonne, Sport und Schwimmen muss ich rechnen? Können wir den Schritt weglassen oder nach der Reise neu entscheiden?“ Für die Terminplanung gehören die konkreten Antworten in die schriftliche Nachpflege."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices and suitability considerations"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel recovery by depth"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "de",
+              "label": "Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten"
+            }
+          }
+        },
+        "en": {
+          "title": "Professional skincare before a sunny holiday: plan backwards from the trip",
+          "summary": "Consider planned sun, swimming and exercise before booking. The procedure and whether you can follow its aftercare while travelling should guide the timing.",
+          "synonyms": [
+            "sunny holiday",
+            "appointment before travel",
+            "summer skincare",
+            "microneedling and sun",
+            "peel before holiday",
+            "aftercare"
+          ],
+          "sections": [
+            {
+              "id": "calendar",
+              "heading": "What is on the calendar besides the flight?",
+              "paragraphs": [
+                "Write down the first day you expect to spend a long time outdoors. It often matters more than the date you travel. Include boat trips, hiking, swimming and time without dependable shade. Check the destination’s UV index close to departure. Breaks and routines that are easy at home may be hard to keep on a trip."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            },
+            {
+              "id": "procedure",
+              "heading": "Why do the actual treatment steps matter?",
+              "paragraphs": [
+                "Services with the same name can include different steps. For a cleansing treatment, ask whether it includes an acid peel or any other add-on. If you are considering microneedling, the US FDA lists planned sun exposure in the following two weeks as a factor that can make the procedure unsuitable. That does not establish a universal waiting interval for all skincare procedures. For chemical peels, recovery precautions also depend on depth."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "two-options",
+              "heading": "What if there is little time between the appointment and travel?",
+              "paragraphs": [
+                "An appointment before a week at the seaside makes sense only if you can follow the agreed aftercare while away. Ask early whether a consultation or a gentler option can address your concerns. If you have long sailing days planned and cannot meet the recovery requirements, consider rescheduling. Ask when to have the skin reassessed after your return, especially after sunburn or unusual irritation."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "message",
+              "heading": "What details should I put in a message?",
+              "paragraphs": [
+                "Include the procedure, travel date and activities. For example, “Three days later I’ll spend several hours by the water. Is a peel included? Are there restrictions on sun, sports or swimming? Can we omit that step or decide after the trip?” Keep the specific answers with the written aftercare so you can use them to plan."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices and suitability considerations"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel recovery by depth"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "en",
+              "label": "Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean"
+            }
+          }
+        },
+        "ru": {
+          "title": "Профессиональный уход перед солнечным отпуском: считайте от даты поездки",
+          "summary": "Прежде чем бронировать визит, учтите предстоящее солнце, купание и нагрузки. Дату подбирают с учётом конкретной процедуры и возможности выполнить рекомендации по восстановлению в поездке.",
+          "synonyms": [
+            "солнечный отпуск",
+            "визит до поездки",
+            "летний уход",
+            "микронидлинг и солнце",
+            "пилинг перед отпуском",
+            "уход после процедуры"
+          ],
+          "sections": [
+            {
+              "id": "calendar",
+              "heading": "Что ещё отметить в календаре, кроме перелёта?",
+              "paragraphs": [
+                "Запишите первый день, когда предстоит долго быть на улице. Он часто важнее дня приезда. Отметьте прогулки на лодке, походы, купание и время без надёжной тени. Незадолго до поездки проверьте УФ-индекс в месте отдыха. На новом распорядке бывает трудно соблюдать те же паузы и привычки, что дома."
+              ],
+              "citations": [
+                "who",
+                "studio"
+              ]
+            },
+            {
+              "id": "procedure",
+              "heading": "Почему важен фактический состав процедуры?",
+              "paragraphs": [
+                "Под одним названием могут предлагать разные этапы. Если записываетесь на очищение, выясните, входит ли кислотный пилинг или другой дополнительный этап. Если обсуждаете микронидлинг, FDA США указывает запланированное пребывание на солнце в следующие две недели как одно из обстоятельств, при которых процедура может не подойти. Это не универсальный срок ожидания для всех косметических процедур. После химического пилинга ограничения на период восстановления также зависят от глубины."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "two-options",
+              "heading": "Как решить, если до поездки мало времени?",
+              "paragraphs": [
+                "Визит перед неделей у моря имеет смысл, только если оговорённый последующий уход выполним в поездке. Заранее спросите, можно ли начать с консультации или более щадящего варианта. Если впереди, например, длинные дни под парусом и выполнять ограничения не получится, рассмотрите перенос. Уточните, когда можно повторно оценить кожу после возвращения, особенно если был солнечный ожог или необычное раздражение."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "message",
+              "heading": "Что написать при записи?",
+              "paragraphs": [
+                "Укажите процедуру, дату поездки и планы. Например: «Через три дня я буду несколько часов у воды. Включает ли уход пилинг? Какие будут ограничения по солнцу, спорту и купанию? Можно ли убрать этот этап или принять решение после поездки?» Для планирования держите конкретные ответы вместе с письменной памяткой по уходу."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices and suitability considerations"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel recovery by depth"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
+              "language": "ru",
+              "label": "Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "winter",
+      "category": "sun",
+      "sections": [
+        "pattern",
+        "measure",
+        "first-change",
+        "outdoor"
+      ],
+      "related": [
+        "feuchte",
+        "barriere",
+        "creme",
+        "glycerin",
+        "einstieg",
+        "uv",
+        "schatten"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt",
+          "summary": "Wenn die Haut im Winter spannt oder sich rau anfühlt, beobachten Sie zunächst den Auslöser. Häufig lassen sich Reinigung, Schutz vor kalter Luft und die bereits verwendete Pflege gezielt anpassen.",
+          "synonyms": [
+            "Winterhaut",
+            "Kälte",
+            "Heizungsluft",
+            "trockene Haut",
+            "Hautbarriere",
+            "Winterpflege"
+          ],
+          "sections": [
+            {
+              "id": "pattern",
+              "heading": "Wann fängt das Spannen an?",
+              "paragraphs": [
+                "Notieren Sie, ob das Gefühl nach dem Waschen, nach dem Arbeitsweg oder erst nach Stunden im beheizten Raum auffällt. Schauen Sie auch auf die Stelle. Hände nach häufigem Waschen, Wangen nach Wind und trockene Schienbeine unter der Kleidung stellen unterschiedliche Aufgaben. Wenn Beschwerden ohne erkennbaren Anlass auftreten, deutlich zunehmen oder mit offenen Stellen einhergehen, ist eine ärztliche Einordnung sinnvoll."
+              ],
+              "citations": [
+                "aad"
+              ]
+            },
+            {
+              "id": "measure",
+              "heading": "Was messen Saisonstudien?",
+              "paragraphs": [
+                "Eine Studie am Unterarm fand im Winter einen geringeren Wassergehalt der Hornschicht als im Sommer, ohne einen Unterschied beim gemessenen transepidermalen Wasserverlust. In einer anderen Untersuchung war dieser Verlust im Winter am Unterarm im Mittel höher. Studien messen an bestimmten Stellen, bei bestimmten Temperaturen und unter einem bestimmten Protokoll. Ein Spannungsgefühl erlaubt daher keinen Rückschluss auf Ihren persönlichen Messwert. Wassergehalt und Wasserverlust sind unterschiedliche Messgrößen."
+              ],
+              "citations": [
+                "japan",
+                "friction"
+              ]
+            },
+            {
+              "id": "first-change",
+              "heading": "Welche Änderung lässt sich zuerst ausprobieren?",
+              "paragraphs": [
+                "Wenn die Haut direkt nach dem Waschen spannt, beginnen Sie dort. Kürzeres, lauwarmes Waschen und eine milde Reinigung können sinnvoll sein. Tragen Sie eine vertraute Creme auf, solange die Haut noch leicht feucht ist, wenn Sie das gut vertragen. Ist dagegen vor allem eine Stelle nach Wind rau, denken Sie an Handschuhe oder eine Abdeckung, die dort möglichst wenig reibt. Ändern Sie zuerst einen Punkt und beobachten Sie die Reaktion."
+              ],
+              "citations": [
+                "aad",
+                "tips"
+              ]
+            },
+            {
+              "id": "outdoor",
+              "heading": "Was bleibt draußen zu berücksichtigen?",
+              "paragraphs": [
+                "Kalte Luft sagt wenig über die UV-Belastung aus. Bei einem Tag im Schnee kommen Höhe und Reflexion ins Spiel. Nutzen Sie den UV-Index für den konkreten Ort und planen Sie Kleidung, eine UV-Schutzbrille und Schutz für freie Haut ein. Wenn eine reichhaltigere Creme unter dem Sonnenschutz abrollt, prüfen Sie, ob Sie beide Produkte gleichmäßig auftragen können und welche Textur sich im Alltag bewährt."
+              ],
+              "citations": [
+                "who",
+                "tips"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/a-z/dry-skin-overview",
+              "language": "en",
+              "label": "American Academy of Dermatology · Dry skin overview"
+            },
+            "tips": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/winter-skin-survival-kit",
+              "language": "en",
+              "label": "American Academy of Dermatology · Winter skincare"
+            },
+            "japan": {
+              "url": "https://www.jstage.jst.go.jp/article/seikisho/52/2/52_131/_article/-char/en",
+              "language": "ja",
+              "label": "Seasonal comparison of forearm stratum corneum hydration and water loss"
+            },
+            "friction": {
+              "url": "https://eprints.whiterose.ac.uk/id/eprint/182853/",
+              "language": "en",
+              "label": "Effect of seasonal change on biomechanical and physical skin properties"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            }
+          }
+        },
+        "en": {
+          "title": "Winter skincare: what to review in freezing weather and heated rooms",
+          "summary": "If skin feels tight or rough in winter, first track when it happens. Small changes to cleansing, protection from cold air or your current moisturiser may address different parts of the problem.",
+          "synonyms": [
+            "winter skincare",
+            "cold weather",
+            "indoor heating",
+            "dry skin",
+            "skin barrier",
+            "winter dryness"
+          ],
+          "sections": [
+            {
+              "id": "pattern",
+              "heading": "When does the tightness start?",
+              "paragraphs": [
+                "Note whether it shows up after washing, after your commute or only after hours in a heated room. Look at the location as well. Frequently washed hands, cheeks after a windy walk and dry shins under clothing raise different questions. Seek medical advice if symptoms appear without an obvious cause, get noticeably worse or include broken skin."
+              ],
+              "citations": [
+                "aad"
+              ]
+            },
+            {
+              "id": "measure",
+              "heading": "What do seasonal studies measure?",
+              "paragraphs": [
+                "One study found lower stratum corneum water content on the forearm in winter than in summer, with no difference in measured transepidermal water loss. Another study found higher average water loss at the forearm in winter. Each study used particular test sites, temperatures and protocols. The sensation of tightness cannot tell you what your own measurement would be. Water content and water loss are distinct measurements."
+              ],
+              "citations": [
+                "japan",
+                "friction"
+              ]
+            },
+            {
+              "id": "first-change",
+              "heading": "Which change can I try first?",
+              "paragraphs": [
+                "If skin feels tight right after washing, start there. A shorter, lukewarm wash with a mild cleanser may help. Apply a familiar moisturiser while skin is still slightly damp if it feels comfortable. If one exposed patch mainly feels rough after wind, think about gloves or a cover that avoids rubbing that area. Change one thing first and observe what happens."
+              ],
+              "citations": [
+                "aad",
+                "tips"
+              ]
+            },
+            {
+              "id": "outdoor",
+              "heading": "What still matters outdoors?",
+              "paragraphs": [
+                "Cold air tells you little about UV exposure. Altitude and reflection matter on a day in the snow. Check the UV index at your destination and plan for exposed skin, clothing and UV-protective eyewear. If a richer moisturiser pills under sunscreen, check how evenly you can apply both and which textures work in practice."
+              ],
+              "citations": [
+                "who",
+                "tips"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/a-z/dry-skin-overview",
+              "language": "en",
+              "label": "American Academy of Dermatology · Dry skin overview"
+            },
+            "tips": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/winter-skin-survival-kit",
+              "language": "en",
+              "label": "American Academy of Dermatology · Winter skincare"
+            },
+            "japan": {
+              "url": "https://www.jstage.jst.go.jp/article/seikisho/52/2/52_131/_article/-char/en",
+              "language": "ja",
+              "label": "Seasonal comparison of forearm stratum corneum hydration and water loss"
+            },
+            "friction": {
+              "url": "https://eprints.whiterose.ac.uk/id/eprint/182853/",
+              "language": "en",
+              "label": "Effect of seasonal change on biomechanical and physical skin properties"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            }
+          }
+        },
+        "ru": {
+          "title": "Уход зимой: что пересмотреть при морозе и отоплении",
+          "summary": "Если зимой кожа стягивается или становится шероховатой, сначала проследите, когда это происходит. Очищение, защита от холодного воздуха и привычное увлажнение помогают решать разные задачи.",
+          "synonyms": [
+            "зимний уход",
+            "мороз",
+            "отопление",
+            "сухая кожа",
+            "кожный барьер",
+            "сухость зимой"
+          ],
+          "sections": [
+            {
+              "id": "pattern",
+              "heading": "Когда появляется стянутость?",
+              "paragraphs": [
+                "Отметьте, заметна ли она после умывания, после дороги на работу или только через несколько часов в отапливаемом помещении. Посмотрите, где это происходит. Часто вымытые руки, щёки после прогулки на ветру и сухие голени под одеждой требуют разных решений. При симптомах без явной причины, заметном ухудшении или повреждённых участках кожи стоит обратиться к врачу."
+              ],
+              "citations": [
+                "aad"
+              ]
+            },
+            {
+              "id": "measure",
+              "heading": "Что измеряют в сезонных исследованиях?",
+              "paragraphs": [
+                "В одном исследовании на предплечье зимой обнаружили меньше воды в роговом слое, чем летом, при этом измеренная трансэпидермальная потеря воды не различалась. В другой работе этот показатель на предплечье зимой был в среднем выше. В каждом исследовании свои зоны измерения, температура и протокол. По ощущению стянутости нельзя узнать, каким был бы личный результат измерения. Содержание воды и её потеря — разные показатели."
+              ],
+              "citations": [
+                "japan",
+                "friction"
+              ]
+            },
+            {
+              "id": "first-change",
+              "heading": "Что попробовать поменять сначала?",
+              "paragraphs": [
+                "Если кожу стягивает сразу после умывания, начните с него. Можно умываться меньше времени, тёплой водой и с мягким средством. Если переносимость хорошая, нанесите привычный крем, пока кожа слегка влажная. Если шероховатость появляется главным образом на открытом участке после ветра, подумайте о перчатках или одежде, которая закрывает это место и по возможности меньше трёт. Измените сначала один пункт и посмотрите на реакцию."
+              ],
+              "citations": [
+                "aad",
+                "tips"
+              ]
+            },
+            {
+              "id": "outdoor",
+              "heading": "Что учитывать на улице?",
+              "paragraphs": [
+                "По температуре воздуха трудно судить об ультрафиолете. Если проводите день на снегу, имеют значение высота и отражение света. Проверьте УФ-индекс в конкретном месте и продумайте защиту открытой кожи, одежду и очки с УФ-фильтром. Если более плотный крем скатывается под солнцезащитой, проверьте, получается ли равномерно распределить оба средства и какая текстура удобнее в обычной жизни."
+              ],
+              "citations": [
+                "who",
+                "tips"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/a-z/dry-skin-overview",
+              "language": "en",
+              "label": "American Academy of Dermatology · Dry skin overview"
+            },
+            "tips": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/winter-skin-survival-kit",
+              "language": "en",
+              "label": "American Academy of Dermatology · Winter skincare"
+            },
+            "japan": {
+              "url": "https://www.jstage.jst.go.jp/article/seikisho/52/2/52_131/_article/-char/en",
+              "language": "ja",
+              "label": "Seasonal comparison of forearm stratum corneum hydration and water loss"
+            },
+            "friction": {
+              "url": "https://eprints.whiterose.ac.uk/id/eprint/182853/",
+              "language": "en",
+              "label": "Effect of seasonal change on biomechanical and physical skin properties"
+            },
+            "who": {
+              "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+              "language": "en",
+              "label": "World Health Organization · Protecting against skin cancer"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "sonnenbrand",
+      "category": "sun",
+      "sections": [
+        "recognise",
+        "pause",
+        "help",
+        "rebook"
+      ],
+      "related": [
+        "sommer",
+        "reaktion",
+        "vorher",
+        "schatten",
+        "erneuern",
+        "uv"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?",
+          "summary": "Haut, die nach Sonne noch heiß, schmerzhaft, geschwollen oder blasig ist, braucht Zeit und gegebenenfalls medizinische Hilfe. Verschieben Sie den kosmetischen Eingriff auf der betroffenen Haut.",
+          "synonyms": [
+            "Sonnenbrand",
+            "Termin verschieben",
+            "Blasen nach Sonne",
+            "gereizte Haut",
+            "Sonnenbrand vor Peeling",
+            "wann Hilfe holen"
+          ],
+          "sections": [
+            {
+              "id": "recognise",
+              "heading": "Woran erkenne ich die Situation vor dem Termin?",
+              "paragraphs": [
+                "Nach starker Sonne kann sich die Haut heiß oder wund anfühlen. Eine sichtbare Rötung kann auf dunklerer Haut weniger deutlich sein. Schwellungen, späteres Schälen oder Blasen können ebenfalls auftreten. Schreiben Sie auf, wann Sie in der Sonne waren und welche Stellen betroffen sind. Für die Terminentscheidung ist der aktuelle Hautzustand wichtiger als der gewünschte Behandlungstag."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "pause",
+              "heading": "Was tun, bevor wieder über Behandlung gesprochen wird?",
+              "paragraphs": [
+                "Gehen Sie aus der direkten Sonne und schützen Sie die betroffene Stelle vor weiterer Belastung. Kühle Duschen oder feuchte, kühle Umschläge können Beschwerden lindern. Legen Sie kein Eis direkt auf, öffnen Sie keine Blasen und ziehen Sie sich lösende Haut nicht ab. Verschieben Sie Peelings, mechanische Reibung und andere reizende Behandlungen an der betroffenen Stelle. Die Entscheidung über ein späteres Verfahren folgt erst, wenn die Haut abgeheilt ist und sich wieder normal anfühlt."
+              ],
+              "citations": [
+                "nhs",
+                "aad",
+                "peels"
+              ]
+            },
+            {
+              "id": "help",
+              "heading": "Welche Zeichen gehören medizinisch abgeklärt?",
+              "paragraphs": [
+                "Bei Blasen oder deutlicher Schwellung, starken Schmerzen oder Krankheitsgefühl lassen Sie sich medizinisch beraten. Dringlichkeit besteht insbesondere bei hohem Fieber, Schüttelfrost, Schwindel, Übelkeit oder Kopfschmerzen nach längerer Hitze und Sonne. Bei Verwirrtheit, Bewusstseinsstörungen oder Kreislaufkollaps rufen Sie den örtlichen Notdienst. Die Beurteilung einer möglichen Hitzeerkrankung gehört in medizinische Hände."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "rebook",
+              "heading": "Wie vereinbare ich einen neuen Termin?",
+              "paragraphs": [
+                "Sagen Sie, wann der Sonnenbrand aufgetreten ist, an welcher Stelle und ob noch Schmerzen, Schälen oder offene Haut bestehen. Bitten Sie um eine erneute Beurteilung, bevor ein Verfahren ausgeführt wird. Ein fester Abstand in Tagen ist kein Ersatz für diese Prüfung. Wenn die Reise die Haut erneut belastet hat, schildern Sie das bei der Terminabsprache."
+              ],
+              "citations": [
+                "nhs",
+                "peels"
+              ]
+            }
+          ],
+          "sources": {
+            "nhs": {
+              "url": "https://www.nhs.uk/conditions/sunburn/",
+              "language": "en",
+              "label": "NHS · Sunburn and when to seek help"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/treat-sunburn",
+              "language": "en",
+              "label": "American Academy of Dermatology · Caring for sunburn"
+            },
+            "peels": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel FAQs"
+            }
+          }
+        },
+        "en": {
+          "title": "Sunburn before a skincare appointment: when to reschedule and seek help",
+          "summary": "Skin that is still hot, painful, swollen or blistered after sun exposure needs time and may need medical care. Postpone cosmetic treatment on the affected skin.",
+          "synonyms": [
+            "sunburn",
+            "reschedule skincare appointment",
+            "sunburn blisters",
+            "irritated skin",
+            "sunburn before a peel",
+            "when to seek help"
+          ],
+          "sections": [
+            {
+              "id": "recognise",
+              "heading": "What should I look for before an appointment?",
+              "paragraphs": [
+                "After intense sun, skin may feel hot or sore. Redness can be less apparent on darker skin. Swelling, peeling later on or blisters can also occur. Make a note of when you were in the sun and the areas affected. The skin’s current condition matters more for a decision than the date you wanted to keep."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "pause",
+              "heading": "What helps before a procedure is back on the table?",
+              "paragraphs": [
+                "Get out of direct sun and protect the area from further exposure. A cool shower or a cool damp compress can ease discomfort. Avoid putting ice directly on the burn, opening blisters or pulling away peeling skin. Postpone peels, mechanical rubbing and other irritating treatment on the affected area. Consider treatment again after the skin has healed and feels normal."
+              ],
+              "citations": [
+                "nhs",
+                "aad",
+                "peels"
+              ]
+            },
+            {
+              "id": "help",
+              "heading": "Which signs need medical assessment?",
+              "paragraphs": [
+                "Get medical advice if there is blistering, marked swelling, severe pain or you feel unwell. Seek urgent advice for high fever, chills, dizziness, nausea or headache after prolonged heat and sun. Call local emergency services for confusion, altered consciousness or collapse. Medical professionals should assess suspected heat illness."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "rebook",
+              "heading": "How do I arrange a new date?",
+              "paragraphs": [
+                "Say when the sunburn occurred, where it is and whether there is still pain, peeling or broken skin. Ask for the skin to be reassessed before a procedure is performed. A fixed number of days cannot take the place of that assessment. If there was further sun exposure or irritation on the trip, mention it when rescheduling."
+              ],
+              "citations": [
+                "nhs",
+                "peels"
+              ]
+            }
+          ],
+          "sources": {
+            "nhs": {
+              "url": "https://www.nhs.uk/conditions/sunburn/",
+              "language": "en",
+              "label": "NHS · Sunburn and when to seek help"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/treat-sunburn",
+              "language": "en",
+              "label": "American Academy of Dermatology · Caring for sunburn"
+            },
+            "peels": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel FAQs"
+            }
+          }
+        },
+        "ru": {
+          "title": "Солнечный ожог перед уходом: когда перенести визит и обратиться за помощью",
+          "summary": "Если после солнца кожа ещё горячая, болит, отекла или покрылась пузырями, ей нужно время, а иногда и медицинская помощь. Отложите косметическую процедуру на пострадавшем участке.",
+          "synonyms": [
+            "солнечный ожог",
+            "перенос визита",
+            "пузыри после солнца",
+            "раздражённая кожа",
+            "ожог перед пилингом",
+            "когда нужна помощь"
+          ],
+          "sections": [
+            {
+              "id": "recognise",
+              "heading": "На что обратить внимание перед записью?",
+              "paragraphs": [
+                "После сильного солнца кожа может быть горячей и болезненной. На более тёмной коже покраснение иногда видно хуже. Возможны отёк, более позднее шелушение или пузыри. Запишите, когда вы были на солнце и какие участки пострадали. Для решения о визите важнее состояние кожи, чем намеченная дата."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "pause",
+              "heading": "Что можно сделать, пока вопрос о процедуре отложен?",
+              "paragraphs": [
+                "Уйдите с прямого солнца и защитите участок от дальнейшего воздействия. Прохладный душ или прохладный влажный компресс может облегчить неприятные ощущения. Не прикладывайте лёд прямо к ожогу, не вскрывайте пузыри и не отрывайте шелушащуюся кожу. Отложите пилинг, механическое трение и другой раздражающий уход на этом участке. Вернуться к вопросу о процедуре можно после заживления, когда кожа снова будет ощущаться как обычно."
+              ],
+              "citations": [
+                "nhs",
+                "aad",
+                "peels"
+              ]
+            },
+            {
+              "id": "help",
+              "heading": "Какие признаки требуют медицинской оценки?",
+              "paragraphs": [
+                "При пузырях, выраженном отёке, сильной боли или плохом самочувствии обратитесь за медицинской консультацией. Срочная помощь нужна при высокой температуре, ознобе, головокружении, тошноте или головной боли после длительного пребывания на жаре и солнце. При спутанности сознания, нарушении сознания или коллапсе вызовите местную экстренную службу. Возможное заболевание из-за перегрева должен оценить медицинский специалист."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "rebook",
+              "heading": "Как договориться о новой дате?",
+              "paragraphs": [
+                "Сообщите, когда произошёл ожог, где он расположен и есть ли ещё боль, шелушение или повреждённая кожа. Попросите повторно оценить кожу перед процедурой. Одного фиксированного числа дней для решения недостаточно. Если в поездке кожа снова подверглась сильному солнцу или раздражению, упомяните это при переносе визита."
+              ],
+              "citations": [
+                "nhs",
+                "peels"
+              ]
+            }
+          ],
+          "sources": {
+            "nhs": {
+              "url": "https://www.nhs.uk/conditions/sunburn/",
+              "language": "en",
+              "label": "NHS · Sunburn and when to seek help"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/treat-sunburn",
+              "language": "en",
+              "label": "American Academy of Dermatology · Caring for sunburn"
+            },
+            "peels": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel FAQs"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
     }
   ],
   "support": {
@@ -9487,7 +12157,8 @@
         "method",
         "after",
         "home-care",
-        "ingredients"
+        "ingredients",
+        "sun-and-seasons"
       ],
       "role": "editorial",
       "related": [
@@ -9508,7 +12179,12 @@
         "inci",
         "hyaluron",
         "retinol",
-        "duft"
+        "duft",
+        "uv",
+        "menge",
+        "schatten",
+        "sommer",
+        "winter"
       ],
       "locales": {
         "de": {
@@ -9574,6 +12250,15 @@
               ],
               "citations": [],
               "read_next": "inci"
+            },
+            {
+              "id": "sun-and-seasons",
+              "heading": "Wenn Sie Sonne oder einen Urlaub einplanen",
+              "paragraphs": [
+                "Lesen Sie zuerst das Etikett Ihres Sonnenschutzmittels. Die Kapitel zu Auftrag, Nachcremen und Schatten helfen bei der Vorbereitung. Wenn ein Kosmetiktermin ansteht, prüfen Sie, ob Nachpflege und Reise zusammenpassen."
+              ],
+              "citations": [],
+              "read_next": "uv"
             }
           ],
           "sources": {
@@ -9652,6 +12337,15 @@
               ],
               "citations": [],
               "read_next": "inci"
+            },
+            {
+              "id": "sun-and-seasons",
+              "heading": "If you are planning time in the sun",
+              "paragraphs": [
+                "Start with the sunscreen label. Read about application, reapplication and shade as you prepare. If you have an appointment, check whether you can follow the planned aftercare on the trip."
+              ],
+              "citations": [],
+              "read_next": "uv"
             }
           ],
           "sources": {
@@ -9730,6 +12424,15 @@
               ],
               "citations": [],
               "read_next": "inci"
+            },
+            {
+              "id": "sun-and-seasons",
+              "heading": "Если планируете время на солнце",
+              "paragraphs": [
+                "Начните с этикетки солнцезащитного средства. При подготовке пригодятся главы о нанесении, обновлении и тени. Если предстоит процедура, проверьте, получится ли соблюдать рекомендации по уходу в поездке."
+              ],
+              "citations": [],
+              "read_next": "uv"
             }
           ],
           "sources": {
@@ -9782,7 +12485,8 @@
         "sensibel",
         "feuchte",
         "poren",
-        "reinigung"
+        "reinigung",
+        "sommer"
       ],
       "locales": {
         "de": {
@@ -9935,7 +12639,7 @@
                 "aqua",
                 "fda"
               ],
-              "read_next": "nachher"
+              "read_next": "sommer"
             },
             {
               "id": "makeup",
@@ -10149,7 +12853,7 @@
                 "aqua",
                 "fda"
               ],
-              "read_next": "nachher"
+              "read_next": "sommer"
             },
             {
               "id": "makeup",
@@ -10363,7 +13067,7 @@
                 "aqua",
                 "fda"
               ],
-              "read_next": "nachher"
+              "read_next": "sommer"
             },
             {
               "id": "makeup",
@@ -10470,7 +13174,9 @@
         "filamente",
         "reinigung",
         "aha",
-        "glycerin"
+        "glycerin",
+        "uv",
+        "menge"
       ],
       "locales": {
         "de": {
@@ -10654,7 +13360,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "uv"
             },
             {
               "id": "uvb",
@@ -10665,7 +13371,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "uv"
             },
             {
               "id": "spf",
@@ -10676,7 +13382,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "menge"
             },
             {
               "id": "contra",
@@ -10925,7 +13631,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "uv"
             },
             {
               "id": "uvb",
@@ -10936,7 +13642,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "uv"
             },
             {
               "id": "spf",
@@ -10947,7 +13653,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "menge"
             },
             {
               "id": "contra",
@@ -11196,7 +13902,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "uv"
             },
             {
               "id": "uvb",
@@ -11207,7 +13913,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "uv"
             },
             {
               "id": "spf",
@@ -11218,7 +13924,7 @@
               "citations": [
                 "uv"
               ],
-              "read_next": "nachher"
+              "read_next": "menge"
             },
             {
               "id": "contra",

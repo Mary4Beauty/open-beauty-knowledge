@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.5.0
+faq · de · 0.6.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -140,7 +140,7 @@ Fragen Sie nach dem geplanten Mittel und wann es nach der konkreten Behandlung e
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
 
 <a id="makeup"></a>
 
@@ -191,3 +191,5 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
+
+[Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
