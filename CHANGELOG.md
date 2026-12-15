@@ -1,0 +1,36 @@
+# Änderungen · Changelog · Изменения
+
+[Deutsch](#deutsch) · [English](#english) · [Русский](#русский)
+
+## Deutsch
+
+**0.2.0 · 15.12.2026**
+
+- Sechs überarbeitete und vier neue Kapitel. Alle zehn Kapitel und die fünf ergänzenden Seiten sind auf Deutsch, Englisch und Russisch verfügbar.
+- Kapitel-URLs, Suche, sprachübergreifende Links, barrierearm lesbare HTML-Seiten und Offline-Datei, maschinenlesbarer Katalog und neu aufgebautes Skill-Paket.
+
+**0.1.0**
+
+- Erste veröffentlichte Ausgabe mit sechs deutschsprachigen Kapiteln und einem portablen Skill.
+
+## English
+
+**0.2.0 · 15 December 2026**
+
+- Six revised chapters and four new ones. All ten chapters and five supporting pages are available in German, English and Russian.
+- Chapter URLs, search, language switching, HTML pages and an offline file, a machine-readable catalogue and a rebuilt Skill package.
+
+**0.1.0**
+
+- First published edition with six German chapters and a portable Skill.
+
+## Русский
+
+**0.2.0 · 15 декабря 2026**
+
+- Шесть переработанных и четыре новые главы. Все десять глав и пять справочных страниц доступны на немецком, английском и русском.
+- Адреса отдельных глав, поиск, переключение языков, страницы HTML и автономный файл, машиночитаемый каталог и обновлённый пакет Skill.
+
+**0.1.0**
+
+- Первая опубликованная версия с шестью немецкими главами и переносимым пакетом Skill.

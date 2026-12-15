@@ -1,0 +1,52 @@
+name: Publish library release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions: {}
+
+jobs:
+  release:
+    if: github.repository == 'Mary4Beauty/open-beauty-knowledge'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the tag and the published build
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ $GITHUB_REF_NAME =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          test "$(git cat-file -t "$GITHUB_REF")" = tag
+          release_commit="$(git rev-parse "$GITHUB_REF^{commit}")"
+          test "$release_commit" = "$(git rev-parse HEAD)"
+          test "$release_commit" = "$(git rev-parse "$GITHUB_SHA^{commit}")"
+          git merge-base --is-ancestor "$release_commit" refs/remotes/origin/main
+          test "v$(python3 -c 'import json; print(json.load(open("chapters.json"))["version"])')" = "$GITHUB_REF_NAME"
+          python3 build.py --check
+          python3 test_exports.py
+          python3 verify_release.py
+          test -s "release-notes/$GITHUB_REF_NAME.md"
+          mkdir release-assets
+          git archive --format=zip --prefix="open-beauty-knowledge-$GITHUB_REF_NAME/" \
+            -o "release-assets/open-beauty-knowledge-$GITHUB_REF_NAME.zip" "$release_commit"
+          cp docs/{skill.zip,offline.html,catalog.json} release-assets/
+          cd release-assets
+          sha256sum -- *.zip offline.html catalog.json > SHA256SUMS
+          sha256sum --check SHA256SUMS
+      - name: Publish GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release-assets/* \
+            --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Mary4Beauty Open Beauty Knowledge $GITHUB_REF_NAME" \
+            --notes-file "release-notes/$GITHUB_REF_NAME.md"

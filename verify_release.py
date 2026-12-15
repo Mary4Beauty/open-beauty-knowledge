@@ -1,0 +1,168 @@
+"""Verify the assembled corpus, public HTML, sitemap and Skill package."""
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import posixpath
+from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+
+from corpus import LOCALES, PRIVATE_PATTERN, validate
+from reader_io import BASE
+from release_build import SKILL
+
+ROOT = Path(__file__).resolve().parent
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.path = path
+        self.ids = set()
+        self.links = []
+        self.alternates = {}
+        self.canonical = None
+        self.locale = None
+        self.title = ""
+        self.description = ""
+        self.in_title = False
+        self.feed(path.read_text(encoding="utf-8"))
+
+    def handle_starttag(self, name, attrs):
+        values = dict(attrs)
+        if "id" in values:
+            assert values["id"] not in self.ids, (self.path, values)
+            self.ids.add(values["id"])
+        if name == "a" and "href" in values:
+            self.links.append(values["href"])
+        elif name == "html":
+            self.locale = values.get("lang")
+        elif name == "title":
+            self.in_title = True
+        elif name == "meta" and values.get("name") == "description":
+            self.description = values["content"]
+        elif name == "link" and values.get("rel") == "canonical":
+            self.canonical = values["href"]
+        elif name == "link" and values.get("rel") == "alternate":
+            lang = values["hreflang"]
+            assert lang not in self.alternates, (self.path, lang)
+            self.alternates[lang] = values["href"]
+
+    def handle_endtag(self, name):
+        if name == "title":
+            self.in_title = False
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title += data
+
+
+def verify_links(pages):
+    for path, page in pages.items():
+        for href in page.links:
+            target = urlsplit(href)
+            if target.scheme or target.netloc:
+                assert target.scheme == "https", (path, href)
+                continue
+            resolved = ROOT / posixpath.normpath(
+                posixpath.join(path.parent.relative_to(ROOT).as_posix(), target.path)
+            ) if target.path else path
+            if resolved.is_dir():
+                resolved /= "index.html"
+            assert resolved.is_relative_to(ROOT / "docs"), (path, href)
+            assert resolved.is_file(), (path, href, resolved)
+            if target.fragment:
+                assert target.fragment in pages[resolved].ids, (path, href)
+
+
+def verify_site(entries):
+    pages = {path: Page(path) for path in (ROOT / "docs").rglob("*.html")}
+    verify_links(pages)
+    expected = {ROOT / "docs/index.html", ROOT / "docs/offline.html"}
+    urls = {BASE}
+    titles, descriptions = set(), set()
+    for locale in LOCALES:
+        for entry in ("", *entries):
+            suffix = f"{entry}/" if entry else ""
+            actual = ROOT / f"docs/{locale}/{suffix}index.html"
+            expected.add(actual)
+            page = pages[actual]
+            assert page.locale == locale, actual
+            assert page.canonical == f"{BASE}{locale}/{suffix}", actual
+            urls.add(page.canonical)
+            assert page.alternates == {
+                **{lang:f"{BASE}{lang}/{suffix}" for lang in LOCALES},
+                "x-default": f"{BASE}de/{suffix}" if entry else BASE,
+            }, actual
+            assert page.title and page.title not in titles, actual
+            assert page.description and page.description not in descriptions, actual
+            titles.add(page.title)
+            descriptions.add(page.description)
+            if entry:
+                assert set(entries[entry]["sections"]) <= page.ids, actual
+    assert pages.keys() == expected
+    sitemap = ET.parse(ROOT / "docs/sitemap.xml")
+    nodes = sitemap.findall("{*}url")
+    assert len(nodes) == len(urls)
+    for node in nodes:
+        url = node.findtext("{*}loc")
+        assert url in urls
+        index = ROOT / ("docs/" + url.removeprefix(BASE) + "index.html")
+        assert {link.attrib["hreflang"]:link.attrib["href"] for link in node.findall("{*}link")} == pages[index].alternates
+    offline = pages[ROOT / "docs/offline.html"]
+    for locale in LOCALES:
+        for key in entries:
+            assert (key if locale == "de" else f"{locale}-{key}") in offline.ids
+    return titles
+
+
+def verify_skill(data, entries):
+    ref = ROOT / SKILL / "references"
+    manifest = json.loads((ref / "index.json").read_text())
+    assert manifest["version"] == data["version"]
+    assert manifest["entries"].keys() == entries.keys()
+    assert manifest["locales"] == list(LOCALES)
+    pkg = SKILL.name
+    with ZipFile(ROOT / "docs/skill.zip") as archive:
+        assert archive.testzip() is None
+        assert len(archive.namelist()) == len(set(archive.namelist()))
+        allowed = {f"{pkg}/{name}" for name in ("SKILL.md", "README.md", "LICENSE")}
+        for local in ref.rglob("*"):
+            if local.is_file():
+                allowed.add(f"{pkg}/references/{local.relative_to(ref).as_posix()}")
+        assert set(archive.namelist()) == allowed
+        for member in archive.infolist():
+            assert not member.is_dir() and not (member.external_attr >> 16) & 0o111
+            value = archive.read(member)
+            assert not PRIVATE_PATTERN.search(value.decode("utf-8")), member.filename
+            relative = member.filename.removeprefix(pkg + "/")
+            path = {"README.md": ROOT / "SKILL-USAGE.md", "LICENSE": ROOT / "LICENSE"}.get(
+                relative, ROOT / SKILL / relative
+            )
+            assert path.read_bytes() == value, member.filename
+        for key, entry in entries.items():
+            for locale in LOCALES:
+                path = manifest["entries"][key][locale]["file"]
+                assert path == f"{locale}/{key}.md"
+                text = (ref / path).read_text()
+                localized = entry["locales"][locale]
+                assert localized["summary"] in text
+                for section in localized["sections"]:
+                    assert all(p in text for p in section["paragraphs"])
+                    assert f'id="{section["id"]}"' in text
+
+
+def main():
+    source = (ROOT / "chapters.json").read_bytes()
+    data = validate(json.loads(source))
+    published = json.loads((ROOT / "docs/catalog.json").read_text())
+    assert published == data
+    entries = {item["id"]:item for item in data["chapters"]} | data["support"]
+    titles = verify_site(entries)
+    verify_skill(data, entries)
+    print(f"{data['version']}: {len(data['chapters'])} chapters × {len(LOCALES)} languages, "
+          f"{len(data['support'])} supporting pages × {len(LOCALES)} languages, "
+          f"{len(titles)} distinct indexed pages; files, links, sitemap and Skill passed")
+
+
+if __name__ == "__main__":
+    main()

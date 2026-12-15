@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="de">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hautwissen für den Alltag · Mary4Beauty</title>
-<meta name="description" content="Eine offene Bibliothek aus Fellbach. Was sind Aquafacial und Microneedling? Lesen Sie, welche Fragen vor und nach einem Kosmetiktermin helfen.">
+<meta name="description" content="Eine offene Bibliothek aus Fellbach über Hautpflege und kosmetische Behandlungen.">
+<link rel="canonical" href="https://mary4beauty.github.io/open-beauty-knowledge/"><link rel="alternate" hreflang="de" href="https://mary4beauty.github.io/open-beauty-knowledge/de/">
+<link rel="alternate" hreflang="en" href="https://mary4beauty.github.io/open-beauty-knowledge/en/">
+<link rel="alternate" hreflang="ru" href="https://mary4beauty.github.io/open-beauty-knowledge/ru/"><link rel="alternate" hreflang="x-default" href="https://mary4beauty.github.io/open-beauty-knowledge/">
 <style>
 *{box-sizing:border-box}
 body{margin:0 auto;width:min(1120px,90%);background:#fffcf8;color:#352230;font:17px/1.6 system-ui,sans-serif}
@@ -38,147 +42,42 @@ footer{padding:25px 0;border-top:1px solid #dcc9c7}
 @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.hero svg{width:50%;right:-10%}}
 @media(max-width:620px){.cards{grid-template-columns:1fr}.hero div{max-width:100%}.hero svg{width:145px;right:-32px;top:56px;opacity:.38}.hero small{display:block;max-width:70%}header{gap:4px}.row{display:block;margin-bottom:17px}form{display:grid;grid-template-columns:minmax(0,1fr) auto}input{width:100%}button{padding:10px;font-size:14px}body{overflow-wrap:anywhere}small{hyphens:none}.cards a{padding:14px 18px}.cards span{font-size:23px;margin-top:8px}article{padding:32px 0}}
 @media print{svg,form,header nav,article nav,.download,article>a{display:none}article{break-before:page}.cards a[hidden]{display:block!important}h2,h3{break-after:avoid}}
+/* Shared styles for the localized site and the downloadable reader. */
+.skip { position: absolute; left: 1.25rem; top: .75rem; transform: translateY(-200%); background: white; z-index: 1; }
+.skip:focus { transform: none; }
+header { padding: 1rem 0; }
+.hero h1 { max-width: 20ch; }
+.hero p { max-width: 55ch; }
+nav.languages { display: flex; flex-wrap: wrap; gap: .75rem; }
+nav.languages a[aria-current] { color: inherit; font-weight: bold; }
+main { padding-bottom: 2rem; }
+form[data-search] { align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+form[data-search] input { flex: 1 1 12rem; }
+.cards a { font: 1.26rem/1.26 Georgia, serif; }
+.cards { margin-bottom: 2rem; }
+article h1 { font-size: clamp(2.4rem, 5vw, 4.65rem); line-height: 1.05; }
+article h4 { font-size: 1.15rem; }
+article section { scroll-margin-block-start: 1rem; }
+article nav ul { padding-inline-start: 1.5rem; }
+article time { white-space: nowrap; }
+.downloads { display: flex; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+@media print {
+    body { width: auto; font-size: 11pt; background: white; color: black; }
+    a { color: inherit; }
+    .languages, .downloads, .skip { display: none; }
+    article { break-before: auto; }
+}
 </style>
-<header><strong>Mary4Beauty</strong><nav><a href="#kapitel">Kapitel</a><a href="#projekt">Über das Projekt</a><a href="#skill">AI Skill</a></nav></header>
-<main>
-<section class="hero">
-<svg viewBox="0 0 460 460" aria-hidden="true">
-<defs>
-<linearGradient id="petal" x2="0.8" y2="1"><stop stop-color="#fff6ec"/><stop offset="1" stop-color="#cb7382"/></linearGradient>
-<g id="leaf" stroke="#903b5566" stroke-width=".85"><path d="M230 240C173 219 101 59 203 32S309 167 230 240" fill="url(#petal)"/>
-<path d="M230 240Q171 130 206 42M230 240Q222 143 206 42M230 240Q256 134 206 42M230 240Q145 81 206 42M230 240Q290 116 206 42" fill="none"/></g>
-<g id="bloom"><use href="#leaf" transform="rotate(0 230 240)"/><use href="#leaf" transform="rotate(45 230 240)"/><use href="#leaf" transform="rotate(90 230 240)"/><use href="#leaf" transform="rotate(135 230 240)"/><use href="#leaf" transform="rotate(180 230 240)"/><use href="#leaf" transform="rotate(225 230 240)"/><use href="#leaf" transform="rotate(270 230 240)"/><use href="#leaf" transform="rotate(315 230 240)"/></g>
-</defs>
-<use href="#bloom"/><use href="#bloom" transform="translate(78.2 81.6) scale(.66) rotate(23 230 240)"/>
-<use href="#bloom" transform="translate(149.5 156) scale(.35) rotate(5 230 240)"/>
-<circle cx="230" cy="240" r="13" fill="#793750"/>
-</svg>
-<div><small>Open Beauty Knowledge · Fellbach</small>
-<h1>Hautwissen<br><em>für den Alltag</em></h1>
-<p>Wie unterscheiden sich die Methoden? Was lohnt sich vor dem ersten Termin zu fragen? Lesen Sie in Ihrem Tempo und nehmen Sie Ihre Fragen mit.</p></div>
-</section>
-<div class="row"><h2 id="kapitel" tabindex="-1">Alle Kapitel</h2>
-<form role="search" hidden><input type="search" aria-label="Kapitel durchsuchen" placeholder="z. B. Poren, Pflege …"><button type="reset">Zurücksetzen</button></form></div>
-<p role="status"></p><nav class="cards" aria-label="Kapitel"><a href="#start"><small>01 · Beratung</small><span>Der erste Besuch im Kosmetikstudio</span><b>↗</b></a>
-<a href="#barriere"><small>02 · Hautwissen</small><span>Was die Hautbarriere leistet</span><b>↗</b></a>
-<a href="#aqua"><small>03 · Methoden</small><span>Aquafacial und Hydrodermabrasion</span><b>↗</b></a>
-<a href="#micro"><small>04 · Methoden</small><span>Mechanisches Microneedling</span><b>↗</b></a>
-<a href="#vergleich"><small>05 · Entscheidung</small><span>Aquafacial oder Microneedling?</span><b>↗</b></a>
-<a href="#nachher"><small>06 · Nachsorge</small><span>Nach dem Besuch</span><b>↗</b></a></nav>
-<article><small>01 · Beratung</small><h2 tabindex="-1" id="start">Der erste Besuch im Kosmetikstudio</h2>
-<p class="lead">Ein gutes Gespräch beginnt mit einer Beobachtung. Was fällt Ihnen an Ihrer Haut auf, seit wann und in welcher Situation?</p>
-<h3>Ein Beispiel zum Mitnehmen</h3>
-<p>„Nach dem Waschen spannen meine Wangen. Gleichzeitig fallen mir die Poren auf der Nase auf.“ Mit dieser Beschreibung lässt sich besprechen, welche Frage zuerst geklärt werden soll. Sie müssen sich vorab auf keine Methode festlegen.</p>
-<h3>Fünf Fragen für das Gespräch</h3>
-<ol><li>Welches meiner Ziele lässt sich mit kosmetischer Pflege realistisch erreichen?</li><li>Was spricht dafür, heute nur über meine Pflegeroutine zu sprechen?</li><li>Welche Schritte schlagen Sie vor und wozu dient jeder einzelne?</li><li>Welche Reaktionen sind möglich und was sollte ich vor einem wichtigen Termin bedenken?</li><li>Welche Hinweise bekomme ich für zu Hause und an wen kann ich mich bei Beschwerden wenden?</li></ol>
-<h3>Was Sie vorbereiten können</h3>
-<p>Notieren Sie die Produkte, die Sie regelmäßig verwenden, und was Sie zuletzt geändert haben. Wenn Sie eine ärztlich verordnete Behandlung erhalten, klären Sie Änderungen mit der behandelnden Praxis.</p>
-<aside><strong>Quellen · online</strong>
-<a href="https://mary4.beauty/about-us">Mary4Beauty · Maria Petrenko über ihre Beratung ↗</a>
-</aside><nav aria-label="Weiterlesen">
-<a href="#barriere">Was die Hautbarriere leistet →</a>
-<a href="#vergleich">Aquafacial oder Microneedling? →</a>
-</nav><a href="#kapitel">↑ Übersicht</a></article>
-<article><small>02 · Hautwissen</small><h2 tabindex="-1" id="barriere">Was die Hautbarriere leistet</h2>
-<p class="lead">Die äußerste Hautschicht hilft, Wasser in der Haut zu halten und sie gegen Einflüsse von außen zu schützen. Hautzellen und die Fette dazwischen wirken dabei zusammen.</p>
-<h3>Zwei verschiedene Fragen</h3>
-<p>Wie viel Wasser enthält die oberste Hautschicht gerade? Wie viel Wasser geht über die Haut verloren? Eine einzelne Beobachtung wie ein Spannungsgefühl beantwortet keine dieser Fragen zuverlässig.</p>
-<h3>Was im Alltag weiterhilft</h3>
-<p>Wenn die Haut nach der Reinigung spannt, halten Sie fest, welches Produkt Sie benutzt haben und wann das Gefühl auftritt. Auch ein neues Peeling oder ein Wechsel der Routine kann für das Gespräch wichtig sein.</p>
-<h3>Wann eine Pause sinnvoll ist</h3>
-<p>Wenn die Haut gerade brennt oder deutlich gereizt ist, sprechen Sie das vor einer intensiven Behandlung an. Lassen Sie anhaltende oder zunehmende Beschwerden ärztlich abklären.</p>
-<aside><strong>Quellen · online</strong>
-<a href="https://mary4.beauty/blog/hautwissen-12/hautbarriere-996">Hautwissen · Aufbau, Feuchtigkeit und Wasserverlust ↗</a>
-</aside><nav aria-label="Weiterlesen">
-<a href="#start">Der erste Besuch im Kosmetikstudio →</a>
-<a href="#aqua">Aquafacial und Hydrodermabrasion →</a>
-</nav><a href="#kapitel">↑ Übersicht</a></article>
-<article><small>03 · Methoden</small><h2 tabindex="-1" id="aqua">Aquafacial und Hydrodermabrasion</h2>
-<p class="lead">Hydrodermabrasion beschreibt eine Methode an der Hautoberfläche. Unter dem Namen Aquafacial können Studios unterschiedliche Behandlungen anbieten.</p>
-<h3>Worauf es beim Vergleich ankommt</h3>
-<p>Mary4Beauty beschreibt sein Aquafacial als Kombination aus Reinigung und Feuchtigkeitspflege. Wenn Sie vor allem sichtbare Poren beschäftigen, fragen Sie, welcher Schritt der Reinigung dient und welche Veränderungen Sie tatsächlich erwarten können.</p>
-<h3>Was der Name offenlässt</h3>
-<p>HydraFacial bezeichnet ein bestimmtes System. Aus dem Wort Aquafacial allein lassen sich weder Gerät noch verwendete Lösungen ableiten. Ergebnisse einer Untersuchung zu einem bestimmten System gelten deshalb nicht automatisch für jedes Angebot.</p>
-<h3>Eine Frage zu Zusatzschritten</h3>
-<p>„Welche Lösung kommt mit meiner Haut in Kontakt, und was würde sich ändern, wenn wir diesen Schritt auslassen?“ Diese Frage hilft besonders, wenn Sie schon einmal auf ein Pflegeprodukt reagiert haben.</p>
-<aside><strong>Quellen · online</strong>
-<a href="https://mary4.beauty/blog/hautwissen-12/hydrodermabrasion-und-aquafacial-1000">Hautwissen · Methode und System ↗</a>
-<a href="https://mary4.beauty/apparative-kosmetologie-aquafacial">Mary4Beauty · Ablauf des Aquafacials ↗</a>
-</aside><nav aria-label="Weiterlesen">
-<a href="#vergleich">Aquafacial oder Microneedling? →</a>
-<a href="#barriere">Was die Hautbarriere leistet →</a>
-</nav><a href="#kapitel">↑ Übersicht</a></article>
-<article><small>04 · Methoden</small><h2 tabindex="-1" id="micro">Mechanisches Microneedling</h2>
-<p class="lead">Beim mechanischen Microneedling setzen feine Nadeln kleine Einstiche in die Haut. Ein häufiges Gesprächsthema ist die Hautstruktur, etwa bei sichtbaren Spuren früherer Akne.</p>
-<h3>Was wurde untersucht?</h3>
-<p>Pen, Roller und Stempel unterscheiden sich darin, wie die Nadeln die Haut berühren. Fragen Sie bei einem Ergebnisbericht, welches Gerät eingesetzt wurde, welches Hautmerkmal beurteilt wurde und wann die Kontrolle stattfand.</p>
-<h3>Mechanisch oder mit Radiofrequenz?</h3>
-<p>Beim Radiofrequenz-Microneedling kommt zusätzlich Energie zum Einsatz. Aussagen zu Wirkung oder Risiken dieser Variante lassen sich nicht einfach auf rein mechanisches Needling übertragen.</p>
-<h3>Vor dem Termin</h3>
-<p>Besprechen Sie mögliche Rötungen, die Erholungszeit und die Hinweise für die ersten Tage. Lassen Sie vorab klären, ob Ihr Anliegen eine medizinische Beurteilung braucht.</p>
-<aside><strong>Quellen · online</strong>
-<a href="https://mary4.beauty/blog/hautwissen-12/mechanisches-microneedling-1071">Hautwissen · Pen, Roller und Stamp ↗</a>
-<a href="https://mary4.beauty/apparative-kosmetologie-microneedling">Mary4Beauty · Microneedling im Studio ↗</a>
-</aside><nav aria-label="Weiterlesen">
-<a href="#vergleich">Aquafacial oder Microneedling? →</a>
-<a href="#nachher">Nach dem Besuch →</a>
-</nav><a href="#kapitel">↑ Übersicht</a></article>
-<article><small>05 · Entscheidung</small><h2 tabindex="-1" id="vergleich">Aquafacial oder Microneedling?</h2>
-<p class="lead">Für Reinigung und Feuchtigkeit lohnt sich ein Gespräch über Aquafacial. Geht es um die Hautstruktur, kommt häufig Microneedling zur Sprache. Die persönliche Eignung bleibt eine eigene Frage.</p>
-<h3>Die gleiche Frage, zwei Ziele</h3>
-<p>„Meine Poren fallen mir auf“ kann bedeuten, dass Sie verstopfte Poren reinigen lassen möchten. Vielleicht stört Sie aber vor allem das ungleichmäßige Hautrelief im seitlichen Licht. Beschreiben Sie zuerst, welche Veränderung Ihnen wichtig wäre.</p>
-<h3>Wenn ein Fest bevorsteht</h3>
-<p>Fragen Sie, welche sichtbaren Reaktionen möglich sind und wie viel Zeit Sie zur Erholung haben. Ein bestimmtes Aussehen an einem festen Datum lässt sich nicht garantieren.</p>
-<h3>Eine dritte Möglichkeit</h3>
-<p>Bei ungeklärten Beschwerden oder wenn Sie noch unsicher sind, können Sie die Entscheidung vertagen. Nehmen Sie aus dem Gespräch eine konkrete Frage mit, die vor einer Behandlung beantwortet werden sollte.</p>
-<aside><strong>Quellen · online</strong>
-<a href="https://mary4.beauty/blog/beauty-blog-3/apparative-kosmetik-fellbach-aquafacial-microneedling-vergleich-388">Mary4Beauty · Vergleich apparativer Behandlungen ↗</a>
-</aside><nav aria-label="Weiterlesen">
-<a href="#aqua">Aquafacial und Hydrodermabrasion →</a>
-<a href="#micro">Mechanisches Microneedling →</a>
-<a href="#start">Der erste Besuch im Kosmetikstudio →</a>
-<a href="#nachher">Nach dem Besuch →</a>
-</nav><a href="#kapitel">↑ Übersicht</a></article>
-<article><small>06 · Nachsorge</small><h2 tabindex="-1" id="nachher">Nach dem Besuch</h2>
-<p class="lead">Lassen Sie sich vor dem Heimweg erklären, was für die tatsächlich durchgeführte Behandlung gilt. Auch Zusatzschritte können die Hinweise zur Pflege verändern.</p>
-<h3>Nach einem Aquafacial</h3>
-<p>Fragen Sie, welche Produkte verwendet wurden und ob Sie etwas bei Ihrer nächsten Reinigung beachten sollen. Notieren Sie die Antwort zusammen mit dem Namen der Behandlung.</p>
-<h3>Nach einem Microneedling</h3>
-<p>Klären Sie, wann Sie wieder Make-up verwenden können, was beim Sonnenschutz wichtig ist und an wen Sie sich bei unerwarteten Reaktionen wenden sollen. Ein allgemeiner Zeitplan ersetzt die persönliche Anleitung nicht.</p>
-<h3>Wenn Beschwerden zunehmen</h3>
-<p>Bei zunehmenden Schmerzen, sich ausbreitender Rötung oder Fieber lassen Sie die Beschwerden umgehend medizinisch abklären. Warten Sie damit nicht auf eine Antwort über ein öffentliches Forum.</p>
-<aside><strong>Quellen · online</strong>
-<a href="https://mary4.beauty/apparative-kosmetologie-aquafacial">Mary4Beauty · Hinweise zum Aquafacial ↗</a>
-<a href="https://mary4.beauty/apparative-kosmetologie-microneedling">Mary4Beauty · Hinweise zum Microneedling ↗</a>
-</aside><nav aria-label="Weiterlesen">
-<a href="#micro">Mechanisches Microneedling →</a>
-<a href="#start">Der erste Besuch im Kosmetikstudio →</a>
-</nav><a href="#kapitel">↑ Übersicht</a></article>
-<section id="projekt" tabindex="-1"><small>Ausgabe 0.1.0 · 2026-12-15</small><h2>Über das Projekt</h2>
-<p>Diese frei zugängliche Sammlung stammt von <a href="https://mary4.beauty/about-us">Mary4Beauty in Fellbach</a>. Das Studio bietet die hier beschriebenen Behandlungen selbst an. Die Texte wurden mit KI-Unterstützung aus öffentlich zugänglichen Studioinformationen erstellt. Sie dienen der Orientierung und ersetzen keine ärztliche Beratung.</p>
-<p>Alle 6 Kapitel können Sie als <a download="hautwissen.html" href="index.html">eine HTML-Datei speichern</a>. Die Quellen und Downloads benötigen Internetzugang. Korrekturen sind über <a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a> möglich. Bitte teilen Sie dort keine Gesundheitsdaten.</p>
-<h3 id="skill" tabindex="-1">AI Skill</h3><p>Das Paket enthält die Kapitel und Hinweise für kompatible KI-Assistenten. Entpacken Sie den Ordner und folgen Sie der <a href="https://github.com/Mary4Beauty/open-beauty-knowledge#installation">Installationsanleitung</a>. Die Nutzung eines KI-Dienstes kann eigene Kosten verursachen.</p>
-<a class="download" href="skill.zip" download>Skill herunterladen · ZIP ↓</a></section>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<main id="main" tabindex="-1">
+<h1>Mary4Beauty · Open Beauty Knowledge</h1><nav class="languages" aria-label="Sprache"><a href="de/" lang="de" aria-current="true">Deutsch</a> <a href="en/" lang="en">English</a> <a href="ru/" lang="ru">Русский</a></nav><ul><li id="aqua"><a href="de/aqua/">Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?</a></li><li id="barriere"><a href="de/barriere/">Hautbarriere verstehen: Wassergehalt und Wasserverlust</a></li><li id="micro"><a href="de/micro/">Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab</a></li><li id="nachher"><a href="de/nachher/">Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?</a></li><li id="start"><a href="de/start/">Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung</a></li><li id="vergleich"><a href="de/vergleich/">Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?</a></li></ul>
 </main>
-<footer><span>Mary4Beauty · 0.1.0 · 2026-12-15</span><nav><a href="https://mary4.beauty/impressum">Impressum</a><a href="https://mary4.beauty/datenschutzerklarung">Datenschutz</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Hosting · GitHub</a></nav></footer>
 <script>
-const form = document.querySelector('form'), field = form.querySelector('input');
-const links = [...document.querySelectorAll('.cards a')];
-const norm = text => text.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const texts = links.map(a => norm(a.textContent + ' ' + document.querySelector(a.hash).parentElement.textContent));
-function search(){
-  const q = norm(field.value.trim());
-  let n = 0;
-  links.forEach((a,i) => { a.hidden = !texts[i].includes(q); if(!a.hidden) n++; });
-  document.querySelector('[role=status]').textContent = !q ? '' : n ? n + ' Treffer im Inhaltsverzeichnis' : 'Keine Treffer. Versuchen Sie einen anderen Begriff.';
-}
-form.hidden = false;
-field.oninput = search;
-form.onsubmit = e => {e.preventDefault();search();};
-form.onreset = () => {field.value='';search();field.focus();};
-if(location.protocol === 'file:'){
-  document.querySelector('a[download="hautwissen.html"]').href=location.pathname.split('/').pop();
-  document.querySelector('.download').href='https://mary4beauty.github.io/open-beauty-knowledge/skill.zip';
-}
+const legacy = new Set(["aqua","barriere","micro","nachher","start","vergleich"]);
+const target = location.hash.slice(1);
+if (legacy.has(target)) location.replace('de/' + target + '/');
 </script>
+</body>
 </html>

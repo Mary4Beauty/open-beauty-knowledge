@@ -1,17 +1,5 @@
-# Open Beauty Knowledge
+# Mary4Beauty · 0.2.0
 
-0.1.0 · 2026-12-15
-
-GitHub base: https://github.com/Mary4Beauty/open-beauty-knowledge/tree/main/skills/mary4beauty-open-beauty-knowledge/references
-
-- [Der erste Besuch im Kosmetikstudio](start.md)
-
-- [Was die Hautbarriere leistet](barriere.md)
-
-- [Aquafacial und Hydrodermabrasion](aqua.md)
-
-- [Mechanisches Microneedling](micro.md)
-
-- [Aquafacial oder Microneedling?](vergleich.md)
-
-- [Nach dem Besuch](nachher.md)
+- [Inhalt](de/index.md)
+- [Contents](en/index.md)
+- [Оглавление](ru/index.md)

@@ -25,6 +25,9 @@ def read(path):
 
 def build():
     data = json.loads(read('chapters.json'))
+    if "categories" in data:
+        from release_build import release_outputs
+        return release_outputs(data, read)
     chapters = data['chapters']
     by_id = {c['id']: c for c in chapters}
     if not chapters or len(by_id) != len(chapters) or 'index' in by_id:

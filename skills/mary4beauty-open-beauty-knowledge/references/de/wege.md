@@ -1,0 +1,49 @@
+# Lesepfade für Ihren nächsten Besuch
+
+Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
+
+wege · de · 0.2.0
+
+Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
+
+[Hautwissen für den Alltag](https://mary4beauty.github.io/open-beauty-knowledge/de/wege/)
+
+<a id="first"></a>
+
+## Vor dem ersten Gespräch
+
+Beginnen Sie mit dem ersten Besuch und der Vorbereitungsliste. Formulieren Sie ein Ziel und notieren Sie, wie die Haut in einer konkreten Situation reagiert. Als nächstes können Sie mit der Seite zur Beratung prüfen, welche Art von Antwort Ihnen bei der Entscheidung hilft.
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+<a id="method"></a>
+
+## Wenn Sie eine Methode erwägen
+
+Die Gegenüberstellung von Aquafacial und Microneedling beginnt bei unterschiedlichen Zielen. Wechseln Sie zur jeweiligen Methodenbeschreibung, sobald Sie konkrete Fragen zum Gerät, Ablauf oder zur Erholung haben. Steht ein Ereignis bevor, lesen Sie auch den Beitrag zur Terminwahl.
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+<a id="after"></a>
+
+## Wenn Sie bereits zu Hause sind
+
+Vergleichen Sie die Pflegeanleitung mit der tatsächlich ausgeführten Behandlung. Wenn Beschwerden stärker werden oder sich ausbreiten, gehen Sie direkt zum Beitrag über Reaktionen und medizinische Hilfe.
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+## Weiterlesen
+
+[Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
+
+[Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
+
+[Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?](vergleich.md)
+
+[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+
+[Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
+
+[Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+
+[Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)

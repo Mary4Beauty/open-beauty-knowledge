@@ -1,0 +1,792 @@
+{
+  "version": "0.2.0",
+  "locales": [
+    "de",
+    "en",
+    "ru"
+  ],
+  "entries": {
+    "start": {
+      "de": {
+        "file": "de/start.md",
+        "title": "Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung",
+        "synonyms": [
+          "Erstbesuch",
+          "Kennenlerntermin",
+          "Hautberatung",
+          "Erstberatung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/start/",
+        "sections": [
+          "observation",
+          "goal",
+          "questions",
+          "next-step"
+        ]
+      },
+      "en": {
+        "file": "en/start.md",
+        "title": "Start your first skincare consultation with an observation",
+        "synonyms": [
+          "first appointment",
+          "beauty consultation",
+          "skin assessment",
+          "facial consultation"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/start/",
+        "sections": [
+          "observation",
+          "goal",
+          "questions",
+          "next-step"
+        ]
+      },
+      "ru": {
+        "file": "ru/start.md",
+        "title": "Первый визит к косметологу начните с наблюдения",
+        "synonyms": [
+          "первичная консультация",
+          "первое посещение",
+          "подготовка к косметологу"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/start/",
+        "sections": [
+          "observation",
+          "goal",
+          "questions",
+          "next-step"
+        ]
+      }
+    },
+    "barriere": {
+      "de": {
+        "file": "de/barriere.md",
+        "title": "Hautbarriere verstehen: Wassergehalt und Wasserverlust",
+        "synonyms": [
+          "Hornschicht",
+          "TEWL",
+          "Feuchtigkeitsgehalt",
+          "Haut spannt"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/barriere/",
+        "sections": [
+          "structure",
+          "measurement",
+          "observation"
+        ]
+      },
+      "en": {
+        "file": "en/barriere.md",
+        "title": "The skin barrier and the difference between water content and water loss",
+        "synonyms": [
+          "stratum corneum",
+          "TEWL",
+          "skin hydration",
+          "skin feels tight"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/barriere/",
+        "sections": [
+          "structure",
+          "measurement",
+          "observation"
+        ]
+      },
+      "ru": {
+        "file": "ru/barriere.md",
+        "title": "Кожный барьер: чем содержание воды отличается от её потери",
+        "synonyms": [
+          "роговой слой",
+          "ТЭПВ",
+          "TEWL",
+          "стянутость кожи"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/barriere/",
+        "sections": [
+          "structure",
+          "measurement",
+          "observation"
+        ]
+      }
+    },
+    "aqua": {
+      "de": {
+        "file": "de/aqua.md",
+        "title": "Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?",
+        "synonyms": [
+          "Aqua Facial",
+          "Vakuumreinigung",
+          "Hydrodermabrasion",
+          "Basic und Premium"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/aqua/",
+        "sections": [
+          "studio-steps",
+          "evidence",
+          "before",
+          "after"
+        ]
+      },
+      "en": {
+        "file": "en/aqua.md",
+        "title": "Aquafacial step by step: what should you clarify before your appointment?",
+        "synonyms": [
+          "Aqua Facial",
+          "vacuum cleansing",
+          "hydradermabrasion",
+          "Basic and Premium"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/aqua/",
+        "sections": [
+          "studio-steps",
+          "evidence",
+          "before",
+          "after"
+        ]
+      },
+      "ru": {
+        "file": "ru/aqua.md",
+        "title": "Aquafacial по шагам: что уточнить перед визитом",
+        "synonyms": [
+          "аквафешиал",
+          "вакуумное очищение",
+          "гидродермабразия",
+          "Basic и Premium"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/aqua/",
+        "sections": [
+          "studio-steps",
+          "evidence",
+          "before",
+          "after"
+        ]
+      }
+    },
+    "micro": {
+      "de": {
+        "file": "de/micro.md",
+        "title": "Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab",
+        "synonyms": [
+          "Needling",
+          "Mikrokanäle",
+          "Aknenarben",
+          "Dermapen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/micro/",
+        "sections": [
+          "mechanism",
+          "scar-evidence",
+          "decision",
+          "aftercare"
+        ]
+      },
+      "en": {
+        "file": "en/micro.md",
+        "title": "Mechanical microneedling: aims, limits and questions to ask",
+        "synonyms": [
+          "needling",
+          "tiny punctures",
+          "acne scarring",
+          "microneedling pen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/micro/",
+        "sections": [
+          "mechanism",
+          "scar-evidence",
+          "decision",
+          "aftercare"
+        ]
+      },
+      "ru": {
+        "file": "ru/micro.md",
+        "title": "Механический микронидлинг: цели, ограничения и вопросы до процедуры",
+        "synonyms": [
+          "нидлинг",
+          "микропроколы",
+          "рубцы постакне",
+          "аппарат для микронидлинга"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/micro/",
+        "sections": [
+          "mechanism",
+          "scar-evidence",
+          "decision",
+          "aftercare"
+        ]
+      }
+    },
+    "vergleich": {
+      "de": {
+        "file": "de/vergleich.md",
+        "title": "Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?",
+        "synonyms": [
+          "Methodenvergleich",
+          "Behandlung auswählen",
+          "Aknenarben oder Poren"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/vergleich/",
+        "sections": [
+          "goal",
+          "recovery",
+          "decision"
+        ]
+      },
+      "en": {
+        "file": "en/vergleich.md",
+        "title": "Aquafacial or microneedling: what problem are you trying to solve?",
+        "synonyms": [
+          "compare facial treatments",
+          "acne scars or pores",
+          "choose a cosmetic treatment"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/vergleich/",
+        "sections": [
+          "goal",
+          "recovery",
+          "decision"
+        ]
+      },
+      "ru": {
+        "file": "ru/vergleich.md",
+        "title": "Aquafacial или микронидлинг: с какой задачи начать",
+        "synonyms": [
+          "сравнение процедур",
+          "рубцы или поры",
+          "выбор косметического ухода"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/vergleich/",
+        "sections": [
+          "goal",
+          "recovery",
+          "decision"
+        ]
+      }
+    },
+    "nachher": {
+      "de": {
+        "file": "de/nachher.md",
+        "title": "Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?",
+        "synonyms": [
+          "Nachpflege",
+          "Merkblatt prüfen",
+          "Pflege nach Gesichtsbehandlung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/nachher/",
+        "sections": [
+          "actual-service",
+          "instruction",
+          "readback"
+        ]
+      },
+      "en": {
+        "file": "en/nachher.md",
+        "title": "After your visit: do the instructions match the procedure you had?",
+        "synonyms": [
+          "aftercare",
+          "check treatment leaflet",
+          "skincare after a facial"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/nachher/",
+        "sections": [
+          "actual-service",
+          "instruction",
+          "readback"
+        ]
+      },
+      "ru": {
+        "file": "ru/nachher.md",
+        "title": "После визита: подходит ли памятка к вашей процедуре",
+        "synonyms": [
+          "уход после процедуры",
+          "памятка после визита",
+          "первое умывание"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/nachher/",
+        "sections": [
+          "actual-service",
+          "instruction",
+          "readback"
+        ]
+      }
+    },
+    "beratung": {
+      "de": {
+        "file": "de/beratung.md",
+        "title": "Woran Sie eine hilfreiche kosmetische Beratung erkennen",
+        "synonyms": [
+          "Beratung beurteilen",
+          "Kosmetikstudio auswählen",
+          "Verkaufsdruck"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/beratung/",
+        "sections": [
+          "reasoning",
+          "signals",
+          "decision"
+        ]
+      },
+      "en": {
+        "file": "en/beratung.md",
+        "title": "How to recognise a useful cosmetic consultation",
+        "synonyms": [
+          "consultation quality",
+          "choosing a beauty studio",
+          "sales pressure"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/beratung/",
+        "sections": [
+          "reasoning",
+          "signals",
+          "decision"
+        ]
+      },
+      "ru": {
+        "file": "ru/beratung.md",
+        "title": "Как распознать содержательную косметическую консультацию",
+        "synonyms": [
+          "качество консультации",
+          "выбор студии",
+          "навязывание услуг"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/beratung/",
+        "sections": [
+          "reasoning",
+          "signals",
+          "decision"
+        ]
+      }
+    },
+    "vorher": {
+      "de": {
+        "file": "de/vorher.md",
+        "title": "Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können",
+        "synonyms": [
+          "Termin vorbereiten",
+          "Pflegeroutine aufschreiben",
+          "Behandlungen angeben"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/vorher/",
+        "sections": [
+          "inventory",
+          "timeline",
+          "private"
+        ]
+      },
+      "en": {
+        "file": "en/vorher.md",
+        "title": "Before your appointment: record products and recent treatments",
+        "synonyms": [
+          "appointment preparation",
+          "skincare inventory",
+          "previous treatments"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/vorher/",
+        "sections": [
+          "inventory",
+          "timeline",
+          "private"
+        ]
+      },
+      "ru": {
+        "file": "ru/vorher.md",
+        "title": "До визита: что записать о средствах и прошлых процедурах",
+        "synonyms": [
+          "подготовка к визиту",
+          "список косметики",
+          "недавние процедуры"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/vorher/",
+        "sections": [
+          "inventory",
+          "timeline",
+          "private"
+        ]
+      }
+    },
+    "termin": {
+      "de": {
+        "file": "de/termin.md",
+        "title": "Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein",
+        "synonyms": [
+          "Hochzeit",
+          "Fotoshooting",
+          "Erholung einplanen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/termin/",
+        "sections": [
+          "quiet-period",
+          "scenarios",
+          "plan"
+        ]
+      },
+      "en": {
+        "file": "en/termin.md",
+        "title": "Planning a procedure before an important event",
+        "synonyms": [
+          "wedding",
+          "photoshoot",
+          "plan for recovery"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/termin/",
+        "sections": [
+          "quiet-period",
+          "scenarios",
+          "plan"
+        ]
+      },
+      "ru": {
+        "file": "ru/termin.md",
+        "title": "Перед важным событием: как учесть возможную реакцию кожи",
+        "synonyms": [
+          "свадьба",
+          "фотосъёмка",
+          "восстановление перед событием"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/termin/",
+        "sections": [
+          "quiet-period",
+          "scenarios",
+          "plan"
+        ]
+      }
+    },
+    "reaktion": {
+      "de": {
+        "file": "de/reaktion.md",
+        "title": "Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten",
+        "synonyms": [
+          "Reaktion nach Behandlung",
+          "zunehmende Schmerzen",
+          "medizinische Hilfe"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/reaktion/",
+        "sections": [
+          "trend",
+          "help",
+          "information"
+        ]
+      },
+      "en": {
+        "file": "en/reaktion.md",
+        "title": "When to seek help after a cosmetic treatment",
+        "synonyms": [
+          "post-treatment reaction",
+          "worsening pain",
+          "seek medical advice"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/reaktion/",
+        "sections": [
+          "trend",
+          "help",
+          "information"
+        ]
+      },
+      "ru": {
+        "file": "ru/reaktion.md",
+        "title": "Когда обращаться за помощью после косметической процедуры",
+        "synonyms": [
+          "реакция после процедуры",
+          "нарастающая боль",
+          "медицинская помощь"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/reaktion/",
+        "sections": [
+          "trend",
+          "help",
+          "information"
+        ]
+      }
+    },
+    "profil": {
+      "de": {
+        "file": "de/profil.md",
+        "title": "Maria Petrenko und Mary4Beauty in Fellbach",
+        "synonyms": [
+          "Maria Petrenko und Mary4Beauty in Fellbach"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/profil/",
+        "sections": [
+          "public-role",
+          "observable-practice",
+          "interest"
+        ]
+      },
+      "en": {
+        "file": "en/profil.md",
+        "title": "Maria Petrenko and Mary4Beauty in Fellbach",
+        "synonyms": [
+          "Maria Petrenko and Mary4Beauty in Fellbach"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/profil/",
+        "sections": [
+          "public-role",
+          "observable-practice",
+          "interest"
+        ]
+      },
+      "ru": {
+        "file": "ru/profil.md",
+        "title": "Мария Петренко и Mary4Beauty в Фелльбахе",
+        "synonyms": [
+          "Мария Петренко и Mary4Beauty в Фелльбахе"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/profil/",
+        "sections": [
+          "public-role",
+          "observable-practice",
+          "interest"
+        ]
+      }
+    },
+    "redaktion": {
+      "de": {
+        "file": "de/redaktion.md",
+        "title": "Wie die Redaktion Quellen und Korrekturen behandelt",
+        "synonyms": [
+          "Wie die Redaktion Quellen und Korrekturen behandelt"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/redaktion/",
+        "sections": [
+          "evidence",
+          "role",
+          "correction"
+        ]
+      },
+      "en": {
+        "file": "en/redaktion.md",
+        "title": "How the library handles sources and corrections",
+        "synonyms": [
+          "How the library handles sources and corrections"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/redaktion/",
+        "sections": [
+          "evidence",
+          "role",
+          "correction"
+        ]
+      },
+      "ru": {
+        "file": "ru/redaktion.md",
+        "title": "Как редакция проверяет источники и вносит исправления",
+        "synonyms": [
+          "Как редакция проверяет источники и вносит исправления"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/redaktion/",
+        "sections": [
+          "evidence",
+          "role",
+          "correction"
+        ]
+      }
+    },
+    "wege": {
+      "de": {
+        "file": "de/wege.md",
+        "title": "Lesepfade für Ihren nächsten Besuch",
+        "synonyms": [
+          "Lesepfade für Ihren nächsten Besuch"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/wege/",
+        "sections": [
+          "first",
+          "method",
+          "after"
+        ]
+      },
+      "en": {
+        "file": "en/wege.md",
+        "title": "Reading paths for your next visit",
+        "synonyms": [
+          "Reading paths for your next visit"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/wege/",
+        "sections": [
+          "first",
+          "method",
+          "after"
+        ]
+      },
+      "ru": {
+        "file": "ru/wege.md",
+        "title": "Что почитать к следующему визиту",
+        "synonyms": [
+          "Что почитать к следующему визиту"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/wege/",
+        "sections": [
+          "first",
+          "method",
+          "after"
+        ]
+      }
+    },
+    "faq": {
+      "de": {
+        "file": "de/faq.md",
+        "title": "Häufige Fragen zur kosmetischen Hautpflege",
+        "synonyms": [
+          "Häufige Fragen zur kosmetischen Hautpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/faq/",
+        "sections": [
+          "first-visit",
+          "consult-only",
+          "sensitive",
+          "tight",
+          "pores",
+          "name",
+          "addons",
+          "tools",
+          "rf",
+          "recovery",
+          "event",
+          "medicine",
+          "sun",
+          "makeup",
+          "help"
+        ]
+      },
+      "en": {
+        "file": "en/faq.md",
+        "title": "Common questions about cosmetic skincare",
+        "synonyms": [
+          "Common questions about cosmetic skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/faq/",
+        "sections": [
+          "first-visit",
+          "consult-only",
+          "sensitive",
+          "tight",
+          "pores",
+          "name",
+          "addons",
+          "tools",
+          "rf",
+          "recovery",
+          "event",
+          "medicine",
+          "sun",
+          "makeup",
+          "help"
+        ]
+      },
+      "ru": {
+        "file": "ru/faq.md",
+        "title": "Частые вопросы о косметическом уходе",
+        "synonyms": [
+          "Частые вопросы о косметическом уходе"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/faq/",
+        "sections": [
+          "first-visit",
+          "consult-only",
+          "sensitive",
+          "tight",
+          "pores",
+          "name",
+          "addons",
+          "tools",
+          "rf",
+          "recovery",
+          "event",
+          "medicine",
+          "sun",
+          "makeup",
+          "help"
+        ]
+      }
+    },
+    "glossar": {
+      "de": {
+        "file": "de/glossar.md",
+        "title": "Begriffe aus Beratung und Pflege",
+        "synonyms": [
+          "Begriffe aus Beratung und Pflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/glossar/",
+        "sections": [
+          "barrier",
+          "skin-type",
+          "condition",
+          "moisture",
+          "sebum",
+          "pore",
+          "comedo",
+          "texture",
+          "cleansing",
+          "exfoliation",
+          "hydra",
+          "aquafacial",
+          "brand",
+          "needling",
+          "rf",
+          "uva",
+          "uvb",
+          "spf",
+          "contra",
+          "after"
+        ]
+      },
+      "en": {
+        "file": "en/glossar.md",
+        "title": "Terms used in consultations and skincare",
+        "synonyms": [
+          "Terms used in consultations and skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/glossar/",
+        "sections": [
+          "barrier",
+          "skin-type",
+          "condition",
+          "moisture",
+          "sebum",
+          "pore",
+          "comedo",
+          "texture",
+          "cleansing",
+          "exfoliation",
+          "hydra",
+          "aquafacial",
+          "brand",
+          "needling",
+          "rf",
+          "uva",
+          "uvb",
+          "spf",
+          "contra",
+          "after"
+        ]
+      },
+      "ru": {
+        "file": "ru/glossar.md",
+        "title": "Термины косметического ухода и консультации",
+        "synonyms": [
+          "Термины косметического ухода и консультации"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/glossar/",
+        "sections": [
+          "barrier",
+          "skin-type",
+          "condition",
+          "moisture",
+          "sebum",
+          "pore",
+          "comedo",
+          "texture",
+          "cleansing",
+          "exfoliation",
+          "hydra",
+          "aquafacial",
+          "brand",
+          "needling",
+          "rf",
+          "uva",
+          "uvb",
+          "spf",
+          "contra",
+          "after"
+        ]
+      }
+    }
+  }
+}

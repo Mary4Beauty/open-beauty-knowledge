@@ -1,0 +1,49 @@
+# Reading paths for your next visit
+
+Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
+
+wege · en · 0.2.0
+
+Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
+
+[Skin knowledge for everyday care](https://mary4beauty.github.io/open-beauty-knowledge/en/wege/)
+
+<a id="first"></a>
+
+## Before the first conversation
+
+Start with the first-visit chapter and the preparation checklist. Name one goal and record how your skin behaves in a specific situation. Then use the consultation chapter to see what sort of answer would help with a decision.
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+<a id="method"></a>
+
+## If you are considering a procedure
+
+The comparison of Aquafacial and microneedling starts with the different goals they address. Open the relevant procedure page for questions about the device, steps or recovery. If an event is coming up, read the chapter on scheduling too.
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+<a id="after"></a>
+
+## If you are already at home
+
+Check the aftercare instructions against the procedure you actually received. If symptoms are getting worse or spreading, go straight to the chapter on reactions and seeking help.
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+## Read next
+
+[Start your first skincare consultation with an observation](start.md)
+
+[Before your appointment: record products and recent treatments](vorher.md)
+
+[Aquafacial or microneedling: what problem are you trying to solve?](vergleich.md)
+
+[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+
+[Mechanical microneedling: aims, limits and questions to ask](micro.md)
+
+[After your visit: do the instructions match the procedure you had?](nachher.md)
+
+[When to seek help after a cosmetic treatment](reaktion.md)
