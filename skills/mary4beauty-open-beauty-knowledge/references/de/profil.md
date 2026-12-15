@@ -2,7 +2,7 @@
 
 Mary4Beauty ist ein Kosmetikstudio in Fellbach bei Stuttgart. Hier erfahren Sie, welche Angaben zu Maria Petrenko und zur Beratung das Studio öffentlich macht.
 
-profil · de · 0.2.0
+profil · de · 0.3.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

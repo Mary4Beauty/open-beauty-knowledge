@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.2.0
+glossar · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -26,7 +26,7 @@ A broad description of recurring features, such as a tendency to shine. How your
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
 
-[The skin barrier and the difference between water content and water loss](barriere.md)
+[Skin type or current skin condition? A simple observation diary](hauttyp.md)
 
 <a id="condition"></a>
 
@@ -36,7 +36,7 @@ A snapshot that can change with surroundings, products or recent exposure. It ca
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
 
-[Before your appointment: record products and recent treatments](vorher.md)
+[Skin type or current skin condition? A simple observation diary](hauttyp.md)
 
 <a id="moisture"></a>
 
@@ -46,7 +46,7 @@ Little water held in the outer skin layer. How much is present differs from how 
 
 [Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Source language en)
 
-[The skin barrier and the difference between water content and water loss](barriere.md)
+[Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
 
 <a id="sebum"></a>
 
@@ -56,7 +56,7 @@ An oily secretion that reaches the surface from sebaceous glands. Shine does not
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Why skin can look shiny and feel tight at the same time](talg.md)
 
 <a id="pore"></a>
 
@@ -66,7 +66,7 @@ In facial skincare, usually the visible opening of a hair follicle. Lighting and
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Visible pores: how lighting changes a comparison](poren.md)
 
 <a id="comedo"></a>
 
@@ -76,7 +76,7 @@ A blocked hair follicle that can be open or closed. A visible pore can also be u
 
 [NHS · Acne symptoms](https://www.nhs.uk/Conditions/Acne/) (Source language en)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Sebaceous filaments or blackheads: which spots need attention?](filamente.md)
 
 <a id="texture"></a>
 
@@ -86,7 +86,7 @@ Surface structure such as visible unevenness. Shine and colour also affect what 
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
-[Aquafacial or microneedling: what problem are you trying to solve?](vergleich.md)
+[Visible pores: how lighting changes a comparison](poren.md)
 
 <a id="cleansing"></a>
 
@@ -221,3 +221,13 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 [Mechanical microneedling: aims, limits and questions to ask](micro.md)
 
 [After your visit: do the instructions match the procedure you had?](nachher.md)
+
+[Skin type or current skin condition? A simple observation diary](hauttyp.md)
+
+[Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
+
+[Why skin can look shiny and feel tight at the same time](talg.md)
+
+[Visible pores: how lighting changes a comparison](poren.md)
+
+[Sebaceous filaments or blackheads: which spots need attention?](filamente.md)

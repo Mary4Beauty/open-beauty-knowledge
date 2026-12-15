@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "date": "2026-12-15",
   "categories": {
     "consultation": {
@@ -21,6 +21,11 @@
       "de": "Lesepfade und Hintergrund",
       "en": "Reading paths and background",
       "ru": "Маршруты и справочная информация"
+    },
+    "observations": {
+      "de": "Haut beobachten",
+      "en": "Observing your skin",
+      "ru": "Наблюдаем за кожей"
     }
   },
   "chapters": [
@@ -37,7 +42,9 @@
       "related": [
         "barriere",
         "vorher",
-        "beratung"
+        "beratung",
+        "hauttyp",
+        "sensibel"
       ],
       "locales": {
         "de": {
@@ -258,7 +265,10 @@
       "related": [
         "start",
         "vorher",
-        "vergleich"
+        "vergleich",
+        "feuchte",
+        "talg",
+        "sensibel"
       ],
       "locales": {
         "de": {
@@ -466,7 +476,9 @@
       "related": [
         "vergleich",
         "nachher",
-        "barriere"
+        "barriere",
+        "poren",
+        "filamente"
       ],
       "locales": {
         "de": {
@@ -691,7 +703,9 @@
       "related": [
         "vergleich",
         "reaktion",
-        "vorher"
+        "vorher",
+        "aknespuren",
+        "pigment"
       ],
       "role": "editorial",
       "locales": {
@@ -950,7 +964,8 @@
         "aqua",
         "micro",
         "termin",
-        "barriere"
+        "barriere",
+        "aknespuren"
       ],
       "role": "editorial",
       "locales": {
@@ -1583,7 +1598,9 @@
         "beratung",
         "barriere",
         "micro",
-        "termin"
+        "termin",
+        "hauttyp",
+        "roetung"
       ],
       "role": "editorial",
       "locales": {
@@ -2186,6 +2203,2356 @@
         }
       },
       "reviewed": "2026-12-15"
+    },
+    {
+      "id": "hauttyp",
+      "category": "observations",
+      "sections": [
+        "two-rows",
+        "observation",
+        "interpret",
+        "appointment"
+      ],
+      "related": [
+        "feuchte",
+        "talg",
+        "sensibel",
+        "start"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch",
+          "summary": "Der Hauttyp fasst Eigenschaften zusammen, die Ihnen wiederholt auffallen. Der Hautzustand beschreibt, wie die Haut gerade aussieht und sich anfühlt. Ein einfaches Tagebuch macht deutlich, welche Beobachtungen öfter auftreten und welche mit einer bestimmten Situation zusammenhängen.",
+          "synonyms": [
+            "Hauttyp erkennen",
+            "Hauttagebuch",
+            "Mischhaut beobachten"
+          ],
+          "sections": [
+            {
+              "id": "two-rows",
+              "heading": "Schreiben Sie zwei Zeilen statt eines Etiketts",
+              "paragraphs": [
+                "Trennen Sie „Was beobachte ich häufiger?“ von „Was ist heute anders?“. Ein Beispiel für die erste Zeile wäre „Nase und Stirn glänzen an vielen Nachmittagen; die Wangen bleiben matt“. In der zweiten könnte stehen „Heute fühlen sich die Wangen nach dem Radfahren im Wind rau an“. Aus beiden Beschreibungen kann eine Mischhaut-Routine als Gesprächsidee entstehen. Das raue Gefühl braucht dennoch eine eigene Einordnung.",
+                "Pflegebegriffe helfen bei der Vorauswahl. Die AAD unterscheidet in ihrer Orientierung etwa sichtbaren Glanz und trockene Bereiche. Keine dieser Kategorien gibt automatisch vor, welches Produkt oder welche Intensität einer Behandlung Sie vertragen."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "observation",
+              "heading": "Erfassen Sie Stelle, Zeitpunkt und Umstände",
+              "paragraphs": [
+                "Beobachten Sie einige Tage während Ihrer üblichen Routine, ohne für den Test einzelne Produkte wegzulassen oder neue einzuführen. Schreiben Sie dazu, zu welcher Tageszeit und in welchem Abstand zur Reinigung Ihnen etwas auffällt. Betrachten Sie dieselbe Region möglichst bei ähnlichem Licht. Für ein Hautgefühl wie Brennen reicht eine Beschreibung in Worten.",
+                "Eine Zeile könnte lauten: „Abends, halbe Stunde nach der üblichen Reinigung, beide Wangen trockenes Gefühl, Stirn glänzt; lange im beheizten Büro.“ Bei einer untypischen Situation wie Sport, Reise, Wind oder einer neuen Creme genügt ein kurzer Zusatz."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "interpret",
+              "heading": "Vergleichen Sie Beobachtungen mit ähnlichem Kontext",
+              "paragraphs": [
+                "Schauen Sie zunächst, ob dieselbe Stelle unter vergleichbaren Umständen wieder ähnlich wirkt. Wenn Unterschiede nur mit einem anderen Licht oder nach einem neuen Produkt auftreten, behalten Sie diese Information beim Vergleich bei. Die Beobachtung legt eine Rückfrage nahe. Sie beweist weder einen Auslöser noch einen unveränderlichen Hauttyp.",
+                "Juckreiz, sichtbare Entzündung oder anhaltende Beschwerden sind eine andere Ausgangslage als die kosmetische Frage nach Glanz oder Komfort. Lassen Sie solche Beschwerden bei Bedarf medizinisch einordnen, statt sie in eine Typenkategorie zu drängen."
+              ],
+              "citations": [
+                "bund"
+              ]
+            },
+            {
+              "id": "appointment",
+              "heading": "Nehmen Sie zwei typische Beispiele mit",
+              "paragraphs": [
+                "Für eine Pflegeberatung genügen oft ein typischer Eintrag und ein Eintrag zu einer spürbaren Veränderung. Fragen Sie: „Welchen Schritt würden Sie mit Blick auf die wiederkehrende Beobachtung zuerst besprechen?“ Sie können danach einen Vorschlag daran messen, ob er zur beschriebenen Region, Situation und Empfindung passt."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/hauttyp-und-hautzustand-1023",
+              "language": "de",
+              "label": "Mary4Beauty · Hauttyp und Hautzustand: Beschreibungen der Haut verstehen"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
+              "language": "en",
+              "label": "American Academy of Dermatology · Skin care on a budget"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        },
+        "en": {
+          "title": "Skin type or current skin condition? A simple observation diary",
+          "summary": "Skin type groups features you notice repeatedly. Current skin condition describes how the skin looks and feels at the moment. A simple diary distinguishes recurring observations from changes you notice in particular situations.",
+          "synonyms": [
+            "identify skin type",
+            "skin diary",
+            "combination skin observations"
+          ],
+          "sections": [
+            {
+              "id": "two-rows",
+              "heading": "Write two lines instead of choosing one label",
+              "paragraphs": [
+                "Separate “What do I notice often?” from “What is different today?”. The first might say, “My nose and forehead look shiny most afternoons, while my cheeks stay matte.” The second might say, “Today my cheeks feel rough after cycling in the wind.” Together those observations may prompt a discussion of combination skin, while the rough feeling still deserves its own question.",
+                "Skincare terms can help you narrow down options. The AAD's guide distinguishes signs such as visible shine and dry areas. These categories cannot determine which product or treatment intensity you will tolerate."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "observation",
+              "heading": "Record the location, timing and circumstances",
+              "paragraphs": [
+                "Observe for several days during your usual routine without skipping products or introducing new ones as part of the exercise. Write down when you noticed the change and how long it had been since you washed. Look at the same area in similar lighting when possible. A written description is enough for sensations such as stinging.",
+                "A diary entry could read, “Evening, half an hour after my usual cleanse. Both cheeks feel dry, forehead shines. Spent a long time in a heated office.” Note any unusual circumstances, such as exercise, travel, wind or a new cream."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "interpret",
+              "heading": "Compare observations that share a context",
+              "paragraphs": [
+                "First see whether the same area behaves similarly under comparable conditions. If a change appears only in different lighting or after a new product, keep that context in the comparison. The observation can suggest a question. It cannot prove the cause or establish a permanent skin type.",
+                "Itching, visible inflammation and persistent symptoms raise different concerns from shine or comfort. Seek medical assessment as appropriate instead of trying to assign those symptoms to a skin type."
+              ],
+              "citations": [
+                "bund"
+              ]
+            },
+            {
+              "id": "appointment",
+              "heading": "Bring two useful examples to the conversation",
+              "paragraphs": [
+                "One typical entry and one entry that shows a noticeable change may be enough for a skincare consultation. Ask, “Which step would you discuss first given this recurring observation?” Then check whether the proposal fits the area, the situation and what you felt."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "language": "en",
+              "label": "Mary4Beauty · Skin type and skin condition: understanding the descriptions",
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/hauttyp-und-hautzustand-1023"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
+              "language": "en",
+              "label": "American Academy of Dermatology · Skin care on a budget"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        },
+        "ru": {
+          "title": "Тип или текущее состояние кожи? Простой дневник наблюдений",
+          "summary": "Тип кожи обобщает признаки, которые вы замечаете регулярно. Текущее состояние описывает вид кожи и ощущения прямо сейчас. Дневник помогает отличить повторяющиеся наблюдения от изменений в конкретных обстоятельствах.",
+          "synonyms": [
+            "как определить тип кожи",
+            "дневник кожи",
+            "наблюдения за комбинированной кожей"
+          ],
+          "sections": [
+            {
+              "id": "two-rows",
+              "heading": "Запишите две строки вместо одного ярлыка",
+              "paragraphs": [
+                "Разделите вопросы «Что я замечаю часто?» и «Что сегодня отличается?». Пример первой строки: «После обеда часто блестят нос и лоб, а щёки остаются матовыми». Пример второй: «Сегодня после поездки на велосипеде в ветреную погоду щёки кажутся шероховатыми». Вместе эти наблюдения могут стать поводом обсудить комбинированную кожу. Шероховатость при этом требует отдельного вопроса.",
+                "Термины ухода помогают сузить выбор. В рекомендациях Американской академии дерматологии среди прочего описаны видимый блеск и сухие участки. По такой категории нельзя заранее определить, как вы перенесёте средство или интенсивность процедуры."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "observation",
+              "heading": "Укажите участок, время и обстоятельства",
+              "paragraphs": [
+                "Понаблюдайте за кожей несколько дней при привычном уходе, не отменяя и не добавляя средства ради эксперимента. Записывайте время наблюдения и сколько прошло после умывания. По возможности оценивайте один и тот же участок при похожем освещении. Для ощущения жжения достаточно словесного описания.",
+                "Строка дневника может выглядеть так: «Вечером, через полчаса после обычного умывания. Ощущение сухости на обеих щеках, лоб блестит. Долго была в отапливаемом офисе». Необычные обстоятельства, например тренировку, поездку, ветер или новый крем, отметьте отдельно."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "interpret",
+              "heading": "Сравнивайте наблюдения в похожих условиях",
+              "paragraphs": [
+                "Посмотрите, повторяется ли признак на том же участке при схожих обстоятельствах. Если разница заметна только при другом свете или после нового средства, учитывайте этот контекст. Наблюдение помогает поставить вопрос. Оно не доказывает причину и не определяет тип кожи раз и навсегда.",
+                "Зуд, видимое воспаление и стойкие жалобы отличаются от косметического вопроса о блеске или комфорте. При необходимости обсудите их с врачом, не пытаясь объяснить все проявления одним типом кожи."
+              ],
+              "citations": [
+                "bund"
+              ]
+            },
+            {
+              "id": "appointment",
+              "heading": "Возьмите на консультацию два примера",
+              "paragraphs": [
+                "Часто достаточно одной обычной записи и одной записи о заметном изменении. Спросите: «С какого шага вы предложили бы начать с учётом этого повторяющегося признака?» Затем проверьте, относится ли совет к указанному участку, обстоятельствам и ощущениям."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "language": "ru",
+              "label": "Mary4Beauty · Тип и состояние кожи: как понимать описания",
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/hauttyp-und-hautzustand-1023"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
+              "language": "en",
+              "label": "American Academy of Dermatology · Skin care on a budget"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "feuchte",
+      "category": "observations",
+      "sections": [
+        "language",
+        "examples",
+        "choice",
+        "medical"
+      ],
+      "related": [
+        "barriere",
+        "hauttyp",
+        "talg",
+        "sensibel"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen",
+          "summary": "„Trocken“ kann Schuppung, Rauheit oder Spannungsgefühl beschreiben. „Feuchtigkeitsarm“ lenkt den Blick auf Wasser. Die Begriffe geben noch keine Diagnose oder eindeutige Ursache vor. Entscheidend für die nächste Pflegefrage sind Ort, Dauer und Begleitsymptome.",
+          "synonyms": [
+            "trockene Haut",
+            "dehydriert",
+            "Feuchtigkeitsmangel",
+            "schuppige Wangen"
+          ],
+          "sections": [
+            {
+              "id": "language",
+              "heading": "Prüfen Sie, wie der Begriff gebraucht wird",
+              "paragraphs": [
+                "Eine Packung, die „feuchtigkeitsarme Haut“ nennt, beschreibt in der Regel, für wen das Produkt gedacht ist. Sie sagt nicht, dass bei Ihnen tatsächlich ein bestimmter Wassergehalt gemessen wurde. In einer ärztlichen Einordnung von trockener Haut kann dagegen von Xerosis cutis die Rede sein. Dort können verminderte oder veränderte Hautlipide und wasserbindende Stoffe zusammen eine Rolle spielen.",
+                "Das Positionspapier von Augustin und Kollegen richtet sich an die medizinische Versorgung bei Xerosis. Es beschreibt verschiedene Mechanismen und leitet daraus fachliche Empfehlungen ab. Die Produktkategorie im Laden lässt sich dadurch nicht als individueller Befund lesen."
+              ],
+              "citations": [
+                "studio",
+                "position"
+              ]
+            },
+            {
+              "id": "examples",
+              "heading": "Spielen Sie zwei Beispiele durch",
+              "paragraphs": [
+                "Beispiel A: Die Haut an beiden Wangen wirkt über mehrere Tage rau und schuppig, auch vor der Reinigung. Beispiel B: Das Gesicht glänzt nachmittags, die Haut fühlt sich aber kurz nach dem Waschen auf den Wangen straff an. Beide Personen könnten sagen: „Meine Haut fühlt sich trocken an.“ Die zweite Beschreibung enthält zusätzlich eine zeitlich und örtlich begrenzte Beobachtung.",
+                "Befragen Sie in beiden Fällen die Routine. Hat sich das Reinigungsmittel geändert? Spielt trockene Heizungsluft eine Rolle? Hält das Gefühl nur kurz an oder stört es unabhängig vom Waschen? Die Antworten führen zu konkreteren Rückfragen, ohne einzelne Merkmale als sicheren Hinweis auf eine Ursache zu behandeln."
+              ],
+              "citations": [
+                "position",
+                "bund"
+              ]
+            },
+            {
+              "id": "choice",
+              "heading": "Machen Sie die gewünschte Wirkung konkret",
+              "paragraphs": [
+                "Fragen Sie, ob es um ein angenehmeres Hautgefühl, bessere Wasserbindung oder weniger Wasserverlust gehen soll. In einer Rezeptur können feuchtigkeitsbindende Stoffe mit Lipiden oder filmbildenden Zutaten kombiniert sein. Ein sofort angenehmes Hautgefühl kann für Sie wichtig sein. Es zeigt für sich allein keine gemessene Verbesserung der Barriere.",
+                "Nehmen Sie bei einer Empfehlung den Namen des Produkts und seinen vorgesehenen Zweck mit. Sie können beim nächsten Gespräch sagen, ob sich das konkrete Problem verändert hat, etwa die Dauer des Spannungsgefühls nach der gewohnten Reinigung."
+              ],
+              "citations": [
+                "position",
+                "studio"
+              ]
+            },
+            {
+              "id": "medical",
+              "heading": "Erkennen Sie die Grenze der kosmetischen Frage",
+              "paragraphs": [
+                "Wenn Beschwerden anhalten, die Haut schmerzt, stark juckt, entzündet ist oder nässt, ist eine ärztliche Einordnung sinnvoll. Notieren Sie, seit wann das Problem besteht und welche Mittel bereits angewendet wurden. Das Gespräch beginnt damit bei den Beschwerden, ohne sich auf die Bezeichnung auf der Packung zu stützen."
+              ],
+              "citations": [
+                "bund"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/trockene-und-feuchtigkeitsarme-haut-1001",
+              "language": "de",
+              "label": "Mary4Beauty · Trockene und feuchtigkeitsarme Haut verstehen | Mary4Beauty"
+            },
+            "position": {
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906",
+              "language": "en",
+              "label": "Augustin et al. · Position paper on xerosis cutis"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        },
+        "en": {
+          "title": "Dry or dehydrated skin? How to interpret two similar labels",
+          "summary": "“Dry” can describe flaking, roughness or tightness. “Dehydrated” draws attention to water. Neither label identifies a diagnosis or a particular cause. Where it happens, how long it lasts and what other symptoms are present matter for your next skincare question.",
+          "synonyms": [
+            "dry skin",
+            "dehydrated skin",
+            "low skin moisture",
+            "flaky cheeks"
+          ],
+          "sections": [
+            {
+              "id": "language",
+              "heading": "Check how the term is being used",
+              "paragraphs": [
+                "A product label mentioning “dehydrated skin” usually describes who the product is intended for. It does not show that anyone measured the water content of your skin. A clinician may use the term xerosis cutis when assessing dry skin. Changes or deficiencies in skin lipids and water-binding substances can both play a part.",
+                "The position paper by Augustin and colleagues is intended for the clinical management of xerosis. It discusses several mechanisms and makes professional recommendations. That guidance does not turn a retail product label into a finding about your skin."
+              ],
+              "citations": [
+                "studio",
+                "position"
+              ]
+            },
+            {
+              "id": "examples",
+              "heading": "Work through two examples",
+              "paragraphs": [
+                "Example A: Both cheeks look rough and flaky for several days, including before cleansing. Example B: The face shines in the afternoon, but the cheeks feel tight shortly after washing. Either person might say, “My skin feels dry.” The second description also pinpoints a time and area.",
+                "In both cases, ask what has changed in the routine. Are you using a different cleanser? Have you been in dry heated rooms? Does the feeling pass quickly or persist independent of washing? The answers give you better follow-up questions without treating a single feature as proof of the cause."
+              ],
+              "citations": [
+                "position",
+                "bund"
+              ]
+            },
+            {
+              "id": "choice",
+              "heading": "Be specific about what you want the product to do",
+              "paragraphs": [
+                "Ask whether the intended outcome is more comfortable skin, more water held in the outer layer or less water lost. A formula can combine water-binding ingredients with lipids or film-forming ingredients. Immediate comfort can matter to you. By itself it does not demonstrate a measurable improvement in barrier function.",
+                "Write down the recommended product and its intended purpose. At the next conversation, you can explain whether the original problem changed, such as how long tightness lasts after your usual wash."
+              ],
+              "citations": [
+                "position",
+                "studio"
+              ]
+            },
+            {
+              "id": "medical",
+              "heading": "Recognise when the concern needs medical assessment",
+              "paragraphs": [
+                "If symptoms persist or your skin is painful, significantly itchy, inflamed or weeping, seek medical assessment. Note when the problem began and which products you already used. This gives the clinician a description of the symptoms without relying on what a package calls them."
+              ],
+              "citations": [
+                "bund"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "language": "en",
+              "label": "Mary4Beauty · Understanding dry and dehydrated skin | Mary4Beauty",
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/trockene-und-feuchtigkeitsarme-haut-1001"
+            },
+            "position": {
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906",
+              "language": "en",
+              "label": "Augustin et al. · Position paper on xerosis cutis"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        },
+        "ru": {
+          "title": "Сухая или обезвоженная кожа? Как понимать два похожих описания",
+          "summary": "Слово «сухая» может обозначать шелушение, шероховатость или стянутость. Слово «обезвоженная» обращает внимание на воду. По этим обозначениям нельзя установить диагноз или определённую причину. Для выбора следующего шага важны участок, длительность и сопутствующие жалобы.",
+          "synonyms": [
+            "сухая кожа",
+            "обезвоженность",
+            "недостаток влаги",
+            "шелушение щёк"
+          ],
+          "sections": [
+            {
+              "id": "language",
+              "heading": "Уточните, как используется термин",
+              "paragraphs": [
+                "Надпись «для обезвоженной кожи» обычно указывает, кому адресовано средство. Она не свидетельствует, что кто-то измерил содержание воды именно в вашей коже. При медицинской оценке сухости встречается термин «ксероз кожи». При нём могут иметь значение и изменения кожных липидов, и недостаток веществ, удерживающих воду.",
+                "Позиционный документ Аугустина и коллег адресован специалистам, занимающимся ксерозом. В нём описаны разные механизмы и даны профессиональные рекомендации. Эти сведения не превращают надпись на упаковке в индивидуальное заключение."
+              ],
+              "citations": [
+                "studio",
+                "position"
+              ]
+            },
+            {
+              "id": "examples",
+              "heading": "Сравните два примера",
+              "paragraphs": [
+                "Пример А: обе щеки несколько дней шероховатые и шелушатся, в том числе перед умыванием. Пример Б: после обеда лицо блестит, но вскоре после умывания щёки стягивает. В обоих случаях можно услышать «у меня ощущение сухости». Во втором описании дополнительно указаны конкретный момент и участок.",
+                "В обоих случаях полезно разобраться с привычным уходом. Менялось ли средство для умывания? Мог ли повлиять сухой воздух в отапливаемом помещении? Скоро ли проходит ощущение и возникает ли оно независимо от умывания? Ответы подсказывают конкретные вопросы, хотя отдельный признак ещё не доказывает причину."
+              ],
+              "citations": [
+                "position",
+                "bund"
+              ]
+            },
+            {
+              "id": "choice",
+              "heading": "Сформулируйте, какой эффект вам нужен",
+              "paragraphs": [
+                "Уточните, идёт ли речь о комфорте кожи, удержании воды в наружном слое или снижении её потери. Формула средства может сочетать водосвязывающие компоненты с липидами или веществами, которые оставляют плёнку. Ощущение комфорта сразу после нанесения может быть важно. Само по себе оно не показывает измеримого улучшения барьера.",
+                "Запишите название рекомендованного средства и ожидаемое действие. На следующей консультации вы сможете сказать, изменилось ли именно то, что беспокоило, например длительность стянутости после обычного умывания."
+              ],
+              "citations": [
+                "position",
+                "studio"
+              ]
+            },
+            {
+              "id": "medical",
+              "heading": "Определите, когда нужна медицинская оценка",
+              "paragraphs": [
+                "Если жалобы сохраняются, кожа болит, сильно зудит, воспалена или мокнет, обратитесь за медицинской оценкой. Запишите, когда возникла проблема и какими средствами уже пользовались. В разговоре можно будет опираться на симптомы и их развитие, не ограничиваясь обозначением на упаковке."
+              ],
+              "citations": [
+                "bund"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "language": "ru",
+              "label": "Mary4Beauty · Сухая и обезвоженная кожа: в чём разница",
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/trockene-und-feuchtigkeitsarme-haut-1001"
+            },
+            "position": {
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906",
+              "language": "en",
+              "label": "Augustin et al. · Position paper on xerosis cutis"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "poren",
+      "category": "observations",
+      "sections": [
+        "lighting",
+        "repeatable",
+        "methods",
+        "goal"
+      ],
+      "related": [
+        "filamente",
+        "talg",
+        "hauttyp",
+        "aqua",
+        "hautalter"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Sichtbare Poren: Was das Licht mit einem Hautvergleich macht",
+          "summary": "Seitliches Licht hebt kleine Vertiefungen und Erhebungen durch Schatten hervor. Gleichmäßigeres Licht kann dieselbe Haut glatter erscheinen lassen. Für einen brauchbaren Vergleich sollten Beleuchtung, Abstand und Hautregion gleich bleiben.",
+          "synonyms": [
+            "Porengröße",
+            "Poren im Licht",
+            "Hauttextur fotografieren",
+            "Vorher-Nachher-Foto"
+          ],
+          "sections": [
+            {
+              "id": "lighting",
+              "heading": "Probieren Sie aus, was am Licht liegt",
+              "paragraphs": [
+                "Betrachten Sie dieselbe Wange zuerst frontal im diffusen Licht und anschließend mit etwas seitlichem Licht. Verändern Sie dabei weder Pflege noch Haut. Seitlich treffen Licht und Schatten ungleichmäßig auf kleine Strukturen, sodass deren Konturen deutlicher hervorstechen können. Das zeigt, wie sehr die Umgebung mitbestimmt, was Ihnen im Spiegel auffällt.",
+                "Auch durch Glanz kann die Oberfläche anders wirken. Aus einem einzigen Blick im stark beleuchteten Bad können Sie daher weder ableiten, dass Poren seit gestern größer geworden sind, noch dass das zuletzt verwendete Produkt dafür verantwortlich ist."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "repeatable",
+              "heading": "Machen Sie die Bedingungen vergleichbar",
+              "paragraphs": [
+                "Wenn Sie Fotos verwenden möchten, wählen Sie dieselbe Wangenstelle, Tageszeit und Position der Lichtquelle. Bleiben Sie bei ungefähr gleich großem Bildausschnitt und derselben Kameraperspektive. Notieren Sie, ob die Haut frisch eingecremt, geschminkt oder bereits eine Weile unbehandelt war. Verwenden Sie für den Vergleich keine Glättungsfilter.",
+                "Ein kurzes Vorher-Nachher-Paar am selben Tag mit absichtlich verändertem Licht hilft, die Größe dieses Effekts für Ihre Aufnahmen einzuschätzen. Für einen Vergleich über Wochen verwenden Sie dann wieder dieselben Bedingungen. Fotos bleiben eine visuelle Dokumentation. Sie ersetzen keine standardisierte Vermessung."
+              ],
+              "citations": [
+                "studio",
+                "study"
+              ]
+            },
+            {
+              "id": "methods",
+              "heading": "Was bei einer Messung anders ist",
+              "paragraphs": [
+                "Flament und Kollegen verwendeten an den Wangen von 2585 Frauen ein Gerät mit polarisiertem Licht und werteten Aufnahmen anhand einer festgelegten Erkennungsgrenze aus. Sie unterschieden unter anderem Größe, Dichte und die Fläche des sichtbaren Merkmals. Die Zahlen beziehen sich auf diese Auswahl und dieses Verfahren. Die Autoren arbeiteten überwiegend in der Forschung eines Kosmetikunternehmens.",
+                "Die Arbeit beschreibt Merkmale und prüft keine Porenbehandlung. Eine andere Beleuchtung oder Auswertung kann andere Konturen erfassen. Deshalb ist ein Prozentversprechen ohne Angabe zum Messverfahren und zur untersuchten Region schwer einzuordnen."
+              ],
+              "citations": [
+                "study",
+                "studio"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Wählen Sie ein Ziel, das sich beobachten lässt",
+              "paragraphs": [
+                "Wenn Sie Pflege vergleichen möchten, beschreiben Sie zuerst, ob Sie weniger Glanz, weniger sichtbare Pfropfen oder ein anderes Aussehen der Wangen erwarten. Das sind verschiedene Beobachtungen. Fragen Sie bei einem versprochenen Effekt, was genau gemessen wurde und wie lange er unter vergleichbaren Bedingungen sichtbar blieb."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053",
+              "language": "de",
+              "label": "Mary4Beauty · Vergrößerte Poren und Hauttextur im Gesicht"
+            },
+            "study": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337418/",
+              "language": "en",
+              "label": "Flament et al. · Facial skin pores"
+            }
+          }
+        },
+        "en": {
+          "title": "Visible pores: how lighting changes a comparison",
+          "summary": "Side lighting casts shadows around shallow depressions and raised areas. More even light may make the same skin look smoother. For a useful comparison, keep the lighting, distance and area of skin consistent.",
+          "synonyms": [
+            "pore size",
+            "light and pores",
+            "skin texture photos",
+            "before and after"
+          ],
+          "sections": [
+            {
+              "id": "lighting",
+              "heading": "See what the light changes on its own",
+              "paragraphs": [
+                "Look at the same cheek first under diffuse light from the front and then with some light from the side. Keep your skincare and skin unchanged. Side lighting casts uneven light and shade across small features, which can make their outlines stand out. It shows how much the surroundings can change what you notice in the mirror.",
+                "Shine can also change the appearance of the surface. A single look under bright bathroom lighting cannot tell you that your pores have grown since yesterday or that your last skincare product caused the difference."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "repeatable",
+              "heading": "Keep the comparison conditions consistent",
+              "paragraphs": [
+                "If you use photographs, choose the same part of the cheek, time of day and position of the light. Keep about the same framing and camera angle. Note whether you had just applied skincare or make-up, or had left the area alone for some time. Keep smoothing filters out of the comparison.",
+                "A pair of photos taken on the same day with intentionally different lighting can show how large the lighting effect is in your own images. Then use consistent conditions for comparisons over several weeks. Photos provide a visual record. They cannot substitute for standardised measurements."
+              ],
+              "citations": [
+                "studio",
+                "study"
+              ]
+            },
+            {
+              "id": "methods",
+              "heading": "What makes a measurement different",
+              "paragraphs": [
+                "Flament and colleagues used an instrument with polarised light on the cheeks of 2585 women. They analysed the images using a defined detection threshold and distinguished features including size, density and area covered. The values relate to this group and method. Most authors worked in cosmetic industry research.",
+                "The study described features and did not test a pore treatment. Different lighting or analysis can capture different outlines. A percentage claim is therefore hard to interpret without the measurement method and the part of the face studied."
+              ],
+              "citations": [
+                "study",
+                "studio"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Choose an outcome you can observe",
+              "paragraphs": [
+                "If comparing skincare, first say whether you hope to see less shine, fewer visible plugs or a different appearance on the cheeks. These are different observations. When a benefit is claimed, ask what was measured and how long it remained visible under comparable conditions."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "language": "en",
+              "label": "Mary4Beauty · Visible pores and facial skin texture",
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053"
+            },
+            "study": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337418/",
+              "language": "en",
+              "label": "Flament et al. · Facial skin pores"
+            }
+          }
+        },
+        "ru": {
+          "title": "Видимые поры: как освещение меняет сравнение кожи",
+          "summary": "При боковом свете тени подчёркивают небольшие углубления и выступы. Более ровный свет может сделать ту же кожу визуально гладкой. Для полезного сравнения сохраняйте одинаковыми свет, расстояние и участок кожи.",
+          "synonyms": [
+            "размер пор",
+            "видимость пор при свете",
+            "фото рельефа",
+            "до и после"
+          ],
+          "sections": [
+            {
+              "id": "lighting",
+              "heading": "Посмотрите, что меняется только из-за света",
+              "paragraphs": [
+                "Сначала рассмотрите одну щёку при рассеянном свете спереди, затем добавьте боковой свет. Средства и состояние кожи при этом не меняются. При боковом освещении свет и тень неравномерно распределяются по мелким элементам рельефа, поэтому их контуры могут стать заметнее. Так видно, насколько впечатление в зеркале зависит от условий.",
+                "Блеск тоже может менять восприятие поверхности. Один взгляд при ярком свете в ванной не позволяет заключить, что поры увеличились со вчерашнего дня или что причиной стало последнее нанесённое средство."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "repeatable",
+              "heading": "Сделайте условия сравнимыми",
+              "paragraphs": [
+                "Для фотографий выберите тот же участок щеки, время суток и положение источника света. Сохраняйте примерно одинаковый размер кадра и ракурс камеры. Отметьте, наносили ли недавно крем или макияж либо некоторое время ничем не обрабатывали участок. Для сравнения отключите фильтры сглаживания.",
+                "Два снимка в один день с намеренно разным светом покажут, насколько сильно освещение меняет ваши фотографии. При сравнении за несколько недель вернитесь к одинаковым условиям. Фотографии сохраняют вид кожи, но не заменяют измерение по стандартному протоколу."
+              ],
+              "citations": [
+                "studio",
+                "study"
+              ]
+            },
+            {
+              "id": "methods",
+              "heading": "Чем отличается измерение",
+              "paragraphs": [
+                "Фламан и коллеги обследовали щёки 2585 женщин с помощью прибора с поляризованным светом. На снимках применяли заданный порог обнаружения и различали, в частности, размер, плотность и долю площади, занятую видимыми элементами. Числа относятся к этой выборке и методу. Большинство авторов работали в исследовательских подразделениях косметической компании.",
+                "В работе описывали признаки, а не проверяли процедуру для пор. При другом свете или алгоритме могут быть выделены другие контуры. Поэтому обещание эффекта в процентах трудно оценить без сведений о методе измерения и изученном участке."
+              ],
+              "citations": [
+                "study",
+                "studio"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Выберите цель, которую можно наблюдать",
+              "paragraphs": [
+                "Если вы сравниваете средства, сформулируйте, хотите ли видеть меньше блеска, меньше заметных пробок или иной внешний вид кожи щёк. Это разные наблюдения. При обещании эффекта спросите, что именно измерили и как долго он был виден в сопоставимых условиях."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "language": "ru",
+              "label": "Mary4Beauty · Заметные поры и текстура кожи лица",
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053"
+            },
+            "study": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337418/",
+              "language": "en",
+              "label": "Flament et al. · Facial skin pores"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "filamente",
+      "category": "observations",
+      "sections": [
+        "look",
+        "goals",
+        "choice"
+      ],
+      "related": [
+        "poren",
+        "talg",
+        "aqua",
+        "aknespuren"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?",
+          "summary": "Talgfilamente gehören zur normalen Haut und helfen, Talg an die Oberfläche zu leiten. Mitesser sind verstopfte Haarfollikel. Weil beide als Punkte auffallen können, lohnt es sich, vor einer intensiveren Reinigung das Hautbild und das eigene Ziel genauer zu beschreiben.",
+          "synonyms": [
+            "Talgfäden",
+            "sebaceous filaments",
+            "schwarze Punkte auf der Nase",
+            "offene Komedonen"
+          ],
+          "sections": [
+            {
+              "id": "look",
+              "heading": "Prüfen Sie das Muster statt nur die Farbe",
+              "paragraphs": [
+                "Gleichmäßig verteilte, flache, grau-gelbliche Punkte auf der Nase können Talgfilamente sein. Offene Komedonen können größer und dunkler wirken. Ein verstopfter Haarfollikel kann auch als geschlossener, eher heller oder hautfarbener Komedo auffallen. Ein dunkler Punkt bedeutet nicht, dass die Haut ungewaschen ist.",
+                "Farbe und Lage sind nur Hinweise. Einen einzelnen Punkt anhand eines Handybildes sicher zuzuordnen ist schwierig. Achten Sie darauf, ob sich das Muster wiederholt, ob einzelne Stellen erhaben sind und ob Schmerzen, Rötung oder neue Entzündungen dazukommen."
+              ],
+              "citations": [
+                "clinic",
+                "nhs"
+              ]
+            },
+            {
+              "id": "goals",
+              "heading": "Unterscheiden Sie die Ziele der Pflege",
+              "paragraphs": [
+                "Wenn Sie vor allem die gleichmäßig sichtbaren Punkte stören, könnte Ihr Ziel sein, dass die Haut bei normalem Tageslicht weniger auffällig glänzt oder sich angenehmer anfühlt. Talgfilamente zu entfernen ist kein dauerhaftes Ziel. Sie gehören zu einer Hautfunktion und können nach einer Entfernung wieder sichtbar werden.",
+                "Bei wiederkehrenden verstopften Follikeln ist die Frage, ob es Hinweise auf Akne und einen medizinischen Behandlungsbedarf gibt, wichtiger als der Wunsch, jeden Punkt sofort zu entfernen. Die Hautwissen-Seite zur Akne erklärt, wie sich Komedonen und entzündliche Veränderungen unterscheiden."
+              ],
+              "citations": [
+                "clinic",
+                "studio"
+              ]
+            },
+            {
+              "id": "choice",
+              "heading": "Treffen Sie eine Entscheidung ohne Ausdrücken als Test",
+              "paragraphs": [
+                "Drücken Sie einen Punkt nicht aus, um herauszufinden, was er ist. Das kann die Haut reizen oder verletzen. Wenn Sie eine professionelle Reinigung erwägen, fragen Sie, welche Stellen der Anbieter aus welchem Grund behandeln würde, was sich voraussichtlich nur vorübergehend verändert und was er auslässt, wenn die Haut gereizt ist.",
+                "Wenn schmerzhafte oder entzündete Stellen zunehmen, Narben entstehen oder Sie bei wiederkehrenden Beschwerden nicht weiterkommen, ist ärztliche Einschätzung die bessere Grundlage. Bringen Sie dazu Ihre Beobachtungen und die bisher verwendeten Mittel mit."
+              ],
+              "citations": [
+                "clinic",
+                "nhs"
+              ]
+            }
+          ],
+          "sources": {
+            "clinic": {
+              "url": "https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments",
+              "language": "en",
+              "label": "Cleveland Clinic · Sebaceous filaments"
+            },
+            "nhs": {
+              "url": "https://www.nhs.uk/Conditions/Acne/",
+              "language": "en",
+              "label": "NHS · Acne"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/unreine-haut-und-akne-1002",
+              "language": "de",
+              "label": "Mary4Beauty · Unreine Haut und Akne: Grenzen kosmetischer Pflege"
+            }
+          }
+        },
+        "en": {
+          "title": "Sebaceous filaments or blackheads: which spots need attention?",
+          "summary": "Sebaceous filaments are normal and help carry sebum to the skin surface. Blackheads are blocked hair follicles. Both can look like small dots, so describe the pattern and what bothers you before deciding on more intensive cleansing.",
+          "synonyms": [
+            "sebaceous filaments",
+            "blackheads on the nose",
+            "open comedones",
+            "dark pore dots"
+          ],
+          "sections": [
+            {
+              "id": "look",
+              "heading": "Look at the pattern as well as the colour",
+              "paragraphs": [
+                "Evenly spaced, flat greyish or yellowish spots on the nose may be sebaceous filaments. Open comedones can look larger and darker. A blocked follicle can also form a closed comedone that looks pale or skin-coloured. A dark spot does not show that the skin was poorly washed.",
+                "Colour and location are clues. It can be difficult to identify a single spot confidently from a phone photo. Notice whether the pattern repeats, whether individual spots are raised and whether you also have pain, redness or new inflammation."
+              ],
+              "citations": [
+                "clinic",
+                "nhs"
+              ]
+            },
+            {
+              "id": "goals",
+              "heading": "Separate the goals of skincare",
+              "paragraphs": [
+                "If the evenly spaced dots are what bothers you, your goal might be less noticeable shine in normal daylight or a more comfortable skin feel. Removing sebaceous filaments cannot produce a permanent result. They serve a normal function and can become visible again after removal.",
+                "With repeatedly blocked follicles, it is more useful to ask whether there are signs of acne that warrant medical care than to try to clear every dot immediately. The Skin Knowledge chapter on acne explains how comedones differ from inflamed lesions."
+              ],
+              "citations": [
+                "clinic",
+                "studio"
+              ]
+            },
+            {
+              "id": "choice",
+              "heading": "Make a decision without squeezing a spot to test it",
+              "paragraphs": [
+                "Avoid squeezing a spot to find out what it is. This can irritate or injure the skin. If you are considering professional cleansing, ask which areas the provider would treat and why, which changes are likely to be temporary and what they would skip if your skin were irritated.",
+                "Seek medical assessment if painful or inflamed areas are increasing, scarring is developing or recurrent symptoms persist despite what you have tried. Bring your observations and a list of the products you have used."
+              ],
+              "citations": [
+                "clinic",
+                "nhs"
+              ]
+            }
+          ],
+          "sources": {
+            "clinic": {
+              "url": "https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments",
+              "language": "en",
+              "label": "Cleveland Clinic · Sebaceous filaments"
+            },
+            "nhs": {
+              "url": "https://www.nhs.uk/Conditions/Acne/",
+              "language": "en",
+              "label": "NHS · Acne"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/unreine-haut-und-akne-1002",
+              "language": "en",
+              "label": "Mary4Beauty · Blemish-Prone Skin and Acne: What Cosmetic Care Can Do"
+            }
+          }
+        },
+        "ru": {
+          "title": "Сальные нити или чёрные точки: какие изменения требуют внимания",
+          "summary": "Сальные нити — нормальная часть кожи, помогающая кожному салу выходить на поверхность. Чёрные точки представляют собой закупоренные волосяные фолликулы. И те и другие могут выглядеть как точки. Прежде чем выбирать более интенсивное очищение, опишите их расположение и то, что вас беспокоит.",
+          "synonyms": [
+            "сальные нити",
+            "чёрные точки на носу",
+            "открытые комедоны",
+            "точки в порах"
+          ],
+          "sections": [
+            {
+              "id": "look",
+              "heading": "Смотрите на расположение и вид точек",
+              "paragraphs": [
+                "Равномерно расположенные плоские сероватые или желтоватые точки на носу могут быть сальными нитями. Открытые комедоны могут выглядеть крупнее и темнее. При закупорке фолликула также может образоваться закрытый комедон — обычно светлый или цвета кожи. Тёмная точка сама по себе не означает, что кожу плохо умывали.",
+                "Цвет и расположение дают только ориентиры. По снимку телефона трудно с уверенностью определить природу отдельной точки. Отметьте, повторяется ли рисунок, выступают ли отдельные элементы и есть ли боль, покраснение или новые воспаления."
+              ],
+              "citations": [
+                "clinic",
+                "nhs"
+              ]
+            },
+            {
+              "id": "goals",
+              "heading": "Разделите цели ухода",
+              "paragraphs": [
+                "Если в основном смущают равномерно видимые точки, целью может стать менее заметный блеск при обычном дневном свете или более комфортное ощущение кожи. Удаление сальных нитей не даёт постоянного результата. Они участвуют в нормальной работе кожи и после удаления могут снова стать заметными.",
+                "При повторной закупорке фолликулов важнее разобраться, есть ли признаки акне и нужна ли медицинская помощь, чем пытаться убрать каждую точку сразу. Глава Hautwissen об акне объясняет различия между комедонами и воспалительными изменениями."
+              ],
+              "citations": [
+                "clinic",
+                "studio"
+              ]
+            },
+            {
+              "id": "choice",
+              "heading": "Не используйте выдавливание как проверку",
+              "paragraphs": [
+                "Не выдавливайте точку, чтобы узнать, что это. Так можно вызвать раздражение или повредить кожу. Если рассматриваете профессиональное очищение, спросите, какие зоны предлагают обработать и зачем, какое изменение вероятно будет временным и какие шаги исключат при раздражении.",
+                "Если болезненных или воспалённых участков становится больше, появляются рубцы или жалобы продолжают возвращаться, обратитесь за медицинской оценкой. Возьмите записи о наблюдениях и список уже использованных средств."
+              ],
+              "citations": [
+                "clinic",
+                "nhs"
+              ]
+            }
+          ],
+          "sources": {
+            "clinic": {
+              "url": "https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments",
+              "language": "en",
+              "label": "Cleveland Clinic · Sebaceous filaments"
+            },
+            "nhs": {
+              "url": "https://www.nhs.uk/Conditions/Acne/",
+              "language": "en",
+              "label": "NHS · Acne"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/unreine-haut-und-akne-1002",
+              "language": "ru",
+              "label": "Mary4Beauty · Проблемная кожа и акне: границы косметического ухода"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "talg",
+      "category": "observations",
+      "sections": [
+        "different-signals",
+        "study",
+        "routine",
+        "next"
+      ],
+      "related": [
+        "barriere",
+        "feuchte",
+        "hauttyp",
+        "poren",
+        "sensibel"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Warum die Haut gleichzeitig glänzen und spannen kann",
+          "summary": "Glanz zeigt, wie die Oberfläche Licht reflektiert. Spannungsgefühl beschreibt Ihr Empfinden. Talg auf der Oberfläche, Wasser in der Hornschicht und vorübergehende Reizung sind verschiedene Aspekte. Deshalb kann sich die Haut selbst an einer glänzenden Stelle straff anfühlen.",
+          "synonyms": [
+            "fettige Haut spannt",
+            "Glanz und Trockenheit",
+            "Talg und Wasser",
+            "glänzende Stirn"
+          ],
+          "sections": [
+            {
+              "id": "different-signals",
+              "heading": "Ordnen Sie die Beobachtungen den Stellen zu",
+              "paragraphs": [
+                "Wenn die Stirn glänzt und die Wangen nach dem Waschen spannen, beobachten Sie zunächst zwei Hautregionen. Mischen Sie diese Angaben in Ihrem Pflegeplan nicht zu einem einzigen Urteil über das ganze Gesicht. Glänzt und spannt dieselbe Region, halten Sie beide Beobachtungen getrennt fest.",
+                "Talg kann zum Oberflächenglanz beitragen. Ein frisch aufgetragenes Produkt, Schweiß oder Licht können ebenfalls das Aussehen ändern. Die Menge an Wasser in der obersten Hautschicht und das Spannungsgefühl sind aus dem Glanz allein nicht ablesbar."
+              ],
+              "citations": [
+                "bund",
+                "aad"
+              ]
+            },
+            {
+              "id": "study",
+              "heading": "Was ein Vergleich der Messwerte beiträgt",
+              "paragraphs": [
+                "Eine Studie an thailändischen Frauen verglich selbst eingeschätzte fettige und trockene Haut. Die Einschätzung passte in dieser Gruppe eher zur gemessenen Talgmenge als zur per Corneometrie bestimmten Feuchtigkeit oder Porengröße. Die Arbeit bezieht sich auf diese Gruppen und Messungen. Sie beweist weder, dass die Haut wegen Trockenheit mehr Talg produziert, noch warum Ihre Wangen nach dem Waschen spannen."
+              ],
+              "citations": [
+                "thai"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Sehen Sie sich den Schritt direkt vor der Veränderung an",
+              "paragraphs": [
+                "Notieren Sie, wie sich die Haut kurze Zeit nach der üblichen Reinigung anfühlt und wann Sie Glanz sehen. Wechseln Sie nicht mehrere Produkte gleichzeitig, wenn Sie herausfinden möchten, was einen Unterschied macht. Berichten Sie bei der Beratung, ob das Gefühl mit langem Waschen, einem neuen Reiniger oder einer Belastung wie trockener Luft zusammenfällt.",
+                "Die AAD warnt davor, fettige Haut mit besonders aggressiver Reinigung austrocknen zu wollen. Ein sinnvoller erster Gesprächspunkt ist, ob der Reinigungsschritt die Haut unnötig belastet und ob für Stirn und Wangen dieselbe Pflege erforderlich ist."
+              ],
+              "citations": [
+                "aad",
+                "bund"
+              ]
+            },
+            {
+              "id": "next",
+              "heading": "Benennen Sie für jede Region das gewünschte Ergebnis",
+              "paragraphs": [
+                "Ein Beispiel: „An den Wangen möchte ich weniger Spannungsgefühl nach dem Waschen. Auf der Stirn möchte ich erst verstehen, wann der Glanz beginnt.“ So lässt sich später erkennen, welcher Teil der Routine welchen Unterschied gemacht hat. Wenn die Haut weiter brennt, schmerzt oder entzündet ist, lassen Sie das fachlich abklären."
+              ],
+              "citations": [
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+              "language": "en",
+              "label": "American Academy of Dermatology · Oily skin"
+            },
+            "thai": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31562649/",
+              "language": "en",
+              "label": "Comparative study into facial sebum level, pore size, and skin hydration"
+            }
+          }
+        },
+        "en": {
+          "title": "Why skin can look shiny and feel tight at the same time",
+          "summary": "Shine describes how the surface reflects light. Tightness is what you feel. Oil at the surface, water in the outer skin layer and temporary irritation are separate aspects. A shiny area can therefore also feel tight.",
+          "synonyms": [
+            "oily skin feels tight",
+            "shine and dryness",
+            "sebum and hydration",
+            "shiny forehead"
+          ],
+          "sections": [
+            {
+              "id": "different-signals",
+              "heading": "Identify where you notice each feature",
+              "paragraphs": [
+                "If your forehead shines and your cheeks feel tight after washing, you are observing two areas. Keep those notes distinct when discussing a routine for your face. If the same area shines and feels tight, record the appearance and the sensation separately.",
+                "Sebum can contribute to surface shine. Recently applied products, sweat and lighting can also change the appearance. Shine alone cannot tell you how much water is in the outer layer of skin or how tight it feels."
+              ],
+              "citations": [
+                "bund",
+                "aad"
+              ]
+            },
+            {
+              "id": "study",
+              "heading": "What measurements contribute to the comparison",
+              "paragraphs": [
+                "A study of Thai women compared those who described their skin as oily or dry. In that group, the descriptions matched measured sebum more closely than hydration estimated by corneometry or pore size. The findings apply to these groups and measurements. They cannot establish that dry skin makes more sebum or explain why your cheeks feel tight after cleansing."
+              ],
+              "citations": [
+                "thai"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Look at the step immediately before the change",
+              "paragraphs": [
+                "Note how the skin feels shortly after your usual wash and when you see shine. If you want to understand what makes a difference, avoid switching several products at once. In a consultation, mention if the sensation coincides with prolonged washing, a new cleanser or a condition such as dry air.",
+                "The AAD cautions against trying to dry out oily skin by using a harsh cleanser. A useful first question is whether cleansing is causing unnecessary discomfort and whether your forehead and cheeks need the same approach."
+              ],
+              "citations": [
+                "aad",
+                "bund"
+              ]
+            },
+            {
+              "id": "next",
+              "heading": "Name the outcome you want for each area",
+              "paragraphs": [
+                "An example is, “I’d like less tightness on my cheeks after washing. On my forehead, I’d first like to know when the shine starts.” This makes it possible to see which aspect of the routine changed which concern. If burning, pain or inflammation persists, seek professional assessment."
+              ],
+              "citations": [
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+              "language": "en",
+              "label": "American Academy of Dermatology · Oily skin"
+            },
+            "thai": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31562649/",
+              "language": "en",
+              "label": "Comparative study into facial sebum level, pore size, and skin hydration"
+            }
+          }
+        },
+        "ru": {
+          "title": "Почему кожа может одновременно блестеть и ощущаться стянутой",
+          "summary": "Блеск показывает, как поверхность отражает свет. Стянутость описывает ощущение. Кожное сало на поверхности, количество воды в наружном слое и временное раздражение — разные характеристики. Поэтому даже блестящий участок может ощущаться стянутым.",
+          "synonyms": [
+            "жирная кожа стягивает",
+            "блеск и сухость",
+            "кожное сало и влага",
+            "блестящий лоб"
+          ],
+          "sections": [
+            {
+              "id": "different-signals",
+              "heading": "Отметьте, где виден каждый признак",
+              "paragraphs": [
+                "Если лоб блестит, а щёки после умывания стягивает, вы наблюдаете два разных участка. При обсуждении ухода за лицом запишите признаки отдельно. Если одна и та же зона и блестит, и стягивает, отдельно опишите вид и ощущение.",
+                "Кожное сало может способствовать блеску. На внешний вид также влияют недавно нанесённые средства, пот и освещение. По одному блеску не определить, сколько воды содержится в наружном слое и есть ли ощущение стянутости."
+              ],
+              "citations": [
+                "bund",
+                "aad"
+              ]
+            },
+            {
+              "id": "study",
+              "heading": "Что добавляет сравнение измерений",
+              "paragraphs": [
+                "В исследовании тайских женщин сравнили тех, кто называл свою кожу жирной или сухой. В этой группе самооценка лучше соответствовала измеренному количеству кожного сала, чем оценке увлажнённости методом корнеометрии или размеру пор. Вывод относится к этим группам и измерениям. Он не подтверждает, что сухость вызывает усиленную выработку сала, и не объясняет стянутость ваших щёк после умывания."
+              ],
+              "citations": [
+                "thai"
+              ]
+            },
+            {
+              "id": "routine",
+              "heading": "Посмотрите, какой шаг предшествует изменению",
+              "paragraphs": [
+                "Отмечайте, что ощущается вскоре после привычного умывания и когда появляется блеск. Если хотите понять, что влияет на результат, не меняйте несколько средств одновременно. На консультации расскажите, совпадает ли дискомфорт с долгим умыванием, сменой очищающего средства или сухим воздухом.",
+                "Американская академия дерматологии предостерегает от попыток подсушить жирную кожу агрессивным очищением. Сначала полезно обсудить, не усиливает ли умывание дискомфорт и нужен ли одинаковый уход для щёк и лба."
+              ],
+              "citations": [
+                "aad",
+                "bund"
+              ]
+            },
+            {
+              "id": "next",
+              "heading": "Сформулируйте цель для каждой зоны",
+              "paragraphs": [
+                "Например: «Хочу уменьшить стянутость щёк после умывания. Для лба сначала хочу понять, когда начинается блеск». Тогда позже будет проще заметить, какой шаг повлиял на какой признак. Если жжение, боль или воспаление сохраняются, обратитесь за профессиональной оценкой."
+              ],
+              "citations": [
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+              "language": "en",
+              "label": "American Academy of Dermatology · Oily skin"
+            },
+            "thai": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31562649/",
+              "language": "en",
+              "label": "Comparative study into facial sebum level, pore size, and skin hydration"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "sensibel",
+      "category": "observations",
+      "sections": [
+        "description",
+        "timeline",
+        "choices",
+        "review"
+      ],
+      "related": [
+        "hauttyp",
+        "feuchte",
+        "talg",
+        "roetung",
+        "reaktion"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Empfindlich oder gereizt? Welche Umstände etwas erklären können",
+          "summary": "„Empfindlich“ kann ein wiederkehrendes Muster unangenehmer Empfindungen beschreiben. „Gereizt“ bezieht sich im Alltag oft auf eine aktuelle Reaktion. Beschreiben Sie lieber, was wann und wo passiert, bevor Sie daraus einen Hauttyp oder eine Allergie ableiten.",
+          "synonyms": [
+            "Haut brennt",
+            "empfindliche Haut",
+            "Hautreizung",
+            "Produktreaktion"
+          ],
+          "sections": [
+            {
+              "id": "description",
+              "heading": "Trennen Sie Empfindung und sichtbare Veränderung",
+              "paragraphs": [
+                "Die Arbeitsgruppe der International Forum for the Study of Itch beschreibt empfindliche Haut anhand unangenehmer Empfindungen wie Stechen, Brennen und Juckreiz auf Reize, die normalerweise solche Empfindungen nicht auslösen. Sichtbare Veränderungen müssen dabei nicht immer vorliegen.",
+                "Beschreiben Sie daher beides getrennt. „Es brennt beidseits an den Wangen. Ich sehe keine Veränderung“ ist eine andere Beobachtung als „Die linke Wange ist rot und schuppt“. Beide können im Gespräch wichtig sein. Das beschriebene Muster erklärt noch keine Ursache für eine einzelne Person."
+              ],
+              "citations": [
+                "ifsi",
+                "studio"
+              ]
+            },
+            {
+              "id": "timeline",
+              "heading": "Legen Sie eine kurze zeitliche Spur an",
+              "paragraphs": [
+                "Notieren Sie, ob das Gefühl direkt beim Auftragen, nach dem Waschen oder erst später auftritt. Denken Sie an kürzlich veränderte Pflege, Wind, Reibung oder andere Belastungen in derselben Zone. Ein einzelner zeitlicher Zusammenhang ist ein Hinweis für die Beratung und kein Nachweis einer Unverträglichkeit.",
+                "Unterscheiden Sie ein dauerhaft wiederkehrendes Muster von einer neuen Situation. Wenn Sie eine Reaktion schon von keinem Ihrer früheren Produkte kennen, nennen Sie im Gespräch die zuletzt geänderten Schritte einzeln."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "choices",
+              "heading": "Vermeiden Sie absichtliche Wiederholung als Experiment",
+              "paragraphs": [
+                "Wenn etwas deutlich brennt oder die Haut nach einer Anwendung sichtbar gereizt ist, legen Sie keine weiteren Produkte darüber, um ihre Verträglichkeit zu testen. Eine geplante intensivere kosmetische Anwendung kann warten, während Sie die Situation einordnen lassen. Bringen Sie bei einer Rückfrage das verwendete Produkt oder ein Foto der Verpackung mit.",
+                "Sensibilität, irritative Reaktion und Kontaktallergie können ähnliche Beschwerden machen. Aus dem Namen eines Inhaltsstoffs oder einem einzelnen Hautgefühl folgt keine Allergiediagnose."
+              ],
+              "citations": [
+                "bund",
+                "studio"
+              ]
+            },
+            {
+              "id": "review",
+              "heading": "Entscheiden Sie, welches Gespräch jetzt passt",
+              "paragraphs": [
+                "Bei leichter, vorübergehender Unsicherheit kann eine kosmetische Beratung helfen, die Routine zu ordnen. Wenn Beschwerden anhalten, wiederholt deutlich auftreten, schmerzen, nässen oder sich verschlimmern, lassen Sie sie ärztlich beurteilen. Notieren Sie zuvor die Dauer und was das Gefühl verstärkt hat, wenn das ohne Verzögerung möglich ist."
+              ],
+              "citations": [
+                "bund"
+              ]
+            }
+          ],
+          "sources": {
+            "ifsi": {
+              "url": "https://doi.org/10.1111/jdv.16000",
+              "language": "en",
+              "label": "International Forum for the Study of Itch · Sensitive skin position paper"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021",
+              "language": "de",
+              "label": "Mary4Beauty · Empfindliche und gereizte Haut: die Begriffe verstehen"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        },
+        "en": {
+          "title": "Sensitive or irritated skin? Which details are worth recording",
+          "summary": "“Sensitive” may describe a recurring pattern of unpleasant sensations. “Irritated” often describes a reaction happening now. Record what occurs, where and when before treating either word as a skin type or an allergy.",
+          "synonyms": [
+            "skin stinging",
+            "sensitive skin",
+            "irritation",
+            "product reaction"
+          ],
+          "sections": [
+            {
+              "id": "description",
+              "heading": "Separate what you feel from what you see",
+              "paragraphs": [
+                "The International Forum for the Study of Itch working group describes sensitive skin in terms of unpleasant sensations such as stinging, burning or itching in response to stimuli that would not usually cause them. Visible changes may or may not be present.",
+                "Describe the two separately. “Both cheeks sting and I cannot see a change” is a different observation from “My left cheek is red and flaky.” Both details can be useful. The pattern alone cannot establish what caused it in an individual person."
+              ],
+              "citations": [
+                "ifsi",
+                "studio"
+              ]
+            },
+            {
+              "id": "timeline",
+              "heading": "Make a short timeline",
+              "paragraphs": [
+                "Note whether the feeling starts as soon as you apply something, just after washing or later on. Consider recent changes in skincare, wind, friction or other exposures in the same area. A coincidence in time gives you something to discuss and cannot prove that a product is unsuitable for you.",
+                "Distinguish a recurring pattern from a new episode. If you have never noticed this reaction with your previous products, name the recent changes one by one when you talk to a professional."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "choices",
+              "heading": "Avoid recreating the reaction on purpose",
+              "paragraphs": [
+                "If an application causes noticeable burning or leaves the skin visibly irritated, avoid layering further products to see what you can tolerate. An intensive cosmetic procedure can wait while you get the reaction assessed. When asking for help, bring the product or a picture of the label.",
+                "Sensitivity, irritation and contact allergy can cause similar complaints. A single sensation or the name of an ingredient cannot establish an allergy."
+              ],
+              "citations": [
+                "bund",
+                "studio"
+              ]
+            },
+            {
+              "id": "review",
+              "heading": "Choose the conversation you need",
+              "paragraphs": [
+                "For temporary, mild uncertainty, a skincare consultation may help you organise the routine. If symptoms persist, recur noticeably, become painful, weep or get worse, seek medical assessment. If it does not delay getting advice, note how long symptoms lasted and what made them worse."
+              ],
+              "citations": [
+                "bund"
+              ]
+            }
+          ],
+          "sources": {
+            "ifsi": {
+              "url": "https://doi.org/10.1111/jdv.16000",
+              "language": "en",
+              "label": "International Forum for the Study of Itch · Sensitive skin position paper"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021",
+              "language": "en",
+              "label": "Mary4Beauty · Sensitive and irritated skin: understanding the differences"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        },
+        "ru": {
+          "title": "Чувствительность или раздражение? Какие обстоятельства стоит записать",
+          "summary": "«Чувствительная» может обозначать повторяющиеся неприятные ощущения. «Раздражённая» в быту часто описывает текущую реакцию. Укажите, что происходит, где и когда, прежде чем объяснять это типом кожи или аллергией.",
+          "synonyms": [
+            "жжение кожи",
+            "чувствительная кожа",
+            "раздражение",
+            "реакция на косметику"
+          ],
+          "sections": [
+            {
+              "id": "description",
+              "heading": "Разделите ощущения и видимые изменения",
+              "paragraphs": [
+                "Рабочая группа Международного форума по изучению зуда описывает чувствительную кожу через неприятные ощущения, например покалывание, жжение или зуд, в ответ на воздействия, которые обычно таких ощущений не вызывают. Видимые изменения бывают не всегда.",
+                "Опишите эти вещи отдельно. «Жжёт с обеих сторон, но изменений не вижу» — другое наблюдение, чем «левая щека покраснела и шелушится». Обе детали могут пригодиться на консультации. По одному описанию нельзя определить причину у конкретного человека."
+              ],
+              "citations": [
+                "ifsi",
+                "studio"
+              ]
+            },
+            {
+              "id": "timeline",
+              "heading": "Составьте короткую хронологию",
+              "paragraphs": [
+                "Отметьте, появляется ли ощущение прямо при нанесении, сразу после умывания или позже. Вспомните, не менялись ли средства и не было ли на том же участке ветра, трения или другой нагрузки. Совпадение по времени полезно обсудить, но оно не доказывает непереносимость средства.",
+                "Различайте повторяющуюся картину и новый эпизод. Если раньше такой реакции не было, перечислите на консультации недавние изменения по одному."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "choices",
+              "heading": "Не повторяйте реакцию намеренно для проверки",
+              "paragraphs": [
+                "Если после нанесения заметно жжёт или видно раздражение, не наслаивайте другие продукты, чтобы проверить переносимость. Более интенсивную косметическую процедуру можно отложить, пока ситуация не прояснится. Если обращаетесь за советом, возьмите средство или фотографию этикетки.",
+                "Чувствительность, раздражение и контактная аллергия могут вызывать похожие жалобы. По одному ощущению или названию ингредиента нельзя определить аллергию."
+              ],
+              "citations": [
+                "bund",
+                "studio"
+              ]
+            },
+            {
+              "id": "review",
+              "heading": "Решите, какой разговор нужен сейчас",
+              "paragraphs": [
+                "При лёгком временном дискомфорте косметическая консультация может помочь упорядочить уход. Если жалобы сохраняются, заметно повторяются, сопровождаются болью и мокнутием либо усиливаются, обратитесь за медицинской оценкой. Если это не задержит обращение, отметьте длительность и что усиливало ощущения."
+              ],
+              "citations": [
+                "bund"
+              ]
+            }
+          ],
+          "sources": {
+            "ifsi": {
+              "url": "https://doi.org/10.1111/jdv.16000",
+              "language": "en",
+              "label": "International Forum for the Study of Itch · Sensitive skin position paper"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021",
+              "language": "ru",
+              "label": "Mary4Beauty · Чувствительная и раздражённая кожа: в чём различия"
+            },
+            "bund": {
+              "url": "https://gesund.bund.de/trockene-haut",
+              "language": "de",
+              "label": "gesund.bund.de · Trockene Haut"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "roetung",
+      "category": "observations",
+      "sections": [
+        "pattern",
+        "tones",
+        "boundary",
+        "notes"
+      ],
+      "related": [
+        "sensibel",
+        "pigment",
+        "reaktion",
+        "hauttyp"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Anhaltende Gesichtsrötung: Wann eine kosmetische Beratung an ihre Grenze kommt",
+          "summary": "Wenn sich eine Rötung wiederholt, kaum zurückgeht oder von Augenbeschwerden begleitet wird, ist eine ärztliche Einordnung sinnvoll. Eine kosmetische Beratung kann helfen, Pflegeprodukte und Unverträglichkeiten zu besprechen. Sie kann die Ursache nicht sicher bestimmen.",
+          "synonyms": [
+            "rote Wangen",
+            "Flush",
+            "Couperose",
+            "Augenbeschwerden bei Rosazea"
+          ],
+          "sections": [
+            {
+              "id": "pattern",
+              "heading": "Achten Sie darauf, ob die Veränderung wieder zurückgeht",
+              "paragraphs": [
+                "„Die Wangen werden nach dem Sport warm und sehen später wieder aus wie zuvor“ und „Die Wangen sind inzwischen auch in Ruhe verändert“ sind unterschiedliche Verläufe. Schreiben Sie auf, wo die Veränderung beginnt, wie schnell sie auftritt und ob Ihre Haut zwischen den Episoden wieder ihren gewohnten Zustand erreicht.",
+                "Ein wiederkehrender oder länger anhaltender Verlauf kann mehrere Ursachen haben. Begriffe wie Couperose werden im Kosmetikbereich verwendet. Der Ausdruck allein bestätigt keine Rosazea und gibt keine Behandlung vor."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "tones",
+              "heading": "Beschreiben Sie Veränderungen unabhängig vom Wort Rot",
+              "paragraphs": [
+                "Je nach Hautton kann eine Veränderung eher rötlich, violett, bräunlich oder dunkler als üblich erscheinen. Wärme, Brennen und eine Änderung gegenüber Ihrem eigenen Ausgangszustand sind ebenfalls Hinweise, die Sie erwähnen können. Wenn Sie ein Foto mitbringen, halten Sie die Beleuchtung möglichst ähnlich und geben Sie an, ob es während der Beschwerden entstand.",
+                "Die American Academy of Dermatology beschreibt solche Unterschiede bei Rosazea. Die Hinweise helfen, Beobachtungen zu formulieren. Sie sind kein Test, mit dem sich Rosazea zu Hause feststellen lässt."
+              ],
+              "citations": [
+                "aad"
+              ]
+            },
+            {
+              "id": "boundary",
+              "heading": "Klären Sie bei anhaltenden Beschwerden zuerst die Ursache",
+              "paragraphs": [
+                "Wenn die Veränderung bestehen bleibt oder wenn Augenrötung, Lichtempfindlichkeit oder Fremdkörpergefühl hinzukommen, lassen Sie das medizinisch beurteilen. Erwähnen Sie mögliche Augenbeschwerden ausdrücklich. Bei Augenschmerzen oder einer Sehänderung holen Sie zeitnah medizinische Hilfe.",
+                "Planen Sie eine Behandlung zur optischen Korrektur erst, wenn klarer ist, was behandelt werden soll. Bis dahin kann ein Gespräch über Produkte, Reibung oder aktuelle Veränderungen helfen, weitere Informationen zu sammeln."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "notes",
+              "heading": "Bereiten Sie eine knappe Beschreibung vor",
+              "paragraphs": [
+                "Notieren Sie den Beginn, die betroffenen Zonen, die Dauer, begleitende Empfindungen und auffällige zeitliche Zusammenhänge. Schreiben Sie außerdem auf, ob sich die Haut zwischen den Episoden beruhigt. Diese Angaben helfen der Praxis bei der Einordnung, selbst wenn Sie kein passendes Foto haben."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/rosacea/what-is/symptoms",
+              "language": "en",
+              "label": "American Academy of Dermatology · Rosacea signs and symptoms"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/roetungen-couperose-und-rosazea-1035",
+              "language": "de",
+              "label": "Mary4Beauty · Rötungen, Couperose und Rosazea: Beobachtungen richtig einordnen"
+            }
+          }
+        },
+        "en": {
+          "title": "Persistent facial redness: where a cosmetic consultation reaches its limit",
+          "summary": "If facial redness keeps returning, barely settles or comes with eye symptoms, seek medical assessment. A cosmetic consultation can help you discuss skincare products and reactions. It cannot reliably establish the cause.",
+          "synonyms": [
+            "red cheeks",
+            "flushing",
+            "visible facial vessels",
+            "rosacea eye symptoms"
+          ],
+          "sections": [
+            {
+              "id": "pattern",
+              "heading": "Notice whether the change settles between episodes",
+              "paragraphs": [
+                "“My cheeks warm up after exercise and later look as usual” describes a different course from “My cheeks now look different even at rest.” Record where the change begins, how quickly it appears and whether the skin returns to its usual appearance between episodes.",
+                "Recurring or persistent changes can have several causes. A cosmetic label such as couperose does not establish a diagnosis of rosacea or decide what treatment is appropriate."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "tones",
+              "heading": "Describe the change even if it is not bright red",
+              "paragraphs": [
+                "Depending on skin tone, it may look red, violet, brown or darker than usual. Warmth, stinging and a change from your own baseline are also worth mentioning. If you take a photograph, use similar lighting where possible and note whether it was taken while symptoms were present.",
+                "The American Academy of Dermatology describes such differences in people with rosacea. These details help you explain what you have noticed. They are not a way to diagnose rosacea at home."
+              ],
+              "citations": [
+                "aad"
+              ]
+            },
+            {
+              "id": "boundary",
+              "heading": "Get the cause assessed when symptoms persist",
+              "paragraphs": [
+                "If the change persists or you also have red eyes, light sensitivity or a gritty feeling, seek medical assessment. Mention eye symptoms specifically. Seek prompt medical help if you have eye pain or a change in vision.",
+                "Plan a cosmetic correction once it is clearer what needs addressing. In the meantime, you can discuss current products, friction and recent changes to gather more useful information."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "notes",
+              "heading": "Prepare a short account for the appointment",
+              "paragraphs": [
+                "Note when it started, the areas affected, the duration, accompanying sensations and any timing patterns you noticed. Include what happens between episodes. These details help the clinician assess the problem even if you have no suitable photo."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/rosacea/what-is/symptoms",
+              "language": "en",
+              "label": "American Academy of Dermatology · Rosacea signs and symptoms"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/roetungen-couperose-und-rosazea-1035",
+              "language": "en",
+              "label": "Mary4Beauty · Facial Redness, Couperose and Rosacea: How They Differ"
+            }
+          }
+        },
+        "ru": {
+          "title": "Стойкое покраснение лица: где заканчивается косметическая консультация",
+          "summary": "Если покраснение возвращается, почти не проходит или сопровождается жалобами на глаза, стоит обратиться за медицинской оценкой. Косметическая консультация поможет обсудить средства и реакции. Надёжно установить причину на ней нельзя.",
+          "synonyms": [
+            "красные щёки",
+            "приливы",
+            "купероз",
+            "жалобы на глаза при розацеа"
+          ],
+          "sections": [
+            {
+              "id": "pattern",
+              "heading": "Отметьте, проходит ли изменение между эпизодами",
+              "paragraphs": [
+                "«После тренировки щёки нагреваются, а позже выглядят как обычно» и «щёки теперь выглядят иначе даже в покое» — разные картины. Запишите, где начинается изменение, как быстро появляется и становится ли кожа привычной между эпизодами.",
+                "У повторяющейся или стойкой реакции могут быть разные причины. В косметической практике встречается название «купероз». Само по себе оно не подтверждает розацеа и не определяет лечение."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "tones",
+              "heading": "Опишите изменение, даже если цвет нельзя назвать красным",
+              "paragraphs": [
+                "В зависимости от тона кожи участок может выглядеть красноватым, фиолетовым, коричневатым или темнее обычного. Упомяните ощущение тепла, жжение и отличия от привычного состояния. Если приносите фотографию, по возможности сохраняйте одинаковый свет и отметьте, снята ли она во время жалоб.",
+                "Американская академия дерматологии описывает подобные различия при розацеа. Эти сведения помогают сформулировать наблюдения, но не позволяют поставить диагноз дома."
+              ],
+              "citations": [
+                "aad"
+              ]
+            },
+            {
+              "id": "boundary",
+              "heading": "При стойких жалобах сначала выясните причину",
+              "paragraphs": [
+                "Если изменения сохраняются или добавляются покраснение глаз, чувствительность к свету или ощущение песка в глазах, обратитесь за медицинской оценкой. Отдельно упомяните жалобы на глаза. При боли в глазу или изменении зрения обратитесь за медицинской помощью без промедления.",
+                "Косметическую коррекцию лучше планировать, когда станет понятнее, что именно требует внимания. Пока можно обсудить текущий уход, трение и недавние изменения, чтобы собрать полезные сведения."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "notes",
+              "heading": "Подготовьте короткое описание для визита",
+              "paragraphs": [
+                "Запишите, когда всё началось, какие зоны затронуты, как долго длится эпизод, какие есть ощущения и что по времени совпадает с изменениями. Добавьте, успокаивается ли кожа между эпизодами. Эти сведения помогут врачу разобраться, даже если подходящей фотографии нет."
+              ],
+              "citations": [
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/rosacea/what-is/symptoms",
+              "language": "en",
+              "label": "American Academy of Dermatology · Rosacea signs and symptoms"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/roetungen-couperose-und-rosazea-1035",
+              "language": "ru",
+              "label": "Mary4Beauty · Покраснение, купероз и розацеа: в чём разница"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "pigment",
+      "category": "observations",
+      "sections": [
+        "map",
+        "classify",
+        "sequence",
+        "protect"
+      ],
+      "related": [
+        "aknespuren",
+        "roetung",
+        "hautalter",
+        "sensibel"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten",
+          "summary": "Klären Sie zuerst, welche Stelle Sie meinen, seit wann sie sichtbar ist und ob sie sich verändert. Ein neuer, auffälliger oder sich verändernder Fleck gehört ärztlich beurteilt, bevor Sie versuchen, ihn aufzuhellen.",
+          "synonyms": [
+            "Pigmentfleck",
+            "ungleichmäßiger Teint",
+            "Melasma",
+            "aufhellende Pflege"
+          ],
+          "sections": [
+            {
+              "id": "map",
+              "heading": "Zeichnen Sie eine einfache Karte",
+              "paragraphs": [
+                "Notieren Sie, ob es um einen einzelnen Fleck, mehrere gleichartige Stellen oder größere Flächen geht. Geben Sie an, ob er neu ist und ob sich Größe, Form, Farbe oder Oberfläche verändern. Wenn Sie eine vorausgegangene Entzündung an derselben Stelle bemerkt haben, nehmen Sie diese Information dazu.",
+                "Ein Foto im gleichmäßigen Licht ohne Filter kann den Verlauf dokumentieren. Eine scharfe Aufnahme ersetzt keine Untersuchung. Sobald ein Fleck sich verändert, blutet oder ungewöhnlich aussieht und bestehen bleibt, lassen Sie ihn medizinisch beurteilen."
+              ],
+              "citations": [
+                "studio",
+                "nhs"
+              ]
+            },
+            {
+              "id": "classify",
+              "heading": "Unterscheiden Sie Frage und mögliche Erklärung",
+              "paragraphs": [
+                "Ein flacher Fleck nach einem Pickel, wiederkehrende größere Flächen und ein einzelnes verändertes Muttermal sind verschiedene Ausgangslagen. Farbe allein legt keine Ursache fest. Die Hautwissen-Seite erläutert, wie sich Pigmentveränderungen unterscheiden können, und die AAD erklärt die ärztliche Einordnung von Melasma.",
+                "Fragen Sie: „Welche Veränderungen können kosmetisch besprochen werden, und welche sollte vorher eine Hautarztpraxis ansehen?“ Das ist hilfreicher als die Suche nach einem Mittel für alle Braun- oder Grautöne zugleich."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "sequence",
+              "heading": "Legen Sie die Reihenfolge fest",
+              "paragraphs": [
+                "Wenn eine auffällige Stelle nicht abgeklärt ist, hat die Untersuchung Vorrang. Verwenden Sie für die Einschätzung keine reizende Behandlung als Versuch. Wenn ein Zustand medizinisch eingeordnet ist und es Ihnen um das Erscheinungsbild geht, formulieren Sie ein begrenztes Ziel und fragen Sie, worauf die konkrete Empfehlung beruht.",
+                "Nennen Sie Produkte und Verfahren, auf die Ihre Haut bereits mit stärkerer Verfärbung oder Reizung reagiert hat. Eine solche Vorgeschichte kann verändern, welche Optionen überhaupt sinnvoll zu besprechen sind."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "protect",
+              "heading": "Planen Sie Schutz und Beobachtung mit",
+              "paragraphs": [
+                "Besprechen Sie Sonnenschutz als Teil des Plans, besonders wenn sich ein Verlauf mit Sonne verstärkt. Bei Melasma kann Sonnenlicht bestehende Bereiche dunkler werden lassen. Halten Sie auch fest, wann Sie den Verlauf erneut beurteilen möchten und welche Änderung eine frühere Rückfrage auslöst."
+              ],
+              "citations": [
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/pigmentflecken-und-melasma-1036",
+              "language": "de",
+              "label": "Mary4Beauty · Pigmentflecken und Melasma: Ursachen und Studien"
+            },
+            "nhs": {
+              "url": "https://www.nhs.uk/conditions/moles/",
+              "language": "en",
+              "label": "NHS · Moles"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+              "language": "en",
+              "label": "American Academy of Dermatology · Melasma diagnosis and treatment"
+            }
+          }
+        },
+        "en": {
+          "title": "Uneven skin tone: what to establish before trying brightening skincare",
+          "summary": "First identify the area, how long it has been visible and whether it is changing. Have a new, unusual or changing mark medically assessed before trying to lighten it.",
+          "synonyms": [
+            "dark spots",
+            "uneven tone",
+            "melasma",
+            "brightening skincare"
+          ],
+          "sections": [
+            {
+              "id": "map",
+              "heading": "Draw a simple map",
+              "paragraphs": [
+                "Record whether you see one spot, several similar marks or larger areas. Note if the mark is new and whether its size, shape, colour or surface has changed. If you noticed inflammation in the same area beforehand, add that to your notes.",
+                "A photograph in even light without a filter can document change over time. Even a sharp photo does not replace an examination. If a mark is changing, bleeding or looks unusual and does not go away, seek medical assessment."
+              ],
+              "citations": [
+                "studio",
+                "nhs"
+              ]
+            },
+            {
+              "id": "classify",
+              "heading": "Distinguish your question from a possible explanation",
+              "paragraphs": [
+                "A flat spot left by a pimple, larger patches that recur and a single changing mole are different situations. Colour alone does not establish a cause. The Skin Knowledge chapter explains how pigment changes can differ, and the AAD describes the diagnostic assessment of melasma.",
+                "Ask, “Which changes can we discuss as cosmetic concerns and which should a dermatologist see first?” This is more helpful than looking for one product for all brown or grey areas."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "sequence",
+              "heading": "Put the steps in order",
+              "paragraphs": [
+                "When an unusual mark has not been assessed, arrange an examination first. Do not use an irritating treatment as a test. Once the condition has been assessed, if your concern is its appearance, choose a limited goal and ask what supports the specific recommendation.",
+                "Mention any products or procedures that previously left your skin more discoloured or irritated. That history can change which options are worth discussing."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "protect",
+              "heading": "Plan protection and observation together",
+              "paragraphs": [
+                "Discuss sun protection as part of the plan, especially if sun exposure seems to worsen the changes. With melasma, sunlight can darken existing patches. Agree when to reassess the appearance and which changes would prompt an earlier conversation."
+              ],
+              "citations": [
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/pigmentflecken-und-melasma-1036",
+              "language": "en",
+              "label": "Mary4Beauty · Pigment spots and melasma: making sense of causes and studies"
+            },
+            "nhs": {
+              "url": "https://www.nhs.uk/conditions/moles/",
+              "language": "en",
+              "label": "NHS · Moles"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+              "language": "en",
+              "label": "American Academy of Dermatology · Melasma diagnosis and treatment"
+            }
+          }
+        },
+        "ru": {
+          "title": "Неравномерный тон: что выяснить до осветляющего ухода",
+          "summary": "Сначала уточните, о каком участке речь, когда он стал заметен и меняется ли. Новое необычное или меняющееся пятно стоит показать врачу до попыток его осветлить.",
+          "synonyms": [
+            "пигментация",
+            "неравномерный тон",
+            "мелазма",
+            "осветляющий уход"
+          ],
+          "sections": [
+            {
+              "id": "map",
+              "heading": "Наметьте простую карту",
+              "paragraphs": [
+                "Запишите, речь об одном пятне, нескольких похожих отметинах или более крупных участках. Отметьте, появилось ли пятно недавно и меняются ли его размер, форма, цвет или поверхность. Если раньше на том же месте было воспаление, внесите это в записи.",
+                "Снимок при ровном освещении без фильтра может помочь документировать развитие. Даже чёткое фото не заменяет осмотр. Если пятно меняется, кровоточит или выглядит необычно и не исчезает, обратитесь за медицинской оценкой."
+              ],
+              "citations": [
+                "studio",
+                "nhs"
+              ]
+            },
+            {
+              "id": "classify",
+              "heading": "Отделите свой вопрос от возможной причины",
+              "paragraphs": [
+                "Плоское пятно после прыща, повторяющиеся более крупные участки и одна изменившаяся родинка — разные ситуации. По одному цвету нельзя установить причину. В Hautwissen описаны различия между пигментными изменениями, а Американская академия дерматологии объясняет, как специалисты оценивают мелазму.",
+                "Спросите: «Что здесь можно обсудить как косметическую задачу, а что сначала должен увидеть дерматолог?» Это полезнее попытки подобрать одно средство для всех коричневатых или сероватых участков."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "sequence",
+              "heading": "Определите порядок действий",
+              "paragraphs": [
+                "Если необычный участок ещё не оценён, сначала организуйте осмотр. Не используйте раздражающее воздействие в качестве проверки. Если состояние уже оценили и вас беспокоит внешний вид, сформулируйте ограниченную цель и попросите объяснить основания для конкретной рекомендации.",
+                "Перечислите средства и процедуры, после которых ранее усиливались пятна или раздражение. Такой опыт может повлиять на обсуждение дальнейших вариантов."
+              ],
+              "citations": [
+                "nhs",
+                "aad"
+              ]
+            },
+            {
+              "id": "protect",
+              "heading": "Продумайте защиту и наблюдение",
+              "paragraphs": [
+                "Обсудите солнцезащиту, особенно если замечаете усиление изменений на солнце. При мелазме солнечный свет может делать существующие пятна темнее. Договоритесь, когда вернуться к оценке и при каких изменениях задать вопрос раньше."
+              ],
+              "citations": [
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/pigmentflecken-und-melasma-1036",
+              "language": "ru",
+              "label": "Mary4Beauty · Пигментные пятна и мелазма: причины и исследования"
+            },
+            "nhs": {
+              "url": "https://www.nhs.uk/conditions/moles/",
+              "language": "en",
+              "label": "NHS · Moles"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+              "language": "en",
+              "label": "American Academy of Dermatology · Melasma diagnosis and treatment"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "aknespuren",
+      "category": "observations",
+      "sections": [
+        "colour",
+        "relief",
+        "evidence",
+        "goal"
+      ],
+      "related": [
+        "pigment",
+        "micro",
+        "poren",
+        "filamente"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind",
+          "summary": "Ein flacher Fleck nach abgeheilter Akne kann sich vor allem durch seine Farbe vom Umfeld unterscheiden. Eine eingesunkene oder erhabene Narbe verändert das Relief. Beides kann zugleich vorkommen. Für eine Beratung ist wichtig, welche Veränderung Sie zuerst besprechen möchten.",
+          "synonyms": [
+            "Postakne",
+            "Aknenarben",
+            "rote Flecken",
+            "eingesunkene Narben"
+          ],
+          "sections": [
+            {
+              "id": "colour",
+              "heading": "Beobachten Sie die Farbe bei gleichmäßigem Licht",
+              "paragraphs": [
+                "Notieren Sie, welche Spuren nur als Farbunterschied auffallen. Das können je nach Hautton rötliche, braune oder dunklere Bereiche sein. Ein flacher Fleck kann mit der Zeit heller werden. Wie schnell sich der Eindruck ändert, lässt sich an einem einzelnen Foto nicht zuverlässig vorhersagen.",
+                "Beschreiben Sie, ob immer neue entzündete Stellen hinzukommen. Noch aktive Beschwerden ändern die Ausgangslage. Wenn Sie sich nicht sicher sind, ob Sie eine alte Spur oder eine neue Veränderung sehen, ist eine ärztliche Einordnung sinnvoll."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "relief",
+              "heading": "Beschreiben Sie getrennt, was am Relief auffällt",
+              "paragraphs": [
+                "Kleine Vertiefungen werden bei seitlichem Licht oft deutlicher sichtbar. Andere Narben können über das umliegende Hautniveau hinausragen. Ein und dieselbe Stelle kann sowohl einen Farbunterschied als auch ein verändertes Relief zeigen. Benennen Sie für die Beratung auch, ob eine Stelle gelegentlich juckt oder schmerzt.",
+                "Ein gemeinsames Foto mit wechselndem Licht kann Farbe und Relief schwer trennbar machen. Für den Vergleich hilft es, gleiche Perspektive und gleiches Licht zu verwenden und nur die Veränderung zu beurteilen, die Sie zuvor benannt haben."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Lesen Sie Studien mit dem passenden Ziel",
+              "paragraphs": [
+                "Die Studie von Alam und Kollegen beurteilte Aknenarben nach mechanischem Needling. Ein solches Ergebnis beantwortet keine eigenständige Frage nach flachen Verfärbungen. Fragen Sie bei einem Verfahren für den „Teint“ nach dem konkreten Endpunkt: Bewerten die Autoren die Farbe, den Schweregrad der Narben, die Oberflächenstruktur oder die Zufriedenheit?",
+                "Auch ein verbessertes Ergebnis in einer Studie erlaubt kein Versprechen, dass alle Spuren verschwinden. Narbentyp, untersuchte Methode und vorherige Hautreaktionen können sich von Ihrer Situation unterscheiden."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Entscheiden Sie sich für eine beobachtbare Frage",
+              "paragraphs": [
+                "Beispiel: „Zuerst möchte ich wissen, welche Veränderungen flach sind und welche das Relief betreffen.“ Nach einer fachlichen Einschätzung können Sie ein Ziel festhalten, etwa einen weniger auffälligen Kontrast in normalem Licht. Sprechen Sie bei schmerzhaften, wachsenden oder unklaren Veränderungen und bei fortbestehender Akne zuerst mit einer dermatologischen Praxis."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms",
+              "language": "en",
+              "label": "American Academy of Dermatology · Acne scars signs and symptoms"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/aknenarben-und-andere-narben-1054",
+              "language": "de",
+              "label": "Mary4Beauty · Aknenarben und andere Narben: Formen und Flecken"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Trial on acne scars"
+            }
+          }
+        },
+        "en": {
+          "title": "Marks after acne: why colour and texture need separate goals",
+          "summary": "A flat mark after acne heals can differ mainly in colour from the surrounding skin. An indented or raised scar changes the surface shape. Both can occur together. Before a consultation, decide which change you want to discuss first.",
+          "synonyms": [
+            "post-acne marks",
+            "acne scars",
+            "red spots",
+            "depressed scars"
+          ],
+          "sections": [
+            {
+              "id": "colour",
+              "heading": "Observe colour under even lighting",
+              "paragraphs": [
+                "Note which marks stand out only because the colour is different. Depending on your skin tone, they can be reddish, brown or darker than usual. A flat spot may fade over time. One photograph cannot reliably predict how quickly the appearance will change.",
+                "Mention whether new inflamed areas are still appearing. Active inflammation changes what needs to be considered. If you are unsure whether you are seeing an old mark or a new change, seek a medical assessment."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "relief",
+              "heading": "Describe what you notice in the surface separately",
+              "paragraphs": [
+                "Shallow indents often show up more in side lighting. Other scars may sit above the surrounding skin. One area can have a colour change and an altered surface profile at the same time. Tell the clinician or practitioner if any area sometimes hurts or itches.",
+                "A photo taken under changing light can make colour and texture difficult to separate. For a useful comparison, use consistent lighting and the same camera angle, then assess the feature you decided to track."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Read studies with the right goal in mind",
+              "paragraphs": [
+                "Alam and colleagues assessed acne scars after mechanical needling. Such a result does not answer a separate question about flat discolouration. If a procedure promises a more even complexion, ask what the researchers actually measured: colour, scar severity, surface texture or satisfaction.",
+                "An improvement in a study cannot promise that all marks will go away. Scar types, the method used and previous skin reactions can differ between a trial and your situation."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Choose a question you can investigate",
+              "paragraphs": [
+                "For example, “First, I want to find out which changes are flat and which affect texture.” After getting them assessed, you can choose a goal, such as a less noticeable contrast in everyday light. See a dermatologist first if areas are painful, growing or unclear, or if acne remains active."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms",
+              "language": "en",
+              "label": "American Academy of Dermatology · Acne scars signs and symptoms"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/aknenarben-und-andere-narben-1054",
+              "language": "en",
+              "label": "Mary4Beauty · Acne scars and other scars: types and marks"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Trial on acne scars"
+            }
+          }
+        },
+        "ru": {
+          "title": "Следы акне: почему цвет и рельеф требуют разных целей",
+          "summary": "Плоское пятно после воспаления может отличаться в первую очередь цветом. Впалый или выпуклый рубец меняет рельеф. Оба изменения могут сочетаться на одном участке. Перед консультацией решите, какое хотите обсудить первым.",
+          "synonyms": [
+            "постакне",
+            "рубцы после акне",
+            "красные пятна",
+            "впалые рубцы"
+          ],
+          "sections": [
+            {
+              "id": "colour",
+              "heading": "Смотрите на цвет при ровном освещении",
+              "paragraphs": [
+                "Отметьте, какие следы отличаются только по цвету. В зависимости от тона кожи они могут быть красноватыми, коричневыми или темнее обычного. Плоское пятно со временем может побледнеть. По одной фотографии нельзя надёжно предсказать, как быстро изменится внешний вид.",
+                "Сообщите, продолжают ли появляться новые воспалённые участки. Активное воспаление меняет исходную ситуацию. Если вы не уверены, видите старый след или новое изменение, обратитесь за медицинской оценкой."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "relief",
+              "heading": "Отдельно опишите изменения рельефа",
+              "paragraphs": [
+                "Небольшие углубления часто заметнее при боковом освещении. Другие рубцы могут возвышаться над окружающей кожей. Один участок может отличаться и по цвету, и по рельефу. На консультации упомяните, если он иногда зудит или болит.",
+                "На снимках при меняющемся освещении бывает трудно разделить цвет и рельеф. Для сравнения полезны одинаковый свет и ракурс. Оценивайте тот признак, который решили отслеживать заранее."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Читайте исследование применительно к своей цели",
+              "paragraphs": [
+                "Алам и коллеги оценивали рубцы постакне после механического микронидлинга. Такой результат не отвечает на отдельный вопрос о плоских пятнах. Если процедура обещает более ровный тон, уточните, что именно оценивали авторы: цвет, выраженность рубцов, структуру поверхности или удовлетворённость участников.",
+                "Улучшение в исследовании не позволяет обещать исчезновение всех следов. Типы рубцов, метод и прежние реакции кожи могут отличаться от вашей ситуации."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "goal",
+              "heading": "Выберите вопрос, на который можно получить ответ",
+              "paragraphs": [
+                "Например: «Сначала хочу узнать, какие следы плоские, а какие меняют рельеф». После профессиональной оценки можно обозначить цель, например менее заметный контраст при обычном освещении. При болезненных, растущих или непонятных изменениях и сохраняющемся акне сначала обратитесь к дерматологу."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "aad": {
+              "url": "https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms",
+              "language": "en",
+              "label": "American Academy of Dermatology · Acne scars signs and symptoms"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/aknenarben-und-andere-narben-1054",
+              "language": "ru",
+              "label": "Mary4Beauty · Рубцы после акне и пятна: как они различаются"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Trial on acne scars"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "hautalter",
+      "category": "observations",
+      "sections": [
+        "one-goal",
+        "evidence",
+        "check",
+        "decision"
+      ],
+      "related": [
+        "feuchte",
+        "pigment",
+        "poren",
+        "hauttyp"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Hautalterung: Wie Sie ein überprüfbares Pflegeziel wählen",
+          "summary": "Wählen Sie ein Ziel, das sich einer bestimmten Stelle und einer beobachtbaren Veränderung zuordnen lässt. Weniger Spannungsgefühl, geringerer Farbkontrast und eine andere Sichtbarkeit feiner Linien sind drei verschiedene Ziele. Sie erfordern unterschiedliche Beobachtungen.",
+          "synonyms": [
+            "Hautalterung",
+            "Falten und Pflegeziel",
+            "Lichtalterung",
+            "Photoaging"
+          ],
+          "sections": [
+            {
+              "id": "one-goal",
+              "heading": "Beginnen Sie mit dem, was Sie tatsächlich stört",
+              "paragraphs": [
+                "Feine Linien, Pigmentunterschiede und trockeneres Hautgefühl können nebeneinander auftreten. Natürliche Alterung und Einflüsse wie langfristige UV-Belastung können das Aussehen mitprägen. Das Gesicht verrät durch einen Blick weder einen Anteil dieser Einflüsse noch, welche Maßnahme für Ihr Ziel geeignet ist.",
+                "Wenn Sie beim Lächeln Linien sehen, entscheiden Sie, ob diese Bewegung selbst ein Thema für Sie ist oder ob Sie eigentlich das trockene Gefühl in Ruhe lindern möchten. Das zweite Ziel können Sie über den Komfort nach der Reinigung beurteilen, ohne die Mimik als Erfolgsmaß zu verwenden."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Verwechseln Sie Vorbeugung und Veränderung nicht",
+              "paragraphs": [
+                "Hughes und Kollegen werteten in einer randomisierten Studie an Erwachsenen unter 55 Jahren in Australien Hautabdrücke vom Handrücken aus. Nach 4,5 Jahren nahm der gemessene Alterungsbefund in der Gruppe mit täglichem Sonnenschutz weniger zu als in der Gruppe, die ihn nach eigenem Ermessen verwendete.",
+                "Die Untersuchung vergleicht Vorbeugung unter bestimmten Bedingungen. Sie prüft nicht, ob eine kosmetische Gesichtsbehandlung vorhandene Linien beseitigt. Wer ein Ergebnis aus der Studie auf ein Angebot bezieht, sollte erklären können, ob Körperstelle, Maßnahme, Zeitspanne und Ziel überhaupt übereinstimmen."
+              ],
+              "citations": [
+                "trial",
+                "studio"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Legen Sie die Beobachtung schriftlich fest",
+              "paragraphs": [
+                "Notieren Sie eine Stelle und ein Merkmal. Beispiel: „Mich interessiert, ob die Wangen nach der üblichen Reinigung weniger lange spannen.“ Wenn es um sichtbare Textur geht, legen Sie Licht, Abstand und Haltung fest. Wenn es um Komfort geht, kann ein kurzer Eintrag zur gleichen Tageszeit mehr aussagen als ein Foto.",
+                "Vereinbaren Sie, wann Sie die Routine erneut beurteilen und was Anlass zu einer früheren Rückfrage wäre. Ein Produktwechsel oder eine akute Hautreaktion gehört in die Notizen, damit spätere Beobachtungen verständlich bleiben."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "decision",
+              "heading": "Prüfen Sie eine Empfehlung vor der Entscheidung",
+              "paragraphs": [
+                "Lassen Sie sich sagen, welches Merkmal sich mit der vorgeschlagenen Pflege verändern soll, wie dies untersucht wurde und ob der erwartete Nutzen zu Ihrem Aufwand passt. Eine einfachere Routine kann ein sinnvoller Zwischenschritt sein, wenn die Ziele unklar sind. Lassen Sie auffällige, neue oder sich verändernde Flecken abklären, bevor Sie sie als gewöhnliches Zeichen der Hautalterung behandeln."
+              ],
+              "citations": [
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/hautalterung-und-photoaging-1024",
+              "language": "de",
+              "label": "Mary4Beauty · Hautalterung und Photoaging: Was Zeit und UV verändern"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+              "language": "en",
+              "label": "Hughes et al. · Sunscreen and prevention of skin aging"
+            }
+          }
+        },
+        "en": {
+          "title": "Skin ageing: choosing a skincare goal you can check",
+          "summary": "Choose one goal tied to a specific area and an observable change. Less tightness, less colour contrast and a change in how visible fine lines are represent three different goals. Each calls for a different observation.",
+          "synonyms": [
+            "skin ageing",
+            "photoageing",
+            "fine lines",
+            "measurable skincare goal"
+          ],
+          "sections": [
+            {
+              "id": "one-goal",
+              "heading": "Begin with what actually affects you",
+              "paragraphs": [
+                "Fine lines, colour differences and a drier feeling can occur together. Natural ageing and factors such as long-term UV exposure can influence the appearance. A glance at the face cannot tell you how much each factor contributed or what will best address your goal.",
+                "If you see lines when you smile, decide whether that movement is your concern or whether you mainly want less dryness at rest. For the second goal, track how comfortable the skin feels after washing. You do not need to use facial expression as your measure of success."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Separate prevention from changing an existing feature",
+              "paragraphs": [
+                "In a randomised study of Australian adults younger than 55, Hughes and colleagues assessed impressions from the back of the hand. After 4.5 years, the measured signs of ageing had increased less in the daily sunscreen group than in the group that used sunscreen at their discretion.",
+                "This study compares prevention under specific conditions. It does not test whether a cosmetic facial procedure removes existing lines. If someone uses the study to support an offer, ask whether the body area, method, period of observation and desired outcome are comparable."
+              ],
+              "citations": [
+                "trial",
+                "studio"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Write down what you will track",
+              "paragraphs": [
+                "Name one area and one feature. For example, “I want to know whether the tight feeling on my cheeks goes away faster after my usual wash.” If you are assessing visible texture, keep lighting, distance and pose consistent. For comfort, a brief note taken at the same time of day may tell you more than a photo.",
+                "Decide when to review the routine and what would make you ask for advice earlier. Record product changes or an acute reaction so that you can interpret later observations."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "decision",
+              "heading": "Check what a recommendation promises",
+              "paragraphs": [
+                "Ask which feature the proposed skincare could affect, how that was studied and whether the expected benefit justifies the effort for you. A simpler routine can be a sensible starting point if your priorities are still unclear. Have new, unusual or changing marks assessed before treating them as ordinary signs of ageing."
+              ],
+              "citations": [
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/hautalterung-und-photoaging-1024",
+              "language": "en",
+              "label": "Mary4Beauty · Skin ageing and photoageing: what time and UV change"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+              "language": "en",
+              "label": "Hughes et al. · Sunscreen and prevention of skin aging"
+            }
+          }
+        },
+        "ru": {
+          "title": "Возрастные изменения кожи: как выбрать проверяемую цель ухода",
+          "summary": "Выберите цель, которая относится к определённому участку и наблюдаемому изменению. Уменьшить стянутость, снизить цветовой контраст и изменить заметность мелких линий — три разные задачи. Для каждой нужны свои наблюдения.",
+          "synonyms": [
+            "старение кожи",
+            "фотостарение",
+            "мелкие морщины",
+            "цель ухода"
+          ],
+          "sections": [
+            {
+              "id": "one-goal",
+              "heading": "Начните с того, что действительно беспокоит",
+              "paragraphs": [
+                "Мелкие линии, различия в цвете и ощущение сухости могут появляться одновременно. На внешний вид влияют естественные возрастные изменения и такие факторы, как длительное воздействие ультрафиолета. По одному взгляду на лицо нельзя определить вклад каждого фактора и подходящий способ изменить именно то, что вас беспокоит.",
+                "Если замечаете линии при улыбке, решите, мешают ли вам эти линии или в первую очередь хочется уменьшить ощущение сухости в покое. Для второй цели подойдёт наблюдение за комфортом после умывания. Использовать мимику как критерий результата здесь не нужно."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Различайте профилактику и изменение существующего признака",
+              "paragraphs": [
+                "В рандомизированном исследовании Хьюз и коллеги оценивали слепки тыльной стороны кисти у взрослых в Австралии младше 55 лет. Через 4,5 года измеренные признаки старения в группе ежедневной солнцезащиты усилились меньше, чем в группе, где средство применяли по своему усмотрению.",
+                "Исследование сравнивало профилактику в определённых условиях. Оно не проверяло, убирает ли косметическая процедура для лица уже существующие линии. Если исследование приводят в обоснование предложения, сравните зону, метод, период наблюдения и ожидаемый результат."
+              ],
+              "citations": [
+                "trial",
+                "studio"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Запишите критерий наблюдения",
+              "paragraphs": [
+                "Назовите участок и признак. Например: «Хочу узнать, быстрее ли проходит стянутость щёк после привычного умывания». Если оцениваете видимый рельеф, сохраняйте свет, расстояние и положение лица. Для комфорта короткая запись в одно и то же время суток может сказать больше фотографии.",
+                "Определите, когда пересмотрите уход и при каких изменениях обратитесь за советом раньше. Отмечайте смену средств или острую реакцию, чтобы позже понимать контекст наблюдений."
+              ],
+              "citations": [
+                "studio"
+              ]
+            },
+            {
+              "id": "decision",
+              "heading": "Проверьте предложение до решения",
+              "paragraphs": [
+                "Уточните, на какой признак может повлиять предложенный уход, как это изучалось и стоит ли ожидаемый результат усилий. Если пока трудно определить приоритеты, можно начать с более простой схемы ухода. Новые, необычные или меняющиеся пятна сначала покажите врачу, прежде чем считать их обычными возрастными изменениями."
+              ],
+              "citations": [
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/hautalterung-und-photoaging-1024",
+              "language": "ru",
+              "label": "Mary4Beauty · Старение кожи и фотостарение: что меняют время и УФ"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+              "language": "en",
+              "label": "Hughes et al. · Sunscreen and prevention of skin aging"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
     }
   ],
   "support": {
@@ -2557,6 +4924,7 @@
       "category": "project",
       "sections": [
         "first",
+        "observe",
         "method",
         "after"
       ],
@@ -2568,7 +4936,10 @@
         "aqua",
         "micro",
         "nachher",
-        "reaktion"
+        "reaktion",
+        "hauttyp",
+        "poren",
+        "sensibel"
       ],
       "locales": {
         "de": {
@@ -2587,6 +4958,15 @@
               "citations": [
                 "aad"
               ]
+            },
+            {
+              "id": "observe",
+              "heading": "Wenn Sie Veränderungen beobachten möchten",
+              "paragraphs": [
+                "Beginnen Sie mit dem Tagebuch für Hauttyp und Hautzustand. Für sichtbare Poren können Sie die Bedingungen einer Aufnahme vergleichen. Wenn es vor allem um Brennen oder Juckreiz geht, lesen Sie zur empfindlichen Haut und notieren Sie die Umstände."
+              ],
+              "citations": [],
+              "read_next": "hauttyp"
             },
             {
               "id": "method",
@@ -2640,6 +5020,15 @@
               ]
             },
             {
+              "id": "observe",
+              "heading": "If you want to understand changes you notice",
+              "paragraphs": [
+                "Start with the diary for skin type and current condition. For visible pores, compare the conditions in which photos were taken. If your main concern is stinging or itch, read the chapter on sensitive skin and note the circumstances."
+              ],
+              "citations": [],
+              "read_next": "hauttyp"
+            },
+            {
               "id": "method",
               "heading": "If you are considering a procedure",
               "paragraphs": [
@@ -2689,6 +5078,15 @@
               "citations": [
                 "aad"
               ]
+            },
+            {
+              "id": "observe",
+              "heading": "Если хотите разобраться в изменениях кожи",
+              "paragraphs": [
+                "Начните с дневника наблюдений за типом и состоянием кожи. При заметных порах сравните условия съёмки. Если больше всего беспокоят жжение или зуд, прочтите главу о чувствительной коже и запишите, когда возникают ощущения."
+              ],
+              "citations": [],
+              "read_next": "hauttyp"
             },
             {
               "id": "method",
@@ -2757,7 +5155,10 @@
         "vergleich",
         "termin",
         "nachher",
-        "reaktion"
+        "reaktion",
+        "sensibel",
+        "feuchte",
+        "poren"
       ],
       "locales": {
         "de": {
@@ -2798,7 +5199,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "sensibel"
             },
             {
               "id": "tight",
@@ -2809,7 +5210,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "feuchte"
             },
             {
               "id": "pores",
@@ -2820,7 +5221,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "aqua"
+              "read_next": "poren"
             },
             {
               "id": "name",
@@ -3012,7 +5413,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "sensibel"
             },
             {
               "id": "tight",
@@ -3023,7 +5424,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "feuchte"
             },
             {
               "id": "pores",
@@ -3034,7 +5435,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "aqua"
+              "read_next": "poren"
             },
             {
               "id": "name",
@@ -3226,7 +5627,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "sensibel"
             },
             {
               "id": "tight",
@@ -3237,7 +5638,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "feuchte"
             },
             {
               "id": "pores",
@@ -3248,7 +5649,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "aqua"
+              "read_next": "poren"
             },
             {
               "id": "name",
@@ -3437,7 +5838,12 @@
         "aqua",
         "vergleich",
         "micro",
-        "nachher"
+        "nachher",
+        "hauttyp",
+        "feuchte",
+        "talg",
+        "poren",
+        "filamente"
       ],
       "locales": {
         "de": {
@@ -3467,7 +5873,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "hauttyp"
             },
             {
               "id": "condition",
@@ -3478,7 +5884,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "vorher"
+              "read_next": "hauttyp"
             },
             {
               "id": "moisture",
@@ -3489,7 +5895,7 @@
               "citations": [
                 "tewl"
               ],
-              "read_next": "barriere"
+              "read_next": "feuchte"
             },
             {
               "id": "sebum",
@@ -3500,7 +5906,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "aqua"
+              "read_next": "talg"
             },
             {
               "id": "pore",
@@ -3511,7 +5917,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "aqua"
+              "read_next": "poren"
             },
             {
               "id": "comedo",
@@ -3522,7 +5928,7 @@
               "citations": [
                 "acne"
               ],
-              "read_next": "aqua"
+              "read_next": "filamente"
             },
             {
               "id": "texture",
@@ -3533,7 +5939,7 @@
               "citations": [
                 "razi"
               ],
-              "read_next": "vergleich"
+              "read_next": "poren"
             },
             {
               "id": "cleansing",
@@ -3738,7 +6144,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "hauttyp"
             },
             {
               "id": "condition",
@@ -3749,7 +6155,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "vorher"
+              "read_next": "hauttyp"
             },
             {
               "id": "moisture",
@@ -3760,7 +6166,7 @@
               "citations": [
                 "tewl"
               ],
-              "read_next": "barriere"
+              "read_next": "feuchte"
             },
             {
               "id": "sebum",
@@ -3771,7 +6177,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "aqua"
+              "read_next": "talg"
             },
             {
               "id": "pore",
@@ -3782,7 +6188,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "aqua"
+              "read_next": "poren"
             },
             {
               "id": "comedo",
@@ -3793,7 +6199,7 @@
               "citations": [
                 "acne"
               ],
-              "read_next": "aqua"
+              "read_next": "filamente"
             },
             {
               "id": "texture",
@@ -3804,7 +6210,7 @@
               "citations": [
                 "razi"
               ],
-              "read_next": "vergleich"
+              "read_next": "poren"
             },
             {
               "id": "cleansing",
@@ -4009,7 +6415,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "barriere"
+              "read_next": "hauttyp"
             },
             {
               "id": "condition",
@@ -4020,7 +6426,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "vorher"
+              "read_next": "hauttyp"
             },
             {
               "id": "moisture",
@@ -4031,7 +6437,7 @@
               "citations": [
                 "tewl"
               ],
-              "read_next": "barriere"
+              "read_next": "feuchte"
             },
             {
               "id": "sebum",
@@ -4042,7 +6448,7 @@
               "citations": [
                 "bund"
               ],
-              "read_next": "aqua"
+              "read_next": "talg"
             },
             {
               "id": "pore",
@@ -4053,7 +6459,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "aqua"
+              "read_next": "poren"
             },
             {
               "id": "comedo",
@@ -4064,7 +6470,7 @@
               "citations": [
                 "acne"
               ],
-              "read_next": "aqua"
+              "read_next": "filamente"
             },
             {
               "id": "texture",
@@ -4075,7 +6481,7 @@
               "citations": [
                 "razi"
               ],
-              "read_next": "vergleich"
+              "read_next": "poren"
             },
             {
               "id": "cleansing",

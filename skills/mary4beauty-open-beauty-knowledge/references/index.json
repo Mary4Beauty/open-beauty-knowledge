@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "locales": [
     "de",
     "en",
@@ -496,6 +496,530 @@
         ]
       }
     },
+    "hauttyp": {
+      "de": {
+        "file": "de/hauttyp.md",
+        "title": "Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch",
+        "synonyms": [
+          "Hauttyp erkennen",
+          "Hauttagebuch",
+          "Mischhaut beobachten"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hauttyp/",
+        "sections": [
+          "two-rows",
+          "observation",
+          "interpret",
+          "appointment"
+        ]
+      },
+      "en": {
+        "file": "en/hauttyp.md",
+        "title": "Skin type or current skin condition? A simple observation diary",
+        "synonyms": [
+          "identify skin type",
+          "skin diary",
+          "combination skin observations"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hauttyp/",
+        "sections": [
+          "two-rows",
+          "observation",
+          "interpret",
+          "appointment"
+        ]
+      },
+      "ru": {
+        "file": "ru/hauttyp.md",
+        "title": "Тип или текущее состояние кожи? Простой дневник наблюдений",
+        "synonyms": [
+          "как определить тип кожи",
+          "дневник кожи",
+          "наблюдения за комбинированной кожей"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hauttyp/",
+        "sections": [
+          "two-rows",
+          "observation",
+          "interpret",
+          "appointment"
+        ]
+      }
+    },
+    "feuchte": {
+      "de": {
+        "file": "de/feuchte.md",
+        "title": "Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen",
+        "synonyms": [
+          "trockene Haut",
+          "dehydriert",
+          "Feuchtigkeitsmangel",
+          "schuppige Wangen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/feuchte/",
+        "sections": [
+          "language",
+          "examples",
+          "choice",
+          "medical"
+        ]
+      },
+      "en": {
+        "file": "en/feuchte.md",
+        "title": "Dry or dehydrated skin? How to interpret two similar labels",
+        "synonyms": [
+          "dry skin",
+          "dehydrated skin",
+          "low skin moisture",
+          "flaky cheeks"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/feuchte/",
+        "sections": [
+          "language",
+          "examples",
+          "choice",
+          "medical"
+        ]
+      },
+      "ru": {
+        "file": "ru/feuchte.md",
+        "title": "Сухая или обезвоженная кожа? Как понимать два похожих описания",
+        "synonyms": [
+          "сухая кожа",
+          "обезвоженность",
+          "недостаток влаги",
+          "шелушение щёк"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/feuchte/",
+        "sections": [
+          "language",
+          "examples",
+          "choice",
+          "medical"
+        ]
+      }
+    },
+    "poren": {
+      "de": {
+        "file": "de/poren.md",
+        "title": "Sichtbare Poren: Was das Licht mit einem Hautvergleich macht",
+        "synonyms": [
+          "Porengröße",
+          "Poren im Licht",
+          "Hauttextur fotografieren",
+          "Vorher-Nachher-Foto"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/poren/",
+        "sections": [
+          "lighting",
+          "repeatable",
+          "methods",
+          "goal"
+        ]
+      },
+      "en": {
+        "file": "en/poren.md",
+        "title": "Visible pores: how lighting changes a comparison",
+        "synonyms": [
+          "pore size",
+          "light and pores",
+          "skin texture photos",
+          "before and after"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/poren/",
+        "sections": [
+          "lighting",
+          "repeatable",
+          "methods",
+          "goal"
+        ]
+      },
+      "ru": {
+        "file": "ru/poren.md",
+        "title": "Видимые поры: как освещение меняет сравнение кожи",
+        "synonyms": [
+          "размер пор",
+          "видимость пор при свете",
+          "фото рельефа",
+          "до и после"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/poren/",
+        "sections": [
+          "lighting",
+          "repeatable",
+          "methods",
+          "goal"
+        ]
+      }
+    },
+    "filamente": {
+      "de": {
+        "file": "de/filamente.md",
+        "title": "Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?",
+        "synonyms": [
+          "Talgfäden",
+          "sebaceous filaments",
+          "schwarze Punkte auf der Nase",
+          "offene Komedonen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/filamente/",
+        "sections": [
+          "look",
+          "goals",
+          "choice"
+        ]
+      },
+      "en": {
+        "file": "en/filamente.md",
+        "title": "Sebaceous filaments or blackheads: which spots need attention?",
+        "synonyms": [
+          "sebaceous filaments",
+          "blackheads on the nose",
+          "open comedones",
+          "dark pore dots"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/filamente/",
+        "sections": [
+          "look",
+          "goals",
+          "choice"
+        ]
+      },
+      "ru": {
+        "file": "ru/filamente.md",
+        "title": "Сальные нити или чёрные точки: какие изменения требуют внимания",
+        "synonyms": [
+          "сальные нити",
+          "чёрные точки на носу",
+          "открытые комедоны",
+          "точки в порах"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/filamente/",
+        "sections": [
+          "look",
+          "goals",
+          "choice"
+        ]
+      }
+    },
+    "talg": {
+      "de": {
+        "file": "de/talg.md",
+        "title": "Warum die Haut gleichzeitig glänzen und spannen kann",
+        "synonyms": [
+          "fettige Haut spannt",
+          "Glanz und Trockenheit",
+          "Talg und Wasser",
+          "glänzende Stirn"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/talg/",
+        "sections": [
+          "different-signals",
+          "study",
+          "routine",
+          "next"
+        ]
+      },
+      "en": {
+        "file": "en/talg.md",
+        "title": "Why skin can look shiny and feel tight at the same time",
+        "synonyms": [
+          "oily skin feels tight",
+          "shine and dryness",
+          "sebum and hydration",
+          "shiny forehead"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/talg/",
+        "sections": [
+          "different-signals",
+          "study",
+          "routine",
+          "next"
+        ]
+      },
+      "ru": {
+        "file": "ru/talg.md",
+        "title": "Почему кожа может одновременно блестеть и ощущаться стянутой",
+        "synonyms": [
+          "жирная кожа стягивает",
+          "блеск и сухость",
+          "кожное сало и влага",
+          "блестящий лоб"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/talg/",
+        "sections": [
+          "different-signals",
+          "study",
+          "routine",
+          "next"
+        ]
+      }
+    },
+    "sensibel": {
+      "de": {
+        "file": "de/sensibel.md",
+        "title": "Empfindlich oder gereizt? Welche Umstände etwas erklären können",
+        "synonyms": [
+          "Haut brennt",
+          "empfindliche Haut",
+          "Hautreizung",
+          "Produktreaktion"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/sensibel/",
+        "sections": [
+          "description",
+          "timeline",
+          "choices",
+          "review"
+        ]
+      },
+      "en": {
+        "file": "en/sensibel.md",
+        "title": "Sensitive or irritated skin? Which details are worth recording",
+        "synonyms": [
+          "skin stinging",
+          "sensitive skin",
+          "irritation",
+          "product reaction"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/sensibel/",
+        "sections": [
+          "description",
+          "timeline",
+          "choices",
+          "review"
+        ]
+      },
+      "ru": {
+        "file": "ru/sensibel.md",
+        "title": "Чувствительность или раздражение? Какие обстоятельства стоит записать",
+        "synonyms": [
+          "жжение кожи",
+          "чувствительная кожа",
+          "раздражение",
+          "реакция на косметику"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/sensibel/",
+        "sections": [
+          "description",
+          "timeline",
+          "choices",
+          "review"
+        ]
+      }
+    },
+    "roetung": {
+      "de": {
+        "file": "de/roetung.md",
+        "title": "Anhaltende Gesichtsrötung: Wann eine kosmetische Beratung an ihre Grenze kommt",
+        "synonyms": [
+          "rote Wangen",
+          "Flush",
+          "Couperose",
+          "Augenbeschwerden bei Rosazea"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/roetung/",
+        "sections": [
+          "pattern",
+          "tones",
+          "boundary",
+          "notes"
+        ]
+      },
+      "en": {
+        "file": "en/roetung.md",
+        "title": "Persistent facial redness: where a cosmetic consultation reaches its limit",
+        "synonyms": [
+          "red cheeks",
+          "flushing",
+          "visible facial vessels",
+          "rosacea eye symptoms"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/roetung/",
+        "sections": [
+          "pattern",
+          "tones",
+          "boundary",
+          "notes"
+        ]
+      },
+      "ru": {
+        "file": "ru/roetung.md",
+        "title": "Стойкое покраснение лица: где заканчивается косметическая консультация",
+        "synonyms": [
+          "красные щёки",
+          "приливы",
+          "купероз",
+          "жалобы на глаза при розацеа"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/roetung/",
+        "sections": [
+          "pattern",
+          "tones",
+          "boundary",
+          "notes"
+        ]
+      }
+    },
+    "pigment": {
+      "de": {
+        "file": "de/pigment.md",
+        "title": "Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten",
+        "synonyms": [
+          "Pigmentfleck",
+          "ungleichmäßiger Teint",
+          "Melasma",
+          "aufhellende Pflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/pigment/",
+        "sections": [
+          "map",
+          "classify",
+          "sequence",
+          "protect"
+        ]
+      },
+      "en": {
+        "file": "en/pigment.md",
+        "title": "Uneven skin tone: what to establish before trying brightening skincare",
+        "synonyms": [
+          "dark spots",
+          "uneven tone",
+          "melasma",
+          "brightening skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/pigment/",
+        "sections": [
+          "map",
+          "classify",
+          "sequence",
+          "protect"
+        ]
+      },
+      "ru": {
+        "file": "ru/pigment.md",
+        "title": "Неравномерный тон: что выяснить до осветляющего ухода",
+        "synonyms": [
+          "пигментация",
+          "неравномерный тон",
+          "мелазма",
+          "осветляющий уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/pigment/",
+        "sections": [
+          "map",
+          "classify",
+          "sequence",
+          "protect"
+        ]
+      }
+    },
+    "aknespuren": {
+      "de": {
+        "file": "de/aknespuren.md",
+        "title": "Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind",
+        "synonyms": [
+          "Postakne",
+          "Aknenarben",
+          "rote Flecken",
+          "eingesunkene Narben"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/aknespuren/",
+        "sections": [
+          "colour",
+          "relief",
+          "evidence",
+          "goal"
+        ]
+      },
+      "en": {
+        "file": "en/aknespuren.md",
+        "title": "Marks after acne: why colour and texture need separate goals",
+        "synonyms": [
+          "post-acne marks",
+          "acne scars",
+          "red spots",
+          "depressed scars"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/aknespuren/",
+        "sections": [
+          "colour",
+          "relief",
+          "evidence",
+          "goal"
+        ]
+      },
+      "ru": {
+        "file": "ru/aknespuren.md",
+        "title": "Следы акне: почему цвет и рельеф требуют разных целей",
+        "synonyms": [
+          "постакне",
+          "рубцы после акне",
+          "красные пятна",
+          "впалые рубцы"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/aknespuren/",
+        "sections": [
+          "colour",
+          "relief",
+          "evidence",
+          "goal"
+        ]
+      }
+    },
+    "hautalter": {
+      "de": {
+        "file": "de/hautalter.md",
+        "title": "Hautalterung: Wie Sie ein überprüfbares Pflegeziel wählen",
+        "synonyms": [
+          "Hautalterung",
+          "Falten und Pflegeziel",
+          "Lichtalterung",
+          "Photoaging"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hautalter/",
+        "sections": [
+          "one-goal",
+          "evidence",
+          "check",
+          "decision"
+        ]
+      },
+      "en": {
+        "file": "en/hautalter.md",
+        "title": "Skin ageing: choosing a skincare goal you can check",
+        "synonyms": [
+          "skin ageing",
+          "photoageing",
+          "fine lines",
+          "measurable skincare goal"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hautalter/",
+        "sections": [
+          "one-goal",
+          "evidence",
+          "check",
+          "decision"
+        ]
+      },
+      "ru": {
+        "file": "ru/hautalter.md",
+        "title": "Возрастные изменения кожи: как выбрать проверяемую цель ухода",
+        "synonyms": [
+          "старение кожи",
+          "фотостарение",
+          "мелкие морщины",
+          "цель ухода"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hautalter/",
+        "sections": [
+          "one-goal",
+          "evidence",
+          "check",
+          "decision"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -588,6 +1112,7 @@
         "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/wege/",
         "sections": [
           "first",
+          "observe",
           "method",
           "after"
         ]
@@ -601,6 +1126,7 @@
         "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/wege/",
         "sections": [
           "first",
+          "observe",
           "method",
           "after"
         ]
@@ -614,6 +1140,7 @@
         "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/wege/",
         "sections": [
           "first",
+          "observe",
           "method",
           "after"
         ]

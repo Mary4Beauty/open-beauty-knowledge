@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.2.0
+# Mary4Beauty · 0.3.0
 
 - [Hautbarriere verstehen: Wassergehalt und Wasserverlust](de/barriere.md)
 - [The skin barrier and the difference between water content and water loss](en/barriere.md)

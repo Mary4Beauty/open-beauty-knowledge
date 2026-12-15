@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.2.0
+# Mary4Beauty · 0.3.0
 
 - [Inhalt](de/index.md)
 - [Contents](en/index.md)

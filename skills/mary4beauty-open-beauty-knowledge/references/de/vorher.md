@@ -2,7 +2,7 @@
 
 Bringen Sie eine kurze Übersicht mit: welche Mittel Sie regelmäßig verwenden, welche Sie zuletzt geändert haben und was in der betreffenden Hautregion kürzlich gemacht wurde. Mit Datum und Zone ist eine Angabe leichter einzuordnen als ein Produktname allein.
 
-vorher · de · 0.2.0
+vorher · de · 0.3.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -51,3 +51,7 @@ Legen Sie zuletzt eine Frage fest, die Sie beantwortet haben möchten. Beispiel:
 [Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
 
 [Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein](termin.md)
+
+[Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
+
+[Anhaltende Gesichtsrötung: Wann eine kosmetische Beratung an ihre Grenze kommt](roetung.md)

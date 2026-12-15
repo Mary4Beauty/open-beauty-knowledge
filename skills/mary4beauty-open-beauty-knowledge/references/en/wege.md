@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.2.0
+wege · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,14 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Start with the first-visit chapter and the preparation checklist. Name one goal and record how your skin behaves in a specific situation. Then use the consultation chapter to see what sort of answer would help with a decision.
 
 [American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+<a id="observe"></a>
+
+## If you want to understand changes you notice
+
+Start with the diary for skin type and current condition. For visible pores, compare the conditions in which photos were taken. If your main concern is stinging or itch, read the chapter on sensitive skin and note the circumstances.
+
+[Skin type or current skin condition? A simple observation diary](hauttyp.md)
 
 <a id="method"></a>
 
@@ -47,3 +55,9 @@ Check the aftercare instructions against the procedure you actually received. If
 [After your visit: do the instructions match the procedure you had?](nachher.md)
 
 [When to seek help after a cosmetic treatment](reaktion.md)
+
+[Skin type or current skin condition? A simple observation diary](hauttyp.md)
+
+[Visible pores: how lighting changes a comparison](poren.md)
+
+[Sensitive or irritated skin? Which details are worth recording](sensibel.md)

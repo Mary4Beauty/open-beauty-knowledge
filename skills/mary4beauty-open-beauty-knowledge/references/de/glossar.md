@@ -2,7 +2,7 @@
 
 Definitionen und Beispiele für häufig verwechselte Begriffe.
 
-glossar · de · 0.2.0
+glossar · de · 0.3.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -26,7 +26,7 @@ Eine grobe Beschreibung wiederkehrender Eigenschaften, etwa der Neigung zu Glanz
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
-[Hautbarriere verstehen: Wassergehalt und Wasserverlust](barriere.md)
+[Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
 
 <a id="condition"></a>
 
@@ -36,7 +36,7 @@ Momentaufnahme, die sich mit Umgebung, Produkten oder Belastung verändern kann.
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
-[Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
+[Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
 
 <a id="moisture"></a>
 
@@ -46,7 +46,7 @@ Wenig gebundenes Wasser in der äußeren Hautschicht. Die Menge und der Wasserfl
 
 [Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Quellsprache en)
 
-[Hautbarriere verstehen: Wassergehalt und Wasserverlust](barriere.md)
+[Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
 
 <a id="sebum"></a>
 
@@ -56,7 +56,7 @@ Fetthaltiges Sekret aus Talgdrüsen, das an die Oberfläche gelangt. Glanz misst
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Warum die Haut gleichzeitig glänzen und spannen kann](talg.md)
 
 <a id="pore"></a>
 
@@ -66,7 +66,7 @@ In der Gesichtspflege meist die sichtbare Öffnung eines Haarfollikels. Beleucht
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 <a id="comedo"></a>
 
@@ -76,7 +76,7 @@ Ein verstopfter Haarfollikel, offen oder geschlossen. Eine sichtbare Pore muss n
 
 [NHS · Acne symptoms](https://www.nhs.uk/Conditions/Acne/) (Quellsprache en)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?](filamente.md)
 
 <a id="texture"></a>
 
@@ -86,7 +86,7 @@ Oberflächenstruktur, etwa sichtbare Unebenheiten. Glanz und Farbe sind weitere 
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
-[Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?](vergleich.md)
+[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 <a id="cleansing"></a>
 
@@ -221,3 +221,13 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 [Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
 
 [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+
+[Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
+
+[Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
+
+[Warum die Haut gleichzeitig glänzen und spannen kann](talg.md)
+
+[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
+
+[Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?](filamente.md)

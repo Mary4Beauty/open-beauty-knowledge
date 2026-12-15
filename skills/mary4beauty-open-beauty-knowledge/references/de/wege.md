@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.2.0
+wege · de · 0.3.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,14 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Beginnen Sie mit dem ersten Besuch und der Vorbereitungsliste. Formulieren Sie ein Ziel und notieren Sie, wie die Haut in einer konkreten Situation reagiert. Als nächstes können Sie mit der Seite zur Beratung prüfen, welche Art von Antwort Ihnen bei der Entscheidung hilft.
 
 [American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+<a id="observe"></a>
+
+## Wenn Sie Veränderungen beobachten möchten
+
+Beginnen Sie mit dem Tagebuch für Hauttyp und Hautzustand. Für sichtbare Poren können Sie die Bedingungen einer Aufnahme vergleichen. Wenn es vor allem um Brennen oder Juckreiz geht, lesen Sie zur empfindlichen Haut und notieren Sie die Umstände.
+
+[Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
 
 <a id="method"></a>
 
@@ -47,3 +55,9 @@ Vergleichen Sie die Pflegeanleitung mit der tatsächlich ausgeführten Behandlun
 [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
 
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
+
+[Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
+
+[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
+
+[Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)

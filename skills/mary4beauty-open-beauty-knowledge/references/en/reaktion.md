@@ -2,7 +2,7 @@
 
 Seek medical advice if symptoms after a cosmetic treatment get worse, spread or are much stronger than you were told to expect. For breathing difficulties or another life-threatening sign in Germany, call 112 immediately.
 
-reaktion · en · 0.2.0
+reaktion · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

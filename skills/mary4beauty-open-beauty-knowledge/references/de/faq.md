@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.2.0
+faq · de · 0.3.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -36,7 +36,7 @@ Nennen Sie Stelle, Gefühl und Zeitpunkt. Sagen Sie etwa, ob ein Produkt direkt 
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
-[Hautbarriere verstehen: Wassergehalt und Wasserverlust](barriere.md)
+[Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
 
 <a id="tight"></a>
 
@@ -46,7 +46,7 @@ Waschgewohnheiten, Produkte und die Umgebung können eine Rolle spielen. Notiere
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
-[Hautbarriere verstehen: Wassergehalt und Wasserverlust](barriere.md)
+[Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
 
 <a id="pores"></a>
 
@@ -56,7 +56,7 @@ Sichtbare Poren sind Teil der Hautstruktur. Ein Angebot zur Reinigung ist kein N
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 <a id="name"></a>
 
@@ -183,3 +183,9 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
 
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
+
+[Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
+
+[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)

@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.3.0 · 15.12.2026**
+
+- Zehn neue Kapitel zur Beobachtung der Haut, zu sichtbaren Poren, Talgfilamenten, Empfindlichkeit, Rötung, Pigment, Aknespuren und Hautalterung. FAQ, Glossar und Lesepfade führen zu den neuen Kapiteln.
+
 **0.2.0 · 15.12.2026**
 
 - Sechs überarbeitete und vier neue Kapitel. Alle zehn Kapitel und die fünf ergänzenden Seiten sind auf Deutsch, Englisch und Russisch verfügbar.
@@ -15,6 +19,10 @@
 
 ## English
 
+**0.3.0 · 15 December 2026**
+
+- Ten chapters on observing skin, visible pores, sebaceous filaments, sensitivity, redness, pigment, acne marks and skin ageing. The FAQ, glossary and reading paths link to the new chapters.
+
 **0.2.0 · 15 December 2026**
 
 - Six revised chapters and four new ones. All ten chapters and five supporting pages are available in German, English and Russian.
@@ -25,6 +33,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.3.0 · 15 декабря 2026**
+
+- Десять глав о наблюдении за кожей, заметных порах, сальных нитях, чувствительности, покраснении, пигментации, следах акне и старении. FAQ, глоссарий и маршруты чтения ведут к новым главам.
 
 **0.2.0 · 15 декабря 2026**
 

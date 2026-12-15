@@ -2,7 +2,7 @@
 
 A useful consultation gives you a recommendation you can evaluate. You should be able to explain what you discussed, why a step was proposed, what the risks are and whether it makes sense to wait. Try those questions on a specific proposal.
 
-beratung · en · 0.2.0
+beratung · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

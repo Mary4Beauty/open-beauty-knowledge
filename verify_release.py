@@ -1,4 +1,5 @@
 """Verify the assembled corpus, public HTML, sitemap and Skill package."""
+from html import unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -25,7 +26,8 @@ class Page(HTMLParser):
         self.title = ""
         self.description = ""
         self.in_title = False
-        self.feed(path.read_text(encoding="utf-8"))
+        self.body = path.read_text(encoding="utf-8")
+        self.feed(self.body)
 
     def handle_starttag(self, name, attrs):
         values = dict(attrs)
@@ -79,7 +81,10 @@ def verify_site(entries):
     verify_links(pages)
     expected = {ROOT / "docs/index.html", ROOT / "docs/offline.html"}
     urls = {BASE}
-    titles, descriptions = set(), set()
+    root = pages[ROOT / "docs/index.html"]
+    titles, descriptions = {root.title}, {root.description}
+    offline = pages[ROOT / "docs/offline.html"]
+    offline_body = unescape(offline.body)
     for locale in LOCALES:
         for entry in ("", *entries):
             suffix = f"{entry}/" if entry else ""
@@ -99,6 +104,12 @@ def verify_site(entries):
             descriptions.add(page.description)
             if entry:
                 assert set(entries[entry]["sections"]) <= page.ids, actual
+                value = entries[entry]["locales"][locale]
+                body = unescape(page.body)
+                for text in [value["summary"], *(p for section in value["sections"]
+                                                  for p in section["paragraphs"])]:
+                    assert f">{text}</p>" in body, (actual, text)
+                    assert f">{text}</p>" in offline_body, (offline.path, locale, entry)
     assert pages.keys() == expected
     sitemap = ET.parse(ROOT / "docs/sitemap.xml")
     nodes = sitemap.findall("{*}url")
@@ -108,7 +119,6 @@ def verify_site(entries):
         assert url in urls
         index = ROOT / ("docs/" + url.removeprefix(BASE) + "index.html")
         assert {link.attrib["hreflang"]:link.attrib["href"] for link in node.findall("{*}link")} == pages[index].alternates
-    offline = pages[ROOT / "docs/offline.html"]
     for locale in LOCALES:
         for key in entries:
             assert (key if locale == "de" else f"{locale}-{key}") in offline.ids

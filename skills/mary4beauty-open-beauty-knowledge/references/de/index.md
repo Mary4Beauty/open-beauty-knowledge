@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.2.0
+0.3.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -21,6 +21,26 @@
 - [Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein](termin.md)
 
 - [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
+
+- [Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
+
+- [Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
+
+- [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
+
+- [Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?](filamente.md)
+
+- [Warum die Haut gleichzeitig glänzen und spannen kann](talg.md)
+
+- [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+- [Anhaltende Gesichtsrötung: Wann eine kosmetische Beratung an ihre Grenze kommt](roetung.md)
+
+- [Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten](pigment.md)
+
+- [Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind](aknespuren.md)
+
+- [Hautalterung: Wie Sie ein überprüfbares Pflegeziel wählen](hautalter.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

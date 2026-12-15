@@ -2,7 +2,7 @@
 
 Bring a short overview of what you use regularly, what you recently changed and which procedures you had on the area in question. A date and location make the information easier to use than a product name on its own.
 
-vorher · en · 0.2.0
+vorher · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -51,3 +51,7 @@ Finish by choosing one question to have answered. For example, “What would you
 [Mechanical microneedling: aims, limits and questions to ask](micro.md)
 
 [Planning a procedure before an important event](termin.md)
+
+[Skin type or current skin condition? A simple observation diary](hauttyp.md)
+
+[Persistent facial redness: where a cosmetic consultation reaches its limit](roetung.md)

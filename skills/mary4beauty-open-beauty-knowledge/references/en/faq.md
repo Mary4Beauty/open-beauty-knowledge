@@ -2,7 +2,7 @@
 
 Short answers with a starting point for further reading.
 
-faq · en · 0.2.0
+faq · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -36,7 +36,7 @@ Name the area, the sensation and its timing. Note whether a product stings immed
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
 
-[The skin barrier and the difference between water content and water loss](barriere.md)
+[Sensitive or irritated skin? Which details are worth recording](sensibel.md)
 
 <a id="tight"></a>
 
@@ -46,7 +46,7 @@ Washing habits, products and the environment can all play a part. Write down wha
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
 
-[The skin barrier and the difference between water content and water loss](barriere.md)
+[Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
 
 <a id="pores"></a>
 
@@ -56,7 +56,7 @@ Visible pores are part of skin structure. An offer of cleansing does not demonst
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Visible pores: how lighting changes a comparison](poren.md)
 
 <a id="name"></a>
 
@@ -183,3 +183,9 @@ Seek medical advice if symptoms increase or spread. In a life-threatening emerge
 [After your visit: do the instructions match the procedure you had?](nachher.md)
 
 [When to seek help after a cosmetic treatment](reaktion.md)
+
+[Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+[Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
+
+[Visible pores: how lighting changes a comparison](poren.md)

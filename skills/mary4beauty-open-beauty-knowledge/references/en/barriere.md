@@ -2,7 +2,7 @@
 
 Water content tells you how much water is in the outermost layer of skin. Transepidermal water loss, or TEWL, describes how much water moves out through the skin per unit of area and time. The two measurements answer different questions.
 
-barriere · en · 0.2.0
+barriere · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,3 +47,9 @@ If discomfort persists, or an area looks markedly inflamed or is weeping, seek m
 [Before your appointment: record products and recent treatments](vorher.md)
 
 [Aquafacial or microneedling: what problem are you trying to solve?](vergleich.md)
+
+[Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
+
+[Why skin can look shiny and feel tight at the same time](talg.md)
+
+[Sensitive or irritated skin? Which details are worth recording](sensibel.md)

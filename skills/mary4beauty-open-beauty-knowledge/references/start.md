@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.2.0
+# Mary4Beauty · 0.3.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](de/start.md)
 - [Start your first skincare consultation with an observation](en/start.md)

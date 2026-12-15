@@ -2,7 +2,7 @@
 
 Aquafacial is offered for surface cleansing and skincare. Mechanical microneedling makes tiny punctures and has been studied for concerns including depressed acne scars. Start with your goal and consider whether a procedure makes sense at all.
 
-vergleich · en · 0.2.0
+vergleich · en · 0.3.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -51,3 +51,5 @@ If all you know is a service name, ask for the actual steps first. This comparis
 [Planning a procedure before an important event](termin.md)
 
 [The skin barrier and the difference between water content and water loss](barriere.md)
+
+[Marks after acne: why colour and texture need separate goals](aknespuren.md)

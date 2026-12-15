@@ -249,7 +249,8 @@ def html_files(corpus, entries, styles):
         '</ul>'
     )
     files["docs/index.html"] = document(
-        "de", labels["title"], labels["summary"], root, styles, BASE,
+        "de", "Open Beauty Knowledge", "Offene Bibliothek zur kosmetischen Hautpflege auf Deutsch, Englisch und Russisch.",
+        root, styles, BASE,
         script=LEGACY_REDIRECT.replace("@legacy", legacy),
     )
     return files

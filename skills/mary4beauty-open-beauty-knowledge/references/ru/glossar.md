@@ -2,7 +2,7 @@
 
 Определения и различия между понятиями, которые легко перепутать.
 
-glossar · ru · 0.2.0
+glossar · ru · 0.3.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -26,7 +26,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Язык источника de)
 
-[Кожный барьер: чем содержание воды отличается от её потери](barriere.md)
+[Тип или текущее состояние кожи? Простой дневник наблюдений](hauttyp.md)
 
 <a id="condition"></a>
 
@@ -36,7 +36,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Язык источника de)
 
-[До визита: что записать о средствах и прошлых процедурах](vorher.md)
+[Тип или текущее состояние кожи? Простой дневник наблюдений](hauttyp.md)
 
 <a id="moisture"></a>
 
@@ -46,7 +46,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Язык источника en)
 
-[Кожный барьер: чем содержание воды отличается от её потери](barriere.md)
+[Сухая или обезвоженная кожа? Как понимать два похожих описания](feuchte.md)
 
 <a id="sebum"></a>
 
@@ -56,7 +56,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Язык источника de)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Почему кожа может одновременно блестеть и ощущаться стянутой](talg.md)
 
 <a id="pore"></a>
 
@@ -66,7 +66,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Видимые поры: как освещение меняет сравнение кожи](poren.md)
 
 <a id="comedo"></a>
 
@@ -76,7 +76,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [NHS · Acne symptoms](https://www.nhs.uk/Conditions/Acne/) (Язык источника en)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Сальные нити или чёрные точки: какие изменения требуют внимания](filamente.md)
 
 <a id="texture"></a>
 
@@ -86,7 +86,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
 
-[Aquafacial или микронидлинг: с какой задачи начать](vergleich.md)
+[Видимые поры: как освещение меняет сравнение кожи](poren.md)
 
 <a id="cleansing"></a>
 
@@ -221,3 +221,13 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Механический микронидлинг: цели, ограничения и вопросы до процедуры](micro.md)
 
 [После визита: подходит ли памятка к вашей процедуре](nachher.md)
+
+[Тип или текущее состояние кожи? Простой дневник наблюдений](hauttyp.md)
+
+[Сухая или обезвоженная кожа? Как понимать два похожих описания](feuchte.md)
+
+[Почему кожа может одновременно блестеть и ощущаться стянутой](talg.md)
+
+[Видимые поры: как освещение меняет сравнение кожи](poren.md)
+
+[Сальные нити или чёрные точки: какие изменения требуют внимания](filamente.md)

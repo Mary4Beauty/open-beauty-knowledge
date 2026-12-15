@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.2.0
+# Mary4Beauty · 0.3.0
 
 - [Lesepfade für Ihren nächsten Besuch](de/wege.md)
 - [Reading paths for your next visit](en/wege.md)

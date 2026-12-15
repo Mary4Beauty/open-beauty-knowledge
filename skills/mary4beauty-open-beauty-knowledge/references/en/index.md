@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.2.0
+0.3.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -21,6 +21,26 @@
 - [Planning a procedure before an important event](termin.md)
 
 - [When to seek help after a cosmetic treatment](reaktion.md)
+
+- [Skin type or current skin condition? A simple observation diary](hauttyp.md)
+
+- [Dry or dehydrated skin? How to interpret two similar labels](feuchte.md)
+
+- [Visible pores: how lighting changes a comparison](poren.md)
+
+- [Sebaceous filaments or blackheads: which spots need attention?](filamente.md)
+
+- [Why skin can look shiny and feel tight at the same time](talg.md)
+
+- [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+- [Persistent facial redness: where a cosmetic consultation reaches its limit](roetung.md)
+
+- [Uneven skin tone: what to establish before trying brightening skincare](pigment.md)
+
+- [Marks after acne: why colour and texture need separate goals](aknespuren.md)
+
+- [Skin ageing: choosing a skincare goal you can check](hautalter.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 
