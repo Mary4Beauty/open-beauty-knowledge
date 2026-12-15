@@ -2,7 +2,7 @@
 
 Eye protection needs to suit the light source, device and treatment area. Ask how it will stay in place throughout the procedure and what to do if you develop eye symptoms.
 
-augen · en · 0.10.0
+augen · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

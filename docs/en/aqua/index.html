@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/aqua/" lang="de">Deutsch</a> <a href="../../en/aqua/" lang="en" aria-current="true">English</a> <a href="../../ru/aqua/" lang="ru">Русский</a></nav>
 <h1>Aquafacial step by step: what should you clarify before your appointment?</h1>
 <p class="lead">An Aquafacial combines cleansing, a vacuum step and finishing skincare. Products and add-ons vary with the service booked. Ask what will happen at your appointment and which aftercare instructions apply to it.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#studio-steps">The steps published by Mary4Beauty</a></li>
 <li><a href="#evidence">What a small study observed</a></li>

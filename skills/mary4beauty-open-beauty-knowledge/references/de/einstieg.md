@@ -2,7 +2,7 @@
 
 Ändern Sie möglichst nur ein Kosmetikprodukt auf einmal. Halten Sie fest, wo, wann und wie Sie es verwendet haben. Dann können Sie eine Reaktion zeitlich zuordnen und bei Bedarf verständlich beschreiben.
 
-einstieg · de · 0.10.0
+einstieg · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

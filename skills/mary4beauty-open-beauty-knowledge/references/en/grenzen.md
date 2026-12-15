@@ -2,7 +2,7 @@
 
 New, changing or persistently inflamed areas need assessment before cosmetic treatment. A skincare consultation can help with straightforward care questions when there are no such signs.
 
-grenzen · en · 0.10.0
+grenzen · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

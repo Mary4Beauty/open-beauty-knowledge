@@ -2,7 +2,7 @@
 
 Pen, Roller und Stamp beschreiben Bauformen oder Bewegungsarten. Für eine Studie zählen zusätzlich der konkrete Aufsatz, die behandelte Stelle, die Anzahl der Sitzungen und die gemessene Veränderung.
 
-geraete · de · 0.10.0
+geraete · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.10.0
+# Mary4Beauty · 1.0.0
 
 - [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](de/poren.md)
 - [Visible pores: how lighting changes a comparison](en/poren.md)

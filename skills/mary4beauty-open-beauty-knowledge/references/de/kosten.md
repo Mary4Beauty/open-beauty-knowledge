@@ -2,7 +2,7 @@
 
 Vergleichen Sie Leistungen für dasselbe Ziel. Schreiben Sie auf, was enthalten ist, welche Zusatzkosten anfallen können und welcher Gesamtpreis für die gewählte Variante gilt.
 
-kosten · de · 0.10.0
+kosten · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

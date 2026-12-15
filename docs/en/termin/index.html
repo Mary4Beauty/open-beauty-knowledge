@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/termin/" lang="de">Deutsch</a> <a href="../../en/termin/" lang="en" aria-current="true">English</a> <a href="../../ru/termin/" lang="ru">Русский</a></nav>
 <h1>Planning a procedure before an important event</h1>
 <p class="lead">Before booking, ask what you might see or feel after the specific procedure and how much uncertainty you can accept. If the event leaves little flexibility, consider a consultation or a later appointment.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#quiet-period">Which effects would change your day?</a></li>
 <li><a href="#scenarios">Two common decisions</a></li>
@@ -113,6 +130,8 @@ article time { white-space: nowrap; }
 <li><a href="../sonnenbrand/">Sunburn before a skincare appointment: when to reschedule and seek help</a></li>
 <li><a href="../ausfallzeit/">Downtime after a procedure: what the stated interval means</a></li>
 <li><a href="../kontakt/">After a facial: agreeing whom to contact about aftercare</a></li>
+<li><a href="../fragen/">Questions for a skincare consultation: printable worksheet</a></li>
+<li><a href="../makeup/">Make-up after a facial or procedure: when is skin ready?</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

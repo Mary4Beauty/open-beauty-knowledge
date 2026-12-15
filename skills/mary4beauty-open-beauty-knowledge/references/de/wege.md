@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.10.0
+wege · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -96,6 +96,14 @@ Prüfen Sie Qualifikation, Hygiene und Gesamtpreis. Bereiten Sie vertrauliche An
 
 [Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)
 
+<a id="worksheets"></a>
+
+## Wenn Sie ein Blatt zum Ausfüllen brauchen
+
+Beginnen Sie mit dem Beratungsbogen. Für die Pflege zu Hause finden Sie eine Produkttabelle und ein privates Reaktionsprotokoll. Legen Sie einen Zeitpunkt für den Rückblick fest und halten Sie Ihre Entscheidung zur weiteren Pflege fest.
+
+[Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken](fragen.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -185,3 +193,13 @@ Prüfen Sie Qualifikation, Hygiene und Gesamtpreis. Bereiten Sie vertrauliche An
 [Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
 
 [Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](zweitmeinung.md)
+
+[Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken](fragen.md)
+
+[Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen](routinecheck.md)
+
+[Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen](protokoll.md)
+
+[Hautverlauf ohne tägliche Fehlersuche beurteilen](verlauf.md)
+
+[Pflegeplan überprüfen und neu entscheiden](revision.md)

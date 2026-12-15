@@ -2,7 +2,7 @@
 
 Compare the same area with similar distance, angle, lighting and expression. Check when the pictures were taken, whether they were edited and whether the examples are selected cases.
 
-fotos · en · 0.10.0
+fotos · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,5 @@ Before it is taken, ask why it is needed, who can access it and whether publicat
 [Reviews of cosmetic services: how to use them when choosing](bewertungen.md)
 
 [Skin ageing: choosing a skincare goal you can check](hautalter.md)
+
+[Assessing skin changes without daily scrutiny](verlauf.md)

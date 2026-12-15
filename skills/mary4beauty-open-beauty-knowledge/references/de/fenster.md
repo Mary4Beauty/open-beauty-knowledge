@@ -2,7 +2,7 @@
 
 Glas kann UVB stark abschwächen, während je nach Verglasung weiterhin UVA hindurchkommt. Entscheidend für den Alltag sind die konkrete Scheibe, der Platz und die Zeit in direkter Sonne.
 
-fenster · de · 0.10.0
+fenster · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

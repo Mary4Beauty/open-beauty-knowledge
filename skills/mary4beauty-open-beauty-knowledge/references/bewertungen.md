@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.10.0
+# Mary4Beauty · 1.0.0
 
 - [Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](de/bewertungen.md)
 - [Reviews of cosmetic services: how to use them when choosing](en/bewertungen.md)

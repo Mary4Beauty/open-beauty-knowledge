@@ -2,7 +2,7 @@
 
 Vergleichen Sie die gleiche Stelle bei ähnlichem Abstand, Winkel, Licht und Ausdruck. Prüfen Sie auch die zeitliche Zuordnung, Nachbearbeitung und ob die gezeigten Fälle ausgewählt wurden.
 
-fotos · de · 0.10.0
+fotos · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,5 @@ Klären Sie vor einer Aufnahme, wofür sie verwendet wird, wer Zugriff erhält u
 [Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](bewertungen.md)
 
 [Hautalterung: Wie Sie ein überprüfbares Pflegeziel wählen](hautalter.md)
+
+[Hautverlauf ohne tägliche Fehlersuche beurteilen](verlauf.md)

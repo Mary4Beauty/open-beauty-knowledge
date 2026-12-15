@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**1.0.0 · 15.12.2026**
+
+- Zehn Kapitel zu Alltag und Pflegeentscheidungen. Die Themen sind Beratung, Produktinventar, Reaktionsprotokoll, Sport und Sauna, Make-up, Rasur, Brillen und Masken, Hals und Dekolleté, Verlaufskontrolle und erneute Entscheidung. Vier Kapitel enthalten Tabellen zum Ausdrucken. Die Bibliothek umfasst 100 Kapitel auf Deutsch, Englisch und Russisch, insgesamt 300 Sprachfassungen.
+
 **0.10.0 · 15.12.2026**
 
 - Zehn Kapitel zu Studiowahl und Sicherheit: Qualifikation, überprüfbare Praxis, Hygiene, vertrauliche Angaben, Einwilligung, Preise, Pakete, Kontakt nach dem Termin, ärztliche Abklärung und zweite Einschätzung.
@@ -47,6 +51,10 @@
 
 ## English
 
+**1.0.0 · 15.12.2026**
+
+- Ten chapters on everyday situations and skin care decisions cover consultations, product inventories, reaction logs, exercise and saunas, makeup, shaving, glasses and masks, neck and upper chest care, tracking changes and revisiting a plan. Four chapters include printable tables. The library contains 100 chapters in German, English and Russian, for 300 language editions.
+
 **0.10.0 · 15 December 2026**
 
 - Ten chapters on choosing a studio and staying safe cover qualifications, observable practice, hygiene, confidential information, consent, prices, packages, aftercare contacts, medical assessment and second opinions.
@@ -89,6 +97,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**1.0.0 · 15.12.2026**
+
+- Десять глав посвящены консультации, аудиту средств, журналу реакций, спорту и сауне, макияжу, бритью, очкам и маскам, уходу за шеей и декольте, наблюдению за изменениями и пересмотру плана. В четырёх главах есть таблицы для печати. В библиотеке 100 глав на немецком, английском и русском, всего 300 языковых версий.
 
 **0.10.0 · 15 декабря 2026**
 

@@ -2,7 +2,7 @@
 
 Ein Messgerät kann eine Änderung erfassen, die man nicht sofort sieht. Fotos und das persönliche Hautgefühl beantworten jeweils andere Fragen. Ein gutes Ergebnis benennt Messgröße und Zeitpunkt.
 
-messung · de · 0.10.0
+messung · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

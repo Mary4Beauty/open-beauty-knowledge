@@ -2,7 +2,7 @@
 
 Guinot describes Hydradermie Lift as a cosmetic session that includes electrical muscle stimulation. Claims about a visible and lasting change need evidence for the version offered and a suitable time of measurement.
 
-hydradermie · en · 0.10.0
+hydradermie · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

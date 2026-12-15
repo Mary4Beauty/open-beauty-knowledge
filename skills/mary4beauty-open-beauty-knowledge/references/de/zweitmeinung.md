@@ -2,7 +2,7 @@
 
 Vergleichen Sie Begründungen für dasselbe Ziel. Wenn zwei Fachpersonen unterschiedliche Wege nennen, prüfen Sie, ob sie dieselbe Veränderung sehen, dasselbe Verfahren meinen und ähnliche Risiken berücksichtigen.
 
-zweitmeinung · de · 0.10.0
+zweitmeinung · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

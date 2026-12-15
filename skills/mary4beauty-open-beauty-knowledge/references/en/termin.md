@@ -2,7 +2,7 @@
 
 Before booking, ask what you might see or feel after the specific procedure and how much uncertainty you can accept. If the event leaves little flexibility, consider a consultation or a later appointment.
 
-termin · en · 0.10.0
+termin · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -57,3 +57,7 @@ Write the answer beside the event time. If the plan only works if your skin reac
 [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
 
 [After a facial: agreeing whom to contact about aftercare](kontakt.md)
+
+[Questions for a skincare consultation: printable worksheet](fragen.md)
+
+[Make-up after a facial or procedure: when is skin ready?](makeup.md)

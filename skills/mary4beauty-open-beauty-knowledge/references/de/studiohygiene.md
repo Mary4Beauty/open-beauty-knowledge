@@ -2,7 +2,7 @@
 
 Fragen Sie, was die Haut berührt, welches Material für den Termin neu ist und wie wiederverwendbare Teile behandelt werden. Bei Verfahren mit Hautverletzung gelten besondere Anforderungen.
 
-studiohygiene · de · 0.10.0
+studiohygiene · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

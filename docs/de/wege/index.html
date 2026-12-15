@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/wege/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/wege/" lang="en">English</a> <a href="../../ru/wege/" lang="ru">Русский</a></nav>
 <h1>Lesepfade für Ihren nächsten Besuch</h1>
 <p class="lead">Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 0.10.0</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.0</p>
 <nav aria-label="Abschnitte"><ul>
 <li><a href="#first">Vor dem ersten Gespräch</a></li>
 <li><a href="#observe">Wenn Sie Veränderungen beobachten möchten</a></li>
@@ -89,6 +106,7 @@ article time { white-space: nowrap; }
 <li><a href="#devices-and-recovery">Wenn Sie ein Gerät oder die Erholung vergleichen</a></li>
 <li><a href="#reading-evidence">Wenn Sie ein Versprechen prüfen</a></li>
 <li><a href="#choose-and-follow-up">Wenn Sie ein Studio auswählen oder eine Rückfrage haben</a></li>
+<li><a href="#worksheets">Wenn Sie ein Blatt zum Ausfüllen brauchen</a></li>
 </ul></nav>
 <section id="first"><h2>Vor dem ersten Gespräch</h2>
 <p>Beginnen Sie mit dem ersten Besuch und der Vorbereitungsliste. Formulieren Sie ein Ziel und notieren Sie, wie die Haut in einer konkreten Situation reagiert. Als nächstes können Sie mit der Seite zur Beratung prüfen, welche Art von Antwort Ihnen bei der Entscheidung hilft.</p>
@@ -140,6 +158,10 @@ article time { white-space: nowrap; }
 <p>Prüfen Sie Qualifikation, Hygiene und Gesamtpreis. Bereiten Sie vertrauliche Angaben vor und klären Sie die Einwilligung für den konkreten Ablauf. Vereinbaren Sie Kontakt und Nachpflege, ehe Sie wieder gehen.</p>
 <p><a href="../qualifikation/">Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen</a></p>
 </section>
+<section id="worksheets"><h2>Wenn Sie ein Blatt zum Ausfüllen brauchen</h2>
+<p>Beginnen Sie mit dem Beratungsbogen. Für die Pflege zu Hause finden Sie eine Produkttabelle und ein privates Reaktionsprotokoll. Legen Sie einen Zeitpunkt für den Rückblick fest und halten Sie Ihre Entscheidung zur weiteren Pflege fest.</p>
+<p><a href="../fragen/">Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken</a></p>
+</section>
 <nav class="related" aria-label="Weiterlesen"><strong>Weiterlesen</strong><ul>
 <li><a href="../start/">Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung</a></li>
 <li><a href="../vorher/">Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können</a></li>
@@ -185,6 +207,11 @@ article time { white-space: nowrap; }
 <li><a href="../einwilligung/">Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen</a></li>
 <li><a href="../kontakt/">Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren</a></li>
 <li><a href="../zweitmeinung/">Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären</a></li>
+<li><a href="../fragen/">Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken</a></li>
+<li><a href="../routinecheck/">Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen</a></li>
+<li><a href="../protokoll/">Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen</a></li>
+<li><a href="../verlauf/">Hautverlauf ohne tägliche Fehlersuche beurteilen</a></li>
+<li><a href="../revision/">Pflegeplan überprüfen und neu entscheiden</a></li>
 </ul></nav>
 <a href="../">↑ Inhalt</a>
 </article>

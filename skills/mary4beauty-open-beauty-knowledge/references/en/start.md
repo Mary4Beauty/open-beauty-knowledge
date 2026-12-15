@@ -2,7 +2,7 @@
 
 Describe what you notice about your skin, when it began and when it happens. A specific goal gives you a way to decide together whether a consultation is enough or whether you want to discuss a treatment.
 
-start · en · 0.10.0
+start · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -69,3 +69,5 @@ At the end, sum up the outcome in one sentence, for example: “I’ll first not
 [How a practitioner explains a proposal: what to look for in the consultation](praxis.md)
 
 [Health questions before a facial: which details should stay private?](anamnese.md)
+
+[Questions for a skincare consultation: printable worksheet](fragen.md)

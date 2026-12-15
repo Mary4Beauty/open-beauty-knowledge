@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/ausfallzeit/" lang="de">Deutsch</a> <a href="../../en/ausfallzeit/" lang="en" aria-current="true">English</a> <a href="../../ru/ausfallzeit/" lang="ru">Русский</a></nav>
 <h1>Downtime after a procedure: what the stated interval means</h1>
 <p class="lead">“Downtime” can mean visible signs, a pause from certain activities or the healing period. Ask which interval applies to the actual treatment step.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#clocks">Which interval am I asking about?</a></li>
 <li><a href="#compare">How does the interval depend on the procedure?</a></li>
@@ -121,6 +138,8 @@ article time { white-space: nowrap; }
 <li><a href="../laseripl/">Laser and IPL: what to establish before a consultation</a></li>
 <li><a href="../rf/">Mechanical and RF microneedling: why the risks differ</a></li>
 <li><a href="../kontakt/">After a facial: agreeing whom to contact about aftercare</a></li>
+<li><a href="../sport/">Exercise, swimming and sauna after a facial: what to agree beforehand</a></li>
+<li><a href="../makeup/">Make-up after a facial or procedure: when is skin ready?</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

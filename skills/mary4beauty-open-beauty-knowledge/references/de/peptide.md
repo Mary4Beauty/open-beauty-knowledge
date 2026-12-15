@@ -2,7 +2,7 @@
 
 „Peptide“ bezeichnet eine Gruppe kurzer Aminosäureketten. Ob ein Produkt sichtbare Veränderungen bewirkt, hängt vom konkreten Peptid, der Formulierung und der untersuchten Zielgröße ab.
 
-peptide · de · 0.10.0
+peptide · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

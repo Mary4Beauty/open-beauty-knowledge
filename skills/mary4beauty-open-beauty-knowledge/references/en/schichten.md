@@ -2,7 +2,7 @@
 
 Compare what each layer is meant to do. If both products are there for moisturising and one tolerated product already meets that goal, try leaving out the other layer.
 
-schichten · en · 0.10.0
+schichten · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -55,3 +55,5 @@ If the remaining product does the same job for you, you can keep the shorter rou
 [Niacinamide: what the concentration and tolerance can tell you](niacinamid.md)
 
 [Vitamin C skincare: compare the form, stability and packaging](vitaminc.md)
+
+[Audit your skincare shelf: spot repeated ingredients in a table](routinecheck.md)

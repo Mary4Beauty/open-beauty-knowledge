@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/hyaluron/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/hyaluron/" lang="en">English</a> <a href="../../ru/hyaluron/" lang="ru">Русский</a></nav>
 <h1>Hyaluronsäure in Cremes: Welche Wirkung ist von außen zu erwarten?</h1>
 <p class="lead">Hyaluronsäure in kosmetischer Pflege kann Wasser an der Hautoberfläche binden und das Hautgefühl beeinflussen. Daraus lässt sich keine Wirkung wie bei einem injizierten Filler ableiten. Für sichtbare Veränderungen kommt es auf die geprüfte Rezeptur und den Messwert an.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 0.10.0</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.0</p>
 <nav aria-label="Abschnitte"><ul>
 <li><a href="#difference">Trennen Sie Creme und Injektion</a></li>
 <li><a href="#trial">Lesen Sie die Daten zur konkreten Fertigformulierung</a></li>

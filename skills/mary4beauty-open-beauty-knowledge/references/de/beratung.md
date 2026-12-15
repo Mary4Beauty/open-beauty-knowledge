@@ -2,7 +2,7 @@
 
 Eine hilfreiche Beratung macht die Empfehlung prüfbar. Sie können erklären, welches Anliegen besprochen wurde, warum ein Schritt infrage kommt, welches Risiko besteht und ob Abwarten sinnvoll ist. Prüfen Sie das an einem konkreten Vorschlag.
 
-beratung · de · 0.10.0
+beratung · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,7 @@ Maria Petrenko beschreibt auf der öffentlichen Seite von Mary4Beauty in Fellbac
 [Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis](kosten.md)
 
 [Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](zweitmeinung.md)
+
+[Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken](fragen.md)
+
+[Pflegeplan überprüfen und neu entscheiden](revision.md)

@@ -2,7 +2,7 @@
 
 Plan around jobs: remove residue gently, care for dry areas if needed and protect your skin from the sun. If something you already own does one of those jobs well, leave it off the shopping list.
 
-minimal · en · 0.10.0
+minimal · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -49,3 +49,7 @@ Put off purchases that repeat an existing job. After a typical week, check wheth
 [Serum and moisturiser: when do the layers do the same job?](schichten.md)
 
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+[Audit your skincare shelf: spot repeated ingredients in a table](routinecheck.md)
+
+[Reviewing a skin care plan and making a new decision](revision.md)

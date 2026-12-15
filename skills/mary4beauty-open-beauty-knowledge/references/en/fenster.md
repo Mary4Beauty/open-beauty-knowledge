@@ -2,7 +2,7 @@
 
 Glass can substantially reduce UVB while still transmitting UVA, depending on the glazing. The pane, your position and the time you spend in direct sun all matter.
 
-fenster · en · 0.10.0
+fenster · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

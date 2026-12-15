@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.10.0
+# Mary4Beauty · 1.0.0
 
 - [Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](de/qualifikation.md)
 - [Education, training and professional status: checking credentials before a procedure](en/qualifikation.md)

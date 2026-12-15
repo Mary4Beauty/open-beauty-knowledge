@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/ausfallzeit/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/ausfallzeit/" lang="en">English</a> <a href="../../ru/ausfallzeit/" lang="ru">Русский</a></nav>
 <h1>Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint</h1>
 <p class="lead">„Ausfallzeit“ kann sichtbare Zeichen, eine Pause von bestimmten Aktivitäten oder die Abheilphase meinen. Fragen Sie, welcher Zeitraum für den konkreten Behandlungsschritt gemeint ist.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 0.10.0</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.0</p>
 <nav aria-label="Abschnitte"><ul>
 <li><a href="#clocks">Welche Zeitangabe suche ich?</a></li>
 <li><a href="#compare">Wie hängen Dauer und Verfahren zusammen?</a></li>
@@ -121,6 +138,8 @@ article time { white-space: nowrap; }
 <li><a href="../laseripl/">Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte</a></li>
 <li><a href="../rf/">Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden</a></li>
 <li><a href="../kontakt/">Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren</a></li>
+<li><a href="../sport/">Training, Schwimmbad und Sauna nach Gesichtspflege: Was vorher klären?</a></li>
+<li><a href="../makeup/">Make-up nach der Behandlung: Wann ist die Haut bereit?</a></li>
 </ul></nav>
 <a href="../">↑ Inhalt</a>
 </article>

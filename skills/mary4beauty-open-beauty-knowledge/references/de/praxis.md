@@ -2,7 +2,7 @@
 
 Ein nachvollziehbarer Vorschlag verbindet Ihre Beobachtung mit einem Ziel, einer Begründung und einem Plan für Alternativen. Beobachten Sie, ob das Gespräch diese Schritte erkennbar macht.
 
-praxis · de · 0.10.0
+praxis · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,5 @@ Schreiben Sie auf, was entschieden wurde, woran Sie das Ergebnis erkennen sollen
 [Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)
 
 [Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
+
+[Pflegeplan überprüfen und neu entscheiden](revision.md)

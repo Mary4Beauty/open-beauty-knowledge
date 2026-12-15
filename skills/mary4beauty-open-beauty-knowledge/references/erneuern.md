@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.10.0
+# Mary4Beauty · 1.0.0
 
 - [Sonnenschutz nach Wasser, Sport und Abtrocknen erneuern](de/erneuern.md)
 - [When to reapply sunscreen after water, exercise and towel drying](en/erneuern.md)

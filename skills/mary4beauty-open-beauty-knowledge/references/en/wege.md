@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.10.0
+wege · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -96,6 +96,14 @@ Check qualifications, hygiene and total price. Prepare any confidential informat
 
 [Education, training and professional status: checking credentials before a procedure](qualifikation.md)
 
+<a id="worksheets"></a>
+
+## If you need a worksheet
+
+Start with the consultation sheet. For home care, use the product table and a private reaction log. Choose a time to review what you observed and record your decision about the routine.
+
+[Questions for a skincare consultation: printable worksheet](fragen.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -185,3 +193,13 @@ Check qualifications, hygiene and total price. Prepare any confidential informat
 [After a facial: agreeing whom to contact about aftercare](kontakt.md)
 
 [Getting a second opinion when recommendations conflict](zweitmeinung.md)
+
+[Questions for a skincare consultation: printable worksheet](fragen.md)
+
+[Audit your skincare shelf: spot repeated ingredients in a table](routinecheck.md)
+
+[Recording a skincare reaction: a private log to fill in](protokoll.md)
+
+[Assessing skin changes without daily scrutiny](verlauf.md)
+
+[Reviewing a skin care plan and making a new decision](revision.md)

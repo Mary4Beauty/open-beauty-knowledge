@@ -2,7 +2,7 @@
 
 Use public messages for general appointment questions. Discuss symptoms, medications, intolerances and identifiable photos through an agreed confidential channel.
 
-anamnese · en · 0.10.0
+anamnese · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,5 @@ Do not change prescribed medication yourself for an appointment. If a medicine m
 [When should you see a dermatologist first?](grenzen.md)
 
 [How to recognise a useful cosmetic consultation](beratung.md)
+
+[Recording a skincare reaction: a private log to fill in](protokoll.md)

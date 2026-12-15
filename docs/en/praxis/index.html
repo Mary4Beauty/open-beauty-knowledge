@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/praxis/" lang="de">Deutsch</a> <a href="../../en/praxis/" lang="en" aria-current="true">English</a> <a href="../../ru/praxis/" lang="ru">Русский</a></nav>
 <h1>How a practitioner explains a proposal: what to look for in the consultation</h1>
 <p class="lead">A clear proposal links what you observe to a goal, a reason for the treatment and a plan for alternatives. Listen for those steps in the discussion.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#decision">How does an observation become a goal?</a></li>
 <li><a href="#example">What does the provider publish about the process?</a></li>
@@ -118,6 +135,7 @@ article time { white-space: nowrap; }
 <li><a href="../einwilligung/">Making an informed choice: consent before the session and the right to stop</a></li>
 <li><a href="../klassisch/">A classic facial: what each step is there to do</a></li>
 <li><a href="../reinigungsvergleich/">Manual or device-assisted cleansing: what can you compare?</a></li>
+<li><a href="../revision/">Reviewing a skin care plan and making a new decision</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

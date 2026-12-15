@@ -67,6 +67,32 @@ def validate_sources(sources, label):
         text(source["label"], location)
 
 
+def number_counts(values):
+    return Counter(
+        number.replace(",", ".") for value in values
+        for number in re.findall(r"(?<!\d)\d+(?:[.,]\d+)?", value)
+    )
+
+
+def validate_table(table, label):
+    keys(table, label, ("caption", "headers", "rows"))
+    text(table["caption"], label)
+    headers, rows = table["headers"], table["rows"]
+    require(isinstance(headers, list) and 2 <= len(headers) <= 4, f"{label}: expected 2–4 headers")
+    require(isinstance(rows, list) and rows, f"{label}: expected table rows")
+    for header in headers:
+        text(header, label)
+    for row in rows:
+        require(isinstance(row, list) and len(row) == len(headers), f"{label}: row width differs")
+        text(row[0], label)
+        for cell in row[1:]:
+            if cell != "":
+                text(cell, label)
+    empty_cells = [[cell == "" for cell in row] for row in rows]
+    labels = [table["caption"], *headers, *(cell for row in rows for cell in row)]
+    return len(headers), empty_cells, number_counts(labels)
+
+
 def validate_locale(content, label, sections, base, sources, minimum_sections, fingerprints):
     keys(content, label, ("title", "summary", "synonyms", "sections", "sources"))
     for name in ("title", "summary"):
@@ -84,7 +110,7 @@ def validate_locale(content, label, sections, base, sources, minimum_sections, f
     require(len(content["sections"]) == len(sections), f"{label}: section parity")
     for expected, section, base_section in zip(sections, content["sections"], base["sections"]):
         required = {"id", "heading", "paragraphs", "citations"}
-        require(isinstance(section, dict) and required <= section.keys() <= required | {"read_next"},
+        require(isinstance(section, dict) and required <= section.keys() <= required | {"read_next", "table"},
                 f"{label}/{expected}: unexpected section fields")
         require(section.get("read_next") == base_section.get("read_next"),
                 f"{label}/{expected}: related article parity")
@@ -94,14 +120,16 @@ def validate_locale(content, label, sections, base, sources, minimum_sections, f
                 f"{label}/{expected}: missing paragraphs")
         for paragraph in section["paragraphs"]:
             text(paragraph, f"{label}/{expected}/paragraphs")
+        table_label = f"{label}/{expected}/table"
+        require(("table" in section) == ("table" in base_section), f"{table_label}: table parity")
+        if "table" in section:
+            shape = validate_table(section["table"], table_label)
+            base_shape = validate_table(base_section["table"], table_label)
+            require(shape == base_shape, f"{table_label}: row count or empty cells differ")
         cited = id_list(section["citations"], f"{label}/{expected}/citations")
         require(cited <= sources, f"{label}/{expected}: unknown source ID")
         require(cited == set(base_section["citations"]), f"{label}/{expected}: source parity")
-        numbers = lambda paragraphs: Counter(
-            number.replace(",", ".") for paragraph in paragraphs
-            for number in re.findall(r"(?<!\d)\d+(?:[.,]\d+)?", paragraph)
-        )
-        require(numbers(section["paragraphs"]) == numbers(base_section["paragraphs"]),
+        require(number_counts(section["paragraphs"]) == number_counts(base_section["paragraphs"]),
                 f"{label}/{expected}: numeric parity")
     keys(content["sources"], label, sources)
     validate_sources(content["sources"], label)

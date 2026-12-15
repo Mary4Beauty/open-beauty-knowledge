@@ -2,7 +2,7 @@
 
 Vergleichen Sie, was jede Schicht in Ihrer Routine leisten soll. Wenn Serum und Creme jeweils nur für mehr Feuchtigkeit gewählt wurden und eine gut verträgliche Pflege dieses Ziel bereits erfüllt, lässt sich die zweite Schicht versuchsweise weglassen.
 
-schichten · de · 0.10.0
+schichten · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -55,3 +55,5 @@ Wenn die verbliebene Pflege dieselbe Aufgabe erfüllt, können Sie den kürzeren
 [Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen](niacinamid.md)
 
 [Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](vitaminc.md)
+
+[Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen](routinecheck.md)

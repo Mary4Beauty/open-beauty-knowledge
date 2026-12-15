@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.10.0
+# Mary4Beauty · 1.0.0
 
 - [Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](de/kombination.md)
 - [Microneedling and an acid peel: what to ask about the combination](en/kombination.md)

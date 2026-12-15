@@ -2,7 +2,7 @@
 
 Klären Sie Ablauf, Risiken, Alternativen und Nachpflege, bevor ein Schritt beginnt. Eine Änderung des Angebots verdient eine neue Besprechung. Vereinbaren Sie, wie Sie während der Behandlung eine Pause verlangen können.
 
-einwilligung · de · 0.10.0
+einwilligung · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

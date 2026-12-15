@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/licht/" lang="de">Deutsch</a> <a href="../../en/licht/" lang="en" aria-current="true">English</a> <a href="../../ru/licht/" lang="ru">Русский</a></nav>
 <h1>Visible light and pigmentation: what tinted sunscreen may contribute</h1>
 <p class="lead">Some tinted formulas containing iron oxides have been studied in melasma. The shade or SPF number alone cannot tell you what they do for the pigmentation measured in those studies.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#spectrum">What question does SPF leave open?</a></li>
 <li><a href="#designs">What questions did two trials address?</a></li>

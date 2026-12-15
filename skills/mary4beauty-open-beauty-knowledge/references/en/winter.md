@@ -2,7 +2,7 @@
 
 If skin feels tight or rough in winter, first track when it happens. Small changes to cleansing, protection from cold air or your current moisturiser may address different parts of the problem.
 
-winter · en · 0.10.0
+winter · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -100,6 +100,24 @@ def source_link(source, locale):
     return link(source["url"], label, f' hreflang="{e(lang)}"')
 
 
+def html_table(table):
+    heading = "".join(f'<th scope="col">{e(header)}</th>' for header in table["headers"])
+    rows = []
+    for label, *cells in table["rows"]:
+        row = "".join(f"<td>{e(cell)}</td>" for cell in cells)
+        rows.append(f'<tr><th scope="row">{e(label)}</th>{row}</tr>')
+    return (f'<table><caption>{e(table["caption"])}</caption>'
+            f'<thead><tr>{heading}</tr></thead><tbody>{"".join(rows)}</tbody></table>')
+
+
+def markdown_table(table):
+    def row(cells):
+        return "| " + " | ".join(cell.replace("|", r"\|") for cell in cells) + " |"
+
+    return "\n".join([table["caption"], "", row(table["headers"]),
+                      row(["---"] * len(table["headers"])), *(row(cells) for cells in table["rows"])])
+
+
 def chapter(entry, entries, locale, version, offline=False):
     data = entry["locales"][locale]
     labels = LABELS[locale]
@@ -127,6 +145,8 @@ def chapter(entry, entries, locale, version, offline=False):
         sid = section_anchor(section["id"])
         body.extend([f'<section id="{sid}"><{section_tag}>{e(section["heading"])}</{section_tag}>',
                      *(f'<p>{e(p)}</p>' for p in section["paragraphs"])])
+        if table := section.get("table"):
+            body.append(html_table(table))
         if section["citations"]:
             body.extend([f'<aside aria-label="{e(labels["sources"])}">',
                          *(source_link(data["sources"][s], locale) for s in section["citations"]),
@@ -142,6 +162,16 @@ def chapter(entry, entries, locale, version, offline=False):
     body.append(link(f"#{locale}-contents" if offline else "../", "↑ " + labels["contents"]))
     body.append("</article>")
     return "\n".join(body)
+
+
+def section_search_text(section):
+    yield section["heading"]
+    yield from section["paragraphs"]
+    if table := section.get("table"):
+        yield table["caption"]
+        yield from table["headers"]
+        for row in table["rows"]:
+            yield from row
 
 
 def landing(corpus, entries, locale, offline=False):
@@ -165,7 +195,7 @@ def landing(corpus, entries, locale, offline=False):
             data = entry["locales"][locale]
             search = " ".join([
                 data["title"], data["summary"], *data["synonyms"],
-                *(text for s in data["sections"] for text in [s["heading"], *s["paragraphs"]]),
+                *(text for section in data["sections"] for text in section_search_text(section)),
             ])
             url = chapter_href(locale, entry["id"], True) if offline else f'{entry["id"]}/'
             attrs = f' data-card data-search-text="{e(search)}"'
@@ -269,6 +299,7 @@ def markdown(entry, entries, locale, version):
         output.extend([
             f'<a id="{section["id"]}"></a>',
             f'## {section["heading"]}', *section["paragraphs"],
+            *([markdown_table(section["table"])] if "table" in section else []),
             *(f'[{data["sources"][sid]["label"]}]({data["sources"][sid]["url"]})'
               f' ({labels["source-language"]} {data["sources"][sid]["language"]})'
               for sid in section["citations"]),

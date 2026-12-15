@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/beratung/" lang="de">Deutsch</a> <a href="../../en/beratung/" lang="en" aria-current="true">English</a> <a href="../../ru/beratung/" lang="ru">Русский</a></nav>
 <h1>How to recognise a useful cosmetic consultation</h1>
 <p class="lead">A useful consultation gives you a recommendation you can evaluate. You should be able to explain what you discussed, why a step was proposed, what the risks are and whether it makes sense to wait. Try those questions on a specific proposal.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#reasoning">Ask how the advice follows from your concern</a></li>
 <li><a href="#signals">Listen for how uncertainty is handled</a></li>
@@ -114,6 +131,8 @@ article time { white-space: nowrap; }
 <li><a href="../einwilligung/">Making an informed choice: consent before the session and the right to stop</a></li>
 <li><a href="../kosten/">Comparing two cosmetic services: what is included and what will I pay?</a></li>
 <li><a href="../zweitmeinung/">Getting a second opinion when recommendations conflict</a></li>
+<li><a href="../fragen/">Questions for a skincare consultation: printable worksheet</a></li>
+<li><a href="../revision/">Reviewing a skin care plan and making a new decision</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

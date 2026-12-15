@@ -2,7 +2,7 @@
 
 Öffentliche Nachrichten eignen sich für allgemeine Terminfragen. Beschwerden, Medikamente, Unverträglichkeiten und Fotos mit persönlichem Bezug gehören in ein vereinbartes vertrauliches Gespräch.
 
-anamnese · de · 0.10.0
+anamnese · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,5 @@ Fragen Sie, wofür Daten benötigt werden, wer Zugriff bekommt und wie sie gespe
 [Wann zuerst zur Hautärztin oder zum Hautarzt?](grenzen.md)
 
 [Woran Sie eine hilfreiche kosmetische Beratung erkennen](beratung.md)
+
+[Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen](protokoll.md)

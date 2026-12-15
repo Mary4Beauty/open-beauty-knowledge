@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.10.0
+1.0.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -181,6 +181,26 @@
 - [When should you see a dermatologist first?](grenzen.md)
 
 - [Getting a second opinion when recommendations conflict](zweitmeinung.md)
+
+- [Questions for a skincare consultation: printable worksheet](fragen.md)
+
+- [Audit your skincare shelf: spot repeated ingredients in a table](routinecheck.md)
+
+- [Recording a skincare reaction: a private log to fill in](protokoll.md)
+
+- [Exercise, swimming and sauna after a facial: what to agree beforehand](sport.md)
+
+- [Make-up after a facial or procedure: when is skin ready?](makeup.md)
+
+- [Shaving before a facial appointment](rasur.md)
+
+- [Pressure and friction from glasses and masks](brille.md)
+
+- [Care for the face, neck and upper chest](hals.md)
+
+- [Assessing skin changes without daily scrutiny](verlauf.md)
+
+- [Reviewing a skin care plan and making a new decision](revision.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

@@ -2,7 +2,7 @@
 
 A degree documents education, a course certificate documents specific training, and a medical licence documents state authorisation. Ask what evidence is relevant to the procedure proposed.
 
-qualifikation · en · 0.10.0
+qualifikation · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/laseripl/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/laseripl/" lang="en">English</a> <a href="../../ru/laseripl/" lang="ru">Русский</a></nav>
 <h1>Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte</h1>
 <p class="lead">Ein Laser und eine IPL-Lichtquelle geben Licht mit unterschiedlichen spektralen Eigenschaften ab. Die Wahl hängt vom Ziel, vom Gerät, von der Haut und von der Qualifikation der behandelnden Person ab.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 0.10.0</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.0</p>
 <nav aria-label="Abschnitte"><ul>
 <li><a href="#spectrum">Wie unterscheiden sich die Lichtquellen?</a></li>
 <li><a href="#trial">Was zeigt ein direkter Gerätevergleich?</a></li>

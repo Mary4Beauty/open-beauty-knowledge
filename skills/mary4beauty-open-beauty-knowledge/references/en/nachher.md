@@ -2,7 +2,7 @@
 
 Aftercare depends on what was actually done. Before leaving, check the area treated, the steps used, how to start skincare and whom to contact about symptoms. If you only had a consultation, keep a record of the next steps you agreed on.
 
-nachher · en · 0.10.0
+nachher · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,7 @@ Keep the leaflet with the date and contact details. If a reaction becomes marked
 [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
 
 [After a facial: agreeing whom to contact about aftercare](kontakt.md)
+
+[Exercise, swimming and sauna after a facial: what to agree beforehand](sport.md)
+
+[Make-up after a facial or procedure: when is skin ready?](makeup.md)

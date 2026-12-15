@@ -1,5 +1,5 @@
 {
-  "version": "0.10.0",
+  "version": "1.0.0",
   "locales": [
     "de",
     "en",
@@ -5045,6 +5045,563 @@
         ]
       }
     },
+    "fragen": {
+      "de": {
+        "file": "de/fragen.md",
+        "title": "Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken",
+        "synonyms": [
+          "Beratungsbogen",
+          "Druckvorlage",
+          "Fragen an die Kosmetikerin",
+          "Behandlungsentscheidung",
+          "Notizen",
+          "erster Termin"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/fragen/",
+        "sections": [
+          "prepare",
+          "sheet",
+          "decision"
+        ]
+      },
+      "en": {
+        "file": "en/fragen.md",
+        "title": "Questions for a skincare consultation: printable worksheet",
+        "synonyms": [
+          "consultation worksheet",
+          "printable questions",
+          "facial consultation",
+          "treatment decision",
+          "notes",
+          "first appointment"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/fragen/",
+        "sections": [
+          "prepare",
+          "sheet",
+          "decision"
+        ]
+      },
+      "ru": {
+        "file": "ru/fragen.md",
+        "title": "Вопросы для косметической консультации: лист для печати",
+        "synonyms": [
+          "лист консультации",
+          "шаблон для печати",
+          "вопросы косметологу",
+          "решение о процедуре",
+          "заметки",
+          "первый визит"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/fragen/",
+        "sections": [
+          "prepare",
+          "sheet",
+          "decision"
+        ]
+      }
+    },
+    "routinecheck": {
+      "de": {
+        "file": "de/routinecheck.md",
+        "title": "Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen",
+        "synonyms": [
+          "Pflegeschrank",
+          "Routinecheck",
+          "Wirkstoffliste",
+          "doppelte Inhaltsstoffe",
+          "INCI",
+          "Pflegeroutine vereinfachen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/routinecheck/",
+        "sections": [
+          "inventory",
+          "table",
+          "example",
+          "decision"
+        ]
+      },
+      "en": {
+        "file": "en/routinecheck.md",
+        "title": "Audit your skincare shelf: spot repeated ingredients in a table",
+        "synonyms": [
+          "skincare shelf audit",
+          "routine check",
+          "repeated actives",
+          "ingredient list",
+          "INCI",
+          "simplify skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/routinecheck/",
+        "sections": [
+          "inventory",
+          "table",
+          "example",
+          "decision"
+        ]
+      },
+      "ru": {
+        "file": "ru/routinecheck.md",
+        "title": "Аудит полки: таблица повторяющихся компонентов ухода",
+        "synonyms": [
+          "аудит полки",
+          "проверка рутины",
+          "дублирующие активные компоненты",
+          "состав",
+          "INCI",
+          "упростить уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/routinecheck/",
+        "sections": [
+          "inventory",
+          "table",
+          "example",
+          "decision"
+        ]
+      }
+    },
+    "protokoll": {
+      "de": {
+        "file": "de/protokoll.md",
+        "title": "Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen",
+        "synonyms": [
+          "Hautreaktionsprotokoll",
+          "Pflegetagebuch",
+          "Produktreaktion",
+          "private Notizen",
+          "Verlauf",
+          "ausfüllbare Tabelle"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/protokoll/",
+        "sections": [
+          "record",
+          "log",
+          "example",
+          "privacy"
+        ]
+      },
+      "en": {
+        "file": "en/protokoll.md",
+        "title": "Recording a skincare reaction: a private log to fill in",
+        "synonyms": [
+          "skin reaction log",
+          "skincare diary",
+          "product reaction",
+          "private notes",
+          "tracking changes",
+          "printable table"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/protokoll/",
+        "sections": [
+          "record",
+          "log",
+          "example",
+          "privacy"
+        ]
+      },
+      "ru": {
+        "file": "ru/protokoll.md",
+        "title": "Как записать реакцию на уход: личный журнал для заполнения",
+        "synonyms": [
+          "журнал реакции кожи",
+          "дневник ухода",
+          "реакция на средство",
+          "личные заметки",
+          "наблюдение за кожей",
+          "таблица для заполнения"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/protokoll/",
+        "sections": [
+          "record",
+          "log",
+          "example",
+          "privacy"
+        ]
+      }
+    },
+    "sport": {
+      "de": {
+        "file": "de/sport.md",
+        "title": "Training, Schwimmbad und Sauna nach Gesichtspflege: Was vorher klären?",
+        "synonyms": [
+          "Sport nach Gesichtsbehandlung",
+          "Schwimmbad",
+          "Sauna",
+          "Schweiß",
+          "Hitze",
+          "Terminplanung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/sport/",
+        "sections": [
+          "plans",
+          "difference",
+          "examples",
+          "return"
+        ]
+      },
+      "en": {
+        "file": "en/sport.md",
+        "title": "Exercise, swimming and sauna after a facial: what to agree beforehand",
+        "synonyms": [
+          "exercise after a facial",
+          "swimming",
+          "sauna",
+          "sweat",
+          "heat",
+          "appointment planning"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/sport/",
+        "sections": [
+          "plans",
+          "difference",
+          "examples",
+          "return"
+        ]
+      },
+      "ru": {
+        "file": "ru/sport.md",
+        "title": "Тренировка, бассейн и сауна после ухода: что согласовать заранее",
+        "synonyms": [
+          "спорт после ухода",
+          "бассейн",
+          "сауна",
+          "пот",
+          "жара",
+          "планирование визита"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/sport/",
+        "sections": [
+          "plans",
+          "difference",
+          "examples",
+          "return"
+        ]
+      }
+    },
+    "makeup": {
+      "de": {
+        "file": "de/makeup.md",
+        "title": "Make-up nach der Behandlung: Wann ist die Haut bereit?",
+        "synonyms": [
+          "Make-up nach Behandlung",
+          "Foundation",
+          "Abdecken",
+          "Erholungszeit",
+          "Schminken nach Peeling",
+          "Nachpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/makeup/",
+        "sections": [
+          "what",
+          "times",
+          "first",
+          "event"
+        ]
+      },
+      "en": {
+        "file": "en/makeup.md",
+        "title": "Make-up after a facial or procedure: when is skin ready?",
+        "synonyms": [
+          "make-up after treatment",
+          "foundation",
+          "concealer",
+          "recovery time",
+          "makeup after a peel",
+          "aftercare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/makeup/",
+        "sections": [
+          "what",
+          "times",
+          "first",
+          "event"
+        ]
+      },
+      "ru": {
+        "file": "ru/makeup.md",
+        "title": "Макияж после процедуры: когда кожа готова?",
+        "synonyms": [
+          "макияж после процедуры",
+          "тональное средство",
+          "консилер",
+          "восстановление",
+          "макияж после пилинга",
+          "последующий уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/makeup/",
+        "sections": [
+          "what",
+          "times",
+          "first",
+          "event"
+        ]
+      }
+    },
+    "rasur": {
+      "de": {
+        "file": "de/rasur.md",
+        "title": "Rasur vor einem Gesichtstermin",
+        "synonyms": [
+          "Rasierbrand",
+          "Rasur vor Gesichtsbehandlung",
+          "Bartkontur",
+          "Rasierpickel"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/rasur/",
+        "sections": [
+          "map",
+          "technique",
+          "before",
+          "limits"
+        ]
+      },
+      "en": {
+        "file": "en/rasur.md",
+        "title": "Shaving before a facial appointment",
+        "synonyms": [
+          "razor burn",
+          "shave before facial",
+          "beard line",
+          "razor bumps"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/rasur/",
+        "sections": [
+          "map",
+          "technique",
+          "before",
+          "limits"
+        ]
+      },
+      "ru": {
+        "file": "ru/rasur.md",
+        "title": "Бритьё перед процедурой для лица",
+        "synonyms": [
+          "жжение после бритья",
+          "бритьё перед процедурой",
+          "контур бороды",
+          "бугорки после бритья"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/rasur/",
+        "sections": [
+          "map",
+          "technique",
+          "before",
+          "limits"
+        ]
+      }
+    },
+    "brille": {
+      "de": {
+        "file": "de/brille.md",
+        "title": "Druck und Reibung durch Brille und Maske",
+        "synonyms": [
+          "Brille Druckstelle",
+          "Maske Hautreizung",
+          "Nasenrücken",
+          "Bügel hinter dem Ohr"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/brille/",
+        "sections": [
+          "map",
+          "evidence",
+          "adjust",
+          "limits"
+        ]
+      },
+      "en": {
+        "file": "en/brille.md",
+        "title": "Pressure and friction from glasses and masks",
+        "synonyms": [
+          "glasses pressure marks",
+          "mask irritation",
+          "bridge of nose",
+          "glasses arm behind the ear"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/brille/",
+        "sections": [
+          "map",
+          "evidence",
+          "adjust",
+          "limits"
+        ]
+      },
+      "ru": {
+        "file": "ru/brille.md",
+        "title": "Давление и трение от очков и масок",
+        "synonyms": [
+          "очки давят",
+          "раздражение от маски",
+          "переносица",
+          "дужка очков натирает"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/brille/",
+        "sections": [
+          "map",
+          "evidence",
+          "adjust",
+          "limits"
+        ]
+      }
+    },
+    "hals": {
+      "de": {
+        "file": "de/hals.md",
+        "title": "Pflege für Gesicht, Hals und Dekolleté",
+        "synonyms": [
+          "Hals Pflege",
+          "Dekolleté Sonnenschutz",
+          "Gesichtspflege Hals",
+          "Haut unter dem Kragen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hals/",
+        "sections": [
+          "zones",
+          "evidence",
+          "routine",
+          "visit"
+        ]
+      },
+      "en": {
+        "file": "en/hals.md",
+        "title": "Care for the face, neck and upper chest",
+        "synonyms": [
+          "neck skin care",
+          "upper chest sun protection",
+          "applying face products to neck",
+          "skin under the collar"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hals/",
+        "sections": [
+          "zones",
+          "evidence",
+          "routine",
+          "visit"
+        ]
+      },
+      "ru": {
+        "file": "ru/hals.md",
+        "title": "Уход за лицом, шеей и зоной декольте",
+        "synonyms": [
+          "уход за шеей",
+          "защита декольте от солнца",
+          "крем для лица на шею",
+          "кожа под воротником"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hals/",
+        "sections": [
+          "zones",
+          "evidence",
+          "routine",
+          "visit"
+        ]
+      }
+    },
+    "verlauf": {
+      "de": {
+        "file": "de/verlauf.md",
+        "title": "Hautverlauf ohne tägliche Fehlersuche beurteilen",
+        "synonyms": [
+          "Hautverlauf dokumentieren",
+          "Pflege Erfolg bewerten",
+          "Verlaufskontrolle",
+          "Hautfotos vergleichen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/verlauf/",
+        "sections": [
+          "baseline",
+          "compare",
+          "checkpoint",
+          "act"
+        ]
+      },
+      "en": {
+        "file": "en/verlauf.md",
+        "title": "Assessing skin changes without daily scrutiny",
+        "synonyms": [
+          "tracking skin changes",
+          "assessing a skin care routine",
+          "check-in date",
+          "comparing skin photos"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/verlauf/",
+        "sections": [
+          "baseline",
+          "compare",
+          "checkpoint",
+          "act"
+        ]
+      },
+      "ru": {
+        "file": "ru/verlauf.md",
+        "title": "Как отслеживать изменения кожи без ежедневного поиска недостатков",
+        "synonyms": [
+          "отслеживание состояния кожи",
+          "оценка домашнего ухода",
+          "контрольная дата",
+          "сравнение фото кожи"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/verlauf/",
+        "sections": [
+          "baseline",
+          "compare",
+          "checkpoint",
+          "act"
+        ]
+      }
+    },
+    "revision": {
+      "de": {
+        "file": "de/revision.md",
+        "title": "Pflegeplan überprüfen und neu entscheiden",
+        "synonyms": [
+          "Pflegeplan ändern",
+          "Pflege pausieren",
+          "Entscheidungshilfe Kosmetik",
+          "Routine beibehalten"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/revision/",
+        "sections": [
+          "review",
+          "options",
+          "decision",
+          "limits"
+        ]
+      },
+      "en": {
+        "file": "en/revision.md",
+        "title": "Reviewing a skin care plan and making a new decision",
+        "synonyms": [
+          "change skin care plan",
+          "pause a cosmetic product",
+          "skin care decision sheet",
+          "keep a routine"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/revision/",
+        "sections": [
+          "review",
+          "options",
+          "decision",
+          "limits"
+        ]
+      },
+      "ru": {
+        "file": "ru/revision.md",
+        "title": "Как пересмотреть план ухода и принять решение",
+        "synonyms": [
+          "пересмотр ухода",
+          "пауза в уходе",
+          "лист решения косметика",
+          "сохранить привычный уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/revision/",
+        "sections": [
+          "review",
+          "options",
+          "decision",
+          "limits"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -5146,7 +5703,8 @@
           "choose-facial",
           "devices-and-recovery",
           "reading-evidence",
-          "choose-and-follow-up"
+          "choose-and-follow-up",
+          "worksheets"
         ]
       },
       "en": {
@@ -5167,7 +5725,8 @@
           "choose-facial",
           "devices-and-recovery",
           "reading-evidence",
-          "choose-and-follow-up"
+          "choose-and-follow-up",
+          "worksheets"
         ]
       },
       "ru": {
@@ -5188,7 +5747,8 @@
           "choose-facial",
           "devices-and-recovery",
           "reading-evidence",
-          "choose-and-follow-up"
+          "choose-and-follow-up",
+          "worksheets"
         ]
       }
     },

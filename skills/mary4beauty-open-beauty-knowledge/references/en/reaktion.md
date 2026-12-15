@@ -2,7 +2,7 @@
 
 Seek medical advice if symptoms after a cosmetic treatment get worse, spread or are much stronger than you were told to expect. For breathing difficulties or another life-threatening sign in Germany, call 112 immediately.
 
-reaktion · en · 0.10.0
+reaktion · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ If you do not know a product's exact name, say so. Medical staff can ask for mor
 [After a facial: agreeing whom to contact about aftercare](kontakt.md)
 
 [When should you see a dermatologist first?](grenzen.md)
+
+[Recording a skincare reaction: a private log to fill in](protokoll.md)

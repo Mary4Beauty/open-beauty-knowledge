@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/hydradermie/" lang="de">Deutsch</a> <a href="../../en/hydradermie/" lang="en" aria-current="true">English</a> <a href="../../ru/hydradermie/" lang="ru">Русский</a></nav>
 <h1>Guinot Hydradermie Lift: how the technology relates to the outcome</h1>
 <p class="lead">Guinot describes Hydradermie Lift as a cosmetic session that includes electrical muscle stimulation. Claims about a visible and lasting change need evidence for the version offered and a suitable time of measurement.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#method">What does the manufacturer describe?</a></li>
 <li><a href="#outcomes">What could a “lift” mean as an outcome?</a></li>

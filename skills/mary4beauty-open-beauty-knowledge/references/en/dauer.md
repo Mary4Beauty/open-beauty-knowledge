@@ -2,7 +2,7 @@
 
 Distinguish between the treatment period, the time of measurement and how long a result was observed after treatment ended. “After six months” can mean different things in different studies.
 
-dauer · en · 0.10.0
+dauer · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,5 @@ If a provider supports a single session with results from a course, ask for the 
 [Planning a procedure before an important event](termin.md)
 
 [One appointment or a package: deciding whether to continue](paket.md)
+
+[Assessing skin changes without daily scrutiny](verlauf.md)

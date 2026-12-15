@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Язык"><a href="../../de/wege/" lang="de">Deutsch</a> <a href="../../en/wege/" lang="en">English</a> <a href="../../ru/wege/" lang="ru" aria-current="true">Русский</a></nav>
 <h1>Что почитать к следующему визиту</h1>
 <p class="lead">Выберите маршрут по ситуации: подготовка к разговору, выбор процедуры или проверка ухода после визита.</p>
-<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 0.10.0</p>
+<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.0</p>
 <nav aria-label="На этой странице"><ul>
 <li><a href="#first">Перед первым разговором</a></li>
 <li><a href="#observe">Если хотите разобраться в изменениях кожи</a></li>
@@ -89,6 +106,7 @@ article time { white-space: nowrap; }
 <li><a href="#devices-and-recovery">Если сравниваете аппараты или сроки восстановления</a></li>
 <li><a href="#reading-evidence">Если хотите проверить обещание</a></li>
 <li><a href="#choose-and-follow-up">Если выбираете студию или хотите задать вопрос после визита</a></li>
+<li><a href="#worksheets">Если нужен лист для заполнения</a></li>
 </ul></nav>
 <section id="first"><h2>Перед первым разговором</h2>
 <p>Начните с главы о первом визите и списка для подготовки. Сформулируйте цель и запишите, как кожа реагирует в конкретной ситуации. Затем прочтите главу о консультации, чтобы понять, какие ответы помогут принять решение.</p>
@@ -140,6 +158,10 @@ article time { white-space: nowrap; }
 <p>Проверьте квалификацию, гигиену и итоговую стоимость. Подготовьте личные сведения к конфиденциальному разговору и уточните согласие на конкретные этапы. До ухода из студии договоритесь о связи и памятке.</p>
 <p><a href="../qualifikation/">Образование, курс и профессиональный статус: как сверять документы</a></p>
 </section>
+<section id="worksheets"><h2>Если нужен лист для заполнения</h2>
+<p>Начните с листа консультации. Для домашнего ухода есть таблица средств и личный журнал реакций. Выберите дату, когда вернётесь к наблюдениям, и запишите решение о дальнейшем уходе.</p>
+<p><a href="../fragen/">Вопросы для косметической консультации: лист для печати</a></p>
+</section>
 <nav class="related" aria-label="Читайте также"><strong>Читайте также</strong><ul>
 <li><a href="../start/">Первый визит к косметологу начните с наблюдения</a></li>
 <li><a href="../vorher/">До визита: что записать о средствах и прошлых процедурах</a></li>
@@ -185,6 +207,11 @@ article time { white-space: nowrap; }
 <li><a href="../einwilligung/">Информированное решение: согласие до процедуры и право остановить её</a></li>
 <li><a href="../kontakt/">После косметического визита: как договориться о связи и уточнении ухода</a></li>
 <li><a href="../zweitmeinung/">Второе мнение при противоречивых рекомендациях</a></li>
+<li><a href="../fragen/">Вопросы для косметической консультации: лист для печати</a></li>
+<li><a href="../routinecheck/">Аудит полки: таблица повторяющихся компонентов ухода</a></li>
+<li><a href="../protokoll/">Как записать реакцию на уход: личный журнал для заполнения</a></li>
+<li><a href="../verlauf/">Как отслеживать изменения кожи без ежедневного поиска недостатков</a></li>
+<li><a href="../revision/">Как пересмотреть план ухода и принять решение</a></li>
 </ul></nav>
 <a href="../">↑ Оглавление</a>
 </article>

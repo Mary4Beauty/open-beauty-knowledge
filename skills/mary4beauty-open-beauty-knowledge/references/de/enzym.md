@@ -2,7 +2,7 @@
 
 Beim Enzympeeling können Proteasen bestimmte Proteine spalten. Beim mechanischen Peeling werden oberflächliche Zellen durch Kontakt gelöst. Wie die Haut reagiert, hängt auch von Produkt, Anwendung und Ausgangszustand ab.
 
-enzym · de · 0.10.0
+enzym · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.10.0
+1.0.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -181,6 +181,26 @@
 - [Wann zuerst zur Hautärztin oder zum Hautarzt?](grenzen.md)
 
 - [Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](zweitmeinung.md)
+
+- [Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken](fragen.md)
+
+- [Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen](routinecheck.md)
+
+- [Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen](protokoll.md)
+
+- [Training, Schwimmbad und Sauna nach Gesichtspflege: Was vorher klären?](sport.md)
+
+- [Make-up nach der Behandlung: Wann ist die Haut bereit?](makeup.md)
+
+- [Rasur vor einem Gesichtstermin](rasur.md)
+
+- [Druck und Reibung durch Brille und Maske](brille.md)
+
+- [Pflege für Gesicht, Hals und Dekolleté](hals.md)
+
+- [Hautverlauf ohne tägliche Fehlersuche beurteilen](verlauf.md)
+
+- [Pflegeplan überprüfen und neu entscheiden](revision.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

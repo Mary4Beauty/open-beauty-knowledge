@@ -2,7 +2,7 @@
 
 Wenn Beschwerden nach einer kosmetischen Behandlung zunehmen, sich ausbreiten oder deutlich stärker sind als angekündigt, holen Sie medizinischen Rat ein. Bei Atemnot oder anderen lebensbedrohlichen Anzeichen wählen Sie in Deutschland sofort 112.
 
-reaktion · de · 0.10.0
+reaktion · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,5 @@ Wenn Sie den genauen Namen eines Mittels nicht kennen, sagen Sie das. Fachperson
 [Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
 
 [Wann zuerst zur Hautärztin oder zum Hautarzt?](grenzen.md)
+
+[Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen](protokoll.md)

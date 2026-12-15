@@ -2,7 +2,7 @@
 
 A clear proposal links what you observe to a goal, a reason for the treatment and a plan for alternatives. Listen for those steps in the discussion.
 
-praxis · en · 0.10.0
+praxis · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ Write down what you decided, how you will recognise the result and when you will
 [A classic facial: what each step is there to do](klassisch.md)
 
 [Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
+
+[Reviewing a skin care plan and making a new decision](revision.md)

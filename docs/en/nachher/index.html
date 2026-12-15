@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/nachher/" lang="de">Deutsch</a> <a href="../../en/nachher/" lang="en" aria-current="true">English</a> <a href="../../ru/nachher/" lang="ru">Русский</a></nav>
 <h1>After your visit: do the instructions match the procedure you had?</h1>
 <p class="lead">Aftercare depends on what was actually done. Before leaving, check the area treated, the steps used, how to start skincare and whom to contact about symptoms. If you only had a consultation, keep a record of the next steps you agreed on.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#actual-service">Check the name and the steps carried out</a></li>
 <li><a href="#instruction">Ask for a time or a condition</a></li>
@@ -116,6 +133,8 @@ article time { white-space: nowrap; }
 <li><a href="../peeling/">Professional chemical peels: what affects intensity?</a></li>
 <li><a href="../ausfallzeit/">Downtime after a procedure: what the stated interval means</a></li>
 <li><a href="../kontakt/">After a facial: agreeing whom to contact about aftercare</a></li>
+<li><a href="../sport/">Exercise, swimming and sauna after a facial: what to agree beforehand</a></li>
+<li><a href="../makeup/">Make-up after a facial or procedure: when is skin ready?</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

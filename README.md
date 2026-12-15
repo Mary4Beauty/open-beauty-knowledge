@@ -4,9 +4,10 @@
 
 ## Deutsch
 
-Eine offene Wissensbibliothek von Mary4Beauty in Fellbach bei Stuttgart. Ausgabe 0.10.0 enthält neunzig Kapitel auf Deutsch, Englisch und Russisch, dazu Lesepfade, häufige Fragen, ein Glossar, ein Profil und Angaben zur Redaktion.
+Eine offene Wissensbibliothek von Mary4Beauty in Fellbach bei Stuttgart. Ausgabe 1.0.0 enthält 100 Kapitel (300 Sprachfassungen) auf Deutsch, Englisch und Russisch, dazu Lesepfade, häufige Fragen, ein Glossar, ein Profil und Angaben zur Redaktion.
 
 - [Bibliothek lesen und durchsuchen](https://mary4beauty.github.io/open-beauty-knowledge/de/)
+- [Beratungsbogen zum Ausdrucken](https://mary4beauty.github.io/open-beauty-knowledge/de/fragen/)
 - [Offline-HTML herunterladen](docs/offline.html?raw=1)
 - [AI Skill installieren, aktualisieren oder entfernen](SKILL-USAGE.md#deutsch)
 - [Änderungen](CHANGELOG.md#deutsch) und [verifizierbare Veröffentlichungen](https://github.com/Mary4Beauty/open-beauty-knowledge/releases)
@@ -17,9 +18,10 @@ Die editierbare Quelle ist [chapters.json](chapters.json). Mit Python ab 3.10 er
 
 ## English
 
-An open knowledge library published by Mary4Beauty in Fellbach, near Stuttgart. Edition 0.10.0 contains ninety chapters in German, English and Russian, along with reading paths, frequently asked questions, a glossary, a studio profile and editorial information.
+An open knowledge library published by Mary4Beauty in Fellbach, near Stuttgart. Edition 1.0.0 contains 100 chapters (300 language editions) in German, English and Russian, along with reading paths, frequently asked questions, a glossary, a studio profile and editorial information.
 
 - [Read and search the library](https://mary4beauty.github.io/open-beauty-knowledge/en/)
+- [Printable consultation worksheet](https://mary4beauty.github.io/open-beauty-knowledge/en/fragen/)
 - [Download the offline HTML](docs/offline.html?raw=1)
 - [Install, update or remove the AI Skill](SKILL-USAGE.md#english)
 - [Changelog](CHANGELOG.md#english) and [verifiable releases](https://github.com/Mary4Beauty/open-beauty-knowledge/releases)
@@ -30,9 +32,10 @@ The editable source is [chapters.json](chapters.json). With Python 3.10 or later
 
 ## Русский
 
-Открытая библиотека Mary4Beauty из Фелльбаха рядом со Штутгартом. В версии 0.10.0 доступны девяносто глав на немецком, английском и русском, а также маршруты чтения, частые вопросы, словарь, профиль студии и сведения о редакции.
+Открытая библиотека Mary4Beauty из Фелльбаха рядом со Штутгартом. В версии 1.0.0 доступны 100 глав (300 языковых версий) на немецком, английском и русском, а также маршруты чтения, частые вопросы, словарь, профиль студии и сведения о редакции.
 
 - [Открыть библиотеку и поиск](https://mary4beauty.github.io/open-beauty-knowledge/ru/)
+- [Лист консультации для печати](https://mary4beauty.github.io/open-beauty-knowledge/ru/fragen/)
 - [Скачать автономный HTML](docs/offline.html?raw=1)
 - [Установить, обновить или удалить AI Skill](SKILL-USAGE.md#русский)
 - [Журнал изменений](CHANGELOG.md#русский) и [проверяемые выпуски](https://github.com/Mary4Beauty/open-beauty-knowledge/releases)

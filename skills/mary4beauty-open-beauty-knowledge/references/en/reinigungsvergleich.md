@@ -2,7 +2,7 @@
 
 Compare the area treated, what touches the skin and the objective. Targeting selected spots by hand and treating a wider area with a device can raise different aftercare questions.
 
-reinigungsvergleich · en · 0.10.0
+reinigungsvergleich · en · 1.0.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

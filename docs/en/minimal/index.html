@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/minimal/" lang="de">Deutsch</a> <a href="../../en/minimal/" lang="en" aria-current="true">English</a> <a href="../../ru/minimal/" lang="ru">Русский</a></nav>
 <h1>Skincare on a budget: which jobs should come first?</h1>
 <p class="lead">Plan around jobs: remove residue gently, care for dry areas if needed and protect your skin from the sun. If something you already own does one of those jobs well, leave it off the shopping list.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#budget">Divide the budget by need</a></li>
 <li><a href="#roles">Keep protection and tolerance in the plan</a></li>
@@ -109,6 +126,8 @@ article time { white-space: nowrap; }
 <li><a href="../creme/">Cream, emulsion or gel: choosing a texture for your routine</a></li>
 <li><a href="../schichten/">Serum and moisturiser: when do the layers do the same job?</a></li>
 <li><a href="../einstieg/">Introducing a new skincare product and tracking any reaction</a></li>
+<li><a href="../routinecheck/">Audit your skincare shelf: spot repeated ingredients in a table</a></li>
+<li><a href="../revision/">Reviewing a skin care plan and making a new decision</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

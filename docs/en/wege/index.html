@@ -67,6 +67,23 @@ article time { white-space: nowrap; }
     .languages, .downloads, .skip { display: none; }
     article { break-before: auto; }
 }
+article table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 1.25rem 0;
+    font-size: .95em;
+}
+article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
+article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
+article thead { background: #f8efeb; }
+article td:empty { height: 2.4rem; }
+article tr { break-inside: avoid; }
+@media print {
+    article section:has(table) { break-inside: avoid; }
+    article thead { background: white; }
+    article td:empty { height: 2.1rem; }
+}
 </style>
 </head>
 <body>
@@ -76,7 +93,7 @@ article time { white-space: nowrap; }
 <nav class="languages" aria-label="Language"><a href="../../de/wege/" lang="de">Deutsch</a> <a href="../../en/wege/" lang="en" aria-current="true">English</a> <a href="../../ru/wege/" lang="ru">Русский</a></nav>
 <h1>Reading paths for your next visit</h1>
 <p class="lead">Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.10.0</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.0</p>
 <nav aria-label="On this page"><ul>
 <li><a href="#first">Before the first conversation</a></li>
 <li><a href="#observe">If you want to understand changes you notice</a></li>
@@ -89,6 +106,7 @@ article time { white-space: nowrap; }
 <li><a href="#devices-and-recovery">If you are comparing a device or recovery time</a></li>
 <li><a href="#reading-evidence">If you want to check a claim</a></li>
 <li><a href="#choose-and-follow-up">If you are choosing a studio or have a follow-up question</a></li>
+<li><a href="#worksheets">If you need a worksheet</a></li>
 </ul></nav>
 <section id="first"><h2>Before the first conversation</h2>
 <p>Start with the first-visit chapter and the preparation checklist. Name one goal and record how your skin behaves in a specific situation. Then use the consultation chapter to see what sort of answer would help with a decision.</p>
@@ -140,6 +158,10 @@ article time { white-space: nowrap; }
 <p>Check qualifications, hygiene and total price. Prepare any confidential information and clarify consent for the exact steps. Agree on a contact route and aftercare before you leave.</p>
 <p><a href="../qualifikation/">Education, training and professional status: checking credentials before a procedure</a></p>
 </section>
+<section id="worksheets"><h2>If you need a worksheet</h2>
+<p>Start with the consultation sheet. For home care, use the product table and a private reaction log. Choose a time to review what you observed and record your decision about the routine.</p>
+<p><a href="../fragen/">Questions for a skincare consultation: printable worksheet</a></p>
+</section>
 <nav class="related" aria-label="Read next"><strong>Read next</strong><ul>
 <li><a href="../start/">Start your first skincare consultation with an observation</a></li>
 <li><a href="../vorher/">Before your appointment: record products and recent treatments</a></li>
@@ -185,6 +207,11 @@ article time { white-space: nowrap; }
 <li><a href="../einwilligung/">Making an informed choice: consent before the session and the right to stop</a></li>
 <li><a href="../kontakt/">After a facial: agreeing whom to contact about aftercare</a></li>
 <li><a href="../zweitmeinung/">Getting a second opinion when recommendations conflict</a></li>
+<li><a href="../fragen/">Questions for a skincare consultation: printable worksheet</a></li>
+<li><a href="../routinecheck/">Audit your skincare shelf: spot repeated ingredients in a table</a></li>
+<li><a href="../protokoll/">Recording a skincare reaction: a private log to fill in</a></li>
+<li><a href="../verlauf/">Assessing skin changes without daily scrutiny</a></li>
+<li><a href="../revision/">Reviewing a skin care plan and making a new decision</a></li>
 </ul></nav>
 <a href="../">↑ Contents</a>
 </article>

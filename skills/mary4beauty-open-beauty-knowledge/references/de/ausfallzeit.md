@@ -2,7 +2,7 @@
 
 „Ausfallzeit“ kann sichtbare Zeichen, eine Pause von bestimmten Aktivitäten oder die Abheilphase meinen. Fragen Sie, welcher Zeitraum für den konkreten Behandlungsschritt gemeint ist.
 
-ausfallzeit · de · 0.10.0
+ausfallzeit · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -67,3 +67,7 @@ Fragen Sie, welche Beschwerden anfangs vorkommen können und woran Sie eine Vers
 [Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
 
 [Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
+
+[Training, Schwimmbad und Sauna nach Gesichtspflege: Was vorher klären?](sport.md)
+
+[Make-up nach der Behandlung: Wann ist die Haut bereit?](makeup.md)

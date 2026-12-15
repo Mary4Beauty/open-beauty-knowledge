@@ -110,6 +110,17 @@ def verify_site(entries):
                                                   for p in section["paragraphs"])]:
                     assert f">{text}</p>" in body, (actual, text)
                     assert f">{text}</p>" in offline_body, (offline.path, locale, entry)
+                for section in value["sections"]:
+                    if table := section.get("table"):
+                        block = body.split(f'<section id="{section["id"]}">', 1)[1].split("</section>", 1)[0]
+                        offline_id = f"{entry}-{section['id']}" if locale == "de" else f"{locale}-{entry}-{section['id']}"
+                        offline_block = offline_body.split(f'<section id="{offline_id}">', 1)[1].split("</section>", 1)[0]
+                        for markup in (block, offline_block):
+                            assert f"<caption>{table['caption']}</caption>" in markup, actual
+                            assert all(f'<th scope="col">{header}</th>' in markup for header in table["headers"]), actual
+                            for row_title, *cells in table["rows"]:
+                                expected_row = f'<tr><th scope="row">{row_title}</th>' + "".join(f"<td>{cell}</td>" for cell in cells) + "</tr>"
+                                assert expected_row in markup, (actual, row_title)
     assert pages.keys() == expected
     sitemap = ET.parse(ROOT / "docs/sitemap.xml")
     nodes = sitemap.findall("{*}url")
@@ -159,6 +170,10 @@ def verify_skill(data, entries):
                 for section in localized["sections"]:
                     assert all(p in text for p in section["paragraphs"])
                     assert f'id="{section["id"]}"' in text
+                    if table := section.get("table"):
+                        assert table["caption"] in text
+                        for row in (table["headers"], *table["rows"]):
+                            assert "| " + " | ".join(cell.replace("|", r"\|") for cell in row) + " |" in text
 
 
 def main():

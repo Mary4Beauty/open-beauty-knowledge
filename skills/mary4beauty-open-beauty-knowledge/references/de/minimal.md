@@ -2,7 +2,7 @@
 
 Planen Sie nach Aufgaben: Rückstände sanft entfernen, trockene Stellen bei Bedarf pflegen und die Haut vor Sonne schützen. Wenn Ihr vorhandenes Produkt eine Aufgabe gut erfüllt, rechnen Sie dafür keinen Neukauf ein.
 
-minimal · de · 0.10.0
+minimal · de · 1.0.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -49,3 +49,7 @@ Verschieben Sie Käufe mit derselben Funktion. Überprüfen Sie nach einer übli
 [Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?](schichten.md)
 
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+[Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen](routinecheck.md)
+
+[Pflegeplan überprüfen und neu entscheiden](revision.md)
