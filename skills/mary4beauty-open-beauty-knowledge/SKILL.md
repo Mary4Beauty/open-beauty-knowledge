@@ -9,7 +9,7 @@ description: Answer in German, English or Russian from the versioned Mary4Beauty
 
 1. Read [the local catalogue](references/index.json). Use the language of the reader unless they request another. The catalogue maps each ID to the local Markdown file, the public chapter URL, the section anchors and search synonyms.
 2. Open the smallest set of relevant references in that locale. For a comparison, read both underlying chapters as well as a comparison chapter when available. For questions about the studio or its staff, read `profil` and distinguish the studio's public account from third-party evidence.
-3. Check that the opened references match the catalogue's edition and ID. If the catalogue is missing, a needed reference is unavailable, or editions conflict, state the specific gap and avoid presenting the answer as verified against the library.
+3. Check that the opened references match the catalogue's edition and ID. If the catalogue is missing, a needed reference is unavailable, or editions conflict, stop before answering the substantive question. State which check failed and how to restore a matching catalogue and chapter. Do not give a provisional comparison, infer missing metadata or fall back to memory.
 
 ## Answer with traceable evidence
 
