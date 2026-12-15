@@ -2,7 +2,7 @@
 
 Vergleichen Sie die gleiche Stelle bei ähnlichem Abstand, Winkel, Licht und Ausdruck. Prüfen Sie auch die zeitliche Zuordnung, Nachbearbeitung und ob die gezeigten Fälle ausgewählt wurden.
 
-fotos · de · 0.9.0
+fotos · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

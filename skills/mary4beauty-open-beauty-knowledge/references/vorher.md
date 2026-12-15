@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.9.0
+# Mary4Beauty · 0.10.0
 
 - [Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](de/vorher.md)
 - [Before your appointment: record products and recent treatments](en/vorher.md)

@@ -2,7 +2,7 @@
 
 „Nano“ in einem Angebotsnamen sagt noch nicht, wie ein Aufsatz mit der Haut in Kontakt kommt. Fragen Sie nach dem Aufsatz, dem beabsichtigten Effekt und dem Produkt, das verwendet wird.
 
-nano · de · 0.9.0
+nano · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Haut, die nach Sonne noch heiß, schmerzhaft, geschwollen oder blasig ist, braucht Zeit und gegebenenfalls medizinische Hilfe. Verschieben Sie den kosmetischen Eingriff auf der betroffenen Haut.
 
-sonnenbrand · de · 0.9.0
+sonnenbrand · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Open the exact link and find the part that answers your question. If the procedure, product, group, outcome or timing differs, narrow the claim to match the evidence.
 
-quellen · en · 0.9.0
+quellen · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

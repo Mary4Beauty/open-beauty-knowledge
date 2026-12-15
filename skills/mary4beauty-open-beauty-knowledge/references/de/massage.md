@@ -2,7 +2,7 @@
 
 Eine Gesichtsmassage kann sich entspannend anfühlen. Kurzzeitige Messungen von Hautdurchblutung oder Kontur lassen sich nur für die untersuchte Technik und den jeweiligen Beobachtungszeitraum einordnen.
 
-massage · de · 0.9.0
+massage · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

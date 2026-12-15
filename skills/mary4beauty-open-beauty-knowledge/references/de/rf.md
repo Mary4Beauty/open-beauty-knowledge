@@ -2,7 +2,7 @@
 
 RF-Microneedling gibt zusätzlich zur Nadelwirkung Radiofrequenzenergie ins Gewebe ab. Die US-FDA berichtet bei bestimmten RF-Anwendungen über potenziell schwere Komplikationen. Die Verfahren brauchen eine getrennte Bewertung.
 
-rf · de · 0.9.0
+rf · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -67,3 +67,5 @@ In Deutschland fallen Hochfrequenzanwendungen mit Verletzung der epidermalen Sch
 [Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden](ultraschall.md)
 
 [Kleine Studien und seltene Nebenwirkungen: Was null Fälle bedeuten](stichprobe.md)
+
+[Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)

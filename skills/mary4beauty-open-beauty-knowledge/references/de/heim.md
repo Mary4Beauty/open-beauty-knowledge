@@ -2,7 +2,7 @@
 
 Ein privat gekauftes Gerät sagt wenig über die erwartete Wirkung aus. Professionelle Studien setzen eine festgelegte Anwendung, Auswahl der Teilnehmenden, Hygiene und Nachbeobachtung voraus.
 
-heim · de · 0.9.0
+heim · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

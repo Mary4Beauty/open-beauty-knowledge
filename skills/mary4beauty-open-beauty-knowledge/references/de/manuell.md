@@ -2,7 +2,7 @@
 
 Bei einer kosmetischen Ausreinigung geht es um ausgewählte Hautstellen. Fragen Sie vorab, welche Stellen behandelt werden, wie die Hygiene geregelt ist und wann der Schritt ausfällt.
 
-manuell · de · 0.9.0
+manuell · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,5 @@ Bitten Sie um eine kurze Erklärung, welche Stellen tatsächlich behandelt wurde
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
 
 [Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+
+[Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial](studiohygiene.md)

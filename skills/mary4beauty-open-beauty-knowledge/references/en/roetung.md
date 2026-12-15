@@ -2,7 +2,7 @@
 
 If facial redness keeps returning, barely settles or comes with eye symptoms, seek medical assessment. A cosmetic consultation can help you discuss skincare products and reactions. It cannot reliably establish the cause.
 
-roetung · en · 0.9.0
+roetung · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,5 @@ Note when it started, the areas affected, the duration, accompanying sensations 
 [When to seek help after a cosmetic treatment](reaktion.md)
 
 [Skin type or current skin condition? A simple observation diary](hauttyp.md)
+
+[When should you see a dermatologist first?](grenzen.md)

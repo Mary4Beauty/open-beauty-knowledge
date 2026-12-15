@@ -2,7 +2,7 @@
 
 Short answers with a starting point for further reading.
 
-faq · en · 0.9.0
+faq · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -14,7 +14,7 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
 A short list of product names, how often you use them, previous reactions and the dates of recent treatments is useful. Keep private records for the confidential conversation.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Source language de)
+[About me | Maria Petrenko Beauty Studio – Expertise & Trust](https://mary4.beauty/en/about-us) (Source language en)
 
 [Before your appointment: record products and recent treatments](vorher.md)
 
@@ -26,7 +26,7 @@ Ask before booking whether you can have a consultation without a procedure. You 
 
 [American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 
-[Start your first skincare consultation with an observation](start.md)
+[How a practitioner explains a proposal: what to look for in the consultation](praxis.md)
 
 <a id="sensitive"></a>
 
@@ -128,7 +128,7 @@ Name the exact product and say whether it was prescribed. Discuss any changes to
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[Before your appointment: record products and recent treatments](vorher.md)
+[Health questions before a facial: which details should stay private?](anamnese.md)
 
 <a id="sun"></a>
 
@@ -162,7 +162,7 @@ Seek medical advice if symptoms increase or spread. In a life-threatening emerge
 
 [gesund.bund.de · Nummern für den Notfall](https://gesund.bund.de/notfallnummern) (Source language de)
 
-[When to seek help after a cosmetic treatment](reaktion.md)
+[After a facial: agreeing whom to contact about aftercare](kontakt.md)
 
 ## Read next
 
@@ -207,3 +207,9 @@ Seek medical advice if symptoms increase or spread. In a life-threatening emerge
 [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
 
 [Microneedling and an acid peel: what to ask about the combination](kombination.md)
+
+[After a facial: agreeing whom to contact about aftercare](kontakt.md)
+
+[Health questions before a facial: which details should stay private?](anamnese.md)
+
+[How a practitioner explains a proposal: what to look for in the consultation](praxis.md)

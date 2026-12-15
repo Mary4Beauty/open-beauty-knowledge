@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.9.0
+0.10.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -161,6 +161,26 @@
 - [Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](bewertungen.md)
 
 - [Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](quellen.md)
+
+- [Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)
+
+- [Wie eine Fachperson einen Vorschlag erklärt: Praxis am Gespräch prüfen](praxis.md)
+
+- [Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial](studiohygiene.md)
+
+- [Anamnese vor der Kosmetik: Welche Informationen privat bleiben](anamnese.md)
+
+- [Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen](einwilligung.md)
+
+- [Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis](kosten.md)
+
+- [Einzeltermin oder Paket: entscheiden, ob weitere Sitzungen sinnvoll sind](paket.md)
+
+- [Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
+
+- [Wann zuerst zur Hautärztin oder zum Hautarzt?](grenzen.md)
+
+- [Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](zweitmeinung.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

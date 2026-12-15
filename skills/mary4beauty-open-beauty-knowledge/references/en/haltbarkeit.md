@@ -2,7 +2,7 @@
 
 The number beside the open jar counts from the first time you open it. “6M” means 6 months after opening. A printed date of minimum durability is a calendar date based on appropriate storage conditions.
 
-haltbarkeit · en · 0.9.0
+haltbarkeit · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

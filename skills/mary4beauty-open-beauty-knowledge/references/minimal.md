@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.9.0
+# Mary4Beauty · 0.10.0
 
 - [Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](de/minimal.md)
 - [Skincare on a budget: which jobs should come first?](en/minimal.md)

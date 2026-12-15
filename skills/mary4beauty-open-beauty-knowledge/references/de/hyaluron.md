@@ -2,7 +2,7 @@
 
 Hyaluronsäure in kosmetischer Pflege kann Wasser an der Hautoberfläche binden und das Hautgefühl beeinflussen. Daraus lässt sich keine Wirkung wie bei einem injizierten Filler ableiten. Für sichtbare Veränderungen kommt es auf die geprüfte Rezeptur und den Messwert an.
 
-hyaluron · de · 0.9.0
+hyaluron · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.9.0
+# Mary4Beauty · 0.10.0
 
 - [Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](de/rf.md)
 - [Mechanical and RF microneedling: why the risks differ](en/rf.md)

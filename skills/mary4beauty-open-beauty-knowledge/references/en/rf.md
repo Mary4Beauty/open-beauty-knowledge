@@ -2,7 +2,7 @@
 
 RF microneedling delivers radiofrequency energy into tissue in addition to the action of needles. The US FDA has reported potentially serious complications with certain uses. The procedures need to be assessed separately.
 
-rf · en · 0.9.0
+rf · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -67,3 +67,5 @@ In Germany, Section 6(2) NiSV reserves high-frequency applications that breach t
 [Ultrasound in aesthetics: how to distinguish different uses](ultraschall.md)
 
 [Small studies and rare side effects: what zero events means](stichprobe.md)
+
+[Education, training and professional status: checking credentials before a procedure](qualifikation.md)

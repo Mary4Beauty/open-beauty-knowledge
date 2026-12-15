@@ -2,7 +2,7 @@
 
 Describe what you notice about your skin, when it began and when it happens. A specific goal gives you a way to decide together whether a consultation is enough or whether you want to discuss a treatment.
 
-start · en · 0.9.0
+start · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -24,7 +24,7 @@ Timing alone cannot establish cause. If you changed several things at once, simp
 
 In her public profile, Maria Petrenko says she discusses goals, current skincare and possible sensitivities at Mary4Beauty in Fellbach. This is the provider's description of her process. At the start, ask whether discussing your routine alone is enough for today and what information would still help you decide.
 
-[Mary4Beauty · Maria Petrenko describes her consultations](https://mary4.beauty/about-us) (Source language de)
+[About me | Maria Petrenko Beauty Studio – Expertise & Trust](https://mary4.beauty/en/about-us) (Source language en)
 
 <a id="questions"></a>
 
@@ -65,3 +65,7 @@ At the end, sum up the outcome in one sentence, for example: “I’ll first not
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
 
 [A classic facial: what each step is there to do](klassisch.md)
+
+[How a practitioner explains a proposal: what to look for in the consultation](praxis.md)
+
+[Health questions before a facial: which details should stay private?](anamnese.md)

@@ -2,7 +2,7 @@
 
 Bewahren Sie saubere Utensilien getrennt von benutzten auf. Reinigen Sie Pinsel und Schwämmchen entsprechend Material und Gebrauch und lassen Sie sie vollständig trocknen. Verwenden Sie für die Augenpartie eigene, saubere Kosmetik und Werkzeuge.
 
-hygiene · de · 0.9.0
+hygiene · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.10.0 · 15.12.2026**
+
+- Zehn Kapitel zu Studiowahl und Sicherheit: Qualifikation, überprüfbare Praxis, Hygiene, vertrauliche Angaben, Einwilligung, Preise, Pakete, Kontakt nach dem Termin, ärztliche Abklärung und zweite Einschätzung.
+
 **0.9.0 · 15.12.2026**
 
 - Zehn Kapitel zum Lesen von Studien und Werbung. Sie behandeln Abstracts, Vergleichsgruppen, kleine Stichproben, Messungen, Beobachtungszeiten, Fotos, Finanzierung, klinische Tests, Bewertungen und die Prüfung von Quellen. Das AI-Skill prüft Antworten zusätzlich auf sprachliche Konsistenz.
@@ -43,6 +47,10 @@
 
 ## English
 
+**0.10.0 · 15 December 2026**
+
+- Ten chapters on choosing a studio and staying safe cover qualifications, observable practice, hygiene, confidential information, consent, prices, packages, aftercare contacts, medical assessment and second opinions.
+
 **0.9.0 · 15 December 2026**
 
 - Ten chapters on reading research and advertising cover abstracts, controls, small samples, measurements, follow-up, photographs, funding, clinical testing, reviews and checking sources. The AI Skill now asks the client to check that answers stay in the requested language.
@@ -81,6 +89,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.10.0 · 15 декабря 2026**
+
+- Десять глав о выборе студии и безопасности охватывают квалификацию, наблюдаемую практику, гигиену, конфиденциальность, согласие, цены, пакеты, связь после визита, врачебную оценку и второе мнение.
 
 **0.9.0 · 15 декабря 2026**
 

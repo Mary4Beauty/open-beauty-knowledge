@@ -2,7 +2,7 @@
 
 Cosmetic manual cleansing can target selected areas. Before the session, ask which areas are suitable, how hygiene is handled and when the practitioner would skip this step.
 
-manuell · en · 0.9.0
+manuell · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ Ask which areas were actually treated and whom to contact if pain increases, pro
 [When to seek help after a cosmetic treatment](reaktion.md)
 
 [Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+
+[Studio hygiene: questions about the workspace and consumables](studiohygiene.md)

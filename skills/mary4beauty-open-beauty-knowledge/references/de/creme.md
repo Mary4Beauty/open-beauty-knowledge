@@ -2,7 +2,7 @@
 
 Wählen Sie nach Hautstelle, gewünschtem Hautgefühl und Alltag. Ein Gel lässt sich oft leicht verteilen, eine Creme kann sich reichhaltiger anfühlen. Der Produktname allein sagt wenig darüber aus, wie gut die gesamte Rezeptur für Sie funktioniert.
 
-creme · de · 0.9.0
+creme · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

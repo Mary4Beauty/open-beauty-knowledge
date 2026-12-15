@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.9.0
+# Mary4Beauty · 0.10.0
 
 - [Kleine Studien und seltene Nebenwirkungen: Was null Fälle bedeuten](de/stichprobe.md)
 - [Small studies and rare side effects: what zero events means](en/stichprobe.md)

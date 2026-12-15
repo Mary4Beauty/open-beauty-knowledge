@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.9.0
+0.10.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -161,6 +161,26 @@
 - [Reviews of cosmetic services: how to use them when choosing](bewertungen.md)
 
 - [Checking a source: does the link actually support the claim?](quellen.md)
+
+- [Education, training and professional status: checking credentials before a procedure](qualifikation.md)
+
+- [How a practitioner explains a proposal: what to look for in the consultation](praxis.md)
+
+- [Studio hygiene: questions about the workspace and consumables](studiohygiene.md)
+
+- [Health questions before a facial: which details should stay private?](anamnese.md)
+
+- [Making an informed choice: consent before the session and the right to stop](einwilligung.md)
+
+- [Comparing two cosmetic services: what is included and what will I pay?](kosten.md)
+
+- [One appointment or a package: deciding whether to continue](paket.md)
+
+- [After a facial: agreeing whom to contact about aftercare](kontakt.md)
+
+- [When should you see a dermatologist first?](grenzen.md)
+
+- [Getting a second opinion when recommendations conflict](zweitmeinung.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

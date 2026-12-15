@@ -2,7 +2,7 @@
 
 Vergleichen Sie die behandelte Fläche, die Art des Kontakts und das Ziel. Bei manueller Auswahl einzelner Stellen und apparativer Flächenbehandlung können verschiedene Nachpflegefragen entstehen.
 
-reinigungsvergleich · de · 0.9.0
+reinigungsvergleich · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,7 @@ Bei einzelnen Stellen am Kinn könnten Sie fragen: „Welche davon würden Sie h
 [Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Wie eine Fachperson einen Vorschlag erklärt: Praxis am Gespräch prüfen](praxis.md)
+
+[Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial](studiohygiene.md)

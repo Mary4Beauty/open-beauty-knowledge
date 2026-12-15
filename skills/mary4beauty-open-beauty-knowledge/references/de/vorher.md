@@ -2,7 +2,7 @@
 
 Bringen Sie eine kurze Übersicht mit: welche Mittel Sie regelmäßig verwenden, welche Sie zuletzt geändert haben und was in der betreffenden Hautregion kürzlich gemacht wurde. Mit Datum und Zone ist eine Angabe leichter einzuordnen als ein Produktname allein.
 
-vorher · de · 0.9.0
+vorher · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -16,7 +16,7 @@ Notieren Sie vollständigen Namen, Stelle und ungefähre Häufigkeit bei den Mit
 
 Ein Eintrag könnte so aussehen: „Neuer Reiniger, abends im ganzen Gesicht. Nach dem Wechsel ist mir das Brennen an den Wangen aufgefallen.“ Die zeitliche Angabe hilft, die Frage einzugrenzen. Sie beweist nicht, dass der Reiniger die Ursache ist. Mary4Beauty nennt bisherige Pflege und mögliche Unverträglichkeiten als Themen des persönlichen Gesprächs.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Quellsprache de)
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 <a id="timeline"></a>
 
@@ -65,3 +65,7 @@ Legen Sie zuletzt eine Frage fest, die Sie beantwortet haben möchten. Beispiel:
 [Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)
 
 [Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte](laseripl.md)
+
+[Anamnese vor der Kosmetik: Welche Informationen privat bleiben](anamnese.md)
+
+[Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen](einwilligung.md)

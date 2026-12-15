@@ -2,7 +2,7 @@
 
 Wenn sich eine Rötung wiederholt, kaum zurückgeht oder von Augenbeschwerden begleitet wird, ist eine ärztliche Einordnung sinnvoll. Eine kosmetische Beratung kann helfen, Pflegeprodukte und Unverträglichkeiten zu besprechen. Sie kann die Ursache nicht sicher bestimmen.
 
-roetung · de · 0.9.0
+roetung · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,5 @@ Notieren Sie den Beginn, die betroffenen Zonen, die Dauer, begleitende Empfindun
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
 
 [Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
+
+[Wann zuerst zur Hautärztin oder zum Hautarzt?](grenzen.md)

@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.9.0
+# Mary4Beauty · 0.10.0
 
 - [Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind](de/aknespuren.md)
 - [Marks after acne: why colour and texture need separate goals](en/aknespuren.md)

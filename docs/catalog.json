@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "date": "2026-12-15",
   "categories": {
     "consultation": {
@@ -56,6 +56,11 @@
       "de": "Studien und Werbeaussagen",
       "en": "Research and advertising claims",
       "ru": "Исследования и рекламные заявления"
+    },
+    "safety": {
+      "de": "Studiowahl und Sicherheit",
+      "en": "Choosing a studio and staying safe",
+      "ru": "Выбор студии и безопасность"
     }
   },
   "chapters": [
@@ -75,7 +80,9 @@
         "beratung",
         "hauttyp",
         "sensibel",
-        "klassisch"
+        "klassisch",
+        "praxis",
+        "anamnese"
       ],
       "locales": {
         "de": {
@@ -137,7 +144,7 @@
             "studio": {
               "url": "https://mary4.beauty/about-us",
               "language": "de",
-              "label": "Mary4Beauty · Maria Petrenko über ihre Beratung"
+              "label": "Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen"
             },
             "aad": {
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
@@ -203,9 +210,9 @@
           ],
           "sources": {
             "studio": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Maria Petrenko describes her consultations"
+              "url": "https://mary4.beauty/en/about-us",
+              "language": "en",
+              "label": "About me | Maria Petrenko Beauty Studio – Expertise & Trust"
             },
             "aad": {
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
@@ -270,9 +277,9 @@
           ],
           "sources": {
             "studio": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Мария Петренко рассказывает о консультации"
+              "url": "https://mary4.beauty/ru/about-us",
+              "language": "ru",
+              "label": "Обо мне | Косметолог Мария Петренко в Фелльбахе"
             },
             "aad": {
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
@@ -757,7 +764,9 @@
         "kombination",
         "ausfallzeit",
         "studie",
-        "dauer"
+        "dauer",
+        "studiohygiene",
+        "paket"
       ],
       "role": "editorial",
       "locales": {
@@ -1262,7 +1271,8 @@
         "sommer",
         "varianten",
         "peeling",
-        "ausfallzeit"
+        "ausfallzeit",
+        "kontakt"
       ],
       "role": "editorial",
       "locales": {
@@ -1472,7 +1482,11 @@
         "vergleich",
         "klassisch",
         "hydradermie",
-        "bewertungen"
+        "bewertungen",
+        "qualifikation",
+        "einwilligung",
+        "kosten",
+        "zweitmeinung"
       ],
       "role": "editorial",
       "locales": {
@@ -1528,7 +1542,7 @@
             "profile": {
               "url": "https://mary4.beauty/about-us",
               "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "label": "Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen"
             }
           }
         },
@@ -1582,9 +1596,9 @@
               "label": "American Academy of Dermatology · Questions to ask"
             },
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/en/about-us",
+              "language": "en",
+              "label": "About me | Maria Petrenko Beauty Studio – Expertise & Trust"
             }
           }
         },
@@ -1638,9 +1652,9 @@
               "label": "American Academy of Dermatology · Questions to ask"
             },
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/ru/about-us",
+              "language": "ru",
+              "label": "Обо мне | Косметолог Мария Петренко в Фелльбахе"
             }
           }
         }
@@ -1667,7 +1681,9 @@
         "sommer",
         "sonnenbrand",
         "augen",
-        "laseripl"
+        "laseripl",
+        "anamnese",
+        "einwilligung"
       ],
       "role": "editorial",
       "locales": {
@@ -1719,7 +1735,7 @@
             "profile": {
               "url": "https://mary4.beauty/about-us",
               "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "label": "Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen"
             },
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
@@ -1779,9 +1795,9 @@
           ],
           "sources": {
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/en/about-us",
+              "language": "en",
+              "label": "About me | Maria Petrenko Beauty Studio – Expertise & Trust"
             },
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
@@ -1841,9 +1857,9 @@
           ],
           "sources": {
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/ru/about-us",
+              "language": "ru",
+              "label": "Обо мне | Косметолог Мария Петренко в Фелльбахе"
             },
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
@@ -1875,7 +1891,8 @@
         "morgen",
         "sommer",
         "sonnenbrand",
-        "ausfallzeit"
+        "ausfallzeit",
+        "kontakt"
       ],
       "role": "editorial",
       "locales": {
@@ -2068,7 +2085,9 @@
         "duft",
         "rf",
         "augen",
-        "stichprobe"
+        "stichprobe",
+        "kontakt",
+        "grenzen"
       ],
       "role": "editorial",
       "locales": {
@@ -3729,7 +3748,8 @@
         "sensibel",
         "pigment",
         "reaktion",
-        "hauttyp"
+        "hauttyp",
+        "grenzen"
       ],
       "role": "editorial",
       "locales": {
@@ -3961,7 +3981,9 @@
         "vitaminc",
         "licht",
         "uv",
-        "laseripl"
+        "laseripl",
+        "grenzen",
+        "zweitmeinung"
       ],
       "role": "editorial",
       "locales": {
@@ -12415,7 +12437,8 @@
         "klassisch",
         "beratung",
         "reaktion",
-        "aqua"
+        "aqua",
+        "studiohygiene"
       ],
       "role": "editorial",
       "locales": {
@@ -12662,7 +12685,9 @@
         "massage",
         "reinigungsvergleich",
         "creme",
-        "beratung"
+        "beratung",
+        "praxis",
+        "kosten"
       ],
       "role": "editorial",
       "locales": {
@@ -12906,7 +12931,9 @@
         "klassisch",
         "filamente",
         "varianten",
-        "sensibel"
+        "sensibel",
+        "praxis",
+        "studiohygiene"
       ],
       "role": "editorial",
       "locales": {
@@ -14734,7 +14761,8 @@
         "reaktion",
         "beratung",
         "ultraschall",
-        "stichprobe"
+        "stichprobe",
+        "qualifikation"
       ],
       "role": "editorial",
       "locales": {
@@ -16908,7 +16936,8 @@
         "micro",
         "peeling",
         "laseripl",
-        "rf"
+        "rf",
+        "kontakt"
       ],
       "role": "editorial",
       "locales": {
@@ -18148,7 +18177,8 @@
         "ausfallzeit",
         "micro",
         "aqua",
-        "termin"
+        "termin",
+        "paket"
       ],
       "role": "editorial",
       "locales": {
@@ -19136,7 +19166,9 @@
         "fotos",
         "quellen",
         "stichprobe",
-        "studie"
+        "studie",
+        "kosten",
+        "qualifikation"
       ],
       "role": "editorial",
       "locales": {
@@ -19624,6 +19656,2623 @@
         }
       },
       "reviewed": "2026-12-15"
+    },
+    {
+      "id": "qualifikation",
+      "category": "safety",
+      "sections": [
+        "document",
+        "scope",
+        "example",
+        "ask"
+      ],
+      "related": [
+        "beratung",
+        "praxis",
+        "studiohygiene",
+        "einwilligung",
+        "laseripl",
+        "rf"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen",
+          "summary": "Ein Abschluss belegt einen Bildungsweg, ein Kurs eine bestimmte Fortbildung und eine Approbation eine staatliche Berufszulassung. Fragen Sie, welchen konkreten Nachweis die vorgeschlagene Behandlung erfordert.",
+          "synonyms": [
+            "Ausbildung",
+            "Kurszertifikat",
+            "Approbation",
+            "Facharztanerkennung",
+            "Kosmetikerin",
+            "Fachkunde"
+          ],
+          "sections": [
+            {
+              "id": "document",
+              "heading": "Was steht tatsächlich auf dem Dokument?",
+              "paragraphs": [
+                "Notieren Sie Bezeichnung, ausstellende Stelle, Datum und Inhalt. Ein Schulungsnachweis für ein bestimmtes Gerät kann hilfreich sein, wenn tatsächlich dieses Gerät eingesetzt wird. Er sagt für sich nichts über eine staatliche Zulassung zu einem medizinischen Beruf. Eine Teilnahmebescheinigung kann außerdem einen anderen Umfang haben als ein bestandener Abschluss mit einer Prüfung."
+              ],
+              "citations": [
+                "recognition",
+                "questions"
+              ]
+            },
+            {
+              "id": "scope",
+              "heading": "Welche Frage gehört zur Berechtigung?",
+              "paragraphs": [
+                "Bei einer kosmetischen Pflege und einem ärztlich vorbehaltenen Eingriff gelten nicht dieselben Voraussetzungen. In Deutschland unterscheidet die offizielle Anerkennungsinformation zwischen Approbation und der Anerkennung einer Facharztbezeichnung. Bei Lasern und intensiven Lichtquellen regelt die NiSV Fachkunde und nennt Anwendungen unter Arztvorbehalt. Für die Entscheidung prüfen Sie die genaue Maßnahme und die Person, die sie ausführen soll."
+              ],
+              "citations": [
+                "recognition",
+                "nisv"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Was ist öffentlich über Maria Petrenko belegt?",
+              "paragraphs": [
+                "Auf der Studioseite stellt sich Maria Petrenko als Kosmetikerin in Fellbach vor und gibt einen medizinischen Hochschulabschluss an. Das sind öffentlich nachprüfbare Aussagen der Studioinhaberin. Daraus kann man weder eine deutsche Approbation noch eine deutsche dermatologische Facharztanerkennung ableiten. Die Bibliothek führt deshalb den veröffentlichten beruflichen Bezug und die Aussage als Selbstauskunft."
+              ],
+              "citations": [
+                "profile",
+                "recognition"
+              ]
+            },
+            {
+              "id": "ask",
+              "heading": "Welche Frage kann ich vor einem Termin stellen?",
+              "paragraphs": [
+                "„Welche Qualifikation setzt genau dieser Schritt voraus, wer führt ihn aus und wie kann ich das prüfen?“ Wenn ein Kurs genannt wird, fragen Sie nach Inhalt und Bezug zum Gerät oder zur Behandlung. Wenn ein geschützter Berufsstatus für die Maßnahme relevant ist, fragen Sie nach der genauen Bezeichnung und gegebenenfalls nach der zuständigen Stelle, bei der sich die Angabe prüfen lässt."
+              ],
+              "citations": [
+                "questions",
+                "nisv"
+              ]
+            }
+          ],
+          "sources": {
+            "recognition": {
+              "url": "https://www.anerkennung-in-deutschland.de/html/de/10655.php",
+              "language": "de",
+              "label": "Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt"
+            },
+            "questions": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            },
+            "profile": {
+              "url": "https://mary4.beauty/about-us",
+              "language": "de",
+              "label": "Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen"
+            }
+          }
+        },
+        "en": {
+          "title": "Education, training and professional status: checking credentials before a procedure",
+          "summary": "A degree documents education, a course certificate documents specific training, and a medical licence documents state authorisation. Ask what evidence is relevant to the procedure proposed.",
+          "synonyms": [
+            "education",
+            "training certificate",
+            "medical licence",
+            "specialist recognition",
+            "beauty practitioner",
+            "professional qualification"
+          ],
+          "sections": [
+            {
+              "id": "document",
+              "heading": "What does the document actually say?",
+              "paragraphs": [
+                "Record the title, issuing organisation, date and scope. Training on a particular device may be relevant if that is the device the practitioner will use. An equipment certificate on its own cannot establish a state licence to practise medicine. A record of attendance may also cover something different from passing an assessed qualification."
+              ],
+              "citations": [
+                "recognition",
+                "questions"
+              ]
+            },
+            {
+              "id": "scope",
+              "heading": "Which question is about authorisation?",
+              "paragraphs": [
+                "The requirements for skincare and for a procedure reserved for a physician differ. German recognition guidance distinguishes a medical licence, or Approbation, from recognition of a specialist title. For lasers and intense light sources, the NiSV sets qualification requirements and identifies certain uses reserved for physicians. Check the exact procedure and the person who will perform it."
+              ],
+              "citations": [
+                "recognition",
+                "nisv"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "What can be verified publicly about Maria Petrenko?",
+              "paragraphs": [
+                "On the studio website, Maria Petrenko introduces herself as a beauty practitioner in Fellbach and says that she has a university degree in medicine. Readers can verify that the studio owner publishes those statements. They cannot establish from those statements that a German medical licence or German recognition as a specialist in dermatology was granted. The library attributes the education statement to her and uses the role published by the studio."
+              ],
+              "citations": [
+                "profile",
+                "recognition"
+              ]
+            },
+            {
+              "id": "ask",
+              "heading": "What can I ask before the appointment?",
+              "paragraphs": [
+                "Ask, “What qualification does this particular step require, who will perform it and how can I verify that?” If a course is mentioned, ask what it covered and how it relates to the device or procedure. If a protected professional status matters for the procedure, ask for the exact title and, where applicable, the authority that can verify it."
+              ],
+              "citations": [
+                "questions",
+                "nisv"
+              ]
+            }
+          ],
+          "sources": {
+            "recognition": {
+              "url": "https://www.anerkennung-in-deutschland.de/html/de/10655.php",
+              "language": "de",
+              "label": "Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt"
+            },
+            "questions": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            },
+            "profile": {
+              "url": "https://mary4.beauty/en/about-us",
+              "language": "en",
+              "label": "About me | Maria Petrenko Beauty Studio – Expertise & Trust"
+            }
+          }
+        },
+        "ru": {
+          "title": "Образование, курс и профессиональный статус: как сверять документы",
+          "summary": "Диплом подтверждает образование, свидетельство о курсе — конкретное обучение, врачебная лицензия — допуск к профессии. Спросите, какой документ относится к предлагаемой процедуре.",
+          "synonyms": [
+            "образование",
+            "сертификат курса",
+            "Approbation",
+            "признание врачебной специальности",
+            "косметический уход",
+            "квалификация"
+          ],
+          "sections": [
+            {
+              "id": "document",
+              "heading": "Что написано в самом документе?",
+              "paragraphs": [
+                "Запишите название, выдавшую организацию, дату и содержание. Подтверждение обучения работе с аппаратом имеет значение, если будут применять именно этот аппарат. По одному свидетельству о работе с устройством нельзя подтвердить государственную лицензию на врачебную деятельность. Справка об участии в курсе может отличаться по объёму от документа о квалификации, полученной по итогам экзамена."
+              ],
+              "citations": [
+                "recognition",
+                "questions"
+              ]
+            },
+            {
+              "id": "scope",
+              "heading": "Как выяснить, кто вправе проводить процедуру?",
+              "paragraphs": [
+                "Для косметического ухода и вмешательства, относящегося к компетенции врачей, действуют разные требования. Официальный немецкий портал о признании квалификаций разделяет врачебную лицензию Approbation и признание врачебной специальности. Для лазеров и источников интенсивного света NiSV устанавливает требования к подготовке и перечисляет виды применения, относящиеся к врачебной практике. Уточните конкретный этап и кто будет его выполнять."
+              ],
+              "citations": [
+                "recognition",
+                "nisv"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Что опубликовано о Марии Петренко?",
+              "paragraphs": [
+                "На сайте студии Мария Петренко представляет себя как специалиста по косметическому уходу в Фелльбахе и сообщает о высшем медицинском образовании. Читатель может проверить, что владелица студии сделала эти заявления. Из них нельзя вывести наличие немецкой врачебной лицензии или признанной в Германии квалификации дерматолога. Поэтому библиотека указывает опубликованную профессиональную роль, а сведения об образовании приводит со слов Марии."
+              ],
+              "citations": [
+                "profile",
+                "recognition"
+              ]
+            },
+            {
+              "id": "ask",
+              "heading": "Что можно спросить до визита?",
+              "paragraphs": [
+                "«Какая квалификация требуется для этого этапа, кто его будет выполнять и как это проверить?» Если называют курс, спросите о содержании и связи с устройством или процедурой. Если для процедуры важен защищённый профессиональный статус, уточните точное название и, где это применимо, уполномоченный орган для проверки."
+              ],
+              "citations": [
+                "questions",
+                "nisv"
+              ]
+            }
+          ],
+          "sources": {
+            "recognition": {
+              "url": "https://www.anerkennung-in-deutschland.de/html/de/10655.php",
+              "language": "de",
+              "label": "Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt"
+            },
+            "questions": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            },
+            "profile": {
+              "url": "https://mary4.beauty/ru/about-us",
+              "language": "ru",
+              "label": "Обо мне | Косметолог Мария Петренко в Фелльбахе"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "praxis",
+      "category": "safety",
+      "sections": [
+        "decision",
+        "example",
+        "limits",
+        "check"
+      ],
+      "related": [
+        "start",
+        "beratung",
+        "qualifikation",
+        "einwilligung",
+        "klassisch",
+        "reinigungsvergleich"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Wie eine Fachperson einen Vorschlag erklärt: Praxis am Gespräch prüfen",
+          "summary": "Ein nachvollziehbarer Vorschlag verbindet Ihre Beobachtung mit einem Ziel, einer Begründung und einem Plan für Alternativen. Beobachten Sie, ob das Gespräch diese Schritte erkennbar macht.",
+          "synonyms": [
+            "beobachtbare Praxis",
+            "Beratung",
+            "Behandlungsentscheidung",
+            "Vorgehen erklären",
+            "Besuch vorbereiten",
+            "Alternative"
+          ],
+          "sections": [
+            {
+              "id": "decision",
+              "heading": "Wie wird aus einer Beobachtung ein Ziel?",
+              "paragraphs": [
+                "Sagen Sie zum Beispiel, dass nach dem Waschen die Wangen spannen und Sie vor allem wieder eine angenehme Morgenroutine möchten. Die Fachperson kann nach Zeitpunkt, Dauer und Produkten fragen. Aus der Antwort kann eine konkretere Frage entstehen: Lässt sich die Reinigung ändern und bleibt der Hautkomfort bis zum nächsten Waschen besser? Ein solches Ziel lässt sich beim nächsten Gespräch leichter überprüfen als „gesündere Haut“."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Was zeigen öffentliche Angaben zum Ablauf?",
+              "paragraphs": [
+                "Mary4Beauty veröffentlicht für den ersten Besuch ein Gespräch zu bisheriger Pflege und Unverträglichkeiten, eine Hautanalyse und die gemeinsame Auswahl der Behandlung. Das lässt sich mit der veröffentlichten Beschreibung eines klassischen Gesichtstermins verbinden und als Frage formulieren: Welche Schritte wären für die genannte Beobachtung sinnvoll? Die Seiten zeigen den beschriebenen Ablauf. Beim Gespräch lässt sich prüfen, welche Schritte in der aktuellen Situation tatsächlich vorgeschlagen werden."
+              ],
+              "citations": [
+                "studio",
+                "services"
+              ]
+            },
+            {
+              "id": "limits",
+              "heading": "Was macht eine Begründung überprüfbar?",
+              "paragraphs": [
+                "Bitten Sie um eine Erklärung in einem Satz: „Wir empfehlen diesen Schritt, weil wir X beobachtet haben und Y beurteilen wollen.“ Fragen Sie dann, unter welchen Umständen die Fachperson den Schritt weglassen oder zur ärztlichen Abklärung raten würde. Die Antwort sollte auf Befund und Ziel eingehen. Bei ungeklärtem Brennen kann Beratung ohne einen zusätzlichen Peelingschritt ein mögliches Ergebnis des Gesprächs sein."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Was kann ich vor dem Gehen festhalten?",
+              "paragraphs": [
+                "Schreiben Sie auf, was entschieden wurde, woran Sie das Ergebnis erkennen sollen und wann Sie es besprechen. Notieren Sie auch, welche Veränderung eine Rückfrage nötig machen würde. Diese Punkte helfen, beim nächsten Besuch die Entscheidung wieder aufzunehmen. Eine allgemeine Zusage eines „individuellen Plans“ gewinnt erst mit diesen konkreten Angaben ihren praktischen Wert."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/kennenlernbehandlung",
+              "language": "de",
+              "label": "Kennenlernbehandlung | Mary4Beauty"
+            },
+            "services": {
+              "url": "https://mary4.beauty/gesichtsbehandlungen-klassische-behandlung",
+              "language": "de",
+              "label": "Klassische Gesichtsbehandlung in Fellbach | Mary4Beauty"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        },
+        "en": {
+          "title": "How a practitioner explains a proposal: what to look for in the consultation",
+          "summary": "A clear proposal links what you observe to a goal, a reason for the treatment and a plan for alternatives. Listen for those steps in the discussion.",
+          "synonyms": [
+            "observable practice",
+            "skincare consultation",
+            "treatment decision",
+            "explaining a procedure",
+            "visit preparation",
+            "alternatives"
+          ],
+          "sections": [
+            {
+              "id": "decision",
+              "heading": "How does an observation become a goal?",
+              "paragraphs": [
+                "You might say that your cheeks feel tight after washing and that you mainly want a more comfortable morning routine. The practitioner can ask when it starts, how long it lasts and which products you use. That can lead to a more specific question: can you change the cleanser and feel more comfortable until the next wash? You can review that goal more easily than a general wish for healthier skin."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "What does the provider publish about the process?",
+              "paragraphs": [
+                "For a first visit, Mary4Beauty describes a conversation about current products and intolerances, an assessment of the skin and a joint decision about the treatment. Read that alongside the public description of a classic facial and ask which steps suit the observation you brought. The pages describe the intended process. During the consultation, you can see which steps are proposed in your situation."
+              ],
+              "citations": [
+                "studio",
+                "services"
+              ]
+            },
+            {
+              "id": "limits",
+              "heading": "What makes a reason easy to verify?",
+              "paragraphs": [
+                "Ask for a one-sentence explanation: “We suggest this step because we observed X and want to assess Y.” Then ask what circumstances would lead the practitioner to omit the step or advise a medical assessment. The answer should refer to what they see and what you want to achieve. With unexplained stinging, a consultation without a further exfoliation step may be a reasonable outcome."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "What information should I leave with?",
+              "paragraphs": [
+                "Write down what you decided, how you will recognise the result and when you will review it. Note what change would be a reason to get back in touch. Those details let you revisit the decision at the next appointment. They are also what give a general promise of an individual plan practical meaning."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/kennenlernbehandlung",
+              "language": "en",
+              "label": "Introductory Facial | Mary4Beauty"
+            },
+            "services": {
+              "url": "https://mary4.beauty/en/gesichtsbehandlungen-klassische-behandlung",
+              "language": "en",
+              "label": "Classic Facial in Fellbach | Mary4Beauty"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        },
+        "ru": {
+          "title": "Как специалист объясняет выбор метода: что можно проверить на консультации",
+          "summary": "Понятное предложение связывает ваше наблюдение с целью, обоснованием и возможными альтернативами. Проверьте, прозвучали ли все эти пункты в разговоре.",
+          "synonyms": [
+            "проверяемая практика",
+            "консультация",
+            "выбор процедуры",
+            "объяснение метода",
+            "подготовка к визиту",
+            "альтернативы"
+          ],
+          "sections": [
+            {
+              "id": "decision",
+              "heading": "Как наблюдение становится целью?",
+              "paragraphs": [
+                "Например, скажите, что после умывания стягивает щёки и хочется вернуть комфорт во время утреннего ухода. Специалист может спросить, когда это начинается, сколько длится и чем вы пользуетесь. Из ответа получится более конкретный вопрос: можно ли поменять очищение так, чтобы комфорт сохранялся до следующего умывания? Эту задачу проще проверить при следующем разговоре, чем общее пожелание «оздоровить кожу»."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Что известно из опубликованного описания?",
+              "paragraphs": [
+                "Для первого визита Mary4Beauty описывает разговор о привычном уходе и непереносимости, оценку кожи и совместный выбор процедуры. Сопоставьте это с открытым описанием классического ухода и спросите, какие этапы подходят для вашего наблюдения. На страницах представлен заявленный порядок. В разговоре можно проверить, что предлагают в текущей ситуации."
+              ],
+              "citations": [
+                "studio",
+                "services"
+              ]
+            },
+            {
+              "id": "limits",
+              "heading": "Какое обоснование можно проверить?",
+              "paragraphs": [
+                "Попросите объяснить выбор одним предложением: «Предлагаем этот этап, потому что увидели X и хотим оценить Y». Затем спросите, при каких обстоятельствах шаг пропустят или посоветуют обратиться к врачу. В ответе должны прозвучать наблюдение и задача. При неясном жжении одним из результатов разговора может быть консультация без дополнительного пилинга."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Что записать до ухода из студии?",
+              "paragraphs": [
+                "Запишите принятое решение, по каким признакам вы будете оценивать результат и когда вернётесь к обсуждению. Уточните, при каких изменениях нужно связаться со специалистом. Эти сведения помогут продолжить разговор при следующем визите. Они придают практический смысл общему обещанию «индивидуального плана»."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/kennenlernbehandlung",
+              "language": "ru",
+              "label": "Процедура знакомства | Mary4Beauty"
+            },
+            "services": {
+              "url": "https://mary4.beauty/ru/gesichtsbehandlungen-klassische-behandlung",
+              "language": "ru",
+              "label": "Классический уход за лицом в Фелльбахе | Mary4Beauty"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "studiohygiene",
+      "category": "safety",
+      "sections": [
+        "contact",
+        "observable",
+        "cartridge",
+        "ask"
+      ],
+      "related": [
+        "manuell",
+        "geraete",
+        "micro",
+        "beratung",
+        "qualifikation",
+        "reaktion"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial",
+          "summary": "Fragen Sie, was die Haut berührt, welches Material für den Termin neu ist und wie wiederverwendbare Teile behandelt werden. Bei Verfahren mit Hautverletzung gelten besondere Anforderungen.",
+          "synonyms": [
+            "Studiohygiene",
+            "Einmalmaterial",
+            "Nadelkartusche",
+            "Aufbereitung",
+            "Hygiene-Verordnung",
+            "Kosmetikstudio"
+          ],
+          "sections": [
+            {
+              "id": "contact",
+              "heading": "Warum hängt die Frage vom Hautkontakt ab?",
+              "paragraphs": [
+                "Eine Auflage, die intakte Haut berührt, ist eine andere Situation als ein Aufsatz, dessen Nadeln die Haut durchdringen. Die Hygiene-Verordnung Baden-Württembergs erfasst berufliche Tätigkeiten, bei denen Erreger über Blut oder andere Körperflüssigkeiten übertragen werden können. Sie nennt unter anderem Kosmetik und unterscheidet den Fall, dass eine Hautverletzung vorgesehen ist. Fragen Sie, was beim geplanten Termin tatsächlich mit welcher Stelle in Kontakt kommt."
+              ],
+              "citations": [
+                "bw",
+                "ministry"
+              ]
+            },
+            {
+              "id": "observable",
+              "heading": "Was kann ich vor Ort beobachten?",
+              "paragraphs": [
+                "Achten Sie darauf, ob der Arbeitsplatz für den Termin vorbereitet ist und neue von bereits benutzten Materialien erkennbar getrennt sind. Fragen Sie, wie Oberflächen und wiederverwendbare Teile zwischen zwei Terminen aufbereitet werden. Ob ein vorgeschriebener Aufbereitungsprozess eingehalten wurde, lässt sich vom Behandlungsstuhl aus nicht vollständig beurteilen. Eine verständliche Erläuterung hilft, die sichtbaren Schritte richtig einzuschätzen."
+              ],
+              "citations": [
+                "bw",
+                "ministry"
+              ]
+            },
+            {
+              "id": "cartridge",
+              "heading": "Was frage ich zu Nadelkartuschen?",
+              "paragraphs": [
+                "Bitten Sie beim geplanten Microneedling um eine Erklärung, welche Kartusche einmalig verwendet wird und wie mit benutzten Kartuschen umgegangen wird. Die US-FDA warnt vor Wiederverwendung einer Nadelkartusche auch dann, wenn sie gereinigt wurde. Die Aussage bezieht sich auf das Verbrauchsteil. Andere Teile des Geräts haben eigene Angaben des Herstellers für die Aufbereitung."
+              ],
+              "citations": [
+                "fda",
+                "bw"
+              ]
+            },
+            {
+              "id": "ask",
+              "heading": "Wann ist es sinnvoll, den Termin anzuhalten?",
+              "paragraphs": [
+                "Wenn der Zustand eines Aufsatzes, seine Verpackung oder der Umgang mit einem benutzten Teil unklar ist, bitten Sie vor dem Hautkontakt um eine Erklärung. Lassen sich Hygiene oder Material nicht nachvollziehbar klären, können Sie den Termin verschieben. Melden Sie zunehmende Schmerzen, Schwellung oder andere auffällige Reaktionen nach dem Termin medizinisch. Halten Sie für Rückfragen fest, welcher Schritt durchgeführt wurde."
+              ],
+              "citations": [
+                "ministry",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "bw": {
+              "url": "https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen",
+              "language": "de",
+              "label": "Baden-Württemberg · Hygiene-Verordnung"
+            },
+            "ministry": {
+              "url": "https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene",
+              "language": "de",
+              "label": "Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling cartridge and device hygiene"
+            }
+          }
+        },
+        "en": {
+          "title": "Studio hygiene: questions about the workspace and consumables",
+          "summary": "Ask what will touch your skin, which items are new for your appointment and how reusable parts are processed. Procedures that breach the skin carry specific hygiene requirements.",
+          "synonyms": [
+            "studio hygiene",
+            "single-use supplies",
+            "needle cartridge",
+            "reprocessing",
+            "hygiene regulation",
+            "beauty studio"
+          ],
+          "sections": [
+            {
+              "id": "contact",
+              "heading": "Why does the question depend on skin contact?",
+              "paragraphs": [
+                "A covering that touches intact skin poses a different hygiene question from a tip whose needles puncture the skin. Baden-Württemberg’s hygiene regulation covers occupational activities in which pathogens can be passed through blood or other body fluids. It includes cosmetic services and addresses procedures where skin injury is intended. Ask what will actually touch which area at your appointment."
+              ],
+              "citations": [
+                "bw",
+                "ministry"
+              ]
+            },
+            {
+              "id": "observable",
+              "heading": "What can I observe in the room?",
+              "paragraphs": [
+                "Look at whether the workspace is prepared and whether new supplies are kept separate from used ones. Ask how surfaces and reusable components are processed between appointments. From the treatment chair, you cannot verify that an entire required process was followed. A clear explanation helps you interpret the steps you can see."
+              ],
+              "citations": [
+                "bw",
+                "ministry"
+              ]
+            },
+            {
+              "id": "cartridge",
+              "heading": "What should I ask about needle cartridges?",
+              "paragraphs": [
+                "If microneedling is planned, ask which cartridge is single-use and what happens to used cartridges. The US FDA warns against reusing a needle cartridge even if it has been cleaned. That statement concerns the consumable. The equipment’s other components have their own manufacturer instructions for processing."
+              ],
+              "citations": [
+                "fda",
+                "bw"
+              ]
+            },
+            {
+              "id": "ask",
+              "heading": "When should I pause the appointment?",
+              "paragraphs": [
+                "If a tip, its packaging or the handling of a used item is unclear, ask before it touches your skin. If the practitioner cannot explain the hygiene or consumables, you can postpone the appointment. Seek medical advice if pain, swelling or another concerning reaction increases afterwards. Note which procedure was performed so you can describe it accurately."
+              ],
+              "citations": [
+                "ministry",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "bw": {
+              "url": "https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen",
+              "language": "de",
+              "label": "Baden-Württemberg · Hygiene-Verordnung"
+            },
+            "ministry": {
+              "url": "https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene",
+              "language": "de",
+              "label": "Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling cartridge and device hygiene"
+            }
+          }
+        },
+        "ru": {
+          "title": "Гигиена в косметической студии: что спросить о рабочем месте и расходниках",
+          "summary": "Уточните, что соприкасается с кожей, какие материалы открывают для вашего визита и как обрабатывают многоразовые части. Для процедур с повреждением кожи действуют особые требования.",
+          "synonyms": [
+            "гигиена студии",
+            "одноразовые материалы",
+            "игольчатый картридж",
+            "обработка инструментов",
+            "правила гигиены",
+            "косметическая студия"
+          ],
+          "sections": [
+            {
+              "id": "contact",
+              "heading": "Почему требования зависят от контакта с кожей?",
+              "paragraphs": [
+                "Для покрытия, соприкасающегося с целой кожей, и насадки с иглами, которые её прокалывают, возникают разные вопросы гигиены. Санитарный регламент Баден-Вюртемберга охватывает профессиональную деятельность, при которой возбудители могут передаваться через кровь или другие жидкости организма. В числе примеров названа косметика, отдельно рассматриваются действия, при которых предусмотрено повреждение кожи. Спросите, что именно во время визита будет контактировать с каким участком."
+              ],
+              "citations": [
+                "bw",
+                "ministry"
+              ]
+            },
+            {
+              "id": "observable",
+              "heading": "Что можно увидеть в кабинете?",
+              "paragraphs": [
+                "Посмотрите, подготовлено ли рабочее место, отделены ли новые материалы от использованных. Спросите, как обрабатывают поверхности и многоразовые части между визитами. Из кресла нельзя проверить весь предусмотренный порядок обработки. Понятное объяснение помогает верно оценить видимые действия."
+              ],
+              "citations": [
+                "bw",
+                "ministry"
+              ]
+            },
+            {
+              "id": "cartridge",
+              "heading": "Что спросить об игольчатых картриджах?",
+              "paragraphs": [
+                "Если запланирован микронидлинг, уточните, какой картридж используют один раз и что делают с использованными. FDA США предостерегает от повторного использования игольчатого картриджа даже после очистки. Это замечание относится к расходнику. Для остальных частей аппарата есть собственные указания производителя по обработке."
+              ],
+              "citations": [
+                "fda",
+                "bw"
+              ]
+            },
+            {
+              "id": "ask",
+              "heading": "Когда стоит приостановить сеанс?",
+              "paragraphs": [
+                "Если неясно состояние насадки, её упаковки или порядок обращения с использованным предметом, попросите объяснить до контакта с кожей. Когда гигиену или расходники не получается прояснить, визит можно отложить. При нарастающей боли, отёке или другой настораживающей реакции после процедуры обратитесь за медицинской оценкой. Запишите, какой этап был выполнен, чтобы описать его точно."
+              ],
+              "citations": [
+                "ministry",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "bw": {
+              "url": "https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen",
+              "language": "de",
+              "label": "Baden-Württemberg · Hygiene-Verordnung"
+            },
+            "ministry": {
+              "url": "https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene",
+              "language": "de",
+              "label": "Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling cartridge and device hygiene"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "anamnese",
+      "category": "safety",
+      "sections": [
+        "public",
+        "private",
+        "purpose",
+        "meds"
+      ],
+      "related": [
+        "vorher",
+        "praxis",
+        "einwilligung",
+        "kontakt",
+        "grenzen",
+        "beratung"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Anamnese vor der Kosmetik: Welche Informationen privat bleiben",
+          "summary": "Öffentliche Nachrichten eignen sich für allgemeine Terminfragen. Beschwerden, Medikamente, Unverträglichkeiten und Fotos mit persönlichem Bezug gehören in ein vereinbartes vertrauliches Gespräch.",
+          "synonyms": [
+            "Anamnese",
+            "Gesundheitsdaten",
+            "Medikamente",
+            "vertrauliche Beratung",
+            "DSGVO",
+            "sensible Daten"
+          ],
+          "sections": [
+            {
+              "id": "public",
+              "heading": "Was kann ich vorab im öffentlichen Chat fragen?",
+              "paragraphs": [
+                "Sie können fragen, ob eine Beratung separat angeboten wird, welche Methoden im Raum stehen und über welchen vertraulichen Weg Sie relevante Informationen besprechen können. Je präziser eine Nachricht eine Gesundheitsgeschichte oder ein erkennbares Foto enthält, desto weniger passt sie in öffentliche Kommentare, Bewertungen oder Gruppenchats. Auch wenn ein Dienst eine schnelle Antwort anbietet, sollten Sie den vorgesehenen Kanal klären."
+              ],
+              "citations": [
+                "gdpr"
+              ]
+            },
+            {
+              "id": "private",
+              "heading": "Welche Details braucht die persönliche Beratung?",
+              "paragraphs": [
+                "Bereiten Sie eine kurze Übersicht zu bekannten Unverträglichkeiten, vergangenen Reaktionen, kürzlich genutzten Verfahren und Medikamenten vor, soweit die Angaben für die geplante Maßnahme relevant sein können. Melden Sie, ob eine Stelle aktuell verletzt, schmerzhaft oder in Veränderung ist. Mary4Beauty beschreibt für den Erstbesuch ein Gespräch zu bisheriger Pflege und Unverträglichkeiten. Die persönliche Klärung dient der Wahl eines geeigneten Ablaufs oder der Entscheidung, ihn zu verschieben."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "purpose",
+              "heading": "Welche Fragen helfen beim Umgang mit Daten?",
+              "paragraphs": [
+                "Fragen Sie, wofür Daten benötigt werden, wer Zugriff bekommt und wie sie gespeichert oder gelöscht werden. Nach der DSGVO sollen personenbezogene Daten auf das für den Zweck Erforderliche begrenzt bleiben. Gesundheitsdaten fallen unter besonders geschützte Kategorien. Für persönliche Fotos oder Unterlagen ist deshalb die Frage nach dem Zweck konkreter als die Bitte um eine allgemeine Zustimmung. Ein Foto zur Dokumentation und eine Veröffentlichung sind verschiedene Verwendungen."
+              ],
+              "citations": [
+                "gdpr",
+                "edpb"
+              ]
+            },
+            {
+              "id": "meds",
+              "heading": "Was bleibt eine Frage für die verschreibende Praxis?",
+              "paragraphs": [
+                "Ändern Sie eine verordnete Medikation nicht eigenständig für einen Termin. Wenn ein Mittel für Heilung, Lichtempfindlichkeit oder Blutung relevant sein könnte, besprechen Sie die individuelle Frage mit der verschreibenden Praxis. Die kosmetische Beratung kann erfragen, ob Informationen fehlen, und gegebenenfalls auf die Behandlung verzichten oder sie verschieben."
+              ],
+              "citations": [
+                "aad",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "gdpr": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+              "language": "en",
+              "label": "EU General Data Protection Regulation · Articles 5 and 9"
+            },
+            "edpb": {
+              "url": "https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en",
+              "language": "en",
+              "label": "European Data Protection Board · Legal bases and special categories"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Consultation and safety questions"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/kennenlernbehandlung",
+              "language": "de",
+              "label": "Kennenlernbehandlung | Mary4Beauty"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Suitability and safety of microneedling devices"
+            }
+          }
+        },
+        "en": {
+          "title": "Health questions before a facial: which details should stay private?",
+          "summary": "Use public messages for general appointment questions. Discuss symptoms, medications, intolerances and identifiable photos through an agreed confidential channel.",
+          "synonyms": [
+            "health history",
+            "health data",
+            "medication",
+            "confidential consultation",
+            "GDPR",
+            "sensitive information"
+          ],
+          "sections": [
+            {
+              "id": "public",
+              "heading": "What can I ask in a public chat?",
+              "paragraphs": [
+                "You can ask whether a consultation is available on its own, which methods might be discussed and how to share relevant information confidentially. Detailed health history or a recognisable photograph is unsuitable for a public comment, review or group chat. Check how the provider handles confidential information before sending it, even if a public channel offers a faster response."
+              ],
+              "citations": [
+                "gdpr"
+              ]
+            },
+            {
+              "id": "private",
+              "heading": "What details belong in a private consultation?",
+              "paragraphs": [
+                "Prepare a short record of known intolerances, past reactions, recent procedures and medicines that could be relevant to the proposed treatment. Say if an area is currently injured, painful or changing. Mary4Beauty describes its initial visit as including a discussion of current care and intolerances. The private conversation can help choose a suitable approach or decide that postponing is appropriate."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "purpose",
+              "heading": "What questions help with data handling?",
+              "paragraphs": [
+                "Ask why the information is needed, who can access it and how it is stored or deleted. Under the GDPR, personal data should be limited to what is necessary for the purpose. Health data are a specially protected category. For photos or documents, ask about the specific purpose instead of assuming a general agreement covers it. Taking a photo to document progress and publishing it are different uses."
+              ],
+              "citations": [
+                "gdpr",
+                "edpb"
+              ]
+            },
+            {
+              "id": "meds",
+              "heading": "What still belongs with the prescribing clinician?",
+              "paragraphs": [
+                "Do not change prescribed medication yourself for an appointment. If a medicine may affect healing, sensitivity to light or bleeding, discuss the individual question with the clinician who prescribed it. A beauty consultation can identify missing information and, where appropriate, decide to omit or postpone the procedure."
+              ],
+              "citations": [
+                "aad",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "gdpr": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+              "language": "en",
+              "label": "EU General Data Protection Regulation · Articles 5 and 9"
+            },
+            "edpb": {
+              "url": "https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en",
+              "language": "en",
+              "label": "European Data Protection Board · Legal bases and special categories"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Consultation and safety questions"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/kennenlernbehandlung",
+              "language": "en",
+              "label": "Introductory Facial | Mary4Beauty"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Suitability and safety of microneedling devices"
+            }
+          }
+        },
+        "ru": {
+          "title": "Анамнез перед косметическим уходом: какие сведения обсуждать конфиденциально",
+          "summary": "В открытом чате удобно уточнять общие вопросы записи. Симптомы, лекарства, непереносимость и фотографии, по которым вас можно узнать, обсуждайте по согласованному конфиденциальному каналу.",
+          "synonyms": [
+            "анамнез",
+            "данные о здоровье",
+            "лекарства",
+            "конфиденциальная консультация",
+            "GDPR",
+            "чувствительные сведения"
+          ],
+          "sections": [
+            {
+              "id": "public",
+              "heading": "Что можно спросить в открытом чате?",
+              "paragraphs": [
+                "Уточните, есть ли отдельная консультация, какие методы можно обсудить и какой канал подходит для конфиденциальных сведений. Подробную историю здоровья и узнаваемые снимки не стоит размещать в открытых комментариях, отзывах и групповых чатах. Даже если в открытом канале отвечают быстрее, предварительно выясните порядок работы с личной информацией."
+              ],
+              "citations": [
+                "gdpr"
+              ]
+            },
+            {
+              "id": "private",
+              "heading": "Что подготовить к личной консультации?",
+              "paragraphs": [
+                "Кратко запишите известные случаи непереносимости, прошлые реакции, недавние процедуры и лекарства, если они могут быть важны для предполагаемого воздействия. Скажите, если есть повреждённый или болезненный участок либо он меняется. Mary4Beauty указывает, что первый визит включает разговор о привычном уходе и непереносимости. Личное обсуждение помогает подобрать подходящий вариант или перенести процедуру."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            },
+            {
+              "id": "purpose",
+              "heading": "Что узнать об обращении с данными?",
+              "paragraphs": [
+                "Спросите, зачем нужны сведения, кто получит доступ и как их хранят или удаляют. GDPR требует ограничивать персональные данные тем, что нужно для указанной цели. Сведения о здоровье относятся к особо защищаемой категории. Для фотографии или документа уточните конкретную цель. Снимок для фиксации изменений и его публикация — разные способы использования."
+              ],
+              "citations": [
+                "gdpr",
+                "edpb"
+              ]
+            },
+            {
+              "id": "meds",
+              "heading": "Какие вопросы остаются за назначившим лечение врачом?",
+              "paragraphs": [
+                "Не меняйте самостоятельно схему назначенного лечения ради косметического визита. Если лекарство может влиять на заживление, чувствительность к свету или кровоточивость, обсудите свой случай с назначившим его врачом. На косметической консультации можно выяснить, каких сведений не хватает, и при необходимости отказаться от процедуры или перенести её."
+              ],
+              "citations": [
+                "aad",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "gdpr": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+              "language": "en",
+              "label": "EU General Data Protection Regulation · Articles 5 and 9"
+            },
+            "edpb": {
+              "url": "https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en",
+              "language": "en",
+              "label": "European Data Protection Board · Legal bases and special categories"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Consultation and safety questions"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/kennenlernbehandlung",
+              "language": "ru",
+              "label": "Процедура знакомства | Mary4Beauty"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Suitability and safety of microneedling devices"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "einwilligung",
+      "category": "safety",
+      "sections": [
+        "before",
+        "changes",
+        "stop",
+        "after"
+      ],
+      "related": [
+        "anamnese",
+        "praxis",
+        "beratung",
+        "vorher",
+        "kontakt",
+        "fotos"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen",
+          "summary": "Klären Sie Ablauf, Risiken, Alternativen und Nachpflege, bevor ein Schritt beginnt. Eine Änderung des Angebots verdient eine neue Besprechung. Vereinbaren Sie, wie Sie während der Behandlung eine Pause verlangen können.",
+          "synonyms": [
+            "Einwilligung",
+            "Aufklärung",
+            "informierte Entscheidung",
+            "Stoppsignal",
+            "Behandlungsänderung",
+            "Nachpflege"
+          ],
+          "sections": [
+            {
+              "id": "before",
+              "heading": "Was sollte ich vor Beginn verstanden haben?",
+              "paragraphs": [
+                "Lassen Sie sich Ziel, tatsächliche Schritte, erwartbare Reaktionen und Alternativen in verständlicher Sprache erläutern. Fragen Sie auch, was passiert, wenn Sie den Termin verschieben oder bei einer Beratung bleiben. Für medizinische Maßnahmen in Deutschland knüpft § 630d BGB die Wirksamkeit einer Einwilligung grundsätzlich an die Aufklärung nach § 630e. Bei kosmetischer Pflege hilft eine klare Absprache unabhängig davon, welche Regeln für die konkrete Dienstleistung gelten."
+              ],
+              "citations": [
+                "aad",
+                "bgb-e"
+              ]
+            },
+            {
+              "id": "changes",
+              "heading": "Was, wenn etwas Neues hinzukommt?",
+              "paragraphs": [
+                "Wenn während des Termins ein Peeling, Licht oder ein weiterer Wirkstoff vorgeschlagen wird, fragen Sie nach Zweck, Risiken, Preis und geänderter Nachpflege. Sie können vor diesem Schritt entscheiden, ob er zum besprochenen Ziel passt. Eine Zustimmung zu einem früher vereinbarten Ablauf bedeutet nicht automatisch, dass Sie jeden späteren Zusatz möchten."
+              ],
+              "citations": [
+                "aad",
+                "bgb-d"
+              ]
+            },
+            {
+              "id": "stop",
+              "heading": "Wie kann ich einen Schritt stoppen?",
+              "paragraphs": [
+                "Vereinbaren Sie ein klares Wort oder ein Zeichen, das auch mit geschlossenen Augen verständlich ist. Sagen Sie es, wenn Schmerzen, Brennen oder ein anderes Gefühl stärker ist als besprochen. Bitten Sie darum, den Ablauf anzuhalten und erst zu erklären, was gerade passiert. Bei medizinischen Maßnahmen sieht § 630d Absatz 3 BGB vor, dass die Einwilligung jederzeit ohne Angabe von Gründen und ohne Formvorgaben widerrufen werden kann."
+              ],
+              "citations": [
+                "bgb-d",
+                "aad"
+              ]
+            },
+            {
+              "id": "after",
+              "heading": "Was soll nach dem Gespräch feststehen?",
+              "paragraphs": [
+                "Sie sollten erklären können, welcher Vorschlag angenommen wurde, welche Schritte ausgelassen werden und welche Erwartungen Sie gemeinsam festgelegt haben. Fragen Sie, wer bei einer Reaktion erreichbar ist und welche schriftliche Nachpflege gilt. Ob ein Foto aufgenommen oder öffentlich gezeigt werden darf, besprechen Sie als eigene Entscheidung."
+              ],
+              "citations": [
+                "bgb-e",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "bgb-d": {
+              "url": "https://www.gesetze-im-internet.de/bgb/__630d.html",
+              "language": "de",
+              "label": "Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen"
+            },
+            "bgb-e": {
+              "url": "https://www.gesetze-im-internet.de/bgb/__630e.html",
+              "language": "de",
+              "label": "Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        },
+        "en": {
+          "title": "Making an informed choice: consent before the session and the right to stop",
+          "summary": "Clarify the procedure, risks, alternatives and aftercare before it starts. Discuss any proposed change. Agree on a way to ask for a pause during treatment.",
+          "synonyms": [
+            "consent",
+            "informed choice",
+            "treatment explanation",
+            "stop signal",
+            "treatment changes",
+            "aftercare"
+          ],
+          "sections": [
+            {
+              "id": "before",
+              "heading": "What should I understand before starting?",
+              "paragraphs": [
+                "Ask for a clear explanation of the goal, the specific steps, expected reactions and alternatives. Ask what would happen if you postpone or stick to a consultation. For medical procedures in Germany, consent under Section 630d BGB generally depends on being informed as set out in Section 630e. For cosmetic care, a clear agreement is helpful whatever rules apply to the particular service."
+              ],
+              "citations": [
+                "aad",
+                "bgb-e"
+              ]
+            },
+            {
+              "id": "changes",
+              "heading": "What if a new step is proposed?",
+              "paragraphs": [
+                "If a peel, light treatment or another product is suggested during the appointment, ask about its purpose, risks, cost and aftercare. Decide before it starts whether it fits your agreed goal. Consent to an earlier plan cannot tell the practitioner whether you agree to a new step."
+              ],
+              "citations": [
+                "aad",
+                "bgb-d"
+              ]
+            },
+            {
+              "id": "stop",
+              "heading": "How can I stop a step?",
+              "paragraphs": [
+                "Agree on a word or signal you can use even with your eyes closed. Use it if pain, stinging or another sensation becomes stronger than expected. Ask the practitioner to pause and explain what is happening. For medical treatment, Section 630d(3) BGB provides that consent can be withdrawn at any time without giving a reason or following a particular form."
+              ],
+              "citations": [
+                "bgb-d",
+                "aad"
+              ]
+            },
+            {
+              "id": "after",
+              "heading": "What should be clear when the conversation ends?",
+              "paragraphs": [
+                "You should be able to describe the agreed approach, which steps will be left out and the result you aim to assess. Ask who can help if you react and which written aftercare applies. Discuss taking or publishing photographs as a separate decision."
+              ],
+              "citations": [
+                "bgb-e",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "bgb-d": {
+              "url": "https://www.gesetze-im-internet.de/bgb/__630d.html",
+              "language": "de",
+              "label": "Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen"
+            },
+            "bgb-e": {
+              "url": "https://www.gesetze-im-internet.de/bgb/__630e.html",
+              "language": "de",
+              "label": "Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        },
+        "ru": {
+          "title": "Информированное решение: согласие до процедуры и право остановить её",
+          "summary": "Обсудите этапы, риски, альтернативы и последующий уход до начала. Если план изменился, обсудите его снова. Заранее договоритесь, как попросить паузу во время процедуры.",
+          "synonyms": [
+            "согласие",
+            "информированное решение",
+            "разъяснение процедуры",
+            "сигнал остановки",
+            "изменение плана",
+            "последующий уход"
+          ],
+          "sections": [
+            {
+              "id": "before",
+              "heading": "Что надо понять до начала?",
+              "paragraphs": [
+                "Попросите обычными словами объяснить цель, конкретные этапы, ожидаемые реакции и варианты. Спросите также, что произойдёт при переносе или если ограничиться консультацией. Для медицинских вмешательств в Германии действительность согласия по § 630d BGB, как правило, зависит от разъяснения по § 630e. При косметическом уходе ясная договорённость полезна независимо от правил, применимых к конкретной услуге."
+              ],
+              "citations": [
+                "aad",
+                "bgb-e"
+              ]
+            },
+            {
+              "id": "changes",
+              "heading": "Что делать, если предлагают новый этап?",
+              "paragraphs": [
+                "Если уже во время визита предлагают пилинг, световой этап или дополнительное средство, уточните цель, риски, цену и последующий уход. До начала решите, соответствует ли он согласованной задаче. По согласию на прежний план нельзя определить, хотите ли вы добавить новый этап."
+              ],
+              "citations": [
+                "aad",
+                "bgb-d"
+              ]
+            },
+            {
+              "id": "stop",
+              "heading": "Как попросить остановку?",
+              "paragraphs": [
+                "Договоритесь о слове или знаке, которым удобно воспользоваться даже с закрытыми глазами. Подайте его, если боль, жжение или другое ощущение заметно сильнее ожидаемого. Попросите остановиться и объяснить, что происходит. При медицинском вмешательстве § 630d абз. 3 BGB предусматривает, что согласие можно отозвать в любое время, без указания причин и без установленной формы."
+              ],
+              "citations": [
+                "bgb-d",
+                "aad"
+              ]
+            },
+            {
+              "id": "after",
+              "heading": "Что должно быть понятно после разговора?",
+              "paragraphs": [
+                "Вы должны суметь описать согласованный план, какие шаги решили пропустить и какой результат будете оценивать. Спросите, к кому обращаться при реакции и какая письменная памятка действует. Съёмку и публичное размещение фотографий обсудите как отдельное решение."
+              ],
+              "citations": [
+                "bgb-e",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "bgb-d": {
+              "url": "https://www.gesetze-im-internet.de/bgb/__630d.html",
+              "language": "de",
+              "label": "Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen"
+            },
+            "bgb-e": {
+              "url": "https://www.gesetze-im-internet.de/bgb/__630e.html",
+              "language": "de",
+              "label": "Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "kosten",
+      "category": "safety",
+      "sections": [
+        "unit",
+        "example",
+        "unknown",
+        "record"
+      ],
+      "related": [
+        "paket",
+        "beratung",
+        "praxis",
+        "klassisch",
+        "varianten",
+        "bewertungen"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis",
+          "summary": "Vergleichen Sie Leistungen für dasselbe Ziel. Schreiben Sie auf, was enthalten ist, welche Zusatzkosten anfallen können und welcher Gesamtpreis für die gewählte Variante gilt.",
+          "synonyms": [
+            "Preisvergleich",
+            "Kostenvoranschlag",
+            "Gesamtpreis",
+            "Zusatzleistung",
+            "Preisliste",
+            "Gesichtsbehandlung"
+          ],
+          "sections": [
+            {
+              "id": "unit",
+              "heading": "Wofür wird der Preis angegeben?",
+              "paragraphs": [
+                "Bestimmen Sie die Einheit: Beratung, einzelner Termin, bestimmte Zeit oder Paket. Schreiben Sie daneben, ob Hautanalyse, Peeling, Maske und Pflege enthalten sind. Die deutsche Preisangabenverordnung enthält Vorgaben zu Gesamtpreisen und Preisangaben für Leistungen. Für ein konkretes Angebot ist die entscheidende Frage, welcher Preis für die gewählte Leistung insgesamt zu zahlen ist."
+              ],
+              "citations": [
+                "p3",
+                "p12"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Wie sieht die Rechnung aus?",
+              "paragraphs": [
+                "Nehmen wir ein erfundenes Beispiel. Angebot A nennt 90 Euro, aber für den gewünschten Reinigungsschritt kommen 20 Euro hinzu. Angebot B nennt 105 Euro inklusive des Schritts. Für dieses Ziel vergleichen Sie 110 mit 105 Euro. Wenn Sie den Zusatz gar nicht brauchen, vergleichen Sie den jeweils passenden Termin erneut. So wird sichtbar, warum die zuerst gelesene Zahl allein wenig über das bessere Angebot aussagt."
+              ],
+              "citations": [
+                "p3",
+                "studio"
+              ]
+            },
+            {
+              "id": "unknown",
+              "heading": "Was bedeutet „ab“ auf einer Preisliste?",
+              "paragraphs": [
+                "Ein Einstiegspreis kann sich auf die einfachste Variante beziehen oder auf eine Entscheidung, die erst nach der Beratung fällt. Mary4Beauty veröffentlicht die Preise einzelner Angebote, während andere Zusammensetzungen gesondert beschrieben werden. Fragen Sie vor der Bestätigung, welcher Betrag bei der ausgewählten Variante gilt und ob es Kosten für weitere Produkte, einen Kontrolltermin oder eine kurzfristige Absage gibt."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "record",
+              "heading": "Was sollte ich mir schriftlich bestätigen lassen?",
+              "paragraphs": [
+                "Notieren Sie Betrag, enthaltene Schritte, optionale Zusätze und Zeitpunkt der Zahlung. Lassen Sie vor einer Erweiterung der Leistung den geänderten Betrag klar bestätigen. Wenn eine Variante preiswerter ist, weil sie einen für Sie unwichtigen Schritt auslässt, kann das gut passen. Prüfen Sie beim Vergleich auch, ob mögliche Nachpflege und ein Ansprechpartner enthalten sind."
+              ],
+              "citations": [
+                "p3",
+                "guide"
+              ]
+            }
+          ],
+          "sources": {
+            "p3": {
+              "url": "https://www.gesetze-im-internet.de/pangv_2022/__3.html",
+              "language": "de",
+              "label": "Deutschland · § 3 Preisangabenverordnung"
+            },
+            "p12": {
+              "url": "https://www.gesetze-im-internet.de/pangv_2022/__12.html",
+              "language": "de",
+              "label": "Deutschland · § 12 Preisangabenverordnung, Leistungen"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/preise",
+              "language": "de",
+              "label": "Behandlungen & Preise | Kosmetikstudio Maria Petrenko"
+            },
+            "guide": {
+              "url": "https://mary4.beauty/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177",
+              "language": "de",
+              "label": "Gesichtsbehandlung: Preis, Wirkung und Marketing abwägen"
+            }
+          }
+        },
+        "en": {
+          "title": "Comparing two cosmetic services: what is included and what will I pay?",
+          "summary": "Compare services that serve the same goal. Write down what is included, which extras may cost more and the total price for the option you choose.",
+          "synonyms": [
+            "price comparison",
+            "quote",
+            "total price",
+            "optional add-on",
+            "price list",
+            "facial"
+          ],
+          "sections": [
+            {
+              "id": "unit",
+              "heading": "What unit does the price cover?",
+              "paragraphs": [
+                "Identify the unit: a consultation, a visit, a block of time or a package. Note whether skin assessment, exfoliation, a mask and aftercare are included. The German Price Indication Ordinance sets rules for total prices and price information for services. For a particular offer, the practical question is the total amount due for the service you pick."
+              ],
+              "citations": [
+                "p3",
+                "p12"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "How does the comparison work?",
+              "paragraphs": [
+                "Consider an invented example. Offer A lists 90 euros, with 20 euros extra for the cleansing step you want. Offer B lists 105 euros including it. For your goal, the comparison is 110 against 105 euros. If you do not need that step, compare the options that suit that goal instead. The first figure you see does not always tell you which service is better value."
+              ],
+              "citations": [
+                "p3",
+                "studio"
+              ]
+            },
+            {
+              "id": "unknown",
+              "heading": "What does “from” mean on a price list?",
+              "paragraphs": [
+                "A starting price can refer to the simplest option or to a decision made only after the consultation. Mary4Beauty publishes prices for individual services and describes other combinations separately. Before confirming, ask which amount applies to the selected option and whether there are charges for extra products, a follow-up visit or cancellation at short notice."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "record",
+              "heading": "What can I get in writing?",
+              "paragraphs": [
+                "Record the total, included steps, optional extras and payment date. Before adding a step, ask the provider to confirm the new total. A lower price may suit you when the omitted step does not serve your goal. As you compare, check what aftercare is available and whether there is a clear person to contact."
+              ],
+              "citations": [
+                "p3",
+                "guide"
+              ]
+            }
+          ],
+          "sources": {
+            "p3": {
+              "url": "https://www.gesetze-im-internet.de/pangv_2022/__3.html",
+              "language": "de",
+              "label": "Deutschland · § 3 Preisangabenverordnung"
+            },
+            "p12": {
+              "url": "https://www.gesetze-im-internet.de/pangv_2022/__12.html",
+              "language": "de",
+              "label": "Deutschland · § 12 Preisangabenverordnung, Leistungen"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/preise",
+              "language": "en",
+              "label": "Treatments & Prices | Maria Petrenko Beauty Studio"
+            },
+            "guide": {
+              "url": "https://mary4.beauty/en/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177",
+              "language": "en",
+              "label": "Facial Treatments: Price, Results and Marketing"
+            }
+          }
+        },
+        "ru": {
+          "title": "Два косметических предложения: как сопоставить состав и цену",
+          "summary": "Сравнивайте услуги для одной и той же цели. Запишите, что входит в сеанс, за что могут взять доплату и сколько стоит выбранный вариант целиком.",
+          "synonyms": [
+            "сравнение цен",
+            "расчёт стоимости",
+            "итоговая цена",
+            "дополнительные услуги",
+            "прайс",
+            "уход за лицом"
+          ],
+          "sections": [
+            {
+              "id": "unit",
+              "heading": "За какую единицу указана цена?",
+              "paragraphs": [
+                "Определите, что оплачивается: консультация, один визит, определённое время или пакет. Отметьте, входят ли оценка кожи, пилинг, маска и последующий уход. Немецкий регламент PAngV содержит требования к итоговым ценам и сведениям о стоимости услуг. Для конкретного предложения практический вопрос состоит в том, сколько всего придётся заплатить за выбранную услугу."
+              ],
+              "citations": [
+                "p3",
+                "p12"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Как сравнить два расчёта?",
+              "paragraphs": [
+                "Возьмём вымышленный пример. Предложение А стоит 90 евро, но за нужный этап очищения добавляют 20 евро. В предложении Б за 105 евро этот этап включён. Для вашей цели сравниваются 110 и 105 евро. Если дополнительный этап вам не нужен, повторите сравнение для подходящих вариантов. Первая цифра из объявления не всегда показывает, что выгоднее."
+              ],
+              "citations": [
+                "p3",
+                "studio"
+              ]
+            },
+            {
+              "id": "unknown",
+              "heading": "Что значит «от» в прайсе?",
+              "paragraphs": [
+                "Начальная цена может относиться к самому простому варианту или к услуге, которую выберут только после консультации. Mary4Beauty публикует цены отдельных предложений, а другие сочетания описывает отдельно. До подтверждения спросите, какая сумма относится к выбранному варианту и есть ли расходы на дополнительные средства, контроль или отмену незадолго до визита."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "record",
+              "heading": "Что лучше подтвердить письменно?",
+              "paragraphs": [
+                "Запишите итог, включённые этапы, возможные дополнения и срок оплаты. Перед расширением услуги попросите подтвердить новую сумму. Более низкая цена может подойти, если исключили этап, который не нужен для вашей цели. При сравнении также уточните, какой последующий уход предусмотрен и к кому можно обратиться."
+              ],
+              "citations": [
+                "p3",
+                "guide"
+              ]
+            }
+          ],
+          "sources": {
+            "p3": {
+              "url": "https://www.gesetze-im-internet.de/pangv_2022/__3.html",
+              "language": "de",
+              "label": "Deutschland · § 3 Preisangabenverordnung"
+            },
+            "p12": {
+              "url": "https://www.gesetze-im-internet.de/pangv_2022/__12.html",
+              "language": "de",
+              "label": "Deutschland · § 12 Preisangabenverordnung, Leistungen"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/preise",
+              "language": "ru",
+              "label": "Процедуры и цены | Косметологический кабинет Марии Петренко"
+            },
+            "guide": {
+              "url": "https://mary4.beauty/ru/blog/бьюти-блог-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177",
+              "language": "ru",
+              "label": "Уход за лицом: как оценить цену и ожидаемый результат"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "paket",
+      "category": "safety",
+      "sections": [
+        "decision",
+        "course",
+        "terms",
+        "review"
+      ],
+      "related": [
+        "kosten",
+        "dauer",
+        "studie",
+        "praxis",
+        "kontakt",
+        "beratung"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Einzeltermin oder Paket: entscheiden, ob weitere Sitzungen sinnvoll sind",
+          "summary": "Ein einzelner Termin kann helfen, Verträglichkeit und Zusammenarbeit einzuschätzen. Für ein Paket brauchen Sie ein begründetes Ziel, überprüfbare Zwischenziele und verständliche Bedingungen für Änderungen.",
+          "synonyms": [
+            "Einzelbehandlung",
+            "Paket",
+            "Kur",
+            "Folgetermin",
+            "Zwischenziel",
+            "Preis pro Termin"
+          ],
+          "sections": [
+            {
+              "id": "decision",
+              "heading": "Was ist nach dem ersten Termin wirklich beurteilbar?",
+              "paragraphs": [
+                "Hautgefühl, Erreichbarkeit bei Rückfragen und die Erklärung der Nachpflege können Sie früh beurteilen. Manche sichtbaren Veränderungen werden erst später gemessen. Fragen Sie vor einer Zusage, welcher dieser Punkte für die Entscheidung zählt und wann er sinnvoll geprüft werden kann. Eine wohltuende Sitzung kann das eigene Ziel erfüllen, auch wenn keine Serie geplant ist."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "course",
+              "heading": "Woraus ergibt sich der Plan für mehrere Termine?",
+              "paragraphs": [
+                "Bitten Sie um eine Erklärung, warum weitere Termine voraussichtlich sinnvoll sind und woran man erkennt, dass der Plan angepasst werden sollte. Studien zu einer Serie, etwa eine Untersuchung von Needling bei Aknenarben, beschreiben einen festgelegten Ablauf. Sie können einen Gesprächspunkt liefern, aber nicht pauschal die Zahl der für Sie passenden Sitzungen bestimmen."
+              ],
+              "citations": [
+                "alam",
+                "guide"
+              ]
+            },
+            {
+              "id": "terms",
+              "heading": "Welche Paketbedingungen gehören nebeneinander?",
+              "paragraphs": [
+                "Vergleichen Sie die Gesamtkosten, Zahl und Inhalt der Sitzungen, das Gültigkeitsende, Umbuchungsregeln und den Umgang mit nicht genutzten Terminen. Fragen Sie, was bei einer Hautreaktion oder einem medizinischen Grund zum Pausieren gilt. Eine Einzelsitzung kann mehr pro Besuch kosten und dafür weniger Bindung bedeuten. Wenn sich ein Paket und ein Einzeltermin im Inhalt unterscheiden, vergleichen Sie zuerst die Leistungen, dann die Preise."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "review",
+              "heading": "Wie vereinbare ich einen Prüfpunkt?",
+              "paragraphs": [
+                "Halten Sie zwei Sätze fest: „Wir prüfen nach dem ersten Termin …“ und „Wir planen weitere Termine, wenn …“. Setzen Sie einen Zeitpunkt und ein Merkmal ein, etwa Komfort nach dem normalen Waschen oder Entwicklung einer ausgewählten Stelle. Legen Sie auch fest, wann Sie statt eines Folgetermins eine andere Einschätzung suchen. Fragen zum Vertrag und zu einer eventuellen Rückzahlung klären Sie anhand der konkreten Bedingungen vor der Buchung."
+              ],
+              "citations": [
+                "guide",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/preise",
+              "language": "de",
+              "label": "Behandlungen & Preise | Kosmetikstudio Maria Petrenko"
+            },
+            "guide": {
+              "url": "https://mary4.beauty/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177",
+              "language": "de",
+              "label": "Gesichtsbehandlung: Preis, Wirkung und Marketing abwägen"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Microneedling study with a series of sessions"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        },
+        "en": {
+          "title": "One appointment or a package: deciding whether to continue",
+          "summary": "A single appointment can help you assess tolerability and how the provider works. A package needs a reasoned goal, a point to review progress and clear terms for changes.",
+          "synonyms": [
+            "single appointment",
+            "treatment package",
+            "course",
+            "follow-up visit",
+            "progress review",
+            "cost per visit"
+          ],
+          "sections": [
+            {
+              "id": "decision",
+              "heading": "What can I judge after the first visit?",
+              "paragraphs": [
+                "Skin feel, how easy it is to get help and the explanation of aftercare are things you can judge early. Some visible changes are only assessed later. Before committing, ask which of these matters to the decision and when it can be assessed. A comfortable single visit can meet a goal of its own."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "course",
+              "heading": "What justifies a plan for several appointments?",
+              "paragraphs": [
+                "Ask why further visits are expected to help and what would lead the practitioner to change course. Research on a series, such as a study of needling for acne scars, describes a defined procedure. It can inform the conversation and cannot determine the right number of sessions for you."
+              ],
+              "citations": [
+                "alam",
+                "guide"
+              ]
+            },
+            {
+              "id": "terms",
+              "heading": "Which package terms should I compare?",
+              "paragraphs": [
+                "Compare the total cost, number and contents of sessions, expiry date, rescheduling rules and what happens to unused visits. Ask what applies if you have a skin reaction or a medical reason to pause. One-off sessions may cost more per visit while requiring less commitment. If a package and a single visit differ in what is included, compare the services before comparing prices."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "review",
+              "heading": "How can I agree a point to review progress?",
+              "paragraphs": [
+                "Write down two sentences: “After the first visit, we will review…” and “We will plan further appointments if…”. Include a time and an observation, such as comfort after normal washing or how an individual area changes. Agree when you would seek another assessment instead of booking again. Check the exact terms for cancellation and any refund before committing."
+              ],
+              "citations": [
+                "guide",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/preise",
+              "language": "en",
+              "label": "Treatments & Prices | Maria Petrenko Beauty Studio"
+            },
+            "guide": {
+              "url": "https://mary4.beauty/en/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177",
+              "language": "en",
+              "label": "Facial Treatments: Price, Results and Marketing"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Microneedling study with a series of sessions"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        },
+        "ru": {
+          "title": "Разовый визит или пакет: как решить, нужны ли дополнительные сеансы",
+          "summary": "Один визит помогает оценить переносимость и работу специалиста. Для пакета нужны обоснованная цель, момент проверки результата и понятные условия изменения плана.",
+          "synonyms": [
+            "разовая процедура",
+            "пакет процедур",
+            "курс",
+            "повторный визит",
+            "промежуточная оценка",
+            "цена за визит"
+          ],
+          "sections": [
+            {
+              "id": "decision",
+              "heading": "Что можно оценить после первого визита?",
+              "paragraphs": [
+                "Рано можно оценить ощущения кожи, доступность специалиста для вопросов и понятность рекомендаций. Некоторые видимые изменения замечают только позже. До согласия уточните, какой из этих пунктов важен для решения и когда его разумно проверить. Один комфортный сеанс может сам по себе выполнить вашу задачу."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "course",
+              "heading": "Чем обосновывают несколько визитов?",
+              "paragraphs": [
+                "Попросите объяснить, чем могут помочь дальнейшие сеансы и при каких признаках следует пересмотреть план. Исследование серии, например работы о микронидлинге при рубцах постакне, описывает заданный протокол. Оно может дать тему для разговора, но не определяет, сколько сеансов подойдёт вам лично."
+              ],
+              "citations": [
+                "alam",
+                "guide"
+              ]
+            },
+            {
+              "id": "terms",
+              "heading": "Какие условия пакета сопоставить?",
+              "paragraphs": [
+                "Сравните итоговую цену, количество и состав сеансов, срок действия пакета, правила переноса и порядок использования оставшихся визитов. Спросите, что происходит при реакции кожи или необходимости медицинской паузы. Разовая процедура может стоить дороже за визит, но оставлять больше свободы. Если состав пакета отличается от разового предложения, сначала сравните услуги и только затем суммы."
+              ],
+              "citations": [
+                "studio",
+                "guide"
+              ]
+            },
+            {
+              "id": "review",
+              "heading": "Как согласовать момент пересмотра?",
+              "paragraphs": [
+                "Запишите две фразы: «После первого визита мы проверим…» и «Запланируем следующие визиты, если…». Укажите срок и признак, например комфорт после обычного умывания или изменение одного участка. Договоритесь также, когда вместо новой записи стоит получить другую оценку. Правила отмены и возможного возврата уточните по условиям конкретного предложения до бронирования."
+              ],
+              "citations": [
+                "guide",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/preise",
+              "language": "ru",
+              "label": "Процедуры и цены | Косметологический кабинет Марии Петренко"
+            },
+            "guide": {
+              "url": "https://mary4.beauty/ru/blog/бьюти-блог-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177",
+              "language": "ru",
+              "label": "Уход за лицом: как оценить цену и ожидаемый результат"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Microneedling study with a series of sessions"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "kontakt",
+      "category": "safety",
+      "sections": [
+        "handover",
+        "message",
+        "escalate",
+        "closed"
+      ],
+      "related": [
+        "nachher",
+        "reaktion",
+        "anamnese",
+        "einwilligung",
+        "grenzen",
+        "ausfallzeit"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren",
+          "summary": "Klären Sie vor dem Heimweg, wer bei normalen Fragen erreichbar ist, welchen Kanal Sie nutzen und wann Beschwerden medizinisch abgeklärt werden sollten.",
+          "synonyms": [
+            "Nachsorgekontakt",
+            "Rückfragen",
+            "schriftliche Nachpflege",
+            "Kontaktweg",
+            "116117",
+            "112"
+          ],
+          "sections": [
+            {
+              "id": "handover",
+              "heading": "Was kläre ich, bevor ich gehe?",
+              "paragraphs": [
+                "Lassen Sie sich sagen, welche Schritte durchgeführt wurden und welche schriftliche Nachpflege für diese Kombination gilt. Auf der öffentlichen Aquafacial-Seite finden Sie allgemeine Hinweise und Kontaktmöglichkeiten. Für Ihre Fragen zählt der vereinbarte Weg nach dem konkreten Termin. Schreiben Sie auf, zu welchen Zeiten Sie eine Antwort erwarten können und an wen Sie sich sonst wenden."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "message",
+              "heading": "Wie formuliere ich eine kurze Nachricht?",
+              "paragraphs": [
+                "Eine hilfreiche Rückfrage nennt Zeitpunkt, betroffene Stelle, Verlauf und die konkrete Frage. Zum Beispiel: „Der Termin war gestern, die Wange spannt seit heute Morgen stärker. Welche Pflege aus der Anleitung ist für diesen Fall vorgesehen?“ Verwenden Sie für Diagnosen, Medikamente oder Fotos den vertraulichen Weg, den Sie mit der Fachperson vereinbart haben, und nur die Angaben, die für die Frage benötigt werden."
+              ],
+              "citations": [
+                "aad",
+                "gdpr"
+              ]
+            },
+            {
+              "id": "escalate",
+              "heading": "Wann nutze ich zuerst medizinische Hilfe?",
+              "paragraphs": [
+                "Bei zunehmenden starken Schmerzen, Eiter, sich ausbreitender Rötung oder Fieber ist eine medizinische Einschätzung sinnvoll. In Deutschland hilft 116117 bei dringenden, nicht lebensbedrohlichen Beschwerden, die außerhalb der regulären Sprechzeiten nicht warten können. Bei lebensbedrohlichen Notfällen, etwa schwerer Atemnot oder Bewusstlosigkeit, rufen Sie 112. Warten Sie in solchen Fällen nicht auf die Antwort eines Studios."
+              ],
+              "citations": [
+                "kbv",
+                "fda"
+              ]
+            },
+            {
+              "id": "closed",
+              "heading": "Was tun, wenn der Kanal gerade nicht erreichbar ist?",
+              "paragraphs": [
+                "Wenn es nur um eine Rückfrage zur gewohnten Pflege ohne Beschwerden geht, halten Sie sich vorerst an die schriftliche Anweisung und verschieben Sie einen ungeklärten Zusatz. Falls die Beschwerden deutlich zunehmen oder außerhalb des üblichen Verlaufs liegen, wählen Sie den medizinischen Kontakt. Bitten Sie nach Klärung darum, die aktualisierte Empfehlung schriftlich festzuhalten, damit beide Seiten dieselbe Information haben."
+              ],
+              "citations": [
+                "kbv",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/apparative-kosmetologie-aquafacial",
+              "language": "de",
+              "label": "Aquafacial Fellbach – Tiefenreinigung & frischer Glow"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before cosmetic procedures"
+            },
+            "gdpr": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+              "language": "en",
+              "label": "GDPR · Data minimisation and health data"
+            },
+            "kbv": {
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+              "language": "de",
+              "label": "Kassenärztliche Bundesvereinigung · 116117 und 112"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling side effects"
+            }
+          }
+        },
+        "en": {
+          "title": "After a facial: agreeing whom to contact about aftercare",
+          "summary": "Before you leave, establish who handles routine questions, which channel to use and when symptoms should be assessed medically.",
+          "synonyms": [
+            "aftercare contact",
+            "follow-up question",
+            "written aftercare",
+            "contact channel",
+            "116117",
+            "112"
+          ],
+          "sections": [
+            {
+              "id": "handover",
+              "heading": "What should I establish before leaving?",
+              "paragraphs": [
+                "Ask which steps were performed and which written instructions apply to that combination. The public Aquafacial page contains general aftercare and contact information. For questions about your appointment, use the route you agreed on. Write down when a reply is likely and whom you should contact if the provider is unavailable."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "message",
+              "heading": "How can I keep a message useful and brief?",
+              "paragraphs": [
+                "A useful query states the timing, the area, what changed and what you want to know. For example, “The appointment was yesterday, and my cheek has felt tighter since this morning. Which instruction should I follow for this?” Use the private channel you have agreed for diagnoses, medicines or photos, and give only the details needed for the question."
+              ],
+              "citations": [
+                "aad",
+                "gdpr"
+              ]
+            },
+            {
+              "id": "escalate",
+              "heading": "When should I contact medical help first?",
+              "paragraphs": [
+                "Worsening severe pain, pus, spreading redness or fever warrant medical advice. In Germany, 116117 can help with urgent, non-life-threatening problems that cannot wait until normal practice hours. For a life-threatening emergency, such as severe breathing difficulty or loss of consciousness, call 112. Do not wait for a studio response in those situations."
+              ],
+              "citations": [
+                "kbv",
+                "fda"
+              ]
+            },
+            {
+              "id": "closed",
+              "heading": "What if I cannot reach the agreed contact?",
+              "paragraphs": [
+                "For a routine skincare question without symptoms, follow the written advice for now and put off an extra step that has not been clarified. If symptoms are getting noticeably worse or do not fit the expected course, use a medical contact. Once the question has been answered, ask for updated instructions in writing so that both sides have the same information."
+              ],
+              "citations": [
+                "kbv",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/apparative-kosmetologie-aquafacial",
+              "language": "en",
+              "label": "Aquafacial Fellbach – Deep Cleansing & a Fresh Glow"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before cosmetic procedures"
+            },
+            "gdpr": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+              "language": "en",
+              "label": "GDPR · Data minimisation and health data"
+            },
+            "kbv": {
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+              "language": "de",
+              "label": "Kassenärztliche Bundesvereinigung · 116117 und 112"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling side effects"
+            }
+          }
+        },
+        "ru": {
+          "title": "После косметического визита: как договориться о связи и уточнении ухода",
+          "summary": "Перед уходом выясните, кто отвечает на обычные вопросы, каким каналом пользоваться и в каких случаях нужна медицинская оценка.",
+          "synonyms": [
+            "связь после визита",
+            "вопросы по уходу",
+            "письменная памятка",
+            "контакт после процедуры",
+            "116117",
+            "112"
+          ],
+          "sections": [
+            {
+              "id": "handover",
+              "heading": "Что уточнить перед уходом?",
+              "paragraphs": [
+                "Узнайте, какие этапы выполнили и какая письменная памятка относится к этому сочетанию. На открытой странице Aquafacial есть общие рекомендации и контакты. Для своего визита используйте согласованный способ связи. Запишите, когда можно ждать ответа и к кому обращаться, если специалист недоступен."
+              ],
+              "citations": [
+                "studio",
+                "aad"
+              ]
+            },
+            {
+              "id": "message",
+              "heading": "Как написать коротко и по делу?",
+              "paragraphs": [
+                "Укажите время, участок, развитие ощущений и сам вопрос. Например: «Визит был вчера, с утра щёку стягивает сильнее. Какой пункт памятки относится к такой ситуации?» Для диагнозов, лекарств или фотографий используйте согласованный конфиденциальный канал и передавайте только сведения, нужные для вопроса."
+              ],
+              "citations": [
+                "aad",
+                "gdpr"
+              ]
+            },
+            {
+              "id": "escalate",
+              "heading": "Когда сначала нужна медицинская помощь?",
+              "paragraphs": [
+                "При усиливающейся сильной боли, гное, распространяющемся покраснении или температуре нужна медицинская оценка. В Германии номер 116117 помогает при срочных состояниях без угрозы жизни, когда нельзя ждать обычного приёма. При угрозе жизни, например сильном затруднении дыхания или потере сознания, звоните 112. В таких случаях не ждите ответа студии."
+              ],
+              "citations": [
+                "kbv",
+                "fda"
+              ]
+            },
+            {
+              "id": "closed",
+              "heading": "Что делать, если по согласованному каналу не отвечают?",
+              "paragraphs": [
+                "При обычном вопросе об уходе без симптомов пока следуйте письменной памятке, а непрояснённое дополнение отложите. Если симптомы заметно нарастают или выходят за пределы ожидаемой реакции, обратитесь за медицинской оценкой. После решения вопроса попросите записать уточнённую рекомендацию, чтобы у обеих сторон была одинаковая информация."
+              ],
+              "citations": [
+                "kbv",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/apparative-kosmetologie-aquafacial",
+              "language": "ru",
+              "label": "Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before cosmetic procedures"
+            },
+            "gdpr": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+              "language": "en",
+              "label": "GDPR · Data minimisation and health data"
+            },
+            "kbv": {
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+              "language": "de",
+              "label": "Kassenärztliche Bundesvereinigung · 116117 und 112"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling side effects"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "grenzen",
+      "category": "safety",
+      "sections": [
+        "suitable",
+        "referral",
+        "notes",
+        "urgent"
+      ],
+      "related": [
+        "roetung",
+        "pigment",
+        "aknespuren",
+        "kontakt",
+        "reaktion",
+        "zweitmeinung"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Wann zuerst zur Hautärztin oder zum Hautarzt?",
+          "summary": "Neue, sich verändernde oder anhaltend entzündliche Hautstellen gehören vor einer kosmetischen Behandlung beurteilt. Bei einer einfachen Frage zur Pflege ohne solche Hinweise kann eine kosmetische Beratung helfen.",
+          "synonyms": [
+            "Hautarzt zuerst",
+            "kosmetische Grenzen",
+            "Hautfleck",
+            "anhaltende Rötung",
+            "entzündliche Haut",
+            "Überweisung"
+          ],
+          "sections": [
+            {
+              "id": "suitable",
+              "heading": "Womit kann kosmetische Beratung beginnen?",
+              "paragraphs": [
+                "Eine Frage zu Reinigung, Hautkomfort oder der Reihenfolge von Pflegeprodukten lässt sich oft gemeinsam einordnen. Beschreiben Sie, was Sie beobachten und welches Alltagsziel Sie haben. Bei der Auswahl eines milden Pflegeschritts sind Verträglichkeit und der bisherige Ablauf wichtig. Eine unklare Läsion braucht dagegen zuerst eine medizinische Einordnung, bevor ein kosmetisches Verfahren an dieser Stelle geplant wird."
+              ],
+              "citations": [
+                "studio",
+                "acne"
+              ]
+            },
+            {
+              "id": "referral",
+              "heading": "Welche Beobachtungen sollten zuerst medizinisch geklärt werden?",
+              "paragraphs": [
+                "Ein neuer Fleck, eine Stelle, die sich verändert, juckt oder blutet, sowie schmerzhafte tiefe Entzündungen oder wiederkehrende Beschwerden verdienen ärztliche Aufmerksamkeit. Auch anhaltende Gesichtsrötung kann unterschiedliche Gründe haben. Gehen Sie zum Beispiel bei einem veränderlichen Fleck nicht davon aus, dass ein Peeling oder Laser ein sinnvoller erster Schritt ist. Die Untersuchung dient dazu, den Befund und die nächsten Schritte zu klären."
+              ],
+              "citations": [
+                "mole",
+                "acne",
+                "rosacea"
+              ]
+            },
+            {
+              "id": "notes",
+              "heading": "Was hilft in der Praxis bei der Schilderung?",
+              "paragraphs": [
+                "Notieren Sie Beginn, Veränderungen, Beschwerden und kürzlich verwendete Produkte oder Behandlungen. Wenn Sie Bilder haben, nennen Sie Aufnahmezeitpunkte, ohne eine Diagnose aus ihnen abzuleiten. Bei einem geplanten Kosmetiktermin können Sie zunächst die betroffene Stelle aussparen und weitere Schritte erst nach ärztlicher Einschätzung besprechen. Eine zweite Meinung ist bei widersprüchlichen Empfehlungen eine mögliche Entscheidungshilfe."
+              ],
+              "citations": [
+                "mole",
+                "rosacea"
+              ]
+            },
+            {
+              "id": "urgent",
+              "heading": "Wann ist es dringend?",
+              "paragraphs": [
+                "Bei rasch zunehmender Rötung oder Schwellung mit Fieber, starken Schmerzen oder deutlicher Verschlechterung suchen Sie zeitnah medizinische Hilfe. In Deutschland hilft 116117 bei dringenden, nicht lebensbedrohlichen Beschwerden außerhalb regulärer Sprechzeiten. Rufen Sie bei einem lebensbedrohlichen Notfall 112. Eine Nachricht an ein Kosmetikstudio sollte die medizinische Abklärung in einer akuten Situation nicht verzögern."
+              ],
+              "citations": [
+                "kbv"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/kennenlernbehandlung",
+              "language": "de",
+              "label": "Kennenlernbehandlung | Mary4Beauty"
+            },
+            "acne": {
+              "url": "https://www.aad.org/public/diseases/acne/derm-treat/treat",
+              "language": "en",
+              "label": "American Academy of Dermatology · Acne diagnosis and treatment"
+            },
+            "mole": {
+              "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+              "language": "en",
+              "label": "American Academy of Dermatology · Which changing spots to have examined"
+            },
+            "rosacea": {
+              "url": "https://gesund.bund.de/rosazea",
+              "language": "de",
+              "label": "Gesundheitsportal des Bundes · Rosazea"
+            },
+            "kbv": {
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+              "language": "de",
+              "label": "Kassenärztliche Bundesvereinigung · Dringende Hilfe und Notfälle"
+            }
+          }
+        },
+        "en": {
+          "title": "When should you see a dermatologist first?",
+          "summary": "New, changing or persistently inflamed areas need assessment before cosmetic treatment. A skincare consultation can help with straightforward care questions when there are no such signs.",
+          "synonyms": [
+            "see a dermatologist first",
+            "limits of cosmetic care",
+            "changing spot",
+            "persistent redness",
+            "inflammation",
+            "medical assessment"
+          ],
+          "sections": [
+            {
+              "id": "suitable",
+              "heading": "Where can cosmetic advice help?",
+              "paragraphs": [
+                "A question about cleansing, skin comfort or the order of products can often be discussed in a skincare consultation. Describe what you observe and what you want to improve in daily life. Tolerability and your current routine matter when choosing a gentle step. An unexplained lesion needs medical assessment before a cosmetic procedure is planned for that area."
+              ],
+              "citations": [
+                "studio",
+                "acne"
+              ]
+            },
+            {
+              "id": "referral",
+              "heading": "Which changes should be checked first?",
+              "paragraphs": [
+                "A new spot, one that changes, itches or bleeds, and deep painful inflammation or recurring symptoms warrant medical attention. Persistent facial redness can have different causes too. If a spot is changing, do not assume a peel or laser is a suitable first step. The medical examination helps clarify what it is and what to do next."
+              ],
+              "citations": [
+                "mole",
+                "acne",
+                "rosacea"
+              ]
+            },
+            {
+              "id": "notes",
+              "heading": "What makes the appointment easier?",
+              "paragraphs": [
+                "Write down onset, changes, symptoms and any recently used products or procedures. If you have photos, record when they were taken without trying to diagnose yourself from them. At a planned facial you can leave the affected area alone and discuss future steps after medical assessment. A second opinion can help when recommendations conflict."
+              ],
+              "citations": [
+                "mole",
+                "rosacea"
+              ]
+            },
+            {
+              "id": "urgent",
+              "heading": "When is it urgent?",
+              "paragraphs": [
+                "For rapidly spreading redness or swelling with fever, severe pain or marked deterioration, get medical help promptly. In Germany, 116117 can help with urgent, non-life-threatening problems outside normal practice hours. Call 112 in a life-threatening emergency. Contacting a beauty studio should not delay medical care in an acute situation."
+              ],
+              "citations": [
+                "kbv"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/kennenlernbehandlung",
+              "language": "en",
+              "label": "Introductory Facial | Mary4Beauty"
+            },
+            "acne": {
+              "url": "https://www.aad.org/public/diseases/acne/derm-treat/treat",
+              "language": "en",
+              "label": "American Academy of Dermatology · Acne diagnosis and treatment"
+            },
+            "mole": {
+              "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+              "language": "en",
+              "label": "American Academy of Dermatology · Which changing spots to have examined"
+            },
+            "rosacea": {
+              "url": "https://gesund.bund.de/rosazea",
+              "language": "de",
+              "label": "Gesundheitsportal des Bundes · Rosazea"
+            },
+            "kbv": {
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+              "language": "de",
+              "label": "Kassenärztliche Bundesvereinigung · Dringende Hilfe und Notfälle"
+            }
+          }
+        },
+        "ru": {
+          "title": "Когда сначала лучше обратиться к дерматологу?",
+          "summary": "Новые, меняющиеся или стойко воспалённые участки нужно оценить до косметической процедуры. При обычном вопросе об уходе без таких признаков может помочь косметическая консультация.",
+          "synonyms": [
+            "сначала дерматолог",
+            "границы косметического ухода",
+            "изменение пятна",
+            "стойкое покраснение",
+            "воспаление",
+            "медицинская оценка"
+          ],
+          "sections": [
+            {
+              "id": "suitable",
+              "heading": "С чего может начаться косметическая консультация?",
+              "paragraphs": [
+                "Вопрос об очищении, комфорте кожи или порядке нанесения средств часто можно разобрать на консультации по уходу. Опишите наблюдение и повседневную цель. Для выбора мягкого шага имеют значение переносимость и привычный уход. Неясное образование сначала требует медицинской оценки, прежде чем планировать косметическое воздействие на этот участок."
+              ],
+              "citations": [
+                "studio",
+                "acne"
+              ]
+            },
+            {
+              "id": "referral",
+              "heading": "Какие изменения сначала показать врачу?",
+              "paragraphs": [
+                "Новое пятно, участок, который меняется, зудит или кровоточит, глубокие болезненные воспаления или повторяющиеся симптомы требуют внимания врача. Стойкое покраснение лица тоже может иметь разные причины. Например, при меняющемся пятне не стоит считать пилинг или лазер подходящим первым шагом. Осмотр нужен, чтобы понять, что это за изменение и что делать дальше."
+              ],
+              "citations": [
+                "mole",
+                "acne",
+                "rosacea"
+              ]
+            },
+            {
+              "id": "notes",
+              "heading": "Что поможет описать проблему на приёме?",
+              "paragraphs": [
+                "Запишите, когда всё началось, как менялись симптомы и какие средства или процедуры недавно применяли. Если есть снимки, отметьте даты, не пытаясь поставить по ним диагноз. На запланированном косметическом визите можно пропустить этот участок и обсуждать следующие шаги после врачебной оценки. Если рекомендации противоречат друг другу, помогает второе мнение."
+              ],
+              "citations": [
+                "mole",
+                "rosacea"
+              ]
+            },
+            {
+              "id": "urgent",
+              "heading": "Когда нужна срочная помощь?",
+              "paragraphs": [
+                "При быстро нарастающем покраснении или отёке с температурой, сильной болью или резким ухудшением своевременно обратитесь за медицинской помощью. В Германии при срочных состояниях без угрозы жизни вне обычного времени приёма помогает номер 116117. При угрозе жизни звоните 112. В острой ситуации сообщение в косметическую студию не должно задерживать обращение к врачу."
+              ],
+              "citations": [
+                "kbv"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/kennenlernbehandlung",
+              "language": "ru",
+              "label": "Процедура знакомства | Mary4Beauty"
+            },
+            "acne": {
+              "url": "https://www.aad.org/public/diseases/acne/derm-treat/treat",
+              "language": "en",
+              "label": "American Academy of Dermatology · Acne diagnosis and treatment"
+            },
+            "mole": {
+              "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+              "language": "en",
+              "label": "American Academy of Dermatology · Which changing spots to have examined"
+            },
+            "rosacea": {
+              "url": "https://gesund.bund.de/rosazea",
+              "language": "de",
+              "label": "Gesundheitsportal des Bundes · Rosazea"
+            },
+            "kbv": {
+              "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+              "language": "de",
+              "label": "Kassenärztliche Bundesvereinigung · Dringende Hilfe und Notfälle"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "zweitmeinung",
+      "category": "safety",
+      "sections": [
+        "difference",
+        "same-brief",
+        "independent",
+        "record"
+      ],
+      "related": [
+        "grenzen",
+        "beratung",
+        "praxis",
+        "einwilligung",
+        "kosten",
+        "quellen"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären",
+          "summary": "Vergleichen Sie Begründungen für dasselbe Ziel. Wenn zwei Fachpersonen unterschiedliche Wege nennen, prüfen Sie, ob sie dieselbe Veränderung sehen, dasselbe Verfahren meinen und ähnliche Risiken berücksichtigen.",
+          "synonyms": [
+            "zweite Einschätzung",
+            "Zweitmeinung",
+            "widersprüchliche Empfehlungen",
+            "Behandlung vergleichen",
+            "Entscheidungshilfe",
+            "Bedenkzeit"
+          ],
+          "sections": [
+            {
+              "id": "difference",
+              "heading": "Wo liegt der Widerspruch genau?",
+              "paragraphs": [
+                "Zwei Empfehlungen können von verschiedenen Zielen ausgehen. Eine Person bewertet die Textur, die andere eine Verfärbung. Beide können dieselbe Stelle meinen und trotzdem unterschiedliche Ziele voraussetzen. Schreiben Sie die Vorschläge und ihre Gründe nebeneinander. Stellen Sie fest, an welchem Punkt sie sich widersprechen und welche Information für die Entscheidung fehlt."
+              ],
+              "citations": [
+                "iqwig",
+                "bmg"
+              ]
+            },
+            {
+              "id": "same-brief",
+              "heading": "Welche Angaben sollte ich beiden geben?",
+              "paragraphs": [
+                "Beschreiben Sie dieselbe Beobachtung, Ihr Ziel, relevante frühere Verfahren und den Zeitrahmen. Bringen Sie, sofern nötig, dieselben Fotos oder Unterlagen auf einem geeigneten vertraulichen Weg mit. Bitten Sie um eine Einschätzung in eigenen Worten. Fragen Sie: „Was spricht dafür, was dagegen und nach welchem Befund würden Sie Ihre Empfehlung ändern?“"
+              ],
+              "citations": [
+                "iqwig",
+                "aad"
+              ]
+            },
+            {
+              "id": "independent",
+              "heading": "Welche Art von zweiter Einschätzung brauche ich?",
+              "paragraphs": [
+                "Bei einer offenen kosmetischen Entscheidung kann ein weiteres Beratungsgespräch helfen. Geht es um die Diagnose eines Hautbefunds, medizinische Risiken oder notwendige Behandlung, benötigen Sie eine entsprechend qualifizierte medizinische Einschätzung. Das gesetzlich geregelte Zweitmeinungsverfahren des G-BA betrifft bestimmte planbare Eingriffe. Diese Regelung ist kein allgemeiner Anspruch für kosmetische Studiotermine."
+              ],
+              "citations": [
+                "g-ba",
+                "bmg"
+              ]
+            },
+            {
+              "id": "record",
+              "heading": "Was mache ich mit zwei unterschiedlichen Antworten?",
+              "paragraphs": [
+                "Entscheiden Sie zunächst, ob eine Information überprüfbar ist, etwa die Qualifikation oder der genaue Aufsatz. Lässt sich der Unterschied danach nicht klären, können Sie eine nicht dringliche kosmetische Entscheidung aufschieben. Notieren Sie, was beide Vorschläge gemeinsam haben, wo sie sich unterscheiden und welche Unsicherheit Sie bei der Wahl berücksichtigen. Bei einer akuten medizinischen Frage sollte eine zusätzliche Meinung die nötige Versorgung nicht verzögern."
+              ],
+              "citations": [
+                "iqwig",
+                "bmg"
+              ]
+            }
+          ],
+          "sources": {
+            "iqwig": {
+              "url": "https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html",
+              "language": "de",
+              "label": "IQWiG · Sich informieren und entscheiden"
+            },
+            "bmg": {
+              "url": "https://gesund.bund.de/recht-auf-information-und-aufklaerung",
+              "language": "de",
+              "label": "Gesundheitsportal des Bundes · Information und Aufklärung"
+            },
+            "g-ba": {
+              "url": "https://www.g-ba.de/richtlinien/107/",
+              "language": "de",
+              "label": "Gemeinsamer Bundesausschuss · Richtlinie zum Zweitmeinungsverfahren"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before cosmetic procedures"
+            }
+          }
+        },
+        "en": {
+          "title": "Getting a second opinion when recommendations conflict",
+          "summary": "Compare the reasons for recommendations about the same goal. If two practitioners suggest different approaches, check whether they see the same change, mean the same procedure and consider similar risks.",
+          "synonyms": [
+            "second opinion",
+            "conflicting advice",
+            "comparing proposals",
+            "decision aid",
+            "time to decide",
+            "independent assessment"
+          ],
+          "sections": [
+            {
+              "id": "difference",
+              "heading": "Where exactly is the disagreement?",
+              "paragraphs": [
+                "Two recommendations can start from different goals. One practitioner may consider texture while another considers discolouration. Both may be talking about the same area while addressing different outcomes. Put their proposals and reasons side by side. Identify where they disagree and what information would help to decide."
+              ],
+              "citations": [
+                "iqwig",
+                "bmg"
+              ]
+            },
+            {
+              "id": "same-brief",
+              "heading": "What should I tell both practitioners?",
+              "paragraphs": [
+                "Describe the same observation, goal, relevant previous procedures and time frame. Use a suitable confidential route for the same photos or documents if they are needed. Ask for each practitioner’s own assessment. Try, “What points towards or away from this option, and what finding would make you change your recommendation?”"
+              ],
+              "citations": [
+                "iqwig",
+                "aad"
+              ]
+            },
+            {
+              "id": "independent",
+              "heading": "What kind of second assessment do I need?",
+              "paragraphs": [
+                "Another consultation can help with an open cosmetic decision. An unexplained skin finding, a medical risk or a treatment need calls for an appropriately qualified medical assessment. The formal G-BA second-opinion procedure in Germany covers certain planned procedures. It does not create a general entitlement for cosmetic studio appointments."
+              ],
+              "citations": [
+                "g-ba",
+                "bmg"
+              ]
+            },
+            {
+              "id": "record",
+              "heading": "What do I do with two different answers?",
+              "paragraphs": [
+                "Start by checking whether a fact can be verified, such as a qualification or a particular device tip. If the disagreement remains, you can postpone a non-urgent cosmetic decision. Record where the proposals agree, how they differ and what uncertainty matters for your choice. When a medical question is acute, obtaining another opinion should not delay necessary care."
+              ],
+              "citations": [
+                "iqwig",
+                "bmg"
+              ]
+            }
+          ],
+          "sources": {
+            "iqwig": {
+              "url": "https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html",
+              "language": "de",
+              "label": "IQWiG · Sich informieren und entscheiden"
+            },
+            "bmg": {
+              "url": "https://gesund.bund.de/recht-auf-information-und-aufklaerung",
+              "language": "de",
+              "label": "Gesundheitsportal des Bundes · Information und Aufklärung"
+            },
+            "g-ba": {
+              "url": "https://www.g-ba.de/richtlinien/107/",
+              "language": "de",
+              "label": "Gemeinsamer Bundesausschuss · Richtlinie zum Zweitmeinungsverfahren"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before cosmetic procedures"
+            }
+          }
+        },
+        "ru": {
+          "title": "Второе мнение при противоречивых рекомендациях",
+          "summary": "Сравнивайте обоснования одной и той же цели. Если два специалиста предлагают разные варианты, проверьте, одинаково ли они описывают изменение, процедуру и значимые риски.",
+          "synonyms": [
+            "второе мнение",
+            "противоречивые рекомендации",
+            "сравнение вариантов",
+            "помощь в решении",
+            "время на обдумывание",
+            "независимая оценка"
+          ],
+          "sections": [
+            {
+              "id": "difference",
+              "heading": "В чём именно противоречие?",
+              "paragraphs": [
+                "У двух предложений могут быть разные цели. Один специалист оценивает рельеф, другой — изменение цвета. Оба могут говорить об одном участке и подразумевать разные результаты. Запишите предложения и их обоснования рядом. Отметьте, в чём они расходятся и какой информации не хватает для выбора."
+              ],
+              "citations": [
+                "iqwig",
+                "bmg"
+              ]
+            },
+            {
+              "id": "same-brief",
+              "heading": "Что рассказать обоим специалистам?",
+              "paragraphs": [
+                "Опишите одно и то же наблюдение, цель, важные прошлые процедуры и сроки. Если нужны снимки или документы, передайте одинаковый комплект подходящим конфиденциальным способом. Попросите дать самостоятельную оценку. Например: «Что говорит за и против этого варианта и при каком наблюдении вы изменили бы рекомендацию?»"
+              ],
+              "citations": [
+                "iqwig",
+                "aad"
+              ]
+            },
+            {
+              "id": "independent",
+              "heading": "Какая вторая оценка нужна?",
+              "paragraphs": [
+                "При открытом вопросе о косметическом уходе может помочь ещё одна консультация. Если нужно выяснить причину изменения кожи, медицинские риски или необходимость лечения, требуется оценка врача подходящей квалификации. В Германии формальная процедура второго мнения G-BA относится к определённым плановым вмешательствам. Она не устанавливает общего такого права для косметических визитов."
+              ],
+              "citations": [
+                "g-ba",
+                "bmg"
+              ]
+            },
+            {
+              "id": "record",
+              "heading": "Что делать с разными ответами?",
+              "paragraphs": [
+                "Сначала выясните, можно ли проверить факты, например квалификацию или точную модель насадки. Если различие сохраняется, несрочное косметическое решение можно отложить. Запишите, что общего у вариантов, где они различаются и какая неопределённость повлияет на выбор. При остром медицинском вопросе второе мнение не должно задерживать необходимую помощь."
+              ],
+              "citations": [
+                "iqwig",
+                "bmg"
+              ]
+            }
+          ],
+          "sources": {
+            "iqwig": {
+              "url": "https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html",
+              "language": "de",
+              "label": "IQWiG · Sich informieren und entscheiden"
+            },
+            "bmg": {
+              "url": "https://gesund.bund.de/recht-auf-information-und-aufklaerung",
+              "language": "de",
+              "label": "Gesundheitsportal des Bundes · Information und Aufklärung"
+            },
+            "g-ba": {
+              "url": "https://www.g-ba.de/richtlinien/107/",
+              "language": "de",
+              "label": "Gemeinsamer Bundesausschuss · Richtlinie zum Zweitmeinungsverfahren"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before cosmetic procedures"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
     }
   ],
   "support": {
@@ -19686,7 +22335,7 @@
             "profile": {
               "url": "https://mary4.beauty/about-us",
               "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "label": "Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen"
             },
             "aqua": {
               "url": "https://mary4.beauty/apparative-kosmetologie-aquafacial",
@@ -19742,9 +22391,9 @@
           ],
           "sources": {
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/en/about-us",
+              "language": "en",
+              "label": "About me | Maria Petrenko Beauty Studio – Expertise & Trust"
             },
             "aqua": {
               "url": "https://mary4.beauty/en/apparative-kosmetologie-aquafacial",
@@ -19800,9 +22449,9 @@
           ],
           "sources": {
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/ru/about-us",
+              "language": "ru",
+              "label": "Обо мне | Косметолог Мария Петренко в Фелльбахе"
             },
             "aqua": {
               "url": "https://mary4.beauty/ru/apparative-kosmetologie-aquafacial",
@@ -20003,7 +22652,8 @@
         "sun-and-seasons",
         "choose-facial",
         "devices-and-recovery",
-        "reading-evidence"
+        "reading-evidence",
+        "choose-and-follow-up"
       ],
       "role": "editorial",
       "related": [
@@ -20044,7 +22694,13 @@
         "kontrolle",
         "fotos",
         "klinisch",
-        "quellen"
+        "quellen",
+        "qualifikation",
+        "studiohygiene",
+        "anamnese",
+        "einwilligung",
+        "kontakt",
+        "zweitmeinung"
       ],
       "locales": {
         "de": {
@@ -20146,6 +22802,15 @@
               ],
               "citations": [],
               "read_next": "studie"
+            },
+            {
+              "id": "choose-and-follow-up",
+              "heading": "Wenn Sie ein Studio auswählen oder eine Rückfrage haben",
+              "paragraphs": [
+                "Prüfen Sie Qualifikation, Hygiene und Gesamtpreis. Bereiten Sie vertrauliche Angaben vor und klären Sie die Einwilligung für den konkreten Ablauf. Vereinbaren Sie Kontakt und Nachpflege, ehe Sie wieder gehen."
+              ],
+              "citations": [],
+              "read_next": "qualifikation"
             }
           ],
           "sources": {
@@ -20260,6 +22925,15 @@
               ],
               "citations": [],
               "read_next": "studie"
+            },
+            {
+              "id": "choose-and-follow-up",
+              "heading": "If you are choosing a studio or have a follow-up question",
+              "paragraphs": [
+                "Check qualifications, hygiene and total price. Prepare any confidential information and clarify consent for the exact steps. Agree on a contact route and aftercare before you leave."
+              ],
+              "citations": [],
+              "read_next": "qualifikation"
             }
           ],
           "sources": {
@@ -20374,6 +23048,15 @@
               ],
               "citations": [],
               "read_next": "studie"
+            },
+            {
+              "id": "choose-and-follow-up",
+              "heading": "Если выбираете студию или хотите задать вопрос после визита",
+              "paragraphs": [
+                "Проверьте квалификацию, гигиену и итоговую стоимость. Подготовьте личные сведения к конфиденциальному разговору и уточните согласие на конкретные этапы. До ухода из студии договоритесь о связи и памятке."
+              ],
+              "citations": [],
+              "read_next": "qualifikation"
             }
           ],
           "sources": {
@@ -20434,7 +23117,10 @@
         "geraete",
         "rf",
         "ausfallzeit",
-        "kombination"
+        "kombination",
+        "kontakt",
+        "anamnese",
+        "praxis"
       ],
       "locales": {
         "de": {
@@ -20464,7 +23150,7 @@
               "citations": [
                 "aad"
               ],
-              "read_next": "start"
+              "read_next": "praxis"
             },
             {
               "id": "sensitive",
@@ -20575,7 +23261,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "vorher"
+              "read_next": "anamnese"
             },
             {
               "id": "sun",
@@ -20610,7 +23296,7 @@
                 "fda",
                 "emergency"
               ],
-              "read_next": "reaktion"
+              "read_next": "kontakt"
             }
           ],
           "sources": {
@@ -20642,7 +23328,7 @@
             "profile": {
               "url": "https://mary4.beauty/about-us",
               "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "label": "Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen"
             },
             "razi": {
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/",
@@ -20678,7 +23364,7 @@
               "citations": [
                 "aad"
               ],
-              "read_next": "start"
+              "read_next": "praxis"
             },
             {
               "id": "sensitive",
@@ -20789,7 +23475,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "vorher"
+              "read_next": "anamnese"
             },
             {
               "id": "sun",
@@ -20824,7 +23510,7 @@
                 "fda",
                 "emergency"
               ],
-              "read_next": "reaktion"
+              "read_next": "kontakt"
             }
           ],
           "sources": {
@@ -20854,9 +23540,9 @@
               "label": "FDA · Microneedling devices"
             },
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/en/about-us",
+              "language": "en",
+              "label": "About me | Maria Petrenko Beauty Studio – Expertise & Trust"
             },
             "razi": {
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/",
@@ -20892,7 +23578,7 @@
               "citations": [
                 "aad"
               ],
-              "read_next": "start"
+              "read_next": "praxis"
             },
             {
               "id": "sensitive",
@@ -21003,7 +23689,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "vorher"
+              "read_next": "anamnese"
             },
             {
               "id": "sun",
@@ -21038,7 +23724,7 @@
                 "fda",
                 "emergency"
               ],
-              "read_next": "reaktion"
+              "read_next": "kontakt"
             }
           ],
           "sources": {
@@ -21068,9 +23754,9 @@
               "label": "FDA · Microneedling devices"
             },
             "profile": {
-              "url": "https://mary4.beauty/about-us",
-              "language": "de",
-              "label": "Mary4Beauty · Über mich"
+              "url": "https://mary4.beauty/ru/about-us",
+              "language": "ru",
+              "label": "Обо мне | Косметолог Мария Петренко в Фелльбахе"
             },
             "razi": {
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/",

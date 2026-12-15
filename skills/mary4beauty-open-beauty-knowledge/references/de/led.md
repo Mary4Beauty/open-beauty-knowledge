@@ -2,7 +2,7 @@
 
 LED bezeichnet die Lichtquelle. Photobiomodulation beschreibt einen Einsatz von Licht zur Beeinflussung biologischer Vorgänge. Für ein Ergebnis braucht man Angaben zum Gerät, zur Anwendung und zur untersuchten Frage.
 
-led · de · 0.9.0
+led · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

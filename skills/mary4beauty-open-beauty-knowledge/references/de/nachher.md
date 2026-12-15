@@ -2,7 +2,7 @@
 
 Die richtige Anleitung richtet sich nach dem, was tatsächlich gemacht wurde. Prüfen Sie vor dem Gehen die behandelte Stelle, den Ablauf, die erste Pflege und die Anlaufstelle bei Beschwerden. Wenn es nur eine Beratung war, halten Sie die vereinbarten nächsten Schritte fest.
 
-nachher · de · 0.9.0
+nachher · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,5 @@ Bewahren Sie das Merkblatt zusammen mit dem Datum und der Kontaktnummer auf. Wen
 [Professionelles chemisches Peeling: Was beeinflusst die Intensität?](peeling.md)
 
 [Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
+
+[Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)

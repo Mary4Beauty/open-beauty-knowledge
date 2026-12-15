@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "locales": [
     "de",
     "en",
@@ -4455,6 +4455,596 @@
         ]
       }
     },
+    "qualifikation": {
+      "de": {
+        "file": "de/qualifikation.md",
+        "title": "Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen",
+        "synonyms": [
+          "Ausbildung",
+          "Kurszertifikat",
+          "Approbation",
+          "Facharztanerkennung",
+          "Kosmetikerin",
+          "Fachkunde"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/qualifikation/",
+        "sections": [
+          "document",
+          "scope",
+          "example",
+          "ask"
+        ]
+      },
+      "en": {
+        "file": "en/qualifikation.md",
+        "title": "Education, training and professional status: checking credentials before a procedure",
+        "synonyms": [
+          "education",
+          "training certificate",
+          "medical licence",
+          "specialist recognition",
+          "beauty practitioner",
+          "professional qualification"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/qualifikation/",
+        "sections": [
+          "document",
+          "scope",
+          "example",
+          "ask"
+        ]
+      },
+      "ru": {
+        "file": "ru/qualifikation.md",
+        "title": "Образование, курс и профессиональный статус: как сверять документы",
+        "synonyms": [
+          "образование",
+          "сертификат курса",
+          "Approbation",
+          "признание врачебной специальности",
+          "косметический уход",
+          "квалификация"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/qualifikation/",
+        "sections": [
+          "document",
+          "scope",
+          "example",
+          "ask"
+        ]
+      }
+    },
+    "praxis": {
+      "de": {
+        "file": "de/praxis.md",
+        "title": "Wie eine Fachperson einen Vorschlag erklärt: Praxis am Gespräch prüfen",
+        "synonyms": [
+          "beobachtbare Praxis",
+          "Beratung",
+          "Behandlungsentscheidung",
+          "Vorgehen erklären",
+          "Besuch vorbereiten",
+          "Alternative"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/praxis/",
+        "sections": [
+          "decision",
+          "example",
+          "limits",
+          "check"
+        ]
+      },
+      "en": {
+        "file": "en/praxis.md",
+        "title": "How a practitioner explains a proposal: what to look for in the consultation",
+        "synonyms": [
+          "observable practice",
+          "skincare consultation",
+          "treatment decision",
+          "explaining a procedure",
+          "visit preparation",
+          "alternatives"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/praxis/",
+        "sections": [
+          "decision",
+          "example",
+          "limits",
+          "check"
+        ]
+      },
+      "ru": {
+        "file": "ru/praxis.md",
+        "title": "Как специалист объясняет выбор метода: что можно проверить на консультации",
+        "synonyms": [
+          "проверяемая практика",
+          "консультация",
+          "выбор процедуры",
+          "объяснение метода",
+          "подготовка к визиту",
+          "альтернативы"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/praxis/",
+        "sections": [
+          "decision",
+          "example",
+          "limits",
+          "check"
+        ]
+      }
+    },
+    "studiohygiene": {
+      "de": {
+        "file": "de/studiohygiene.md",
+        "title": "Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial",
+        "synonyms": [
+          "Studiohygiene",
+          "Einmalmaterial",
+          "Nadelkartusche",
+          "Aufbereitung",
+          "Hygiene-Verordnung",
+          "Kosmetikstudio"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/studiohygiene/",
+        "sections": [
+          "contact",
+          "observable",
+          "cartridge",
+          "ask"
+        ]
+      },
+      "en": {
+        "file": "en/studiohygiene.md",
+        "title": "Studio hygiene: questions about the workspace and consumables",
+        "synonyms": [
+          "studio hygiene",
+          "single-use supplies",
+          "needle cartridge",
+          "reprocessing",
+          "hygiene regulation",
+          "beauty studio"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/studiohygiene/",
+        "sections": [
+          "contact",
+          "observable",
+          "cartridge",
+          "ask"
+        ]
+      },
+      "ru": {
+        "file": "ru/studiohygiene.md",
+        "title": "Гигиена в косметической студии: что спросить о рабочем месте и расходниках",
+        "synonyms": [
+          "гигиена студии",
+          "одноразовые материалы",
+          "игольчатый картридж",
+          "обработка инструментов",
+          "правила гигиены",
+          "косметическая студия"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/studiohygiene/",
+        "sections": [
+          "contact",
+          "observable",
+          "cartridge",
+          "ask"
+        ]
+      }
+    },
+    "anamnese": {
+      "de": {
+        "file": "de/anamnese.md",
+        "title": "Anamnese vor der Kosmetik: Welche Informationen privat bleiben",
+        "synonyms": [
+          "Anamnese",
+          "Gesundheitsdaten",
+          "Medikamente",
+          "vertrauliche Beratung",
+          "DSGVO",
+          "sensible Daten"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/anamnese/",
+        "sections": [
+          "public",
+          "private",
+          "purpose",
+          "meds"
+        ]
+      },
+      "en": {
+        "file": "en/anamnese.md",
+        "title": "Health questions before a facial: which details should stay private?",
+        "synonyms": [
+          "health history",
+          "health data",
+          "medication",
+          "confidential consultation",
+          "GDPR",
+          "sensitive information"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/anamnese/",
+        "sections": [
+          "public",
+          "private",
+          "purpose",
+          "meds"
+        ]
+      },
+      "ru": {
+        "file": "ru/anamnese.md",
+        "title": "Анамнез перед косметическим уходом: какие сведения обсуждать конфиденциально",
+        "synonyms": [
+          "анамнез",
+          "данные о здоровье",
+          "лекарства",
+          "конфиденциальная консультация",
+          "GDPR",
+          "чувствительные сведения"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/anamnese/",
+        "sections": [
+          "public",
+          "private",
+          "purpose",
+          "meds"
+        ]
+      }
+    },
+    "einwilligung": {
+      "de": {
+        "file": "de/einwilligung.md",
+        "title": "Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen",
+        "synonyms": [
+          "Einwilligung",
+          "Aufklärung",
+          "informierte Entscheidung",
+          "Stoppsignal",
+          "Behandlungsänderung",
+          "Nachpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/einwilligung/",
+        "sections": [
+          "before",
+          "changes",
+          "stop",
+          "after"
+        ]
+      },
+      "en": {
+        "file": "en/einwilligung.md",
+        "title": "Making an informed choice: consent before the session and the right to stop",
+        "synonyms": [
+          "consent",
+          "informed choice",
+          "treatment explanation",
+          "stop signal",
+          "treatment changes",
+          "aftercare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/einwilligung/",
+        "sections": [
+          "before",
+          "changes",
+          "stop",
+          "after"
+        ]
+      },
+      "ru": {
+        "file": "ru/einwilligung.md",
+        "title": "Информированное решение: согласие до процедуры и право остановить её",
+        "synonyms": [
+          "согласие",
+          "информированное решение",
+          "разъяснение процедуры",
+          "сигнал остановки",
+          "изменение плана",
+          "последующий уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/einwilligung/",
+        "sections": [
+          "before",
+          "changes",
+          "stop",
+          "after"
+        ]
+      }
+    },
+    "kosten": {
+      "de": {
+        "file": "de/kosten.md",
+        "title": "Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis",
+        "synonyms": [
+          "Preisvergleich",
+          "Kostenvoranschlag",
+          "Gesamtpreis",
+          "Zusatzleistung",
+          "Preisliste",
+          "Gesichtsbehandlung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/kosten/",
+        "sections": [
+          "unit",
+          "example",
+          "unknown",
+          "record"
+        ]
+      },
+      "en": {
+        "file": "en/kosten.md",
+        "title": "Comparing two cosmetic services: what is included and what will I pay?",
+        "synonyms": [
+          "price comparison",
+          "quote",
+          "total price",
+          "optional add-on",
+          "price list",
+          "facial"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/kosten/",
+        "sections": [
+          "unit",
+          "example",
+          "unknown",
+          "record"
+        ]
+      },
+      "ru": {
+        "file": "ru/kosten.md",
+        "title": "Два косметических предложения: как сопоставить состав и цену",
+        "synonyms": [
+          "сравнение цен",
+          "расчёт стоимости",
+          "итоговая цена",
+          "дополнительные услуги",
+          "прайс",
+          "уход за лицом"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/kosten/",
+        "sections": [
+          "unit",
+          "example",
+          "unknown",
+          "record"
+        ]
+      }
+    },
+    "paket": {
+      "de": {
+        "file": "de/paket.md",
+        "title": "Einzeltermin oder Paket: entscheiden, ob weitere Sitzungen sinnvoll sind",
+        "synonyms": [
+          "Einzelbehandlung",
+          "Paket",
+          "Kur",
+          "Folgetermin",
+          "Zwischenziel",
+          "Preis pro Termin"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/paket/",
+        "sections": [
+          "decision",
+          "course",
+          "terms",
+          "review"
+        ]
+      },
+      "en": {
+        "file": "en/paket.md",
+        "title": "One appointment or a package: deciding whether to continue",
+        "synonyms": [
+          "single appointment",
+          "treatment package",
+          "course",
+          "follow-up visit",
+          "progress review",
+          "cost per visit"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/paket/",
+        "sections": [
+          "decision",
+          "course",
+          "terms",
+          "review"
+        ]
+      },
+      "ru": {
+        "file": "ru/paket.md",
+        "title": "Разовый визит или пакет: как решить, нужны ли дополнительные сеансы",
+        "synonyms": [
+          "разовая процедура",
+          "пакет процедур",
+          "курс",
+          "повторный визит",
+          "промежуточная оценка",
+          "цена за визит"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/paket/",
+        "sections": [
+          "decision",
+          "course",
+          "terms",
+          "review"
+        ]
+      }
+    },
+    "kontakt": {
+      "de": {
+        "file": "de/kontakt.md",
+        "title": "Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren",
+        "synonyms": [
+          "Nachsorgekontakt",
+          "Rückfragen",
+          "schriftliche Nachpflege",
+          "Kontaktweg",
+          "116117",
+          "112"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/kontakt/",
+        "sections": [
+          "handover",
+          "message",
+          "escalate",
+          "closed"
+        ]
+      },
+      "en": {
+        "file": "en/kontakt.md",
+        "title": "After a facial: agreeing whom to contact about aftercare",
+        "synonyms": [
+          "aftercare contact",
+          "follow-up question",
+          "written aftercare",
+          "contact channel",
+          "116117",
+          "112"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/kontakt/",
+        "sections": [
+          "handover",
+          "message",
+          "escalate",
+          "closed"
+        ]
+      },
+      "ru": {
+        "file": "ru/kontakt.md",
+        "title": "После косметического визита: как договориться о связи и уточнении ухода",
+        "synonyms": [
+          "связь после визита",
+          "вопросы по уходу",
+          "письменная памятка",
+          "контакт после процедуры",
+          "116117",
+          "112"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/kontakt/",
+        "sections": [
+          "handover",
+          "message",
+          "escalate",
+          "closed"
+        ]
+      }
+    },
+    "grenzen": {
+      "de": {
+        "file": "de/grenzen.md",
+        "title": "Wann zuerst zur Hautärztin oder zum Hautarzt?",
+        "synonyms": [
+          "Hautarzt zuerst",
+          "kosmetische Grenzen",
+          "Hautfleck",
+          "anhaltende Rötung",
+          "entzündliche Haut",
+          "Überweisung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/grenzen/",
+        "sections": [
+          "suitable",
+          "referral",
+          "notes",
+          "urgent"
+        ]
+      },
+      "en": {
+        "file": "en/grenzen.md",
+        "title": "When should you see a dermatologist first?",
+        "synonyms": [
+          "see a dermatologist first",
+          "limits of cosmetic care",
+          "changing spot",
+          "persistent redness",
+          "inflammation",
+          "medical assessment"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/grenzen/",
+        "sections": [
+          "suitable",
+          "referral",
+          "notes",
+          "urgent"
+        ]
+      },
+      "ru": {
+        "file": "ru/grenzen.md",
+        "title": "Когда сначала лучше обратиться к дерматологу?",
+        "synonyms": [
+          "сначала дерматолог",
+          "границы косметического ухода",
+          "изменение пятна",
+          "стойкое покраснение",
+          "воспаление",
+          "медицинская оценка"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/grenzen/",
+        "sections": [
+          "suitable",
+          "referral",
+          "notes",
+          "urgent"
+        ]
+      }
+    },
+    "zweitmeinung": {
+      "de": {
+        "file": "de/zweitmeinung.md",
+        "title": "Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären",
+        "synonyms": [
+          "zweite Einschätzung",
+          "Zweitmeinung",
+          "widersprüchliche Empfehlungen",
+          "Behandlung vergleichen",
+          "Entscheidungshilfe",
+          "Bedenkzeit"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/zweitmeinung/",
+        "sections": [
+          "difference",
+          "same-brief",
+          "independent",
+          "record"
+        ]
+      },
+      "en": {
+        "file": "en/zweitmeinung.md",
+        "title": "Getting a second opinion when recommendations conflict",
+        "synonyms": [
+          "second opinion",
+          "conflicting advice",
+          "comparing proposals",
+          "decision aid",
+          "time to decide",
+          "independent assessment"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/zweitmeinung/",
+        "sections": [
+          "difference",
+          "same-brief",
+          "independent",
+          "record"
+        ]
+      },
+      "ru": {
+        "file": "ru/zweitmeinung.md",
+        "title": "Второе мнение при противоречивых рекомендациях",
+        "synonyms": [
+          "второе мнение",
+          "противоречивые рекомендации",
+          "сравнение вариантов",
+          "помощь в решении",
+          "время на обдумывание",
+          "независимая оценка"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/zweitmeinung/",
+        "sections": [
+          "difference",
+          "same-brief",
+          "independent",
+          "record"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -4555,7 +5145,8 @@
           "sun-and-seasons",
           "choose-facial",
           "devices-and-recovery",
-          "reading-evidence"
+          "reading-evidence",
+          "choose-and-follow-up"
         ]
       },
       "en": {
@@ -4575,7 +5166,8 @@
           "sun-and-seasons",
           "choose-facial",
           "devices-and-recovery",
-          "reading-evidence"
+          "reading-evidence",
+          "choose-and-follow-up"
         ]
       },
       "ru": {
@@ -4595,7 +5187,8 @@
           "sun-and-seasons",
           "choose-facial",
           "devices-and-recovery",
-          "reading-evidence"
+          "reading-evidence",
+          "choose-and-follow-up"
         ]
       }
     },

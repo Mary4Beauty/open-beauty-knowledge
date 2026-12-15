@@ -2,7 +2,7 @@
 
 Kühlung, weniger Spannungsgefühl und ein glänzender Pflegefilm sind Beobachtungen direkt nach dem Auftragen. Für die Frage, wie lange eine Wirkung bleibt, braucht es einen späteren Vergleich.
 
-masken · de · 0.9.0
+masken · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

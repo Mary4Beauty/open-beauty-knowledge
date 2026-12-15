@@ -2,7 +2,7 @@
 
 Keine beobachtete Nebenwirkung in einer kleinen Gruppe ist kein Beleg dafür, dass sie nie auftritt. Entscheidend sind die Zahl der beobachteten Personen, die Dauer und die Erfassung des konkreten Ereignisses.
 
-stichprobe · de · 0.9.0
+stichprobe · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

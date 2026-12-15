@@ -2,7 +2,7 @@
 
 Die Formulierung beantwortet noch nicht, was beobachtet wurde. Prüfen Sie Produkt, Personen, Vergleich, Ergebnis und Zeitraum. Bei kosmetischen Aussagen in der EU müssen die Nachweise zur konkreten Behauptung passen.
 
-klinisch · de · 0.9.0
+klinisch · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

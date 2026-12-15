@@ -2,7 +2,7 @@
 
 Eine Vergleichsgruppe zeigt, wie sich das Ergebnis ohne den geprüften Zusatz oder unter einer anderen Anwendung entwickelt. Für ein Peptid in einem Serum wäre eine möglichst gleiche Grundlage ein sinnvoller Vergleich.
 
-kontrolle · de · 0.9.0
+kontrolle · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

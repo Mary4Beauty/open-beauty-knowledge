@@ -2,7 +2,7 @@
 
 Bring a short overview of what you use regularly, what you recently changed and which procedures you had on the area in question. A date and location make the information easier to use than a product name on its own.
 
-vorher · en · 0.9.0
+vorher · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -16,7 +16,7 @@ Note the full name, area and approximate frequency for products you use regularl
 
 A useful note might read, “New cleanser, all over my face in the evening. After I switched, I noticed stinging on my cheeks.” The timing helps narrow the question. It does not prove that the cleanser caused it. Mary4Beauty names current skincare and possible sensitivities as subjects for its consultation.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Source language de)
+[About me | Maria Petrenko Beauty Studio – Expertise & Trust](https://mary4.beauty/en/about-us) (Source language en)
 
 <a id="timeline"></a>
 
@@ -65,3 +65,7 @@ Finish by choosing one question to have answered. For example, “What would you
 [Eye protection in light procedures: what to establish before starting](augen.md)
 
 [Laser and IPL: what to establish before a consultation](laseripl.md)
+
+[Health questions before a facial: which details should stay private?](anamnese.md)
+
+[Making an informed choice: consent before the session and the right to stop](einwilligung.md)

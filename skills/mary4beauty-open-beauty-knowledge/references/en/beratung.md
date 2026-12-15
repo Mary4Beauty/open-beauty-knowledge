@@ -2,7 +2,7 @@
 
 A useful consultation gives you a recommendation you can evaluate. You should be able to explain what you discussed, why a step was proposed, what the risks are and whether it makes sense to wait. Try those questions on a specific proposal.
 
-beratung · en · 0.9.0
+beratung · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -36,7 +36,7 @@ After the conversation, write three sentences: what is my goal, what exactly was
 
 On Mary4Beauty's public page, Maria Petrenko describes how she discusses goals, current skincare and possible sensitivities in Fellbach. This is the provider's account of the service. In your own consultation, the answers you receive will help you judge whether the proposal is clear.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Source language de)
+[About me | Maria Petrenko Beauty Studio – Expertise & Trust](https://mary4.beauty/en/about-us) (Source language en)
 
 ## Read next
 
@@ -51,3 +51,11 @@ On Mary4Beauty's public page, Maria Petrenko describes how she discusses goals, 
 [Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)
 
 [Reviews of cosmetic services: how to use them when choosing](bewertungen.md)
+
+[Education, training and professional status: checking credentials before a procedure](qualifikation.md)
+
+[Making an informed choice: consent before the session and the right to stop](einwilligung.md)
+
+[Comparing two cosmetic services: what is included and what will I pay?](kosten.md)
+
+[Getting a second opinion when recommendations conflict](zweitmeinung.md)

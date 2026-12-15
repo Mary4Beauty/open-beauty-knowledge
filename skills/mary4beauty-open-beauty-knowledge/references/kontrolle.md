@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.9.0
+# Mary4Beauty · 0.10.0
 
 - [Warum eine Vergleichsgruppe zählt: Beispiel mit einer Pflegeformel](de/kontrolle.md)
 - [Why a comparison group matters: an example with a skincare formula](en/kontrolle.md)

@@ -2,7 +2,7 @@
 
 A review can describe a visit. It cannot establish how common an outcome is, verify a qualification or measure risk. Use specific observations to prepare questions for a consultation.
 
-bewertungen · en · 0.9.0
+bewertungen · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -57,3 +57,7 @@ If several reviews describe a surprising add-on, ask before booking, “Which st
 [Small studies and rare side effects: what zero events means](stichprobe.md)
 
 [Reading a study abstract: what was actually tested?](studie.md)
+
+[Comparing two cosmetic services: what is included and what will I pay?](kosten.md)
+
+[Education, training and professional status: checking credentials before a procedure](qualifikation.md)

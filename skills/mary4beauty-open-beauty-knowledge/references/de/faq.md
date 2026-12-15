@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.9.0
+faq · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -14,7 +14,7 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
 Eine kurze Liste mit Produktnamen, Anwendungshäufigkeit, bisherigen Reaktionen und Datum kürzlicher Behandlungen hilft. Bewahren Sie persönliche Unterlagen für das vertrauliche Gespräch auf.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Quellsprache de)
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 [Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
 
@@ -26,7 +26,7 @@ Fragen Sie vor der Buchung, ob ein Gespräch ohne Behandlung möglich ist. So k�
 
 [American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 
-[Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
+[Wie eine Fachperson einen Vorschlag erklärt: Praxis am Gespräch prüfen](praxis.md)
 
 <a id="sensitive"></a>
 
@@ -128,7 +128,7 @@ Nennen Sie das genaue Produkt und ob es verschrieben ist. Besprechen Sie Änderu
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
+[Anamnese vor der Kosmetik: Welche Informationen privat bleiben](anamnese.md)
 
 <a id="sun"></a>
 
@@ -162,7 +162,7 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 
 [gesund.bund.de · Nummern für den Notfall](https://gesund.bund.de/notfallnummern) (Quellsprache de)
 
-[Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
+[Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
 
 ## Weiterlesen
 
@@ -207,3 +207,9 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 [Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
 
 [Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](kombination.md)
+
+[Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
+
+[Anamnese vor der Kosmetik: Welche Informationen privat bleiben](anamnese.md)
+
+[Wie eine Fachperson einen Vorschlag erklärt: Praxis am Gespräch prüfen](praxis.md)

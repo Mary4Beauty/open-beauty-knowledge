@@ -2,7 +2,7 @@
 
 Eine Bewertung kann beschreiben, wie ein Besuch verlief. Sie zeigt weder die Häufigkeit eines Ergebnisses noch die Qualifikation oder das Risiko eines Verfahrens. Nutzen Sie konkrete Beschreibungen als Fragen für die Beratung.
 
-bewertungen · de · 0.9.0
+bewertungen · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -57,3 +57,7 @@ Wenn mehrere Berichte einen unerwarteten Zusatzschritt nennen, fragen Sie vor de
 [Kleine Studien und seltene Nebenwirkungen: Was null Fälle bedeuten](stichprobe.md)
 
 [Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](studie.md)
+
+[Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis](kosten.md)
+
+[Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)

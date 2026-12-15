@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.9.0
+wege · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -88,6 +88,14 @@ Start with what the study tested and how it was compared. Check the images or me
 
 [Reading a study abstract: what was actually tested?](studie.md)
 
+<a id="choose-and-follow-up"></a>
+
+## If you are choosing a studio or have a follow-up question
+
+Check qualifications, hygiene and total price. Prepare any confidential information and clarify consent for the exact steps. Agree on a contact route and aftercare before you leave.
+
+[Education, training and professional status: checking credentials before a procedure](qualifikation.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -165,3 +173,15 @@ Start with what the study tested and how it was compared. Check the images or me
 [“Clinically tested” on cosmetics: what details are missing?](klinisch.md)
 
 [Checking a source: does the link actually support the claim?](quellen.md)
+
+[Education, training and professional status: checking credentials before a procedure](qualifikation.md)
+
+[Studio hygiene: questions about the workspace and consumables](studiohygiene.md)
+
+[Health questions before a facial: which details should stay private?](anamnese.md)
+
+[Making an informed choice: consent before the session and the right to stop](einwilligung.md)
+
+[After a facial: agreeing whom to contact about aftercare](kontakt.md)
+
+[Getting a second opinion when recommendations conflict](zweitmeinung.md)

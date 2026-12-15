@@ -2,7 +2,7 @@
 
 Trennen Sie den Zeitraum der Behandlung, den Messzeitpunkt und die Zeit, in der ein Ergebnis nach dem Ende der Behandlung beobachtet wurde. „Nach sechs Monaten“ kann in verschiedenen Studien Verschiedenes meinen.
 
-dauer · de · 0.9.0
+dauer · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,5 @@ Wenn für einen Termin ein Ergebnis aus einer Kursstudie genannt wird, fragen Si
 [Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
 
 [Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein](termin.md)
+
+[Einzeltermin oder Paket: entscheiden, ob weitere Sitzungen sinnvoll sind](paket.md)

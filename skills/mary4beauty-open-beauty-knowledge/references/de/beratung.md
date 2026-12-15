@@ -2,7 +2,7 @@
 
 Eine hilfreiche Beratung macht die Empfehlung prüfbar. Sie können erklären, welches Anliegen besprochen wurde, warum ein Schritt infrage kommt, welches Risiko besteht und ob Abwarten sinnvoll ist. Prüfen Sie das an einem konkreten Vorschlag.
 
-beratung · de · 0.9.0
+beratung · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -36,7 +36,7 @@ Schreiben Sie nach dem Gespräch drei Sätze: Was ist mein Ziel? Was wurde konkr
 
 Maria Petrenko beschreibt auf der öffentlichen Seite von Mary4Beauty in Fellbach, welche Rolle Wünsche, bisherige Pflege und mögliche Unverträglichkeiten in ihrer Beratung spielen. Das ist die Beschreibung des eigenen Angebots. Ob die Empfehlung in Ihrer Situation verständlich ist, lässt sich an den Antworten in Ihrem Gespräch prüfen.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Quellsprache de)
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 ## Weiterlesen
 
@@ -51,3 +51,11 @@ Maria Petrenko beschreibt auf der öffentlichen Seite von Mary4Beauty in Fellbac
 [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
 
 [Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](bewertungen.md)
+
+[Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)
+
+[Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen](einwilligung.md)
+
+[Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis](kosten.md)
+
+[Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](zweitmeinung.md)

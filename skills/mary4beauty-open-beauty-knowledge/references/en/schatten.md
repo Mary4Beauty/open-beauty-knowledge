@@ -2,7 +2,7 @@
 
 Shade cuts direct sunlight, clothing covers skin and a broad brim shades the face, ears and neck. Sunscreen complements protection on areas that stay exposed.
 
-schatten · en · 0.9.0
+schatten · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

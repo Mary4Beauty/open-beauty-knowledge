@@ -2,7 +2,7 @@
 
 Compare the area treated, what touches the skin and the objective. Targeting selected spots by hand and treating a wider area with a device can raise different aftercare questions.
 
-reinigungsvergleich · en · 0.9.0
+reinigungsvergleich · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,7 @@ For a few spots on the chin, ask, “Which would you work on today, and what sho
 [Aquafacial Basic and Premium: what the added steps change](varianten.md)
 
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+[How a practitioner explains a proposal: what to look for in the consultation](praxis.md)
+
+[Studio hygiene: questions about the workspace and consumables](studiohygiene.md)

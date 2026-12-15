@@ -2,7 +2,7 @@
 
 Compare the same area with similar distance, angle, lighting and expression. Check when the pictures were taken, whether they were edited and whether the examples are selected cases.
 
-fotos · en · 0.9.0
+fotos · en · 0.10.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

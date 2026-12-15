@@ -2,7 +2,7 @@
 
 „Ausfallzeit“ kann sichtbare Zeichen, eine Pause von bestimmten Aktivitäten oder die Abheilphase meinen. Fragen Sie, welcher Zeitraum für den konkreten Behandlungsschritt gemeint ist.
 
-ausfallzeit · de · 0.9.0
+ausfallzeit · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -65,3 +65,5 @@ Fragen Sie, welche Beschwerden anfangs vorkommen können und woran Sie eine Vers
 [Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte](laseripl.md)
 
 [Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+[Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)

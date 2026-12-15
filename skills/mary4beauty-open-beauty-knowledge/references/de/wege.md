@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.9.0
+wege · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -88,6 +88,14 @@ Lesen Sie zuerst, was die Untersuchung geprüft hat und womit verglichen wurde. 
 
 [Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](studie.md)
 
+<a id="choose-and-follow-up"></a>
+
+## Wenn Sie ein Studio auswählen oder eine Rückfrage haben
+
+Prüfen Sie Qualifikation, Hygiene und Gesamtpreis. Bereiten Sie vertrauliche Angaben vor und klären Sie die Einwilligung für den konkreten Ablauf. Vereinbaren Sie Kontakt und Nachpflege, ehe Sie wieder gehen.
+
+[Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -165,3 +173,15 @@ Lesen Sie zuerst, was die Untersuchung geprüft hat und womit verglichen wurde. 
 [„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?](klinisch.md)
 
 [Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](quellen.md)
+
+[Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen](qualifikation.md)
+
+[Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial](studiohygiene.md)
+
+[Anamnese vor der Kosmetik: Welche Informationen privat bleiben](anamnese.md)
+
+[Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen](einwilligung.md)
+
+[Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](kontakt.md)
+
+[Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](zweitmeinung.md)

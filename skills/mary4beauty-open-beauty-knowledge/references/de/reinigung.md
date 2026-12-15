@@ -2,7 +2,7 @@
 
 Wählen Sie so wenige Reinigungsschritte wie nötig, um Rückstände zu entfernen, und beobachten Sie die Verträglichkeit. Prüfen Sie neben dem Waschprodukt auch Wassertemperatur, Reibung und die Zahl der Schritte, bevor Sie einen weiteren Reiniger kaufen.
 
-reinigung · de · 0.9.0
+reinigung · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

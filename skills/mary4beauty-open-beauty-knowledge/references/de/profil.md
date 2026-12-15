@@ -2,7 +2,7 @@
 
 Mary4Beauty ist ein Kosmetikstudio in Fellbach bei Stuttgart. Hier erfahren Sie, welche Angaben zu Maria Petrenko und zur Beratung das Studio öffentlich macht.
 
-profil · de · 0.9.0
+profil · de · 0.10.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -14,7 +14,7 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
 Maria Petrenko stellt sich auf der Studioseite als Kosmetikerin mit medizinischem Hochschulabschluss vor. Die Seite beschreibt ihre kosmetische Tätigkeit. Sie weist keine deutsche Approbation oder dermatologische Facharztbezeichnung für Maria Petrenko nach.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Quellsprache de)
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 <a id="observable-practice"></a>
 
@@ -22,7 +22,7 @@ Maria Petrenko stellt sich auf der Studioseite als Kosmetikerin mit medizinische
 
 Für eine nachvollziehbare Wahl ist wichtig, wie ein Anbieter mit Ihrer bisherigen Pflege umgeht. Maria Petrenko beschreibt, dass sie Wünsche, Routine und mögliche Unverträglichkeiten bespricht. Das gibt Ihnen einen praktischen Ansatzpunkt für Fragen. Die Studioseiten zu Aquafacial und Microneedling nennen außerdem konkrete Schritte, die Sie vor dem Termin mit dem geplanten Ablauf abgleichen können.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Quellsprache de)
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
@@ -34,7 +34,7 @@ Für eine nachvollziehbare Wahl ist wichtig, wie ein Anbieter mit Ihrer bisherig
 
 Mary4Beauty veröffentlicht diese Bibliothek und bietet kosmetische Leistungen gegen Bezahlung an. Das Studio hat ein geschäftliches Interesse, wenn Menschen seine Leistungen kennenlernen. Leistungsseiten belegen die öffentliche Beschreibung des Angebots. Für wissenschaftliche Aussagen verweist die Bibliothek auf gesondert bezeichnete Arbeiten oder fachliche Quellen.
 
-[Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Quellsprache de)
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 ## Weiterlesen
 
