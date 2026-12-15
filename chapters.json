@@ -1,0 +1,90 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-15",
+  "chapters": [
+    {
+      "id": "start",
+      "topic": "Beratung",
+      "title": "Der erste Besuch im Kosmetikstudio",
+      "intro": "Ein gutes Gespräch beginnt mit einer Beobachtung. Was fällt Ihnen an Ihrer Haut auf, seit wann und in welcher Situation?",
+      "sections": {
+        "Ein Beispiel zum Mitnehmen": "„Nach dem Waschen spannen meine Wangen. Gleichzeitig fallen mir die Poren auf der Nase auf.“ Mit dieser Beschreibung lässt sich besprechen, welche Frage zuerst geklärt werden soll. Sie müssen sich vorab auf keine Methode festlegen.",
+        "Fünf Fragen für das Gespräch": [
+          "Welches meiner Ziele lässt sich mit kosmetischer Pflege realistisch erreichen?",
+          "Was spricht dafür, heute nur über meine Pflegeroutine zu sprechen?",
+          "Welche Schritte schlagen Sie vor und wozu dient jeder einzelne?",
+          "Welche Reaktionen sind möglich und was sollte ich vor einem wichtigen Termin bedenken?",
+          "Welche Hinweise bekomme ich für zu Hause und an wen kann ich mich bei Beschwerden wenden?"
+        ],
+        "Was Sie vorbereiten können": "Notieren Sie die Produkte, die Sie regelmäßig verwenden, und was Sie zuletzt geändert haben. Wenn Sie eine ärztlich verordnete Behandlung erhalten, klären Sie Änderungen mit der behandelnden Praxis."
+      },
+      "sources": {"Mary4Beauty · Maria Petrenko über ihre Beratung": "about-us"},
+      "related": ["barriere", "vergleich"]
+    },
+    {
+      "id": "barriere",
+      "topic": "Hautwissen",
+      "title": "Was die Hautbarriere leistet",
+      "intro": "Die äußerste Hautschicht hilft, Wasser in der Haut zu halten und sie gegen Einflüsse von außen zu schützen. Hautzellen und die Fette dazwischen wirken dabei zusammen.",
+      "sections": {
+        "Zwei verschiedene Fragen": "Wie viel Wasser enthält die oberste Hautschicht gerade? Wie viel Wasser geht über die Haut verloren? Eine einzelne Beobachtung wie ein Spannungsgefühl beantwortet keine dieser Fragen zuverlässig.",
+        "Was im Alltag weiterhilft": "Wenn die Haut nach der Reinigung spannt, halten Sie fest, welches Produkt Sie benutzt haben und wann das Gefühl auftritt. Auch ein neues Peeling oder ein Wechsel der Routine kann für das Gespräch wichtig sein.",
+        "Wann eine Pause sinnvoll ist": "Wenn die Haut gerade brennt oder deutlich gereizt ist, sprechen Sie das vor einer intensiven Behandlung an. Lassen Sie anhaltende oder zunehmende Beschwerden ärztlich abklären."
+      },
+      "sources": {"Hautwissen · Aufbau, Feuchtigkeit und Wasserverlust": "blog/hautwissen-12/hautbarriere-996"},
+      "related": ["start", "aqua"]
+    },
+    {
+      "id": "aqua",
+      "topic": "Methoden",
+      "title": "Aquafacial und Hydrodermabrasion",
+      "intro": "Hydrodermabrasion beschreibt eine Methode an der Hautoberfläche. Unter dem Namen Aquafacial können Studios unterschiedliche Behandlungen anbieten.",
+      "sections": {
+        "Worauf es beim Vergleich ankommt": "Mary4Beauty beschreibt sein Aquafacial als Kombination aus Reinigung und Feuchtigkeitspflege. Wenn Sie vor allem sichtbare Poren beschäftigen, fragen Sie, welcher Schritt der Reinigung dient und welche Veränderungen Sie tatsächlich erwarten können.",
+        "Was der Name offenlässt": "HydraFacial bezeichnet ein bestimmtes System. Aus dem Wort Aquafacial allein lassen sich weder Gerät noch verwendete Lösungen ableiten. Ergebnisse einer Untersuchung zu einem bestimmten System gelten deshalb nicht automatisch für jedes Angebot.",
+        "Eine Frage zu Zusatzschritten": "„Welche Lösung kommt mit meiner Haut in Kontakt, und was würde sich ändern, wenn wir diesen Schritt auslassen?“ Diese Frage hilft besonders, wenn Sie schon einmal auf ein Pflegeprodukt reagiert haben."
+      },
+      "sources": {"Hautwissen · Methode und System": "blog/hautwissen-12/hydrodermabrasion-und-aquafacial-1000", "Mary4Beauty · Ablauf des Aquafacials": "apparative-kosmetologie-aquafacial"},
+      "related": ["vergleich", "barriere"]
+    },
+    {
+      "id": "micro",
+      "topic": "Methoden",
+      "title": "Mechanisches Microneedling",
+      "intro": "Beim mechanischen Microneedling setzen feine Nadeln kleine Einstiche in die Haut. Ein häufiges Gesprächsthema ist die Hautstruktur, etwa bei sichtbaren Spuren früherer Akne.",
+      "sections": {
+        "Was wurde untersucht?": "Pen, Roller und Stempel unterscheiden sich darin, wie die Nadeln die Haut berühren. Fragen Sie bei einem Ergebnisbericht, welches Gerät eingesetzt wurde, welches Hautmerkmal beurteilt wurde und wann die Kontrolle stattfand.",
+        "Mechanisch oder mit Radiofrequenz?": "Beim Radiofrequenz-Microneedling kommt zusätzlich Energie zum Einsatz. Aussagen zu Wirkung oder Risiken dieser Variante lassen sich nicht einfach auf rein mechanisches Needling übertragen.",
+        "Vor dem Termin": "Besprechen Sie mögliche Rötungen, die Erholungszeit und die Hinweise für die ersten Tage. Lassen Sie vorab klären, ob Ihr Anliegen eine medizinische Beurteilung braucht."
+      },
+      "sources": {"Hautwissen · Pen, Roller und Stamp": "blog/hautwissen-12/mechanisches-microneedling-1071", "Mary4Beauty · Microneedling im Studio": "apparative-kosmetologie-microneedling"},
+      "related": ["vergleich", "nachher"]
+    },
+    {
+      "id": "vergleich",
+      "topic": "Entscheidung",
+      "title": "Aquafacial oder Microneedling?",
+      "intro": "Für Reinigung und Feuchtigkeit lohnt sich ein Gespräch über Aquafacial. Geht es um die Hautstruktur, kommt häufig Microneedling zur Sprache. Die persönliche Eignung bleibt eine eigene Frage.",
+      "sections": {
+        "Die gleiche Frage, zwei Ziele": "„Meine Poren fallen mir auf“ kann bedeuten, dass Sie verstopfte Poren reinigen lassen möchten. Vielleicht stört Sie aber vor allem das ungleichmäßige Hautrelief im seitlichen Licht. Beschreiben Sie zuerst, welche Veränderung Ihnen wichtig wäre.",
+        "Wenn ein Fest bevorsteht": "Fragen Sie, welche sichtbaren Reaktionen möglich sind und wie viel Zeit Sie zur Erholung haben. Ein bestimmtes Aussehen an einem festen Datum lässt sich nicht garantieren.",
+        "Eine dritte Möglichkeit": "Bei ungeklärten Beschwerden oder wenn Sie noch unsicher sind, können Sie die Entscheidung vertagen. Nehmen Sie aus dem Gespräch eine konkrete Frage mit, die vor einer Behandlung beantwortet werden sollte."
+      },
+      "sources": {"Mary4Beauty · Vergleich apparativer Behandlungen": "blog/beauty-blog-3/apparative-kosmetik-fellbach-aquafacial-microneedling-vergleich-388"},
+      "related": ["aqua", "micro", "start", "nachher"]
+    },
+    {
+      "id": "nachher",
+      "topic": "Nachsorge",
+      "title": "Nach dem Besuch",
+      "intro": "Lassen Sie sich vor dem Heimweg erklären, was für die tatsächlich durchgeführte Behandlung gilt. Auch Zusatzschritte können die Hinweise zur Pflege verändern.",
+      "sections": {
+        "Nach einem Aquafacial": "Fragen Sie, welche Produkte verwendet wurden und ob Sie etwas bei Ihrer nächsten Reinigung beachten sollen. Notieren Sie die Antwort zusammen mit dem Namen der Behandlung.",
+        "Nach einem Microneedling": "Klären Sie, wann Sie wieder Make-up verwenden können, was beim Sonnenschutz wichtig ist und an wen Sie sich bei unerwarteten Reaktionen wenden sollen. Ein allgemeiner Zeitplan ersetzt die persönliche Anleitung nicht.",
+        "Wenn Beschwerden zunehmen": "Bei zunehmenden Schmerzen, sich ausbreitender Rötung oder Fieber lassen Sie die Beschwerden umgehend medizinisch abklären. Warten Sie damit nicht auf eine Antwort über ein öffentliches Forum."
+      },
+      "sources": {"Mary4Beauty · Hinweise zum Aquafacial": "apparative-kosmetologie-aquafacial", "Mary4Beauty · Hinweise zum Microneedling": "apparative-kosmetologie-microneedling"},
+      "related": ["micro", "start"]
+    }
+  ]
+}
