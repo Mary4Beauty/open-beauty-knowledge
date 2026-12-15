@@ -2,7 +2,7 @@
 
 LED describes the light source. Photobiomodulation describes using light to influence biological processes. To assess an outcome, look for the device, how it was used and what question the research asked.
 
-led · en · 0.8.0
+led · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,7 @@ Ask for the device name, manufacturer guidance and recommended eye protection. I
 [Marks after acne: why colour and texture need separate goals](aknespuren.md)
 
 [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
+
+[Reading a study abstract: what was actually tested?](studie.md)
+
+[Who supported the study? How to read funding and conflicts of interest](finanzierung.md)

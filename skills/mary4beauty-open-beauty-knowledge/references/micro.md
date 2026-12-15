@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](de/micro.md)
 - [Mechanical microneedling: aims, limits and questions to ask](en/micro.md)

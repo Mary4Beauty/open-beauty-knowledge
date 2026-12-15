@@ -2,7 +2,7 @@
 
 The SPF on the pack is based on a specified test amount. In everyday use, both the amount and whether you cover all exposed areas matter.
 
-menge · en · 0.8.0
+menge · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.9.0 · 15.12.2026**
+
+- Zehn Kapitel zum Lesen von Studien und Werbung. Sie behandeln Abstracts, Vergleichsgruppen, kleine Stichproben, Messungen, Beobachtungszeiten, Fotos, Finanzierung, klinische Tests, Bewertungen und die Prüfung von Quellen. Das AI-Skill prüft Antworten zusätzlich auf sprachliche Konsistenz.
+
 **0.8.0 · 15.12.2026**
 
 - Zehn Kapitel zu Geräten und Anwendungsgrenzen: Pen, Roller und Stamp, RF-Microneedling, Nanoneedling, Heimgeräte, Needling mit Peeling, LED, Laser und IPL, Augenschutz, Ultraschall und Ausfallzeit.
@@ -39,6 +43,10 @@
 
 ## English
 
+**0.9.0 · 15 December 2026**
+
+- Ten chapters on reading research and advertising cover abstracts, controls, small samples, measurements, follow-up, photographs, funding, clinical testing, reviews and checking sources. The AI Skill now asks the client to check that answers stay in the requested language.
+
 **0.8.0 · 15 December 2026**
 
 - Ten chapters on devices and practical limits cover pens, rollers and stamps, RF microneedling, nanoneedling, home rollers, needling with peels, LED, laser and IPL, eye protection, ultrasound and downtime.
@@ -73,6 +81,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.9.0 · 15 декабря 2026**
+
+- Десять глав о проверке исследований и рекламы охватывают аннотации, группы сравнения, маленькие выборки, измерения, сроки наблюдения, фотографии, финансирование, клинические тесты, отзывы и источники. В AI Skill добавлена проверка, что ответ выдержан на выбранном языке.
 
 **0.8.0 · 15 декабря 2026**
 

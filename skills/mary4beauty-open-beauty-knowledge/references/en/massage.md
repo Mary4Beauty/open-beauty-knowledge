@@ -2,7 +2,7 @@
 
 Facial massage may feel relaxing. Short-term measures of skin blood flow or contour apply to the technique tested and the specific period of observation.
 
-massage · en · 0.8.0
+massage · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

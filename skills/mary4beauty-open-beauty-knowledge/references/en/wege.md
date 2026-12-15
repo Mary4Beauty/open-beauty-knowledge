@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.8.0
+wege · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -80,6 +80,14 @@ For needling, start with the device comparison, then check whether radiofrequenc
 
 [Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
 
+<a id="reading-evidence"></a>
+
+## If you want to check a claim
+
+Start with what the study tested and how it was compared. Check the images or measurements, then trace any advertising claim or review to the evidence it actually offers.
+
+[Reading a study abstract: what was actually tested?](studie.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -147,3 +155,13 @@ For needling, start with the device comparison, then check whether radiofrequenc
 [LED and photobiomodulation: reading wavelengths and study goals](led.md)
 
 [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
+
+[Reading a study abstract: what was actually tested?](studie.md)
+
+[Why a comparison group matters: an example with a skincare formula](kontrolle.md)
+
+[Before-and-after photos: are the images comparable?](fotos.md)
+
+[“Clinically tested” on cosmetics: what details are missing?](klinisch.md)
+
+[Checking a source: does the link actually support the claim?](quellen.md)

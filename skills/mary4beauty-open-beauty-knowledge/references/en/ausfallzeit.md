@@ -2,7 +2,7 @@
 
 “Downtime” can mean visible signs, a pause from certain activities or the healing period. Ask which interval applies to the actual treatment step.
 
-ausfallzeit · en · 0.8.0
+ausfallzeit · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

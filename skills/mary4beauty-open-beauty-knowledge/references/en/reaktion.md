@@ -2,7 +2,7 @@
 
 Seek medical advice if symptoms after a cosmetic treatment get worse, spread or are much stronger than you were told to expect. For breathing difficulties or another life-threatening sign in Germany, call 112 immediately.
 
-reaktion · en · 0.8.0
+reaktion · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -55,3 +55,5 @@ If you do not know a product's exact name, say so. Medical staff can ask for mor
 [Mechanical and RF microneedling: why the risks differ](rf.md)
 
 [Eye protection in light procedures: what to establish before starting](augen.md)
+
+[Small studies and rare side effects: what zero events means](stichprobe.md)

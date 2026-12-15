@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Warum die Haut gleichzeitig glänzen und spannen kann](de/talg.md)
 - [Why skin can look shiny and feel tight at the same time](en/talg.md)

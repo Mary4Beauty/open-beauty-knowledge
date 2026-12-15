@@ -2,7 +2,7 @@
 
 First identify the area, how long it has been visible and whether it is changing. Have a new, unusual or changing mark medically assessed before trying to lighten it.
 
-pigment · en · 0.8.0
+pigment · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

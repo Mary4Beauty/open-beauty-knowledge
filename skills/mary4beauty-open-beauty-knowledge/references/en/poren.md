@@ -2,7 +2,7 @@
 
 Side lighting casts shadows around shallow depressions and raised areas. More even light may make the same skin look smoother. For a useful comparison, keep the lighting, distance and area of skin consistent.
 
-poren · en · 0.8.0
+poren · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,7 @@ If comparing skincare, first say whether you hope to see less shine, fewer visib
 [Evening cleansing without overloading your skin](reinigung.md)
 
 [Removing make-up and water-resistant sunscreen: when a second step helps](abschminken.md)
+
+[Before-and-after photos: are the images comparable?](fotos.md)
+
+[Instrument readings, photos and skin feel: what does each show?](messung.md)

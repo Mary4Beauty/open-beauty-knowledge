@@ -2,7 +2,7 @@
 
 Beim Aquafacial werden Reinigung, ein Schritt mit Vakuum und anschließende Pflege kombiniert. Welche Produkte und Zusatzschritte dazugehören, hängt von der gebuchten Variante ab. Lassen Sie sich die Abfolge und die Nachpflege für Ihren Termin erklären.
 
-aqua · de · 0.8.0
+aqua · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -71,3 +71,7 @@ Eine kleine Untersuchung mit einem Gerät begründet keine pauschale Pause für 
 [Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
 
 [Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
+
+[Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](studie.md)
+
+[Ein Termin oder eine Serie: Wie man Studienzeiten richtig liest](dauer.md)

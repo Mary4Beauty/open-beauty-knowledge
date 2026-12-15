@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.8.0
+wege · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -80,6 +80,14 @@ Lesen Sie für Needling zuerst den Gerätevergleich. Prüfen Sie dann, ob Radiof
 
 [Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
 
+<a id="reading-evidence"></a>
+
+## Wenn Sie ein Versprechen prüfen
+
+Lesen Sie zuerst, was die Untersuchung geprüft hat und womit verglichen wurde. Prüfen Sie dann die Bilder oder Messgrößen. Für Werbeaussagen und Bewertungen hilft der Abgleich mit der konkreten Quelle.
+
+[Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](studie.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -147,3 +155,13 @@ Lesen Sie für Needling zuerst den Gerätevergleich. Prüfen Sie dann, ob Radiof
 [LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](led.md)
 
 [Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
+
+[Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](studie.md)
+
+[Warum eine Vergleichsgruppe zählt: Beispiel mit einer Pflegeformel](kontrolle.md)
+
+[Vorher-Nachher-Fotos prüfen: Sind die Bilder wirklich vergleichbar?](fotos.md)
+
+[„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?](klinisch.md)
+
+[Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](quellen.md)

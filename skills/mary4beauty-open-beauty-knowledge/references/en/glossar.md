@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.8.0
+glossar · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

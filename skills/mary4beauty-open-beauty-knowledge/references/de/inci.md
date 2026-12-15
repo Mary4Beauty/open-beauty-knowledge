@@ -2,7 +2,7 @@
 
 Mit der Zutatenliste können Sie einen Stoffnamen finden und zwei Packungen grob vergleichen. Sie zeigt meist keine genauen Konzentrationen, kein vollständiges Herstellungsverfahren und keine gemessene Wirkung des fertigen Produkts. Beginnen Sie deshalb mit einer konkreten Frage.
 
-inci · de · 0.8.0
+inci · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,7 @@ Suchen Sie bei Bedarf zuerst einen Stoff, den Sie vermeiden sollen. Wenn Sie zwe
 [Glycerin: Was Wasserbindung in der Hornschicht bedeutet](glycerin.md)
 
 [Creme, Emulsion oder Gel: Welche Textur passt zu Ihrer Routine?](creme.md)
+
+[„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?](klinisch.md)
+
+[Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](quellen.md)

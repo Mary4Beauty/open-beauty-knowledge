@@ -2,7 +2,7 @@
 
 Ceramide gehören zu den Lipiden der Hornschicht. In einem Pflegeprodukt sind sie Teil einer Rezeptur. Ein Versprechen zur Barriere lässt sich besser einordnen, wenn bekannt ist, welche Formel getestet wurde und welcher Messwert sich verändert hat.
 
-ceramide · de · 0.8.0
+ceramide · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

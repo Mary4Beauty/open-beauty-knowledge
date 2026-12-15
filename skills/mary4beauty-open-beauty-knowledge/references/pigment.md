@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten](de/pigment.md)
 - [Uneven skin tone: what to establish before trying brightening skincare](en/pigment.md)

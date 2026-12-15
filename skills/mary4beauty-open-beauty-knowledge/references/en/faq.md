@@ -2,7 +2,7 @@
 
 Short answers with a starting point for further reading.
 
-faq · en · 0.8.0
+faq · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

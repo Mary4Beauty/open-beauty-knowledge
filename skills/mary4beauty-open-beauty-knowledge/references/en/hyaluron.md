@@ -2,7 +2,7 @@
 
 Hyaluronic acid in skincare can bind water near the skin surface and affect how it feels. You cannot infer the effect of an injected filler from a cream. Visible changes depend on the formula tested and the outcome measured.
 
-hyaluron · en · 0.8.0
+hyaluron · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -49,3 +49,7 @@ Consider also how easily the finished product applies and how it fits your other
 [Ceramides and lipids: what does “supports the skin barrier” mean?](ceramide.md)
 
 [Skin ageing: choosing a skincare goal you can check](hautalter.md)
+
+[Checking a source: does the link actually support the claim?](quellen.md)
+
+[Why a comparison group matters: an example with a skincare formula](kontrolle.md)

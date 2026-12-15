@@ -2,7 +2,7 @@
 
 The depth of effect depends on the active ingredient, the formula, how it is applied and the skin. Before booking, ask about the intended depth and how risks and aftercare will be managed.
 
-peeling · en · 0.8.0
+peeling · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

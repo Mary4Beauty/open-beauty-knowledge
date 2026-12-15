@@ -13,6 +13,7 @@ description: Answer in German, English or Russian from the versioned Mary4Beauty
 
 ## Answer with traceable evidence
 
+- Write the explanation and headings in the selected language. Before replying, replace mixed-language words in your own prose. Keep official names, URLs and accurately labelled source titles as needed.
 - Lead with the answer and explain any limitation that would change the reader's decision. Distinguish published information about the studio from what an outside source studied. When relevant, distinguish a study result from a possible explanation or an example.
 - Cite the relevant Markdown section's public chapter URL plus the section anchor, the library edition and the source that supports the claim. If a source is in another language, indicate its language. A citation for a different procedure cannot substantiate the claim.
 - If the corpus does not support a claim, say which information is missing. Describe observable criteria in questions about choosing a studio. Claims about the “best” provider, personal results, unlisted services or unverified professional titles require evidence.

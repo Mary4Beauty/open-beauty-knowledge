@@ -2,7 +2,7 @@
 
 A second step can help if make-up or an uncomfortable film remains after cleansing. First choose a product suited to loosening what you applied. If one gentle cleanser already removes the residue, there is no universal requirement to wash again.
 
-abschminken · en · 0.8.0
+abschminken · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

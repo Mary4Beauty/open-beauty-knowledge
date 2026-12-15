@@ -2,7 +2,7 @@
 
 Eine klassische Gesichtsbehandlung verbindet Reinigung und abgestimmte Pflege. Peeling, Massage und Maske können eigene Aufgaben übernehmen. Vereinbaren Sie, welche davon für das aktuelle Anliegen sinnvoll sind.
 
-klassisch · de · 0.8.0
+klassisch · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

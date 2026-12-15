@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Mineralische und organische UV-Filter: welches Produkt passt?](de/filter.md)
 - [Mineral and organic UV filters: choosing a sunscreen that suits you](en/filter.md)

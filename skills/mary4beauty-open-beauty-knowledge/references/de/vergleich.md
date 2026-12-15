@@ -2,7 +2,7 @@
 
 Aquafacial ist ein Angebot zur oberflächlichen Reinigung und Pflege. Mechanisches Microneedling setzt kleine Einstiche und wurde unter anderem für vertiefte Aknenarben untersucht. Beginnen Sie bei Ihrem Ziel und prüfen Sie, ob eine Behandlung dafür überhaupt sinnvoll ist.
 
-vergleich · de · 0.8.0
+vergleich · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -53,3 +53,7 @@ Wenn Sie zu einem Angebot nur den Namen kennen, fragen Sie zuerst nach dem tats�
 [Hautbarriere verstehen: Wassergehalt und Wasserverlust](barriere.md)
 
 [Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind](aknespuren.md)
+
+[Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](quellen.md)
+
+[Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](bewertungen.md)

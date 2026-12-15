@@ -2,7 +2,7 @@
 
 Schatten verringert direkte Sonne, Kleidung deckt Haut ab und eine breite Krempe beschattet Gesicht, Ohren und Nacken. Sonnenschutzmittel ergänzt die offenen Stellen.
 
-schatten · de · 0.8.0
+schatten · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

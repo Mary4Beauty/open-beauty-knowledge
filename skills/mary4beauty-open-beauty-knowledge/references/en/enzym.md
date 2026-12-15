@@ -2,7 +2,7 @@
 
 An enzyme peel can use proteases to break down certain proteins. Mechanical exfoliation loosens surface cells through physical contact. The product, application and skin condition also affect the response.
 
-enzym · en · 0.8.0
+enzym · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

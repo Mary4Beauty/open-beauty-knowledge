@@ -2,7 +2,7 @@
 
 Talgfilamente gehören zur normalen Haut und helfen, Talg an die Oberfläche zu leiten. Mitesser sind verstopfte Haarfollikel. Weil beide als Punkte auffallen können, lohnt es sich, vor einer intensiveren Reinigung das Hautbild und das eigene Ziel genauer zu beschreiben.
 
-filamente · de · 0.8.0
+filamente · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

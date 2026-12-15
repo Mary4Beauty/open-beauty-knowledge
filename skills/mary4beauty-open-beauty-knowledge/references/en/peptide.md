@@ -2,7 +2,7 @@
 
 “Peptides” is a family name for short chains of amino acids. Any visible effect depends on the specific peptide, the formula and the outcome studied.
 
-peptide · en · 0.8.0
+peptide · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -55,3 +55,7 @@ Start with what you want to address. For tightness, the moisturising base is a s
 [Vitamin C skincare: compare the form, stability and packaging](vitaminc.md)
 
 [Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)
+
+[Why a comparison group matters: an example with a skincare formula](kontrolle.md)
+
+[“Clinically tested” on cosmetics: what details are missing?](klinisch.md)

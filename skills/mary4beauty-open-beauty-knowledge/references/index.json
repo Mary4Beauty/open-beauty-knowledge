@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "locales": [
     "de",
     "en",
@@ -3865,6 +3865,596 @@
         ]
       }
     },
+    "studie": {
+      "de": {
+        "file": "de/studie.md",
+        "title": "Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?",
+        "synonyms": [
+          "Studienzusammenfassung",
+          "Abstract",
+          "Endpunkt",
+          "Vergleichsgruppe",
+          "Konfidenzintervall",
+          "Studiendesign"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/studie/",
+        "sections": [
+          "read",
+          "example",
+          "precision",
+          "full"
+        ]
+      },
+      "en": {
+        "file": "en/studie.md",
+        "title": "Reading a study abstract: what was actually tested?",
+        "synonyms": [
+          "study abstract",
+          "outcome",
+          "control group",
+          "confidence interval",
+          "study design",
+          "participants"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/studie/",
+        "sections": [
+          "read",
+          "example",
+          "precision",
+          "full"
+        ]
+      },
+      "ru": {
+        "file": "ru/studie.md",
+        "title": "Как читать аннотацию: что именно проверяли в исследовании",
+        "synonyms": [
+          "аннотация исследования",
+          "абстракт",
+          "конечный показатель",
+          "группа сравнения",
+          "доверительный интервал",
+          "дизайн исследования"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/studie/",
+        "sections": [
+          "read",
+          "example",
+          "precision",
+          "full"
+        ]
+      }
+    },
+    "kontrolle": {
+      "de": {
+        "file": "de/kontrolle.md",
+        "title": "Warum eine Vergleichsgruppe zählt: Beispiel mit einer Pflegeformel",
+        "synonyms": [
+          "Vergleichsgruppe",
+          "Kontrollgruppe",
+          "Vehikelkontrolle",
+          "Serum",
+          "Split-Face",
+          "Placebo"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/kontrolle/",
+        "sections": [
+          "why",
+          "same-base",
+          "design",
+          "example"
+        ]
+      },
+      "en": {
+        "file": "en/kontrolle.md",
+        "title": "Why a comparison group matters: an example with a skincare formula",
+        "synonyms": [
+          "comparison group",
+          "control group",
+          "vehicle control",
+          "serum",
+          "split-face",
+          "placebo"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/kontrolle/",
+        "sections": [
+          "why",
+          "same-base",
+          "design",
+          "example"
+        ]
+      },
+      "ru": {
+        "file": "ru/kontrolle.md",
+        "title": "Зачем нужна группа сравнения: пример с формулой ухода",
+        "synonyms": [
+          "группа сравнения",
+          "контрольная группа",
+          "контроль с той же основой",
+          "сыворотка",
+          "половины лица",
+          "плацебо"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/kontrolle/",
+        "sections": [
+          "why",
+          "same-base",
+          "design",
+          "example"
+        ]
+      }
+    },
+    "stichprobe": {
+      "de": {
+        "file": "de/stichprobe.md",
+        "title": "Kleine Studien und seltene Nebenwirkungen: Was null Fälle bedeuten",
+        "synonyms": [
+          "kleine Stichprobe",
+          "seltene Nebenwirkungen",
+          "null Ereignisse",
+          "Sicherheit",
+          "Nenner",
+          "Dreierregel"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/stichprobe/",
+        "sections": [
+          "denominator",
+          "zero",
+          "follow-up",
+          "reports"
+        ]
+      },
+      "en": {
+        "file": "en/stichprobe.md",
+        "title": "Small studies and rare side effects: what zero events means",
+        "synonyms": [
+          "small sample",
+          "rare adverse events",
+          "zero events",
+          "safety",
+          "denominator",
+          "rule of three"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/stichprobe/",
+        "sections": [
+          "denominator",
+          "zero",
+          "follow-up",
+          "reports"
+        ]
+      },
+      "ru": {
+        "file": "ru/stichprobe.md",
+        "title": "Маленькая выборка и редкие побочные реакции: что означает ноль случаев",
+        "synonyms": [
+          "маленькая выборка",
+          "редкие нежелательные реакции",
+          "ноль случаев",
+          "безопасность",
+          "знаменатель",
+          "правило трёх"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/stichprobe/",
+        "sections": [
+          "denominator",
+          "zero",
+          "follow-up",
+          "reports"
+        ]
+      }
+    },
+    "messung": {
+      "de": {
+        "file": "de/messung.md",
+        "title": "Gerätemessung, Foto und Hautgefühl: Welche Frage beantwortet der Befund?",
+        "synonyms": [
+          "Gerätemessung",
+          "sichtbarer Effekt",
+          "Hautgefühl",
+          "Corneometer",
+          "TEWL",
+          "standardisierte Fotos"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/messung/",
+        "sections": [
+          "three",
+          "measure",
+          "visible",
+          "pair"
+        ]
+      },
+      "en": {
+        "file": "en/messung.md",
+        "title": "Instrument readings, photos and skin feel: what does each show?",
+        "synonyms": [
+          "instrument measurement",
+          "visible effect",
+          "skin feel",
+          "corneometer",
+          "TEWL",
+          "standardised photographs"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/messung/",
+        "sections": [
+          "three",
+          "measure",
+          "visible",
+          "pair"
+        ]
+      },
+      "ru": {
+        "file": "ru/messung.md",
+        "title": "Приборный замер, фото и ощущения: что показывает каждый результат",
+        "synonyms": [
+          "приборная оценка",
+          "видимое изменение",
+          "ощущения кожи",
+          "корнеометр",
+          "TEWL",
+          "стандартные фотографии"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/messung/",
+        "sections": [
+          "three",
+          "measure",
+          "visible",
+          "pair"
+        ]
+      }
+    },
+    "dauer": {
+      "de": {
+        "file": "de/dauer.md",
+        "title": "Ein Termin oder eine Serie: Wie man Studienzeiten richtig liest",
+        "synonyms": [
+          "ein Termin",
+          "Behandlungsserie",
+          "Beobachtungszeit",
+          "Nachbeobachtung",
+          "Studienzeitpunkt",
+          "Effekt nach Kurs"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/dauer/",
+        "sections": [
+          "timeline",
+          "example",
+          "lasting",
+          "service"
+        ]
+      },
+      "en": {
+        "file": "en/dauer.md",
+        "title": "One session or a course: how to read follow-up times",
+        "synonyms": [
+          "single session",
+          "course of treatment",
+          "observation period",
+          "follow-up",
+          "outcome timing",
+          "duration of effect"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/dauer/",
+        "sections": [
+          "timeline",
+          "example",
+          "lasting",
+          "service"
+        ]
+      },
+      "ru": {
+        "file": "ru/dauer.md",
+        "title": "Один сеанс или курс: как читать сроки в исследованиях",
+        "synonyms": [
+          "один сеанс",
+          "курс процедур",
+          "срок наблюдения",
+          "контрольный визит",
+          "момент измерения",
+          "длительность эффекта"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/dauer/",
+        "sections": [
+          "timeline",
+          "example",
+          "lasting",
+          "service"
+        ]
+      }
+    },
+    "fotos": {
+      "de": {
+        "file": "de/fotos.md",
+        "title": "Vorher-Nachher-Fotos prüfen: Sind die Bilder wirklich vergleichbar?",
+        "synonyms": [
+          "Vorher-Nachher-Fotos",
+          "Fotografievergleich",
+          "Beleuchtung",
+          "Abstand",
+          "Mimik",
+          "dokumentierter Verlauf"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/fotos/",
+        "sections": [
+          "distance",
+          "lighting",
+          "timing",
+          "consent"
+        ]
+      },
+      "en": {
+        "file": "en/fotos.md",
+        "title": "Before-and-after photos: are the images comparable?",
+        "synonyms": [
+          "before and after",
+          "photo comparison",
+          "lighting",
+          "camera distance",
+          "facial expression",
+          "documented change"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/fotos/",
+        "sections": [
+          "distance",
+          "lighting",
+          "timing",
+          "consent"
+        ]
+      },
+      "ru": {
+        "file": "ru/fotos.md",
+        "title": "Фото до и после: как проверить, сопоставимы ли кадры",
+        "synonyms": [
+          "фото до и после",
+          "сравнение снимков",
+          "освещение",
+          "расстояние до камеры",
+          "мимика",
+          "документирование изменений"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/fotos/",
+        "sections": [
+          "distance",
+          "lighting",
+          "timing",
+          "consent"
+        ]
+      }
+    },
+    "finanzierung": {
+      "de": {
+        "file": "de/finanzierung.md",
+        "title": "Wer hat die Studie unterstützt? Finanzierung und Interessenkonflikte lesen",
+        "synonyms": [
+          "Studienfinanzierung",
+          "Interessenkonflikt",
+          "Sponsorrolle",
+          "Sachleistung",
+          "Herstellerstudie",
+          "Offenlegung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/finanzierung/",
+        "sections": [
+          "support",
+          "role",
+          "example",
+          "reading"
+        ]
+      },
+      "en": {
+        "file": "en/finanzierung.md",
+        "title": "Who supported the study? How to read funding and conflicts of interest",
+        "synonyms": [
+          "research funding",
+          "conflict of interest",
+          "sponsor role",
+          "in-kind support",
+          "industry study",
+          "disclosure"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/finanzierung/",
+        "sections": [
+          "support",
+          "role",
+          "example",
+          "reading"
+        ]
+      },
+      "ru": {
+        "file": "ru/finanzierung.md",
+        "title": "Кто поддержал исследование: как читать сведения о финансировании и конфликтах интересов",
+        "synonyms": [
+          "финансирование исследования",
+          "конфликт интересов",
+          "роль спонсора",
+          "оборудование в пользование",
+          "исследование производителя",
+          "раскрытие сведений"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/finanzierung/",
+        "sections": [
+          "support",
+          "role",
+          "example",
+          "reading"
+        ]
+      }
+    },
+    "klinisch": {
+      "de": {
+        "file": "de/klinisch.md",
+        "title": "„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?",
+        "synonyms": [
+          "klinisch getestet",
+          "Kosmetikwerbung",
+          "Nachweis",
+          "Verträglichkeitstest",
+          "EU 655/2013",
+          "Werbeaussage"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/klinisch/",
+        "sections": [
+          "claim",
+          "sample",
+          "match",
+          "example"
+        ]
+      },
+      "en": {
+        "file": "en/klinisch.md",
+        "title": "“Clinically tested” on cosmetics: what details are missing?",
+        "synonyms": [
+          "clinically tested",
+          "cosmetic advertising",
+          "evidence",
+          "tolerability test",
+          "EU 655/2013",
+          "cosmetic claim"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/klinisch/",
+        "sections": [
+          "claim",
+          "sample",
+          "match",
+          "example"
+        ]
+      },
+      "ru": {
+        "file": "ru/klinisch.md",
+        "title": "«Клинически протестировано» на косметике: каких сведений не хватает",
+        "synonyms": [
+          "клинически протестировано",
+          "реклама косметики",
+          "доказательства",
+          "тест переносимости",
+          "ЕС 655/2013",
+          "косметические обещания"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/klinisch/",
+        "sections": [
+          "claim",
+          "sample",
+          "match",
+          "example"
+        ]
+      }
+    },
+    "bewertungen": {
+      "de": {
+        "file": "de/bewertungen.md",
+        "title": "Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen",
+        "synonyms": [
+          "Bewertungen",
+          "Rezensionen",
+          "Erfahrungsberichte",
+          "verifizierter Besuch",
+          "Sterne",
+          "Studioauswahl"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/bewertungen/",
+        "sections": [
+          "usable",
+          "selection",
+          "verification",
+          "exercise"
+        ]
+      },
+      "en": {
+        "file": "en/bewertungen.md",
+        "title": "Reviews of cosmetic services: how to use them when choosing",
+        "synonyms": [
+          "reviews",
+          "consumer reviews",
+          "testimonials",
+          "verified visit",
+          "star rating",
+          "choosing a studio"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/bewertungen/",
+        "sections": [
+          "usable",
+          "selection",
+          "verification",
+          "exercise"
+        ]
+      },
+      "ru": {
+        "file": "ru/bewertungen.md",
+        "title": "Отзывы о косметических услугах: как использовать их при выборе",
+        "synonyms": [
+          "отзывы",
+          "отзывы клиентов",
+          "личный опыт",
+          "подтверждённый визит",
+          "звёзды",
+          "выбор студии"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/bewertungen/",
+        "sections": [
+          "usable",
+          "selection",
+          "verification",
+          "exercise"
+        ]
+      }
+    },
+    "quellen": {
+      "de": {
+        "file": "de/quellen.md",
+        "title": "Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?",
+        "synonyms": [
+          "Quelle prüfen",
+          "Zitierprüfung",
+          "Primärstudie",
+          "Behauptung",
+          "Quellenangabe",
+          "Evidenz"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/quellen/",
+        "sections": [
+          "one-sentence",
+          "find",
+          "separate",
+          "rewrite"
+        ]
+      },
+      "en": {
+        "file": "en/quellen.md",
+        "title": "Checking a source: does the link actually support the claim?",
+        "synonyms": [
+          "source check",
+          "citation verification",
+          "primary study",
+          "claim",
+          "evidence",
+          "source attribution"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/quellen/",
+        "sections": [
+          "one-sentence",
+          "find",
+          "separate",
+          "rewrite"
+        ]
+      },
+      "ru": {
+        "file": "ru/quellen.md",
+        "title": "Как проверить источник: подтверждает ли ссылка обещание",
+        "synonyms": [
+          "проверка источника",
+          "проверка ссылок",
+          "первичное исследование",
+          "утверждение",
+          "доказательства",
+          "цитирование"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/quellen/",
+        "sections": [
+          "one-sentence",
+          "find",
+          "separate",
+          "rewrite"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -3964,7 +4554,8 @@
           "ingredients",
           "sun-and-seasons",
           "choose-facial",
-          "devices-and-recovery"
+          "devices-and-recovery",
+          "reading-evidence"
         ]
       },
       "en": {
@@ -3983,7 +4574,8 @@
           "ingredients",
           "sun-and-seasons",
           "choose-facial",
-          "devices-and-recovery"
+          "devices-and-recovery",
+          "reading-evidence"
         ]
       },
       "ru": {
@@ -4002,7 +4594,8 @@
           "ingredients",
           "sun-and-seasons",
           "choose-facial",
-          "devices-and-recovery"
+          "devices-and-recovery",
+          "reading-evidence"
         ]
       }
     },

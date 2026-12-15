@@ -2,7 +2,7 @@
 
 Laser and IPL sources emit light with different spectral properties. The choice depends on the goal, the device, the skin and the practitioner’s qualifications.
 
-laseripl · en · 0.8.0
+laseripl · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,5 @@ Section 5 NiSV governs qualifications for laser systems and intense light source
 [Before your appointment: record products and recent treatments](vorher.md)
 
 [How to recognise a useful cosmetic consultation](beratung.md)
+
+[Who supported the study? How to read funding and conflicts of interest](finanzierung.md)

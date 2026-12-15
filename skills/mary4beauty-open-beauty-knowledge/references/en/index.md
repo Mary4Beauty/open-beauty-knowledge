@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.8.0
+0.9.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -141,6 +141,26 @@
 - [Ultrasound in aesthetics: how to distinguish different uses](ultraschall.md)
 
 - [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
+
+- [Reading a study abstract: what was actually tested?](studie.md)
+
+- [Why a comparison group matters: an example with a skincare formula](kontrolle.md)
+
+- [Small studies and rare side effects: what zero events means](stichprobe.md)
+
+- [Instrument readings, photos and skin feel: what does each show?](messung.md)
+
+- [One session or a course: how to read follow-up times](dauer.md)
+
+- [Before-and-after photos: are the images comparable?](fotos.md)
+
+- [Who supported the study? How to read funding and conflicts of interest](finanzierung.md)
+
+- [“Clinically tested” on cosmetics: what details are missing?](klinisch.md)
+
+- [Reviews of cosmetic services: how to use them when choosing](bewertungen.md)
+
+- [Checking a source: does the link actually support the claim?](quellen.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

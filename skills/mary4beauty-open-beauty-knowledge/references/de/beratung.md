@@ -2,7 +2,7 @@
 
 Eine hilfreiche Beratung macht die Empfehlung prüfbar. Sie können erklären, welches Anliegen besprochen wurde, warum ein Schritt infrage kommt, welches Risiko besteht und ob Abwarten sinnvoll ist. Prüfen Sie das an einem konkreten Vorschlag.
 
-beratung · de · 0.8.0
+beratung · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -49,3 +49,5 @@ Maria Petrenko beschreibt auf der öffentlichen Seite von Mary4Beauty in Fellbac
 [Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)
 
 [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
+
+[Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](bewertungen.md)

@@ -2,7 +2,7 @@
 
 Bei Melasma wurden bestimmte getönte Formeln mit Eisenoxiden untersucht. Der Effekt auf die untersuchte Pigmentierung lässt sich aus einem Farbton oder einer LSF-Zahl allein nicht ablesen.
 
-licht · de · 0.8.0
+licht · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

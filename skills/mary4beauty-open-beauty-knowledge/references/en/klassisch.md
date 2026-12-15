@@ -2,7 +2,7 @@
 
 A classic facial combines cleansing with selected skincare. Exfoliation, massage and a mask can serve different purposes. Agree on which steps fit your current goal.
 
-klassisch · en · 0.8.0
+klassisch · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

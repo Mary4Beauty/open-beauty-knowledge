@@ -2,7 +2,7 @@
 
 Seitliches Licht hebt kleine Vertiefungen und Erhebungen durch Schatten hervor. Gleichmäßigeres Licht kann dieselbe Haut glatter erscheinen lassen. Für einen brauchbaren Vergleich sollten Beleuchtung, Abstand und Hautregion gleich bleiben.
 
-poren · de · 0.8.0
+poren · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -65,3 +65,7 @@ Wenn Sie Pflege vergleichen möchten, beschreiben Sie zuerst, ob Sie weniger Gla
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
 [Make-up und wasserfesten Sonnenschutz entfernen: Wann ein zweiter Schritt hilft](abschminken.md)
+
+[Vorher-Nachher-Fotos prüfen: Sind die Bilder wirklich vergleichbar?](fotos.md)
+
+[Gerätemessung, Foto und Hautgefühl: Welche Frage beantwortet der Befund?](messung.md)

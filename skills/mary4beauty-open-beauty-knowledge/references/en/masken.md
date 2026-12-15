@@ -2,7 +2,7 @@
 
 Cooling, reduced tightness and a glossy product film can all be noticed just after application. A later comparison helps you judge which effects persist.
 
-masken · en · 0.8.0
+masken · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ Compare feel and appearance immediately, later the same day and after your usual
 [Glycerin: what binding water in the stratum corneum means](glycerin.md)
 
 [Fragrance and essential oils: reading a cosmetics label](duft.md)
+
+[Instrument readings, photos and skin feel: what does each show?](messung.md)

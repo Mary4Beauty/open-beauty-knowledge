@@ -2,7 +2,7 @@
 
 „Ausfallzeit“ kann sichtbare Zeichen, eine Pause von bestimmten Aktivitäten oder die Abheilphase meinen. Fragen Sie, welcher Zeitraum für den konkreten Behandlungsschritt gemeint ist.
 
-ausfallzeit · de · 0.8.0
+ausfallzeit · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

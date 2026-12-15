@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](de/klassisch.md)
 - [A classic facial: what each step is there to do](en/klassisch.md)

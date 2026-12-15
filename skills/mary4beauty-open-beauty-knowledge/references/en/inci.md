@@ -2,7 +2,7 @@
 
 An ingredient list lets you look up a name and make a broad comparison between packages. It usually does not show exact concentrations, the full manufacturing process or measured effects of the finished product. Start with a specific question.
 
-inci · en · 0.8.0
+inci · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,7 @@ If relevant, start by checking for any substance you were advised to avoid. When
 [Glycerin: what binding water in the stratum corneum means](glycerin.md)
 
 [Cream, emulsion or gel: choosing a texture for your routine](creme.md)
+
+[“Clinically tested” on cosmetics: what details are missing?](klinisch.md)
+
+[Checking a source: does the link actually support the claim?](quellen.md)

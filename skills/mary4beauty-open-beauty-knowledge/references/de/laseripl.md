@@ -2,7 +2,7 @@
 
 Ein Laser und eine IPL-Lichtquelle geben Licht mit unterschiedlichen spektralen Eigenschaften ab. Die Wahl hängt vom Ziel, vom Gerät, von der Haut und von der Qualifikation der behandelnden Person ab.
 
-laseripl · de · 0.8.0
+laseripl · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,5 @@ Für Lasereinrichtungen und intensive Lichtquellen regelt § 5 NiSV die erforder
 [Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
 
 [Woran Sie eine hilfreiche kosmetische Beratung erkennen](beratung.md)
+
+[Wer hat die Studie unterstützt? Finanzierung und Interessenkonflikte lesen](finanzierung.md)

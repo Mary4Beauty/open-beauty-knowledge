@@ -2,7 +2,7 @@
 
 „Peptide“ bezeichnet eine Gruppe kurzer Aminosäureketten. Ob ein Produkt sichtbare Veränderungen bewirkt, hängt vom konkreten Peptid, der Formulierung und der untersuchten Zielgröße ab.
 
-peptide · de · 0.8.0
+peptide · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -55,3 +55,7 @@ Beginnen Sie mit dem Anliegen. Für Spannungsgefühl ist die Grundlage einer Feu
 [Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](vitaminc.md)
 
 [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
+
+[Warum eine Vergleichsgruppe zählt: Beispiel mit einer Pflegeformel](kontrolle.md)
+
+[„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?](klinisch.md)

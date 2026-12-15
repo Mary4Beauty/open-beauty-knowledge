@@ -2,7 +2,7 @@
 
 Choose by the area of skin, the feel you want and how you use the product. A gel may spread easily and a cream may feel richer. The label alone tells you little about how the whole formula will suit you.
 
-creme · en · 0.8.0
+creme · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

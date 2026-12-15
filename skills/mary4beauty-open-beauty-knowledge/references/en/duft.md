@@ -2,7 +2,7 @@
 
 “Parfum” can refer to a fragrance blend. Under EU rules, certain fragrance allergens also appear under their own names in the ingredients list.
 
-duft · en · 0.8.0
+duft · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

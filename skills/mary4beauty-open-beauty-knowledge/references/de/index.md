@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.8.0
+0.9.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -141,6 +141,26 @@
 - [Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden](ultraschall.md)
 
 - [Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
+
+- [Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](studie.md)
+
+- [Warum eine Vergleichsgruppe zählt: Beispiel mit einer Pflegeformel](kontrolle.md)
+
+- [Kleine Studien und seltene Nebenwirkungen: Was null Fälle bedeuten](stichprobe.md)
+
+- [Gerätemessung, Foto und Hautgefühl: Welche Frage beantwortet der Befund?](messung.md)
+
+- [Ein Termin oder eine Serie: Wie man Studienzeiten richtig liest](dauer.md)
+
+- [Vorher-Nachher-Fotos prüfen: Sind die Bilder wirklich vergleichbar?](fotos.md)
+
+- [Wer hat die Studie unterstützt? Finanzierung und Interessenkonflikte lesen](finanzierung.md)
+
+- [„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?](klinisch.md)
+
+- [Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen](bewertungen.md)
+
+- [Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](quellen.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

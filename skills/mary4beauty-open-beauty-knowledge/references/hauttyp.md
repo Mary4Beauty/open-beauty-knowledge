@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](de/hauttyp.md)
 - [Skin type or current skin condition? A simple observation diary](en/hauttyp.md)

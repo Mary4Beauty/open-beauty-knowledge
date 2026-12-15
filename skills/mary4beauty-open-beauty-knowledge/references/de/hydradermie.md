@@ -2,7 +2,7 @@
 
 Guinot beschreibt Hydradermie Lift als kosmetischen Ablauf mit elektrischer Muskelstimulation. Für Aussagen über eine sichtbare und anhaltende Veränderung braucht es Daten zur angebotenen Variante und einen passenden Messzeitpunkt.
 
-hydradermie · de · 0.8.0
+hydradermie · de · 0.9.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

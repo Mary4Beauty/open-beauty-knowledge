@@ -2,7 +2,7 @@
 
 Before booking, ask what you might see or feel after the specific procedure and how much uncertainty you can accept. If the event leaves little flexibility, consider a consultation or a later appointment.
 
-termin · en · 0.8.0
+termin · en · 0.9.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

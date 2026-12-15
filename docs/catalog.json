@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "date": "2026-12-15",
   "categories": {
     "consultation": {
@@ -51,6 +51,11 @@
       "de": "Geräte und Anwendungsgrenzen",
       "en": "Devices and practical limits",
       "ru": "Аппаратные методы и границы применения"
+    },
+    "evidence": {
+      "de": "Studien und Werbeaussagen",
+      "en": "Research and advertising claims",
+      "ru": "Исследования и рекламные заявления"
     }
   },
   "chapters": [
@@ -514,7 +519,9 @@
         "aha",
         "hydro",
         "varianten",
-        "reinigungsvergleich"
+        "reinigungsvergleich",
+        "studie",
+        "dauer"
       ],
       "locales": {
         "de": {
@@ -748,7 +755,9 @@
         "nano",
         "heim",
         "kombination",
-        "ausfallzeit"
+        "ausfallzeit",
+        "studie",
+        "dauer"
       ],
       "role": "editorial",
       "locales": {
@@ -1008,7 +1017,9 @@
         "micro",
         "termin",
         "barriere",
-        "aknespuren"
+        "aknespuren",
+        "quellen",
+        "bewertungen"
       ],
       "role": "editorial",
       "locales": {
@@ -1460,7 +1471,8 @@
         "vorher",
         "vergleich",
         "klassisch",
-        "hydradermie"
+        "hydradermie",
+        "bewertungen"
       ],
       "role": "editorial",
       "locales": {
@@ -2055,7 +2067,8 @@
         "termin",
         "duft",
         "rf",
-        "augen"
+        "augen",
+        "stichprobe"
       ],
       "role": "editorial",
       "locales": {
@@ -2525,7 +2538,8 @@
         "schichten",
         "glycerin",
         "hyaluron",
-        "masken"
+        "masken",
+        "messung"
       ],
       "role": "editorial",
       "locales": {
@@ -2773,7 +2787,9 @@
         "aqua",
         "hautalter",
         "reinigung",
-        "abschminken"
+        "abschminken",
+        "fotos",
+        "messung"
       ],
       "role": "editorial",
       "locales": {
@@ -4447,7 +4463,9 @@
         "hydradermie",
         "massage",
         "ultraschall",
-        "led"
+        "led",
+        "fotos",
+        "dauer"
       ],
       "role": "editorial",
       "locales": {
@@ -6884,7 +6902,9 @@
         "duft",
         "niacinamid",
         "glycerin",
-        "creme"
+        "creme",
+        "klinisch",
+        "quellen"
       ],
       "role": "editorial",
       "locales": {
@@ -7356,7 +7376,9 @@
         "glycerin",
         "creme",
         "ceramide",
-        "hautalter"
+        "hautalter",
+        "quellen",
+        "kontrolle"
       ],
       "role": "editorial",
       "locales": {
@@ -8985,7 +9007,9 @@
         "creme",
         "retinol",
         "vitaminc",
-        "hydradermie"
+        "hydradermie",
+        "kontrolle",
+        "klinisch"
       ],
       "role": "editorial",
       "locales": {
@@ -13680,7 +13704,8 @@
         "creme",
         "feuchte",
         "glycerin",
-        "duft"
+        "duft",
+        "messung"
       ],
       "role": "editorial",
       "locales": {
@@ -14708,7 +14733,8 @@
         "ausfallzeit",
         "reaktion",
         "beratung",
-        "ultraschall"
+        "ultraschall",
+        "stichprobe"
       ],
       "role": "editorial",
       "locales": {
@@ -15764,7 +15790,9 @@
         "varianten",
         "hautalter",
         "aknespuren",
-        "ausfallzeit"
+        "ausfallzeit",
+        "studie",
+        "finanzierung"
       ],
       "role": "editorial",
       "locales": {
@@ -16029,7 +16057,8 @@
         "ausfallzeit",
         "pigment",
         "vorher",
-        "beratung"
+        "beratung",
+        "finanzierung"
       ],
       "role": "editorial",
       "locales": {
@@ -17131,6 +17160,2470 @@
         }
       },
       "reviewed": "2026-12-15"
+    },
+    {
+      "id": "studie",
+      "category": "evidence",
+      "sections": [
+        "read",
+        "example",
+        "precision",
+        "full"
+      ],
+      "related": [
+        "kontrolle",
+        "stichprobe",
+        "messung",
+        "dauer",
+        "quellen",
+        "micro"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?",
+          "summary": "Lesen Sie zuerst, wer teilgenommen hat, welches Verfahren geprüft wurde, womit es verglichen wurde und wann die Forschenden das Ergebnis gemessen haben. Erst danach lässt sich die Schlussfolgerung einordnen.",
+          "synonyms": [
+            "Studienzusammenfassung",
+            "Abstract",
+            "Endpunkt",
+            "Vergleichsgruppe",
+            "Konfidenzintervall",
+            "Studiendesign"
+          ],
+          "sections": [
+            {
+              "id": "read",
+              "heading": "Welche vier Angaben gehören auf meinen Notizzettel?",
+              "paragraphs": [
+                "Notieren Sie die Teilnehmenden, das Verfahren, die Vergleichsbedingung und den wichtigsten Messwert mit seinem Zeitpunkt. Auf „Dabei wurde die Haut verbessert“ folgen dadurch konkrete Fragen: Welche Hautveränderung, wie bewertet und nach wie langer Zeit? Ein gut berichtetes Abstract beantwortet mehr davon als ein Werbetext, aber manche Details finden Sie erst im vollständigen Artikel."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Wie sieht das bei einer Narbenstudie aus?",
+              "paragraphs": [
+                "Alam und Kollegen untersuchten Erwachsene mit Aknenarben beidseits im Gesicht. Sie verglichen eine genadelte Gesichtshälfte mit der Kontrollseite und ließen standardisierte Fotos durch verblindete Auswertende beurteilen. Die Auswertung bezog sich auf Narben und schloss Kontrollen nach drei und sechs Monaten ein. Damit können Sie einordnen, warum der Befund weder die Wirkung eines einzelnen Termins noch die Veränderung einer flachen Verfärbung schätzt."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "precision",
+              "heading": "Was lerne ich aus einer Zahl im Ergebnis?",
+              "paragraphs": [
+                "Suchen Sie zuerst die Skala und die Richtung. Ein sinkender Narbenwert steht in dieser Studie für eine günstigere Beurteilung. Prüfen Sie danach, ob der Unterschied eine Veränderung zum Ausgangswert innerhalb einer Gruppe oder einen direkten Gruppenvergleich beschreibt. Ein Konfidenzintervall zeigt, wie ungenau eine Schätzung sein kann. Die Überschrift „signifikant“ sagt für sich nicht, wie groß der geschätzte Nutzen im Alltag ist."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "full",
+              "heading": "Womit ergänze ich die Zusammenfassung?",
+              "paragraphs": [
+                "Sehen Sie im Volltext nach, wie viele Personen aufgenommen und wie viele ausgewertet wurden, welche Reaktionen erfasst wurden und ob die Forschenden Finanzierung oder Interessenkonflikte angeben. Falls die Zusammenfassung die Fragestellung nicht abdeckt, behalten Sie diese Lücke in Ihrer eigenen Zusammenfassung bei. Ein Beispiel für eine präzise Notiz lautet: „Gemessen wurde die Veränderung eines Narbenwerts nach einer Behandlungsserie bei den untersuchten Erwachsenen.“"
+              ],
+              "citations": [
+                "details",
+                "alam"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting randomised trials"
+            },
+            "details": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Explanation and abstract reporting"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Randomized trial of needling for acne scars"
+            }
+          }
+        },
+        "en": {
+          "title": "Reading a study abstract: what was actually tested?",
+          "summary": "Start with who took part, what was tested, what it was compared with and when the researchers measured the outcome. Use those details to interpret the conclusion.",
+          "synonyms": [
+            "study abstract",
+            "outcome",
+            "control group",
+            "confidence interval",
+            "study design",
+            "participants"
+          ],
+          "sections": [
+            {
+              "id": "read",
+              "heading": "What four details should I write down?",
+              "paragraphs": [
+                "Record the participants, the procedure, the comparison condition and the main outcome with its timing. When a claim says the skin improved, these notes turn it into concrete questions. What skin feature, judged how and after how long? A well-reported abstract answers more of those questions than promotional copy. Some details still require the full paper."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "How does that look in a scar study?",
+              "paragraphs": [
+                "Alam and colleagues studied adults with acne scars on both sides of their face. They compared a needled side with a control side and had blinded assessors judge standardised photographs. The assessment focused on scars and included follow-up at three and six months. That tells you why the result cannot estimate the effect of one session or the change in a flat mark."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "precision",
+              "heading": "What can a number in the results show?",
+              "paragraphs": [
+                "First, identify the scale and the direction. A lower scar score in this study meant a more favourable assessment. Check whether the reported difference describes change from baseline within one group or a direct comparison between groups. A confidence interval shows the uncertainty around the estimate. The word “significant” cannot tell you how large the estimated benefit would be in everyday life."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "full",
+              "heading": "What does the full paper add?",
+              "paragraphs": [
+                "Look up how many participants were enrolled and analysed, which adverse reactions were collected and whether funding or conflicts are disclosed. If the abstract leaves a relevant question unanswered, keep that gap visible in your own summary. A precise note might read, “The study measured a change in scar score after a course of treatment in the adults studied.”"
+              ],
+              "citations": [
+                "details",
+                "alam"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting randomised trials"
+            },
+            "details": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Explanation and abstract reporting"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Randomized trial of needling for acne scars"
+            }
+          }
+        },
+        "ru": {
+          "title": "Как читать аннотацию: что именно проверяли в исследовании",
+          "summary": "Сначала выясните, кто участвовал, что проверяли, с чем сравнивали и когда измерили результат. Эти сведения помогают оценить вывод авторов.",
+          "synonyms": [
+            "аннотация исследования",
+            "абстракт",
+            "конечный показатель",
+            "группа сравнения",
+            "доверительный интервал",
+            "дизайн исследования"
+          ],
+          "sections": [
+            {
+              "id": "read",
+              "heading": "Какие четыре пункта выписать?",
+              "paragraphs": [
+                "Запишите участников, процедуру, условия сравнения и главный показатель со временем его измерения. После слов «состояние кожи улучшилось» можно задать точные вопросы. Какой признак менялся, как его оценивали и через какое время? Хорошая аннотация отвечает на большее число вопросов, чем реклама. Некоторые детали появляются только в полной статье."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Как это выглядит в исследовании рубцов?",
+              "paragraphs": [
+                "Алам и коллеги изучали взрослых с рубцами после акне на обеих сторонах лица. Они сравнили сторону с микронидлингом и контрольную сторону, а стандартные фото оценивали специалисты, которые не знали распределения. Изучали рубцы и включили контроль через три и шесть месяцев. Отсюда видно, почему результат не позволяет рассчитать действие одного сеанса или изменение плоского пятна."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "precision",
+              "heading": "Что можно узнать из числа в результатах?",
+              "paragraphs": [
+                "Сначала уточните шкалу и направление изменения. В этой работе снижение балла рубцов означало более благоприятную оценку. Затем посмотрите, описывает ли указанная разница изменение от начала внутри одной группы или прямое сравнение групп. Доверительный интервал показывает неопределённость оценки. Слово «значимо» само по себе не говорит, насколько велик результат для повседневной жизни."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "full",
+              "heading": "Что добавить из полной статьи?",
+              "paragraphs": [
+                "Проверьте, сколько человек набрали и сколько вошло в анализ, какие нежелательные реакции отслеживали и указаны ли финансирование и конфликты интересов. Если аннотация оставляет важный для вас вопрос открытым, сохраните этот пробел и в своём выводе. Пример точной записи: «У участвовавших взрослых измерили изменение балла рубцов после серии процедур»."
+              ],
+              "citations": [
+                "details",
+                "alam"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting randomised trials"
+            },
+            "details": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Explanation and abstract reporting"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Randomized trial of needling for acne scars"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "kontrolle",
+      "category": "evidence",
+      "sections": [
+        "why",
+        "same-base",
+        "design",
+        "example"
+      ],
+      "related": [
+        "studie",
+        "peptide",
+        "hyaluron",
+        "messung",
+        "dauer",
+        "klinisch"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Warum eine Vergleichsgruppe zählt: Beispiel mit einer Pflegeformel",
+          "summary": "Eine Vergleichsgruppe zeigt, wie sich das Ergebnis ohne den geprüften Zusatz oder unter einer anderen Anwendung entwickelt. Für ein Peptid in einem Serum wäre eine möglichst gleiche Grundlage ein sinnvoller Vergleich.",
+          "synonyms": [
+            "Vergleichsgruppe",
+            "Kontrollgruppe",
+            "Vehikelkontrolle",
+            "Serum",
+            "Split-Face",
+            "Placebo"
+          ],
+          "sections": [
+            {
+              "id": "why",
+              "heading": "Was kann sich auch ohne den Zusatz verändern?",
+              "paragraphs": [
+                "Haut kann sich durch Wetter, den weiteren Pflegeablauf und den Feuchtigkeitsfilm der neuen Formel anders anfühlen. Auch Erwartungen können die eigene Bewertung beeinflussen. Wer vor und nach einem neuen Serum nur die behandelte Haut beurteilt, kann eine Veränderung beschreiben. Aus diesem Vorher-Nachher-Vergleich lässt sich der Anteil eines einzelnen Inhaltsstoffs nur schwer ableiten."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "same-base",
+              "heading": "Wie sieht ein Vergleich mit gleicher Grundlage aus?",
+              "paragraphs": [
+                "Robinson und Kollegen prüften in zwölf Wochen eine Feuchtigkeitspflege und dieselbe Grundlage mit Palmitoyl-Pentapeptid. Die jeweilige Formulierung wurde einer Gesichtshälfte zufällig zugewiesen. So lässt sich fragen, ob die Formel mit Zusatz unter diesen Bedingungen einen Unterschied gegenüber der Basis zeigte. Sie können dieses Prinzip auf die Frage nach einem Serum übertragen, sofern Sie auch dort eine passend vergleichbare Grundlage finden."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "design",
+              "heading": "Was leistet derselbe Mensch auf beiden Seiten?",
+              "paragraphs": [
+                "In einem Split-Face-Design teilen beide Seiten viele persönliche Merkmale, etwa Alter oder dieselbe allgemeine Routine. Die zufällige Zuweisung hilft, systematische Unterschiede zwischen links und rechts zu verringern. Die Verblindung hilft, Erwartungen bei der Bewertung zu begrenzen. Auch dann zählen die Details: Können Teilnehmende die Formeln am Geruch erkennen? Wurde die Anwendung der beiden Produkte verwechselt? Wie und wann wurde der Unterschied gemessen?"
+              ],
+              "citations": [
+                "consort",
+                "trial"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Wie lese ich „besser als Kontrolle“?",
+              "paragraphs": [
+                "Lesen Sie nach, woraus die Kontrolle bestand. „Besser als keine Anwendung“ bedeutet etwas anderes als „besser als dieselbe Grundlage“. Die Peptidstudie verglich zwei Pflegeformeln und die sichtbare Faltenbeurteilung. Daraus lässt sich weder der Vorteil jedes Serums mit Peptiden noch dessen Effekt auf einen ganz anderen Messwert ableiten."
+              ],
+              "citations": [
+                "trial",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Explanation and elaboration"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base"
+            }
+          }
+        },
+        "en": {
+          "title": "Why a comparison group matters: an example with a skincare formula",
+          "summary": "A comparison group shows how results develop without the tested ingredient or under a different routine. When testing a peptide in a serum, a closely matched base is a useful comparison.",
+          "synonyms": [
+            "comparison group",
+            "control group",
+            "vehicle control",
+            "serum",
+            "split-face",
+            "placebo"
+          ],
+          "sections": [
+            {
+              "id": "why",
+              "heading": "What might change without the added ingredient?",
+              "paragraphs": [
+                "Weather, the rest of the routine and the film from a new formula can all affect how skin feels. Expectations may also affect self-assessment. Looking at treated skin before and after a new serum can document a change. That comparison makes it difficult to attribute the change to one ingredient."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "same-base",
+              "heading": "What does a comparison with the same base look like?",
+              "paragraphs": [
+                "Over twelve weeks Robinson and colleagues tested a moisturiser and the same base with added palmitoyl pentapeptide. One formulation was randomly assigned to each side of the face. This allowed the researchers to ask whether the formula with the added ingredient differed from the base under the study conditions. The same principle can be used to assess a serum if there is a properly matched base to compare it with."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "design",
+              "heading": "What does using both sides of the same face help with?",
+              "paragraphs": [
+                "In a split-face study, age and the general skincare routine are shared across both sides. Random assignment helps reduce systematic differences between left and right. Blinding helps limit the influence of expectations on assessment. Details still matter. Could participants recognise a formula by its smell? Were the products sometimes applied to the wrong side? How and when was any difference measured?"
+              ],
+              "citations": [
+                "consort",
+                "trial"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "How should I read “better than control”?",
+              "paragraphs": [
+                "Find out what the control condition was. Better than no treatment and better than the same base make different claims. The peptide study compared two moisturisers and assessed visible wrinkles. Those findings cannot establish an advantage for every peptide serum or its effect on a different outcome."
+              ],
+              "citations": [
+                "trial",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Explanation and elaboration"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base"
+            }
+          }
+        },
+        "ru": {
+          "title": "Зачем нужна группа сравнения: пример с формулой ухода",
+          "summary": "Группа сравнения показывает, что происходило без исследуемой добавки или при другом применении. Для проверки пептида в сыворотке подходящим сравнением может быть максимально похожая основа.",
+          "synonyms": [
+            "группа сравнения",
+            "контрольная группа",
+            "контроль с той же основой",
+            "сыворотка",
+            "половины лица",
+            "плацебо"
+          ],
+          "sections": [
+            {
+              "id": "why",
+              "heading": "Что может измениться и без добавки?",
+              "paragraphs": [
+                "На ощущения кожи влияют погода, остальные этапы ухода и покрытие от новой формулы. На собственную оценку могут влиять ожидания. Сравнение обработанной кожи до и после новой сыворотки позволяет описать изменение. По такому сравнению трудно определить вклад одного ингредиента."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "same-base",
+              "heading": "Как сравнивают одинаковую основу?",
+              "paragraphs": [
+                "Робинсон и коллеги в течение двенадцати недель проверяли увлажняющее средство и ту же основу с добавленным пальмитоилпентапептидом. Средства распределяли по половинам лица случайным образом. Так можно было оценить, отличалось ли средство с добавкой от основы в условиях исследования. Этот подход можно использовать и для сыворотки, если есть подходящая основа для сравнения."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "design",
+              "heading": "Что даёт сравнение двух половин одного лица?",
+              "paragraphs": [
+                "У обеих сторон совпадают многие личные особенности, например возраст и общий уход. Случайное распределение помогает уменьшить влияние систематических различий между левой и правой сторонами. Ослепление уменьшает влияние ожиданий на оценку. Детали всё равно важны. Могли ли участники узнать средство по запаху? Не перепутали ли половины при нанесении? Как и когда измеряли разницу?"
+              ],
+              "citations": [
+                "consort",
+                "trial"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Как читать «лучше контроля»?",
+              "paragraphs": [
+                "Узнайте, что было контролем. «Лучше, чем без средства» и «лучше, чем та же основа» — разные утверждения. В исследовании пептида сравнивали два увлажняющих состава и видимые морщины. По этим данным нельзя сделать вывод о преимуществах любой пептидной сыворотки или её действии на другой показатель."
+              ],
+              "citations": [
+                "trial",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Explanation and elaboration"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "stichprobe",
+      "category": "evidence",
+      "sections": [
+        "denominator",
+        "zero",
+        "follow-up",
+        "reports"
+      ],
+      "related": [
+        "studie",
+        "kontrolle",
+        "dauer",
+        "rf",
+        "reaktion",
+        "quellen"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Kleine Studien und seltene Nebenwirkungen: Was null Fälle bedeuten",
+          "summary": "Keine beobachtete Nebenwirkung in einer kleinen Gruppe ist kein Beleg dafür, dass sie nie auftritt. Entscheidend sind die Zahl der beobachteten Personen, die Dauer und die Erfassung des konkreten Ereignisses.",
+          "synonyms": [
+            "kleine Stichprobe",
+            "seltene Nebenwirkungen",
+            "null Ereignisse",
+            "Sicherheit",
+            "Nenner",
+            "Dreierregel"
+          ],
+          "sections": [
+            {
+              "id": "denominator",
+              "heading": "Welche Zahl steht unter dem Bruchstrich?",
+              "paragraphs": [
+                "Unterscheiden Sie, wie viele Menschen eingeladen, behandelt und ausgewertet wurden. Bei einer Studie mit mehreren Terminen gibt es mehr Sitzungen als Personen. Derselbe Mensch kann nach mehreren Sitzungen Beschwerden haben. Fragen Sie deshalb, ob die Autoren Menschen mit Nebenwirkungen oder Ereignisse pro Sitzung zählen und wie viele Beobachtungen für die jeweilige Zahl verfügbar waren."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "zero",
+              "heading": "Wie lässt sich ein Nullereignis einordnen?",
+              "paragraphs": [
+                "Stellen Sie sich eine Studie vor, in der 30 Personen unabhängig beobachtet wurden und ein bestimmtes Ereignis kein einziges Mal auftrat. Unter einem einfachen statistischen Modell liegt die obere einseitige 95-%-Grenze für die unbekannte Häufigkeit bei rund 9,5 %. Die Faustregel von Hanley und Lippman-Hand ergibt näherungsweise drei geteilt durch 30, also 10 %. Die Zahl ist eine Grenze für die Unsicherheit im Rechenbeispiel. Sie ist keine gemessene Komplikationsrate und keine Prognose für einen Kosmetiktermin."
+              ],
+              "citations": [
+                "hanley"
+              ]
+            },
+            {
+              "id": "follow-up",
+              "heading": "Wann ist die Zahl weniger aussagekräftig?",
+              "paragraphs": [
+                "Wenn eine Studie nur nach unmittelbarem Brennen fragt, ist sie kaum geeignet, eine spätere Pigmentveränderung zu erfassen. Wenn einige Teilnehmende nicht zur Kontrolle erscheinen, prüfen Sie, wie die Autorinnen und Autoren mit fehlenden Angaben umgehen. „Keine Ereignisse gemeldet“ ist auch abhängig davon, ob die Forschenden gezielt nach bestimmten Beschwerden fragten oder nur spontane Angaben aufnahmen."
+              ],
+              "citations": [
+                "consort",
+                "hanley"
+              ]
+            },
+            {
+              "id": "reports",
+              "heading": "Wie ergänzen Sicherheitsmeldungen das Bild?",
+              "paragraphs": [
+                "Meldedaten können auf Komplikationen aufmerksam machen, die in kleinen Studien nicht auftraten. Bei spontanen Berichten fehlt häufig die Zahl aller Anwendungen, und nicht jede Reaktion wird gemeldet. Die Beschreibung der Fälle und eine kontrollierte Erhebung mit bekanntem Nenner beantworten verschiedene Fragen. Suchen Sie nach beiden, bevor Sie eine pauschale Sicherheitsbehauptung übernehmen."
+              ],
+              "citations": [
+                "reports",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Participants, harms and reporting"
+            },
+            "hanley": {
+              "url": "https://jamanetwork.com/journals/jama/article-abstract/385438",
+              "language": "en",
+              "label": "Hanley and Lippman-Hand · Interpreting zero events"
+            },
+            "reports": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42430734/",
+              "language": "en",
+              "label": "Analysis of RF microneedling reports from the FDA MAUDE database"
+            }
+          }
+        },
+        "en": {
+          "title": "Small studies and rare side effects: what zero events means",
+          "summary": "A small group with no observed side effects cannot establish that an event never occurs. The number of people observed, length of follow-up and method for collecting that event all matter.",
+          "synonyms": [
+            "small sample",
+            "rare adverse events",
+            "zero events",
+            "safety",
+            "denominator",
+            "rule of three"
+          ],
+          "sections": [
+            {
+              "id": "denominator",
+              "heading": "What is the denominator?",
+              "paragraphs": [
+                "Distinguish between people invited, treated and analysed. In a study with repeat visits, there are more sessions than people. One person may have symptoms after several sessions. Check whether the authors counted people with side effects or events per session, and how many observations were available for the figure."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "zero",
+              "heading": "How can a study with no events be interpreted?",
+              "paragraphs": [
+                "Imagine 30 people were independently observed and a particular event was never seen. Under a simple statistical model, the upper one-sided 95% confidence limit for the unknown frequency is about 9.5%. The Hanley and Lippman-Hand rule gives roughly three divided by 30, or 10%. That number expresses uncertainty in the example. It is neither an observed complication rate nor a prediction for a skincare appointment."
+              ],
+              "citations": [
+                "hanley"
+              ]
+            },
+            {
+              "id": "follow-up",
+              "heading": "When does the figure tell you even less?",
+              "paragraphs": [
+                "A study asking only about immediate stinging is poorly placed to detect a later pigment change. If some participants miss follow-up, check how the researchers handled missing information. “No events reported” also depends on whether the team actively asked about symptoms or collected only spontaneous reports."
+              ],
+              "citations": [
+                "consort",
+                "hanley"
+              ]
+            },
+            {
+              "id": "reports",
+              "heading": "What do safety reports add?",
+              "paragraphs": [
+                "Reports can draw attention to complications that did not occur in small studies. With spontaneous reports, the number of all procedures is often unknown, and some reactions will never be reported. Case descriptions and a controlled study with a known denominator answer different questions. Look for both before accepting a general claim about safety."
+              ],
+              "citations": [
+                "reports",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Participants, harms and reporting"
+            },
+            "hanley": {
+              "url": "https://jamanetwork.com/journals/jama/article-abstract/385438",
+              "language": "en",
+              "label": "Hanley and Lippman-Hand · Interpreting zero events"
+            },
+            "reports": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42430734/",
+              "language": "en",
+              "label": "Analysis of RF microneedling reports from the FDA MAUDE database"
+            }
+          }
+        },
+        "ru": {
+          "title": "Маленькая выборка и редкие побочные реакции: что означает ноль случаев",
+          "summary": "Отсутствие наблюдавшейся реакции в маленькой группе не доказывает, что она невозможна. Важны число людей, срок наблюдения и способ регистрации конкретного события.",
+          "synonyms": [
+            "маленькая выборка",
+            "редкие нежелательные реакции",
+            "ноль случаев",
+            "безопасность",
+            "знаменатель",
+            "правило трёх"
+          ],
+          "sections": [
+            {
+              "id": "denominator",
+              "heading": "Какое число стоит в знаменателе?",
+              "paragraphs": [
+                "Различайте число приглашённых, прошедших процедуру и вошедших в анализ. Если визитов было несколько, сеансов больше, чем людей. Один участник может испытывать симптомы после нескольких визитов. Проверьте, считали ли авторы людей с реакциями или события на сеанс и для скольких наблюдений были доступны сведения."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "zero",
+              "heading": "Как читать результат «ноль событий»?",
+              "paragraphs": [
+                "Представьте, что за 30 людьми наблюдали независимо и определённого события не встретили ни разу. В простой статистической модели верхняя односторонняя 95-процентная граница неизвестной частоты составляет примерно 9,5 %. Приближённое правило Хэнли и Липпман-Хэнд даёт три, делённое на 30, то есть 10 %. Это граница неопределённости в расчётном примере, а не измеренная частота осложнений или прогноз для визита."
+              ],
+              "citations": [
+                "hanley"
+              ]
+            },
+            {
+              "id": "follow-up",
+              "heading": "Когда число говорит ещё меньше?",
+              "paragraphs": [
+                "Если в работе спрашивают только о жжении сразу после сеанса, она плохо подходит для выявления поздних изменений пигментации. Если часть людей не явилась на контроль, проверьте, как авторы учли пропущенные сведения. Формулировка «случаев не сообщалось» зависит и от того, спрашивали ли о симптомах целенаправленно или записывали только спонтанные сообщения."
+              ],
+              "citations": [
+                "consort",
+                "hanley"
+              ]
+            },
+            {
+              "id": "reports",
+              "heading": "Что добавляют сообщения об осложнениях?",
+              "paragraphs": [
+                "Они могут обратить внимание на осложнения, которых не встретили в маленьких исследованиях. При спонтанных сообщениях часто неизвестно общее число процедур, а часть реакций вообще не регистрируется. Описания случаев и контролируемое наблюдение с известным знаменателем отвечают на разные вопросы. Ищите оба источника, прежде чем соглашаться с общим заявлением о безопасности."
+              ],
+              "citations": [
+                "reports",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Participants, harms and reporting"
+            },
+            "hanley": {
+              "url": "https://jamanetwork.com/journals/jama/article-abstract/385438",
+              "language": "en",
+              "label": "Hanley and Lippman-Hand · Interpreting zero events"
+            },
+            "reports": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42430734/",
+              "language": "en",
+              "label": "Analysis of RF microneedling reports from the FDA MAUDE database"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "messung",
+      "category": "evidence",
+      "sections": [
+        "three",
+        "measure",
+        "visible",
+        "pair"
+      ],
+      "related": [
+        "studie",
+        "fotos",
+        "dauer",
+        "feuchte",
+        "masken",
+        "hyaluron",
+        "hautalter"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Gerätemessung, Foto und Hautgefühl: Welche Frage beantwortet der Befund?",
+          "summary": "Ein Messgerät kann eine Änderung erfassen, die man nicht sofort sieht. Fotos und das persönliche Hautgefühl beantworten jeweils andere Fragen. Ein gutes Ergebnis benennt Messgröße und Zeitpunkt.",
+          "synonyms": [
+            "Gerätemessung",
+            "sichtbarer Effekt",
+            "Hautgefühl",
+            "Corneometer",
+            "TEWL",
+            "standardisierte Fotos"
+          ],
+          "sections": [
+            {
+              "id": "three",
+              "heading": "Drei Beobachtungen nach derselben Behandlung",
+              "paragraphs": [
+                "Nach einer Maske kann jemand weniger Spannungsgefühl berichten, ein Foto kann mehr Glanz zeigen und ein Messgerät kann einen höheren Feuchtigkeitswert anzeigen. Diese Beobachtungen können gleichzeitig vorkommen und beschreiben Verschiedenes. Wenn eine Aussage „verbessert die Haut“ lautet, schreiben Sie ausdrücklich dazu, um welche Beobachtung es ging."
+              ],
+              "citations": [
+                "consort",
+                "mask"
+              ]
+            },
+            {
+              "id": "measure",
+              "heading": "Was heißt „instrumentell gemessen“?",
+              "paragraphs": [
+                "Messmethoden für Hornschichtfeuchte und transepidermalen Wasserverlust erfassen unterschiedliche Größen. Bei dem einen Verfahren geht es um einen Feuchtigkeitswert der Oberfläche, beim anderen um den Wasserfluss durch die Haut. In Studien zu Masken oder Hyaluronprodukten werden solche Messungen zu festgelegten Zeitpunkten vorgenommen. Daraus können Forschende eine Änderung unter ihren Bedingungen beschreiben. Die Messung belegt für sich weder eine sichtbare Wirkung noch deren Dauer."
+              ],
+              "citations": [
+                "mask",
+                "hyaluron"
+              ]
+            },
+            {
+              "id": "visible",
+              "heading": "Wann ist ein Foto ein brauchbarer Endpunkt?",
+              "paragraphs": [
+                "Standardisierte Fotos können zeigen, wie sich sichtbare Aknenarben entwickeln. In einer Studie wurden sie durch Personen beurteilt, denen die Zuweisung nicht bekannt war. Bildwinkel, Licht und Mimik können den Eindruck der Oberfläche verändern. Wenn Forschende einen visuellen Unterschied beanspruchen, suchen Sie nach vergleichbaren Aufnahmen und einer erläuterten Bewertungsskala."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "pair",
+              "heading": "Wie bringe ich die Befunde zusammen?",
+              "paragraphs": [
+                "Formulieren Sie pro Ergebnis eine eigene Notiz: „Spannungsgefühl nach dem Auftrag“, „Feuchtigkeitswert zum Messzeitpunkt“ und „sichtbare Veränderung im Foto“. Wenn Sie in erster Linie Komfort suchen, ist die eigene Empfindung relevant. Wenn eine länger sichtbare Änderung versprochen wird, brauchen Sie einen passenden visuellen Vergleich nach ausreichend Zeit. Ein Befund kann den anderen ergänzen, selbst wenn sie in verschiedener Richtung ausfallen."
+              ],
+              "citations": [
+                "mask",
+                "alam"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes and measurement"
+            },
+            "mask": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38951050/",
+              "language": "en",
+              "label": "Short-term skin reactions and stratum corneum after sheet masks"
+            },
+            "hyaluron": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Topical hyaluronic acid and skin measurements"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Standardised photographic assessment of scars"
+            }
+          }
+        },
+        "en": {
+          "title": "Instrument readings, photos and skin feel: what does each show?",
+          "summary": "An instrument can detect a change you cannot immediately see. Photos and how your skin feels answer other questions. A clear finding states what was measured and when.",
+          "synonyms": [
+            "instrument measurement",
+            "visible effect",
+            "skin feel",
+            "corneometer",
+            "TEWL",
+            "standardised photographs"
+          ],
+          "sections": [
+            {
+              "id": "three",
+              "heading": "Three observations after one treatment",
+              "paragraphs": [
+                "After a mask, someone may report less tightness, a photo may show more shine and an instrument may record a higher hydration reading. These observations can happen together and describe different things. If a claim says a treatment improves skin, write down which of these outcomes was actually observed."
+              ],
+              "citations": [
+                "consort",
+                "mask"
+              ]
+            },
+            {
+              "id": "measure",
+              "heading": "What does “measured by an instrument” mean?",
+              "paragraphs": [
+                "Stratum corneum hydration and transepidermal water loss are different quantities. One concerns the moisture reading at the surface and the other measures the flow of water through the skin. Studies of masks or hyaluronic acid products take readings at set times. The researchers can describe a change under those conditions. That measurement alone cannot establish a visible effect or how long it will last."
+              ],
+              "citations": [
+                "mask",
+                "hyaluron"
+              ]
+            },
+            {
+              "id": "visible",
+              "heading": "When is a photo a useful outcome?",
+              "paragraphs": [
+                "Standardised photographs can capture changes in the appearance of acne scars. In one trial, assessors reviewed them without knowing the treatment assignment. Angles, light and expression can change how texture looks. When a study reports a visible difference, look for comparable images and an explanation of how they were scored."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "pair",
+              "heading": "How can I use the findings together?",
+              "paragraphs": [
+                "Make a separate note for each outcome: tightness after application, the hydration reading at the test time, and visible change in a photo. When comfort is the priority, your own experience is relevant. If the claim is a lasting visible change, look for a visual comparison after an appropriate follow-up. One finding may complement another, even when they move in different directions."
+              ],
+              "citations": [
+                "mask",
+                "alam"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes and measurement"
+            },
+            "mask": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38951050/",
+              "language": "en",
+              "label": "Short-term skin reactions and stratum corneum after sheet masks"
+            },
+            "hyaluron": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Topical hyaluronic acid and skin measurements"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Standardised photographic assessment of scars"
+            }
+          }
+        },
+        "ru": {
+          "title": "Приборный замер, фото и ощущения: что показывает каждый результат",
+          "summary": "Прибор может уловить изменение, которое не сразу видно. Фотографии и ощущения кожи отвечают на другие вопросы. Для понятного результата нужны показатель и срок его оценки.",
+          "synonyms": [
+            "приборная оценка",
+            "видимое изменение",
+            "ощущения кожи",
+            "корнеометр",
+            "TEWL",
+            "стандартные фотографии"
+          ],
+          "sections": [
+            {
+              "id": "three",
+              "heading": "Три наблюдения после одного ухода",
+              "paragraphs": [
+                "После маски человек может отметить меньшую стянутость, на фото может появиться больше блеска, а прибор покажет более высокую гидратацию. Такие наблюдения могут совпасть по времени и описывать разное. Если в рекламе говорят «кожа улучшилась», запишите, какое именно изменение наблюдали."
+              ],
+              "citations": [
+                "consort",
+                "mask"
+              ]
+            },
+            {
+              "id": "measure",
+              "heading": "Что значит «измерили прибором»?",
+              "paragraphs": [
+                "Гидратация рогового слоя и трансэпидермальная потеря воды — разные величины. В первом случае оценивают показатель увлажнённости поверхности, во втором — поток воды через кожу. В работах о масках или средствах с гиалуроновой кислотой такие измерения проводят в заданные сроки. Исследователи могут описать изменение в этих условиях. Сам замер не доказывает видимость эффекта или его длительность."
+              ],
+              "citations": [
+                "mask",
+                "hyaluron"
+              ]
+            },
+            {
+              "id": "visible",
+              "heading": "Когда фотография подходит для оценки?",
+              "paragraphs": [
+                "Стандартные фото позволяют оценивать, как меняется видимость рубцов после акне. В одном испытании снимки оценивали специалисты, которые не знали, куда назначили воздействие. Ракурс, свет и мимика меняют впечатление от рельефа. Если авторы сообщают о видимой разнице, поищите сопоставимые снимки и описание шкалы, по которой их оценивали."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "pair",
+              "heading": "Как использовать результаты вместе?",
+              "paragraphs": [
+                "Сделайте отдельную заметку для каждого результата: стянутость после нанесения, показатель увлажнённости в момент измерения и изменение, видимое на фотографии. Если нужна прежде всего комфортная кожа, личные ощущения имеют значение. Для обещания длительного видимого изменения нужен подходящий визуальный контроль спустя достаточное время. Разные наблюдения могут дополнять друг друга, даже если меняются в разных направлениях."
+              ],
+              "citations": [
+                "mask",
+                "alam"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes and measurement"
+            },
+            "mask": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38951050/",
+              "language": "en",
+              "label": "Short-term skin reactions and stratum corneum after sheet masks"
+            },
+            "hyaluron": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Topical hyaluronic acid and skin measurements"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Standardised photographic assessment of scars"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "dauer",
+      "category": "evidence",
+      "sections": [
+        "timeline",
+        "example",
+        "lasting",
+        "service"
+      ],
+      "related": [
+        "studie",
+        "messung",
+        "stichprobe",
+        "ausfallzeit",
+        "micro",
+        "aqua",
+        "termin"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Ein Termin oder eine Serie: Wie man Studienzeiten richtig liest",
+          "summary": "Trennen Sie den Zeitraum der Behandlung, den Messzeitpunkt und die Zeit, in der ein Ergebnis nach dem Ende der Behandlung beobachtet wurde. „Nach sechs Monaten“ kann in verschiedenen Studien Verschiedenes meinen.",
+          "synonyms": [
+            "ein Termin",
+            "Behandlungsserie",
+            "Beobachtungszeit",
+            "Nachbeobachtung",
+            "Studienzeitpunkt",
+            "Effekt nach Kurs"
+          ],
+          "sections": [
+            {
+              "id": "timeline",
+              "heading": "Welche drei Daten gehören auf eine Zeitachse?",
+              "paragraphs": [
+                "Schreiben Sie auf, wann die Ausgangslage gemessen wurde, wann die Anwendung oder Serie endete und wann die anschließende Messung stattfand. „Zwölf Wochen“ kann die Dauer eines Kurses oder den Abstand zur letzten Behandlung bezeichnen. Für eine Aussage zur Haltbarkeit eines Effekts brauchen Sie vor allem den Abstand zwischen der letzten Anwendung und der späteren Prüfung."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Was ist an zwei konkreten Beispielen verschieden?",
+              "paragraphs": [
+                "Razi und Kollegen erfassten bei Hydradermabrasion den Zustand vor und nach der Anwendung sowie bei einer Kontrolle nach zwei Wochen. Alam und Kollegen beurteilten Narben nach mehreren Needling-Sitzungen zu späteren Kontrollzeitpunkten. Das eine Protokoll kann einen frühen Verlauf für das geprüfte Verfahren beschreiben, das andere Veränderungen nach einer Serie. Eine Beobachtung nach der Serie lässt sich nicht auf den ersten Termin zurückrechnen."
+              ],
+              "citations": [
+                "razi",
+                "alam"
+              ]
+            },
+            {
+              "id": "lasting",
+              "heading": "Was darf ich aus dem letzten Kontrollpunkt ableiten?",
+              "paragraphs": [
+                "Eine Messung zum letzten dokumentierten Kontrollpunkt gilt für Personen, bei denen die Daten zu diesem Zeitpunkt vorlagen. Prüfen Sie Ausfälle und ob neue Anwendungen während der Beobachtung erlaubt waren. Ein Ergebnis nach sechs Monaten beweist nicht automatisch, dass es die ganzen sechs Monate unverändert war. Es belegt auch keine Wirkung über das Studienende hinaus."
+              ],
+              "citations": [
+                "consort",
+                "alam"
+              ]
+            },
+            {
+              "id": "service",
+              "heading": "Wie passt das zu einem Angebot?",
+              "paragraphs": [
+                "Wenn für einen Termin ein Ergebnis aus einer Kursstudie genannt wird, fragen Sie nach Behandlungsanzahl, untersuchtem Merkmal und zeitlichem Bezug. Lassen Sie sich getrennt erklären, wann der erste Eindruck, eine vereinbarte Kontrolle und eine mögliche Entscheidung über weitere Termine sinnvoll sind. Sie können damit das Angebot prüfen, ohne die Sitzungsfolge aus einer Studie als persönlichen Zeitplan zu übernehmen."
+              ],
+              "citations": [
+                "consort",
+                "razi"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes, timing and participant flow"
+            },
+            "razi": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/",
+              "language": "en",
+              "label": "Razi et al. · Imaging before, directly after and two weeks after hydradermabrasion"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Needling course and scar follow-up"
+            }
+          }
+        },
+        "en": {
+          "title": "One session or a course: how to read follow-up times",
+          "summary": "Distinguish between the treatment period, the time of measurement and how long a result was observed after treatment ended. “After six months” can mean different things in different studies.",
+          "synonyms": [
+            "single session",
+            "course of treatment",
+            "observation period",
+            "follow-up",
+            "outcome timing",
+            "duration of effect"
+          ],
+          "sections": [
+            {
+              "id": "timeline",
+              "heading": "What three dates belong on a study timeline?",
+              "paragraphs": [
+                "Write down when the baseline was measured, when the treatment or course ended and when the next measurement happened. “Twelve weeks” may describe a course in progress or the time since the last session. To judge how long an effect may last, focus on the interval between the last treatment and the later assessment."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "How do two real examples differ?",
+              "paragraphs": [
+                "Razi and colleagues measured skin before and after hydradermabrasion and at a two-week follow-up. Alam and colleagues assessed scars at later points after several needling sessions. One protocol can describe an early course of change for the procedure studied, while the other can describe changes after a series. A finding after the whole series cannot tell you what happened after the first visit."
+              ],
+              "citations": [
+                "razi",
+                "alam"
+              ]
+            },
+            {
+              "id": "lasting",
+              "heading": "What can the final follow-up tell me?",
+              "paragraphs": [
+                "The last documented measurement refers to people who had data at that point. Check who dropped out and whether additional treatments were allowed during follow-up. An outcome six months later does not establish that it was unchanged throughout those months. Nor does it show what happens beyond the study’s last assessment."
+              ],
+              "citations": [
+                "consort",
+                "alam"
+              ]
+            },
+            {
+              "id": "service",
+              "heading": "How can I use this to assess an offer?",
+              "paragraphs": [
+                "If a provider supports a single session with results from a course, ask for the number of sessions, the outcome studied and the timing. Ask separately when you can judge a first impression, have a follow-up and decide whether to book again. This lets you consider the offer without assuming the research schedule is your personal schedule."
+              ],
+              "citations": [
+                "consort",
+                "razi"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes, timing and participant flow"
+            },
+            "razi": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/",
+              "language": "en",
+              "label": "Razi et al. · Imaging before, directly after and two weeks after hydradermabrasion"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Needling course and scar follow-up"
+            }
+          }
+        },
+        "ru": {
+          "title": "Один сеанс или курс: как читать сроки в исследованиях",
+          "summary": "Отделяйте время проведения процедур, момент измерения и срок наблюдения за результатом после окончания воздействия. «Через шесть месяцев» в разных работах может означать разные вещи.",
+          "synonyms": [
+            "один сеанс",
+            "курс процедур",
+            "срок наблюдения",
+            "контрольный визит",
+            "момент измерения",
+            "длительность эффекта"
+          ],
+          "sections": [
+            {
+              "id": "timeline",
+              "heading": "Какие три даты поставить на временную шкалу?",
+              "paragraphs": [
+                "Отметьте, когда измеряли исходное состояние, когда закончился сеанс или курс и когда провели последующий замер. «Двенадцать недель» могут означать длительность курса или время с последней процедуры. Для вывода о сохранении эффекта особенно важен интервал от окончания процедур до более поздней оценки."
+              ],
+              "citations": [
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Чем отличаются два реальных примера?",
+              "paragraphs": [
+                "Рази и коллеги оценивали кожу до и после гидродермабразии и на контроле через две недели. Алам и коллеги оценивали рубцы на более поздних контрольных визитах после нескольких сеансов микронидлинга. Один протокол описывает ранние изменения после исследованного воздействия, другой — изменения после серии. По итогу серии нельзя восстановить результат первого визита."
+              ],
+              "citations": [
+                "razi",
+                "alam"
+              ]
+            },
+            {
+              "id": "lasting",
+              "heading": "О чём говорит последний контроль?",
+              "paragraphs": [
+                "Замер в конце наблюдения относится к людям, для которых были доступны сведения в этот момент. Проверьте, кто выбыл и разрешали ли дополнительные процедуры в период наблюдения. Результат через шесть месяцев не доказывает, что все шесть месяцев он был одинаковым. Он также ничего не устанавливает о времени после последнего замера."
+              ],
+              "citations": [
+                "consort",
+                "alam"
+              ]
+            },
+            {
+              "id": "service",
+              "heading": "Как использовать это при выборе услуги?",
+              "paragraphs": [
+                "Если для одного визита приводят результат исследования курса, уточните число сеансов, показатель и то, с какого момента считали срок. Отдельно выясните, когда стоит оценить первое впечатление, пройти контроль и решать, нужны ли дополнительные визиты. Так можно взвесить предложение, не принимая график исследования за личное расписание."
+              ],
+              "citations": [
+                "consort",
+                "razi"
+              ]
+            }
+          ],
+          "sources": {
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes, timing and participant flow"
+            },
+            "razi": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/",
+              "language": "en",
+              "label": "Razi et al. · Imaging before, directly after and two weeks after hydradermabrasion"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Needling course and scar follow-up"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "fotos",
+      "category": "evidence",
+      "sections": [
+        "distance",
+        "lighting",
+        "timing",
+        "consent"
+      ],
+      "related": [
+        "messung",
+        "dauer",
+        "studie",
+        "poren",
+        "bewertungen",
+        "hautalter"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Vorher-Nachher-Fotos prüfen: Sind die Bilder wirklich vergleichbar?",
+          "summary": "Vergleichen Sie die gleiche Stelle bei ähnlichem Abstand, Winkel, Licht und Ausdruck. Prüfen Sie auch die zeitliche Zuordnung, Nachbearbeitung und ob die gezeigten Fälle ausgewählt wurden.",
+          "synonyms": [
+            "Vorher-Nachher-Fotos",
+            "Fotografievergleich",
+            "Beleuchtung",
+            "Abstand",
+            "Mimik",
+            "dokumentierter Verlauf"
+          ],
+          "sections": [
+            {
+              "id": "distance",
+              "heading": "Sind Abstand und Winkel gleich?",
+              "paragraphs": [
+                "Vergleichen Sie zuerst die Position von Augen, Nasenspitze und Kinn im Bild. Ein nahes Smartphonefoto kann die Proportionen anders darstellen als eine Aufnahme aus größerem Abstand. Studien haben solche Verzerrungen bei Aufnahmen aus kurzer Distanz gemessen. Nutzen Sie für eigene Vergleichsfotos dieselbe Kamera, ähnliche Brennweite, markierten Abstand und eine ähnliche Kopfhaltung."
+              ],
+              "citations": [
+                "distortion",
+                "guidance"
+              ]
+            },
+            {
+              "id": "lighting",
+              "heading": "Ist die Oberfläche ähnlich beleuchtet?",
+              "paragraphs": [
+                "Hartes Seitenlicht vertieft kleine Schatten, während frontales oder diffuses Licht die Oberfläche glatter erscheinen lassen kann. Ein warmer Weißabgleich kann Rötungen anders darstellen. Achten Sie auf Hintergrund, Glanz durch Creme, Make-up und mögliche Filter. Ein Foto mit sichtbaren Poren im Gegenlicht und ein frisch eingecremtes Foto im weichen Licht eignen sich schlecht für die Frage, ob sich die Poren verändert haben."
+              ],
+              "citations": [
+                "guidance"
+              ]
+            },
+            {
+              "id": "timing",
+              "heading": "Wann entstanden die Bilder?",
+              "paragraphs": [
+                "Ein „Nachher“ direkt nach einer Anwendung beantwortet eine andere Frage als eine Aufnahme Monate nach einer Serie. Suchen Sie nach Daten, Anzahl der Termine und weiteren Schritten, die zwischen den Bildern lagen. In einer Narbenstudie wurden standardisierte Fotos an festgelegten Zeitpunkten von verblindeten Personen bewertet. Eine Online-Galerie mit ausgewählten Einzelfällen kann hingegen nicht zeigen, wie häufig eine Veränderung unter allen Behandelten ist."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "consent",
+              "heading": "Was soll mit einem eigenen Foto passieren?",
+              "paragraphs": [
+                "Klären Sie vor einer Aufnahme, wofür sie verwendet wird, wer Zugriff erhält und ob ein eigener Wunsch für eine Veröffentlichung gefragt wird. Ein Foto zum Nachverfolgen des Verlaufs hat einen anderen Zweck als ein öffentliches Werbebild. Halten Sie das eigene Vergleichsmerkmal fest, zum Beispiel die Textur derselben Wange bei gleichbleibendem Licht. So bleibt der Vergleich nachvollziehbar."
+              ],
+              "citations": [
+                "guidance",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "distortion": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37543968/",
+              "language": "en",
+              "label": "Quantifying facial distortion in modern digital photography"
+            },
+            "guidance": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862",
+              "language": "en",
+              "label": "JAMA Dermatology · Digital photography guidance"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Standardised photographs and blinded rating of acne scars"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes and reporting methods"
+            }
+          }
+        },
+        "en": {
+          "title": "Before-and-after photos: are the images comparable?",
+          "summary": "Compare the same area with similar distance, angle, lighting and expression. Check when the pictures were taken, whether they were edited and whether the examples are selected cases.",
+          "synonyms": [
+            "before and after",
+            "photo comparison",
+            "lighting",
+            "camera distance",
+            "facial expression",
+            "documented change"
+          ],
+          "sections": [
+            {
+              "id": "distance",
+              "heading": "Are the distance and angle similar?",
+              "paragraphs": [
+                "Start by checking where the eyes, tip of the nose and chin sit in the frame. A close smartphone photo can render proportions differently from a photo taken farther away. Studies have measured distortion at short distances. For your own comparison, use the same camera, similar focal length, a marked distance and a consistent head position."
+              ],
+              "citations": [
+                "distortion",
+                "guidance"
+              ]
+            },
+            {
+              "id": "lighting",
+              "heading": "Is the surface lit in the same way?",
+              "paragraphs": [
+                "Hard light from the side makes small shadows deeper, while front or diffuse light can make texture appear smoother. A warm white balance can change the appearance of redness. Look at the background, shine from skincare, make-up and any filters. A backlit picture of visible pores and a picture after moisturising in soft light make a poor test of whether pores changed."
+              ],
+              "citations": [
+                "guidance"
+              ]
+            },
+            {
+              "id": "timing",
+              "heading": "When were the images taken?",
+              "paragraphs": [
+                "An “after” image immediately after one session answers a different question from an image taken months after a course. Look for dates, the number of sessions and other treatments between the photos. In one scar study, blinded reviewers assessed standardised photos at predetermined times. A gallery of selected cases cannot tell you how often a change occurred among all the people treated."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "consent",
+              "heading": "What will happen to a photograph of you?",
+              "paragraphs": [
+                "Before it is taken, ask why it is needed, who can access it and whether publication would require a separate decision. A photo for following progress has a different purpose from a public promotional image. Write down what you want to compare, such as texture on the same cheek under consistent lighting. That makes the comparison easier to interpret."
+              ],
+              "citations": [
+                "guidance",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "distortion": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37543968/",
+              "language": "en",
+              "label": "Quantifying facial distortion in modern digital photography"
+            },
+            "guidance": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862",
+              "language": "en",
+              "label": "JAMA Dermatology · Digital photography guidance"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Standardised photographs and blinded rating of acne scars"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes and reporting methods"
+            }
+          }
+        },
+        "ru": {
+          "title": "Фото до и после: как проверить, сопоставимы ли кадры",
+          "summary": "Сравнивайте один и тот же участок при близких расстоянии, ракурсе, свете и мимике. Уточните даты, обработку снимков и критерии отбора показанных случаев.",
+          "synonyms": [
+            "фото до и после",
+            "сравнение снимков",
+            "освещение",
+            "расстояние до камеры",
+            "мимика",
+            "документирование изменений"
+          ],
+          "sections": [
+            {
+              "id": "distance",
+              "heading": "Совпадают ли расстояние и ракурс?",
+              "paragraphs": [
+                "Начните с положения глаз, кончика носа и подбородка в кадре. Смартфон с близкого расстояния может передавать пропорции иначе, чем камера издалека. В исследованиях измеряли такие искажения на близких планах. Для своих снимков используйте ту же камеру, близкое фокусное расстояние, отмеченное расстояние до лица и похожий наклон головы."
+              ],
+              "citations": [
+                "distortion",
+                "guidance"
+              ]
+            },
+            {
+              "id": "lighting",
+              "heading": "Похоже ли освещение поверхности?",
+              "paragraphs": [
+                "Жёсткий боковой свет углубляет мелкие тени, а фронтальный или рассеянный может сгладить видимый рельеф. Тёплый баланс белого может изменить вид покраснения. Обратите внимание на фон, блеск от крема, макияж и фильтры. Кадр с заметными порами при контровом свете и снимок со свежим кремом при мягком свете плохо подходят для проверки изменений пор."
+              ],
+              "citations": [
+                "guidance"
+              ]
+            },
+            {
+              "id": "timing",
+              "heading": "Когда сделали снимки?",
+              "paragraphs": [
+                "Кадр сразу после одного сеанса отвечает на другой вопрос, чем снимок через месяцы после курса. Поищите даты, число визитов и сведения о других процедурах между снимками. В исследовании рубцов стандартные фото оценивали в заданные сроки специалисты, которые не знали распределения вмешательства. В галерее отобранных случаев не видно, как часто изменение возникло у всех прошедших процедуру."
+              ],
+              "citations": [
+                "alam",
+                "consort"
+              ]
+            },
+            {
+              "id": "consent",
+              "heading": "Что будет с вашим снимком?",
+              "paragraphs": [
+                "До съёмки уточните цель, доступ и нужно ли отдельное решение для публикации. У фотографии для отслеживания изменений и открытого рекламного изображения разные задачи. Запишите, что именно будете сравнивать, например рельеф той же щеки при одинаковом освещении. Так легче понять, что показывают кадры."
+              ],
+              "citations": [
+                "guidance",
+                "consort"
+              ]
+            }
+          ],
+          "sources": {
+            "distortion": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37543968/",
+              "language": "en",
+              "label": "Quantifying facial distortion in modern digital photography"
+            },
+            "guidance": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862",
+              "language": "en",
+              "label": "JAMA Dermatology · Digital photography guidance"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Standardised photographs and blinded rating of acne scars"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Outcomes and reporting methods"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "finanzierung",
+      "category": "evidence",
+      "sections": [
+        "support",
+        "role",
+        "example",
+        "reading"
+      ],
+      "related": [
+        "studie",
+        "kontrolle",
+        "klinisch",
+        "quellen",
+        "laseripl",
+        "peptide"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Wer hat die Studie unterstützt? Finanzierung und Interessenkonflikte lesen",
+          "summary": "Finanzierung, Sachleistungen und Verbindungen der Forschenden sind verschiedene Angaben. Lesen Sie, wer was beigetragen hat und welche Entscheidungen der Geld- oder Sachgeber beeinflussen konnte.",
+          "synonyms": [
+            "Studienfinanzierung",
+            "Interessenkonflikt",
+            "Sponsorrolle",
+            "Sachleistung",
+            "Herstellerstudie",
+            "Offenlegung"
+          ],
+          "sections": [
+            {
+              "id": "support",
+              "heading": "Was kann Unterstützung sein?",
+              "paragraphs": [
+                "Ein Geldgeber kann Personal oder Veröffentlichungskosten bezahlen. Ein Hersteller kann Geräte, Verbrauchsmaterial oder den Zugang zu proprietären Daten bereitstellen. Forschende können Beschäftigungsverhältnisse, Beratungen oder Patente angeben. Suchen Sie nach den Abschnitten zur Finanzierung, den Danksagungen und den Interessenerklärungen. Ein geliehenes Gerät kann dort beschrieben sein, auch wenn daneben keine persönlichen Interessenkonflikte angegeben sind."
+              ],
+              "citations": [
+                "icmje",
+                "consort"
+              ]
+            },
+            {
+              "id": "role",
+              "heading": "Welche Rolle hatte der Unterstützer?",
+              "paragraphs": [
+                "Fragen Sie, wer die Studie plante, die Daten sah und auswertete und über die Veröffentlichung entschied. Die ICMJE-Empfehlungen sehen Angaben zur Unterstützung und Rolle des Sponsors vor. Zwischen „Gerät zur Verfügung gestellt“ und „Auswertung durchgeführt“ liegt ein wichtiger Unterschied. Eine offen erklärte Beziehung ist ein Hinweis für die Prüfung, für sich aber kein Urteil über die Datenqualität."
+              ],
+              "citations": [
+                "icmje"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Wie sieht die Offenlegung in einer Studie aus?",
+              "paragraphs": [
+                "In der Haarreduktionsstudie von Barros und Kollegen ist ein leihweise bereitgestelltes IPL-Gerät von HTM aufgeführt. Die Autoren nennen auch Unterstützung durch CAPES, darunter die Publikationsgebühr. Sie erklären, dass die Unterstützer nicht an Studiendesign, Datenerhebung, Analyse oder Veröffentlichungsentscheidung beteiligt waren. Im Abschnitt zu konkurrierenden Interessen melden die Autoren keine. Ein gutes Zitat über die Unterstützung sollte beide Stellen berücksichtigen."
+              ],
+              "citations": [
+                "barros"
+              ]
+            },
+            {
+              "id": "reading",
+              "heading": "Was prüfe ich unabhängig von der Finanzierung?",
+              "paragraphs": [
+                "Prüfen Sie Registrierung, Vergleichsgruppe, Messzeitpunkte und wie viele Teilnehmende in der Auswertung blieben. Schauen Sie, ob unabhängige Gruppen bei ähnlichem Vorgehen einen vergleichbaren Befund beobachteten. Wenn die Rolle des Sponsors fehlt, können Sie den Befund beschreiben und diese Lücke nennen. Eine Vermutung über Einfluss ist kein Ersatz für die konkrete Angabe."
+              ],
+              "citations": [
+                "consort",
+                "icmje"
+              ]
+            }
+          ],
+          "sources": {
+            "icmje": {
+              "url": "https://icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html",
+              "language": "en",
+              "label": "ICMJE · Disclosure of funding and relationships"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Funding and conflicts of interest"
+            },
+            "barros": {
+              "url": "https://link.springer.com/article/10.1007/s10103-026-04904-6",
+              "language": "en",
+              "label": "Barros et al. · IPL versus diode laser trial, funding and declarations"
+            }
+          }
+        },
+        "en": {
+          "title": "Who supported the study? How to read funding and conflicts of interest",
+          "summary": "Funding, equipment or other in-kind support, and researchers’ relationships are distinct disclosures. Check who provided what and which decisions the supporter could influence.",
+          "synonyms": [
+            "research funding",
+            "conflict of interest",
+            "sponsor role",
+            "in-kind support",
+            "industry study",
+            "disclosure"
+          ],
+          "sections": [
+            {
+              "id": "support",
+              "heading": "What counts as support?",
+              "paragraphs": [
+                "A funder might pay for staff or publication fees. A manufacturer may provide devices, supplies or access to proprietary data. Researchers may disclose employment, consultancy or patents. Look under funding, acknowledgements and declarations. A device loan can be recorded there even if the authors declare no personal competing interests."
+              ],
+              "citations": [
+                "icmje",
+                "consort"
+              ]
+            },
+            {
+              "id": "role",
+              "heading": "What role did the supporter play?",
+              "paragraphs": [
+                "Check who planned the study, saw and analysed the data and decided whether to publish. ICMJE recommendations call for disclosure of financial or in-kind support and the sponsor’s role. Providing a device and running the analysis are different contributions. A disclosed relationship gives you something to consider and cannot, by itself, decide the quality of the data."
+              ],
+              "citations": [
+                "icmje"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "What does disclosure look like in a paper?",
+              "paragraphs": [
+                "In the hair reduction study by Barros and colleagues, HTM lent the IPL device. The authors also describe CAPES support, including the publication charge. They report that supporters had no role in study design, data collection, analysis or the decision to publish. In the competing interests section the authors declare none. An accurate description of support should account for both statements."
+              ],
+              "citations": [
+                "barros"
+              ]
+            },
+            {
+              "id": "reading",
+              "heading": "What should I still check?",
+              "paragraphs": [
+                "Look at registration, the comparison group, timing of measurements and how many participants remained in the analysis. Check whether independent groups using similar methods obtained a comparable result. If the role of the sponsor is missing, keep that gap visible alongside the finding. Do not infer a specific influence without evidence."
+              ],
+              "citations": [
+                "consort",
+                "icmje"
+              ]
+            }
+          ],
+          "sources": {
+            "icmje": {
+              "url": "https://icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html",
+              "language": "en",
+              "label": "ICMJE · Disclosure of funding and relationships"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Funding and conflicts of interest"
+            },
+            "barros": {
+              "url": "https://link.springer.com/article/10.1007/s10103-026-04904-6",
+              "language": "en",
+              "label": "Barros et al. · IPL versus diode laser trial, funding and declarations"
+            }
+          }
+        },
+        "ru": {
+          "title": "Кто поддержал исследование: как читать сведения о финансировании и конфликтах интересов",
+          "summary": "Финансирование, предоставленные материалы и связи исследователей раскрываются отдельно. Выясните, кто что предоставил и на какие решения мог влиять.",
+          "synonyms": [
+            "финансирование исследования",
+            "конфликт интересов",
+            "роль спонсора",
+            "оборудование в пользование",
+            "исследование производителя",
+            "раскрытие сведений"
+          ],
+          "sections": [
+            {
+              "id": "support",
+              "heading": "Что может считаться поддержкой?",
+              "paragraphs": [
+                "Организация может платить сотрудникам или оплачивать публикацию. Производитель может предоставить аппарат, расходные материалы или доступ к закрытым данным. Исследователи могут указать трудовые отношения, консультации или патенты. Проверьте разделы о финансировании, благодарности и заявления об интересах. Предоставленное во временное пользование оборудование иногда указывают отдельно даже при декларации об отсутствии личных конфликтов."
+              ],
+              "citations": [
+                "icmje",
+                "consort"
+              ]
+            },
+            {
+              "id": "role",
+              "heading": "Какую роль играл тот, кто поддержал работу?",
+              "paragraphs": [
+                "Посмотрите, кто проектировал исследование, видел и анализировал данные и решал, публиковать ли результаты. Рекомендации ICMJE предусматривают раскрытие поддержки и роли спонсора. Предоставить аппарат и провести анализ — разные виды участия. Раскрытая связь помогает оценивать исследование, но сама по себе не определяет качество данных."
+              ],
+              "citations": [
+                "icmje"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Как выглядит раскрытие в статье?",
+              "paragraphs": [
+                "В работе Барроса и коллег об уменьшении роста волос указано, что аппарат IPL временно предоставила компания HTM. Авторы также указывают поддержку CAPES, в том числе оплату публикации. По их заявлению, поддержавшие работу организации не участвовали в дизайне, сборе и анализе данных или решении о публикации. В отдельном разделе авторы не заявили конфликтующих интересов. Для точного пересказа нужно учитывать обе записи."
+              ],
+              "citations": [
+                "barros"
+              ]
+            },
+            {
+              "id": "reading",
+              "heading": "Что ещё проверить при любой форме поддержки?",
+              "paragraphs": [
+                "Посмотрите на регистрацию, группу сравнения, сроки измерений и сколько участников осталось в анализе. Поищите, наблюдали ли сопоставимый результат независимые группы при похожем подходе. Если роль спонсора не раскрыта, сохраните этот пробел рядом с описанием результата. Предположение о влиянии не заменяет конкретных сведений."
+              ],
+              "citations": [
+                "consort",
+                "icmje"
+              ]
+            }
+          ],
+          "sources": {
+            "icmje": {
+              "url": "https://icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html",
+              "language": "en",
+              "label": "ICMJE · Disclosure of funding and relationships"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Funding and conflicts of interest"
+            },
+            "barros": {
+              "url": "https://link.springer.com/article/10.1007/s10103-026-04904-6",
+              "language": "en",
+              "label": "Barros et al. · IPL versus diode laser trial, funding and declarations"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "klinisch",
+      "category": "evidence",
+      "sections": [
+        "claim",
+        "sample",
+        "match",
+        "example"
+      ],
+      "related": [
+        "studie",
+        "kontrolle",
+        "messung",
+        "finanzierung",
+        "quellen",
+        "inci"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?",
+          "summary": "Die Formulierung beantwortet noch nicht, was beobachtet wurde. Prüfen Sie Produkt, Personen, Vergleich, Ergebnis und Zeitraum. Bei kosmetischen Aussagen in der EU müssen die Nachweise zur konkreten Behauptung passen.",
+          "synonyms": [
+            "klinisch getestet",
+            "Kosmetikwerbung",
+            "Nachweis",
+            "Verträglichkeitstest",
+            "EU 655/2013",
+            "Werbeaussage"
+          ],
+          "sections": [
+            {
+              "id": "claim",
+              "heading": "Was genau ist die veröffentlichte Behauptung?",
+              "paragraphs": [
+                "Schreiben Sie den Satz vollständig ab. „Klinisch getestet“ bezeichnet zunächst einen Test. „Verringert sichtbare Fältchen“ nennt eine Wirkung, und „für empfindliche Haut geeignet“ bezieht sich auf Verträglichkeit bei einer bestimmten Zielgruppe. Selbst wenn alle Sätze auf derselben Packung stehen, brauchen sie jeweils Nachweise, die die entsprechende Frage beantworten."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "sample",
+              "heading": "Wer wurde getestet und womit verglichen?",
+              "paragraphs": [
+                "Fragen Sie, welche Endformulierung getestet wurde, wie viele Menschen teilnahmen und welche Hautmerkmale sie hatten. Ein Hautverträglichkeitstest in einer kleinen Auswahl gesunder Personen beantwortet nicht automatisch die Frage nach langfristiger täglicher Nutzung bei empfindlicher Haut. Bei einer Wirksamkeitsaussage ist zusätzlich interessant, ob der Vergleich gegen keine Anwendung, dieselbe Basis oder ein anderes Produkt erfolgte."
+              ],
+              "citations": [
+                "consort",
+                "eu"
+              ]
+            },
+            {
+              "id": "match",
+              "heading": "Wie lässt sich eine starke Aussage auf ihre Quelle prüfen?",
+              "paragraphs": [
+                "Verordnung 655/2013 fordert für kosmetische Aussagen in der EU geeignete und überprüfbare Nachweise. Wenn Studien herangezogen werden, müssen sie zur konkreten Aussage und zum Produkt passen. Suchen Sie nach einem zugänglichen Bericht oder fragen Sie nach Messmethode, Zeitrahmen und einer Ergebniszusammenfassung zum verkauften Produkt. Eine Aussage über einen isolierten Inhaltsstoff ist als Erklärung für eine Rezeptur plausibel, ersetzt aber keine passende Untersuchung der beworbenen Wirkung."
+              ],
+              "citations": [
+                "eu",
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Wie würde ich zwei Beispiele unterschiedlich lesen?",
+              "paragraphs": [
+                "„Bei den Teilnehmenden wurde unter Testbedingungen keine Reizung dokumentiert“ ist eine begrenzte Beobachtung zur Verträglichkeit. Ein Vergleich von Fältchen zwischen einer Pflegegrundlage und derselben Grundlage mit Peptid ist eine andere Art Untersuchung. Die Peptidstudie von Robinson und Kollegen zeigt, wie ein solcher Vergleich beschrieben werden kann. Beide Beispiele sollten eine Angabe dazu enthalten, wie lange und woran die Beobachtung vorgenommen wurde."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting of randomised trials"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Comparative study of a palmitoyl pentapeptide formula"
+            }
+          }
+        },
+        "en": {
+          "title": "“Clinically tested” on cosmetics: what details are missing?",
+          "summary": "The phrase alone does not tell you what was observed. Check the product, participants, comparison, outcome and follow-up. In the EU, evidence for cosmetic claims must fit the specific claim.",
+          "synonyms": [
+            "clinically tested",
+            "cosmetic advertising",
+            "evidence",
+            "tolerability test",
+            "EU 655/2013",
+            "cosmetic claim"
+          ],
+          "sections": [
+            {
+              "id": "claim",
+              "heading": "What is the precise claim?",
+              "paragraphs": [
+                "Write down the whole sentence. “Clinically tested” indicates that testing took place. “Reduces visible fine lines” claims a specific effect, while “suitable for sensitive skin” describes tolerability in a particular group. Even if they are printed on the same pack, each claim needs evidence that answers its own question."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "sample",
+              "heading": "Who took part and what was compared?",
+              "paragraphs": [
+                "Ask which finished formula was tested, how many people took part and what their skin was like. A tolerability test in a small group of healthy people cannot automatically answer a question about long-term, daily use on sensitive skin. For an effectiveness claim, find out whether the comparison was with no application, the same base or a different product."
+              ],
+              "citations": [
+                "consort",
+                "eu"
+              ]
+            },
+            {
+              "id": "match",
+              "heading": "How can I trace a strong claim to evidence?",
+              "paragraphs": [
+                "Regulation 655/2013 requires adequate and verifiable evidence for cosmetic claims in the EU. Studies used to support a claim must be relevant to it and to the product. Look for an accessible report, or ask for the measurement method, time frame and a summary of results for the product being sold. Evidence about an isolated ingredient can explain why it was chosen without demonstrating the advertised effect of the finished mixture."
+              ],
+              "citations": [
+                "eu",
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "How would I read two different examples?",
+              "paragraphs": [
+                "“No irritation was recorded in the participants under the test conditions” is a limited observation on tolerance. Comparing fine lines between a moisturiser base and the same base with a peptide is a different kind of study. The trial by Robinson and colleagues illustrates how such a comparison can be reported. Both examples need details on how and when the outcome was assessed."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting of randomised trials"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Comparative study of a palmitoyl pentapeptide formula"
+            }
+          }
+        },
+        "ru": {
+          "title": "«Клинически протестировано» на косметике: каких сведений не хватает",
+          "summary": "Фраза сама по себе не раскрывает, что наблюдали. Проверьте продукт, участников, условия сравнения, показатель и срок. В ЕС доказательства для косметических заявлений должны соответствовать конкретному обещанию.",
+          "synonyms": [
+            "клинически протестировано",
+            "реклама косметики",
+            "доказательства",
+            "тест переносимости",
+            "ЕС 655/2013",
+            "косметические обещания"
+          ],
+          "sections": [
+            {
+              "id": "claim",
+              "heading": "Как именно сформулировано заявление?",
+              "paragraphs": [
+                "Выпишите фразу целиком. «Клинически протестировано» говорит о проведении теста. «Уменьшает заметность мелких морщин» описывает эффект, а «подходит для чувствительной кожи» — переносимость в определённой группе. Даже на одной упаковке для каждого утверждения нужны данные, отвечающие на его собственный вопрос."
+              ],
+              "citations": [
+                "eu"
+              ]
+            },
+            {
+              "id": "sample",
+              "heading": "Кого изучали и с чем сравнивали?",
+              "paragraphs": [
+                "Уточните, какую готовую формулу проверяли, сколько человек участвовало и какой была их кожа. Тест переносимости в маленькой группе здоровых людей не даёт автоматически ответа о длительном ежедневном применении на чувствительной коже. Для заявления об эффективности важно ещё узнать, сравнивали ли с отсутствием применения, той же основой или другим продуктом."
+              ],
+              "citations": [
+                "consort",
+                "eu"
+              ]
+            },
+            {
+              "id": "match",
+              "heading": "Как проверить связь сильного обещания с источником?",
+              "paragraphs": [
+                "Регламент 655/2013 требует подходящих и проверяемых доказательств для косметических заявлений в ЕС. Если используют исследования, они должны относиться к утверждению и продукту. Поищите доступный отчёт или спросите о методе измерения, сроке и кратком результате по продаваемому средству. Данные об отдельном ингредиенте могут объяснять его выбор, но не подтверждают обещанный эффект готовой формулы."
+              ],
+              "citations": [
+                "eu",
+                "consort"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Как прочитать два разных примера?",
+              "paragraphs": [
+                "«В условиях испытания у участников не зарегистрировали раздражения» — ограниченное наблюдение о переносимости. Сравнение мелких морщин после увлажняющей основы и той же основы с пептидом — другой вид исследования. Работа Робинсона и коллег показывает, как описывают такое сравнение. Для обоих примеров нужны сведения о методе и времени оценки."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting of randomised trials"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+              "language": "en",
+              "label": "Robinson et al. · Comparative study of a palmitoyl pentapeptide formula"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "bewertungen",
+      "category": "evidence",
+      "sections": [
+        "usable",
+        "selection",
+        "verification",
+        "exercise"
+      ],
+      "related": [
+        "beratung",
+        "klassisch",
+        "fotos",
+        "quellen",
+        "stichprobe",
+        "studie"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Bewertungen zu Kosmetikangeboten: Wie sie bei der Auswahl helfen",
+          "summary": "Eine Bewertung kann beschreiben, wie ein Besuch verlief. Sie zeigt weder die Häufigkeit eines Ergebnisses noch die Qualifikation oder das Risiko eines Verfahrens. Nutzen Sie konkrete Beschreibungen als Fragen für die Beratung.",
+          "synonyms": [
+            "Bewertungen",
+            "Rezensionen",
+            "Erfahrungsberichte",
+            "verifizierter Besuch",
+            "Sterne",
+            "Studioauswahl"
+          ],
+          "sections": [
+            {
+              "id": "usable",
+              "heading": "Welche Aussagen lassen sich nachvollziehen?",
+              "paragraphs": [
+                "„Die Fachperson hat mir erklärt, welcher Peelingschritt ausfällt“ enthält eine konkrete Beobachtung. „Wunderbare Ergebnisse“ sagt weder, was gemacht wurde, noch wann und woran die Person etwas bemerkt hat. Beziehen Sie eine Erfahrung auf die genannte Leistung, das Datum, den Standort und den Teil des Besuchs, der Sie interessiert."
+              ],
+              "citations": [
+                "questions"
+              ]
+            },
+            {
+              "id": "selection",
+              "heading": "Welche Stimmen sehe ich überhaupt?",
+              "paragraphs": [
+                "In einer Galerie oder auf einer Plattform können Bewertungen unterschiedlich ausgewählt, sortiert oder veröffentlicht werden. Wer sich äußert, muss nicht für alle Besuchenden typisch sein. Zählen Sie deshalb die Kommentare über eine unerwünschte Reaktion nicht als Rate für alle Termine. Die Erfahrungsberichte können dennoch zeigen, welche Fragen mehreren Personen wichtig waren, etwa ein echter Kostenvoranschlag oder eine erreichbare Anlaufstelle."
+              ],
+              "citations": [
+                "consumer"
+              ]
+            },
+            {
+              "id": "verification",
+              "heading": "Was bedeutet „verifiziert“?",
+              "paragraphs": [
+                "Lesen Sie nach, was die Plattform damit meint. Eine Buchungsbestätigung verrät beispielsweise mehr über die Verbindung zum Besuch als die Qualität des behaupteten Ergebnisses. In Deutschland verlangt § 5b Absatz 3 UWG Informationen darüber, ob und wie ein Unternehmen, das Bewertungen zugänglich macht, ihre Herkunft von Personen prüft, die die Leistung tatsächlich genutzt oder erworben haben. Fragen zur Echtheit und zur inhaltlichen Aussage bleiben getrennt."
+              ],
+              "citations": [
+                "uwg",
+                "consumer"
+              ]
+            },
+            {
+              "id": "exercise",
+              "heading": "Wie nutze ich eine auffällige Bewertung?",
+              "paragraphs": [
+                "Wenn mehrere Berichte einen unerwarteten Zusatzschritt nennen, fragen Sie vor der Buchung: „Welche Schritte und Kosten stehen fest, und was stimmen Sie vorher mit mir ab?“ Wenn jemand eine bestimmte Qualifikation behauptet, suchen Sie nach dem öffentlichen Nachweis oder fragen Sie nach der genauen Bezeichnung. Für Wirkungsversprechen brauchen Sie Daten zur Methode, auch wenn die Bewertungen positiv sind."
+              ],
+              "citations": [
+                "questions",
+                "uwg"
+              ]
+            }
+          ],
+          "sources": {
+            "questions": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            },
+            "consumer": {
+              "url": "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-commercial-practices/index_en.htm",
+              "language": "en",
+              "label": "Your Europe · Consumer reviews and unfair commercial practices"
+            },
+            "uwg": {
+              "url": "https://www.gesetze-im-internet.de/uwg_2004/__5b.html",
+              "language": "de",
+              "label": "Deutschland · § 5b UWG, wesentliche Informationen zu Verbraucherbewertungen"
+            }
+          }
+        },
+        "en": {
+          "title": "Reviews of cosmetic services: how to use them when choosing",
+          "summary": "A review can describe a visit. It cannot establish how common an outcome is, verify a qualification or measure risk. Use specific observations to prepare questions for a consultation.",
+          "synonyms": [
+            "reviews",
+            "consumer reviews",
+            "testimonials",
+            "verified visit",
+            "star rating",
+            "choosing a studio"
+          ],
+          "sections": [
+            {
+              "id": "usable",
+              "heading": "Which statements can you follow up on?",
+              "paragraphs": [
+                "“The practitioner explained which peel step we would skip” gives a concrete observation. “Wonderful results” tells you little about what was done, when something changed or what the person noticed. Tie an account to the service, date, place and part of the visit you care about."
+              ],
+              "citations": [
+                "questions"
+              ]
+            },
+            {
+              "id": "selection",
+              "heading": "Which voices are visible?",
+              "paragraphs": [
+                "A gallery or platform may select, rank or publish reviews in different ways. People who write a review may differ from everyone who booked. A count of comments about an unexpected reaction does not establish a rate across all appointments. The reports can still show which questions mattered to several people, such as a clear total cost or how to reach someone for help."
+              ],
+              "citations": [
+                "consumer"
+              ]
+            },
+            {
+              "id": "verification",
+              "heading": "What does “verified” mean?",
+              "paragraphs": [
+                "Read how the platform defines it. A booking confirmation can tell you more about the link to an appointment than about the outcome described. In Germany, Section 5b(3) UWG requires information on whether and how a business making reviews available verifies that they came from people who actually used or acquired the service. Verifying who used it and evaluating what the review says are two separate tasks."
+              ],
+              "citations": [
+                "uwg",
+                "consumer"
+              ]
+            },
+            {
+              "id": "exercise",
+              "heading": "How can I use a review that stands out?",
+              "paragraphs": [
+                "If several reviews describe a surprising add-on, ask before booking, “Which steps and costs are fixed, and what will you agree with me first?” If someone claims a qualification, look for a public record or ask for its exact name. For claims about effects, look for evidence on the method even if the reviews are positive."
+              ],
+              "citations": [
+                "questions",
+                "uwg"
+              ]
+            }
+          ],
+          "sources": {
+            "questions": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            },
+            "consumer": {
+              "url": "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-commercial-practices/index_en.htm",
+              "language": "en",
+              "label": "Your Europe · Consumer reviews and unfair commercial practices"
+            },
+            "uwg": {
+              "url": "https://www.gesetze-im-internet.de/uwg_2004/__5b.html",
+              "language": "de",
+              "label": "Deutschland · § 5b UWG, wesentliche Informationen zu Verbraucherbewertungen"
+            }
+          }
+        },
+        "ru": {
+          "title": "Отзывы о косметических услугах: как использовать их при выборе",
+          "summary": "Отзыв может описать отдельный визит. Он не показывает частоту результата, квалификацию специалиста или уровень риска. Превращайте конкретные наблюдения из отзывов в вопросы для консультации.",
+          "synonyms": [
+            "отзывы",
+            "отзывы клиентов",
+            "личный опыт",
+            "подтверждённый визит",
+            "звёзды",
+            "выбор студии"
+          ],
+          "sections": [
+            {
+              "id": "usable",
+              "heading": "Какие утверждения можно уточнить?",
+              "paragraphs": [
+                "«Специалист объяснил, какой пилинг мы пропустим» — конкретное наблюдение. «Потрясающий результат» не объясняет, что сделали, когда человек заметил изменения и в чём они состояли. Соотнесите рассказ с услугой, датой, местом и интересующей вас частью визита."
+              ],
+              "citations": [
+                "questions"
+              ]
+            },
+            {
+              "id": "selection",
+              "heading": "Чьи впечатления видны?",
+              "paragraphs": [
+                "На сайте или платформе отзывы могут по-разному отбирать, сортировать и публиковать. Те, кто написал отзыв, не обязательно представляют всех посетителей. По числу комментариев о нежелательной реакции нельзя вычислить частоту среди всех визитов. Но из отзывов можно понять, какие вопросы важны нескольким людям, например полная цена или связь со специалистом после процедуры."
+              ],
+              "citations": [
+                "consumer"
+              ]
+            },
+            {
+              "id": "verification",
+              "heading": "Что значит «подтверждённый»?",
+              "paragraphs": [
+                "Прочитайте, что под этим подразумевает площадка. Подтверждение записи связывает автора с визитом, но мало говорит о качестве описанного результата. В Германии § 5b абз. 3 UWG требует информации о том, проверяет ли компания, которая делает отзывы доступными, что их оставили люди, действительно воспользовавшиеся услугой или купившие её, и как проходит эта проверка. Проверка происхождения и оценка содержания — разные задачи."
+              ],
+              "citations": [
+                "uwg",
+                "consumer"
+              ]
+            },
+            {
+              "id": "exercise",
+              "heading": "Как использовать отзыв, который выделяется?",
+              "paragraphs": [
+                "Если в нескольких отзывах описан неожиданный дополнительный этап, спросите до записи: «Какие этапы и цена известны заранее, а что вы согласуете со мной?» Если кто-то приписывает специалисту конкретную квалификацию, поищите открытый документ или уточните точное название. Для оценки обещанного эффекта нужны данные о методе, даже если отзывы положительные."
+              ],
+              "citations": [
+                "questions",
+                "uwg"
+              ]
+            }
+          ],
+          "sources": {
+            "questions": {
+              "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
+              "language": "en",
+              "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            },
+            "consumer": {
+              "url": "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-commercial-practices/index_en.htm",
+              "language": "en",
+              "label": "Your Europe · Consumer reviews and unfair commercial practices"
+            },
+            "uwg": {
+              "url": "https://www.gesetze-im-internet.de/uwg_2004/__5b.html",
+              "language": "de",
+              "label": "Deutschland · § 5b UWG, wesentliche Informationen zu Verbraucherbewertungen"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "quellen",
+      "category": "evidence",
+      "sections": [
+        "one-sentence",
+        "find",
+        "separate",
+        "rewrite"
+      ],
+      "related": [
+        "studie",
+        "klinisch",
+        "finanzierung",
+        "bewertungen",
+        "laseripl",
+        "hyaluron",
+        "fotos"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?",
+          "summary": "Öffnen Sie den konkreten Link und suchen Sie die Stelle, die Ihre Frage beantwortet. Stimmen Verfahren, Produkt, Personengruppe, Ziel und Zeitpunkt nicht überein, schränken Sie die Aussage ein.",
+          "synonyms": [
+            "Quelle prüfen",
+            "Zitierprüfung",
+            "Primärstudie",
+            "Behauptung",
+            "Quellenangabe",
+            "Evidenz"
+          ],
+          "sections": [
+            {
+              "id": "one-sentence",
+              "heading": "Was ist der eine Satz, der belegt werden soll?",
+              "paragraphs": [
+                "Schreiben Sie zuerst den überprüfbaren Teil auf. „Diese Hyaluroncreme macht Falten weniger sichtbar“ braucht Angaben zur getesteten Formel und zur Faltenmessung. „Bei einer Untersuchung änderte sich ein Messwert um die Augen“ ist enger. Mit dieser Fassung finden Sie leichter heraus, welche konkrete Messung und welcher Vergleich die Aussage tragen sollen."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            },
+            {
+              "id": "find",
+              "heading": "An welcher Stelle suche ich zuerst?",
+              "paragraphs": [
+                "Öffnen Sie die Studie, prüfen Sie Titel und DOI und suchen Sie in Methoden und Ergebnissen nach dem Produkt, der Zielgröße und dem Auswertungszeitpunkt. Bei Pavicic und Kollegen wurden bestimmte äußerlich aufgetragene Hyaluronformulierungen an der Augenpartie verglichen. Das ist eine Quelle über topische Produkte. Sie lässt keine Schlüsse auf injizierte Filler oder alle im Handel verfügbaren Formeln zu."
+              ],
+              "citations": [
+                "trial",
+                "consort"
+              ]
+            },
+            {
+              "id": "separate",
+              "heading": "Welche Quelle beantwortet welche Art von Frage?",
+              "paragraphs": [
+                "Ein Gesetzestext kann klären, welche Anwendungsregeln gelten. Eine Behördenseite kann auf Nebenwirkungen aufmerksam machen. Eine Studie kann ein Ergebnis für geprüfte Personen und Bedingungen messen. Eine Angebotsseite zeigt, was eine Einrichtung beschreibt. Wenn ein Artikel mehrere dieser Fragen beantwortet, braucht er mehrere passende Belege. Ein Link zur Qualifikationsregel für Laser kann beispielsweise nicht die Wirksamkeit eines bestimmten Geräts bestätigen."
+              ],
+              "citations": [
+                "trial",
+                "nisv"
+              ]
+            },
+            {
+              "id": "rewrite",
+              "heading": "Wie formuliere ich mit einer verbleibenden Lücke?",
+              "paragraphs": [
+                "Passen Messgröße oder Anwendung nur teilweise, nennen Sie den beobachteten Befund und die offene Frage. Statt „Studien zeigen, dass Hyaluron Falten entfernt“ können Sie schreiben: „Eine Studie verglich definierte Hyaluroncremes im Augenbereich und beobachtete Änderungen bei einigen Haut- und Faltenmesswerten. Für diese neue Creme liegt hier kein entsprechender Nachweis vor.“ Fügen Sie die Quelle unmittelbar an den prüfbaren Satz an."
+              ],
+              "citations": [
+                "trial",
+                "eu"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting of randomised trials"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Topical hyaluronic acid formulas around the eyes"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            }
+          }
+        },
+        "en": {
+          "title": "Checking a source: does the link actually support the claim?",
+          "summary": "Open the exact link and find the part that answers your question. If the procedure, product, group, outcome or timing differs, narrow the claim to match the evidence.",
+          "synonyms": [
+            "source check",
+            "citation verification",
+            "primary study",
+            "claim",
+            "evidence",
+            "source attribution"
+          ],
+          "sections": [
+            {
+              "id": "one-sentence",
+              "heading": "What is the one sentence that needs support?",
+              "paragraphs": [
+                "First, write the part you can verify. “This hyaluronic acid cream makes wrinkles less visible” requires evidence about the exact formula and a wrinkle assessment. “One study found a change in a measurement around the eyes” is a narrower statement. It is easier to identify the measurement and comparison that could support it."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            },
+            {
+              "id": "find",
+              "heading": "Where should I look in the source?",
+              "paragraphs": [
+                "Open the study, check the title and DOI, and find the product, outcome and assessment time in the methods and results. Pavicic and colleagues compared particular topical hyaluronic acid formulas around the eyes. It is a source about products applied to the skin. It cannot establish the effect of injected fillers or every formula on the market."
+              ],
+              "citations": [
+                "trial",
+                "consort"
+              ]
+            },
+            {
+              "id": "separate",
+              "heading": "Which source can answer which question?",
+              "paragraphs": [
+                "A legal text can establish the rules for a procedure. A regulator can draw attention to adverse events. A study can measure an outcome in the people and conditions tested. A service page can tell you what a provider describes. An article covering several of these questions needs relevant evidence for each. A link to qualification rules for laser procedures, for instance, cannot establish how well a specific machine works."
+              ],
+              "citations": [
+                "trial",
+                "nisv"
+              ]
+            },
+            {
+              "id": "rewrite",
+              "heading": "How can I keep an evidence gap visible?",
+              "paragraphs": [
+                "If the measurement or procedure only partly matches, name the observed finding and the question that remains. Instead of “studies show that hyaluronic acid removes wrinkles,” try “One study compared specific hyaluronic acid creams around the eyes and reported differences in some skin and wrinkle measurements. The study does not provide equivalent evidence for this new cream.” Place the citation next to the claim readers can verify."
+              ],
+              "citations": [
+                "trial",
+                "eu"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting of randomised trials"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Topical hyaluronic acid formulas around the eyes"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            }
+          }
+        },
+        "ru": {
+          "title": "Как проверить источник: подтверждает ли ссылка обещание",
+          "summary": "Откройте конкретную ссылку и найдите фрагмент, который отвечает на ваш вопрос. Если расходятся процедура, продукт, участники, показатель или сроки, сузьте формулировку по имеющимся данным.",
+          "synonyms": [
+            "проверка источника",
+            "проверка ссылок",
+            "первичное исследование",
+            "утверждение",
+            "доказательства",
+            "цитирование"
+          ],
+          "sections": [
+            {
+              "id": "one-sentence",
+              "heading": "Какой конкретный тезис нуждается в источнике?",
+              "paragraphs": [
+                "Сначала запишите проверяемую часть. Для заявления «этот крем с гиалуроновой кислотой делает морщины менее заметными» нужны данные о точной формуле и оценке морщин. «В одном исследовании изменился показатель, измеренный вокруг глаз» — более узкая фраза. Для неё проще найти конкретный замер и условия сравнения."
+              ],
+              "citations": [
+                "eu",
+                "trial"
+              ]
+            },
+            {
+              "id": "find",
+              "heading": "Где искать нужный фрагмент?",
+              "paragraphs": [
+                "Откройте исследование, проверьте название и DOI, найдите средство, показатель и срок в методах и результатах. Павичич и коллеги сравнивали конкретные формулы гиалуроновой кислоты для нанесения вокруг глаз. Это источник о наружных средствах. По нему нельзя судить об инъекционных филлерах или обо всех формулах на рынке."
+              ],
+              "citations": [
+                "trial",
+                "consort"
+              ]
+            },
+            {
+              "id": "separate",
+              "heading": "Какой источник отвечает на какой вопрос?",
+              "paragraphs": [
+                "Правовой текст устанавливает правила применения. Регулятор может предупредить о нежелательных явлениях. Исследование измеряет результат у изученных людей и в проверенных условиях. Страница услуги сообщает, как предложение описывает поставщик. Если статья затрагивает несколько таких вопросов, для каждого нужен подходящий источник. Ссылка на требования к квалификации для работы с лазером, например, не подтверждает эффективность конкретного аппарата."
+              ],
+              "citations": [
+                "trial",
+                "nisv"
+              ]
+            },
+            {
+              "id": "rewrite",
+              "heading": "Как оставить пробел видимым?",
+              "paragraphs": [
+                "Если совпадение показателя или процедуры неполное, назовите наблюдение и оставшийся вопрос. Вместо «исследования доказали, что гиалуроновая кислота удаляет морщины» можно написать: «В работе сравнивали конкретные кремы с гиалуроновой кислотой вокруг глаз и наблюдали изменения некоторых показателей кожи и морщин. Для этого нового крема сопоставимых данных здесь нет». Приведите ссылку рядом с проверяемым утверждением."
+              ],
+              "citations": [
+                "trial",
+                "eu"
+              ]
+            }
+          ],
+          "sources": {
+            "eu": {
+              "url": "https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf",
+              "language": "en",
+              "label": "Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims"
+            },
+            "consort": {
+              "url": "https://www.bmj.com/content/389/bmj-2024-081123.full",
+              "language": "en",
+              "label": "CONSORT 2025 · Reporting of randomised trials"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+              "language": "en",
+              "label": "Pavicic et al. · Topical hyaluronic acid formulas around the eyes"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
     }
   ],
   "support": {
@@ -17509,7 +20002,8 @@
         "ingredients",
         "sun-and-seasons",
         "choose-facial",
-        "devices-and-recovery"
+        "devices-and-recovery",
+        "reading-evidence"
       ],
       "role": "editorial",
       "related": [
@@ -17545,7 +20039,12 @@
         "rf",
         "augen",
         "led",
-        "ausfallzeit"
+        "ausfallzeit",
+        "studie",
+        "kontrolle",
+        "fotos",
+        "klinisch",
+        "quellen"
       ],
       "locales": {
         "de": {
@@ -17638,6 +20137,15 @@
               ],
               "citations": [],
               "read_next": "geraete"
+            },
+            {
+              "id": "reading-evidence",
+              "heading": "Wenn Sie ein Versprechen prüfen",
+              "paragraphs": [
+                "Lesen Sie zuerst, was die Untersuchung geprüft hat und womit verglichen wurde. Prüfen Sie dann die Bilder oder Messgrößen. Für Werbeaussagen und Bewertungen hilft der Abgleich mit der konkreten Quelle."
+              ],
+              "citations": [],
+              "read_next": "studie"
             }
           ],
           "sources": {
@@ -17743,6 +20251,15 @@
               ],
               "citations": [],
               "read_next": "geraete"
+            },
+            {
+              "id": "reading-evidence",
+              "heading": "If you want to check a claim",
+              "paragraphs": [
+                "Start with what the study tested and how it was compared. Check the images or measurements, then trace any advertising claim or review to the evidence it actually offers."
+              ],
+              "citations": [],
+              "read_next": "studie"
             }
           ],
           "sources": {
@@ -17848,6 +20365,15 @@
               ],
               "citations": [],
               "read_next": "geraete"
+            },
+            {
+              "id": "reading-evidence",
+              "heading": "Если хотите проверить обещание",
+              "paragraphs": [
+                "Сначала выясните, что проверяли и с чем сравнивали. Затем проверьте снимки или измерения. В рекламе и отзывах проследите, какие выводы можно сделать по конкретному источнику."
+              ],
+              "citations": [],
+              "read_next": "studie"
             }
           ],
           "sources": {

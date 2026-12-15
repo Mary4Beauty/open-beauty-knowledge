@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.8.0
+# Mary4Beauty · 0.9.0
 
 - [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](de/einstieg.md)
 - [Introducing a new skincare product and tracking any reaction](en/einstieg.md)
