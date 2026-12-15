@@ -2,7 +2,7 @@
 
 Beschreiben Sie, was Ihnen an Ihrer Haut auffällt, seit wann und in welcher Situation. Wenn Sie daraus ein konkretes Ziel ableiten, können Sie gemeinsam klären, ob eine Beratung ausreicht oder ob Sie eine Behandlung besprechen möchten.
 
-start · de · 0.3.0
+start · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

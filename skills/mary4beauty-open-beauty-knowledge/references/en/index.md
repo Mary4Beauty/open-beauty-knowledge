@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.3.0
+0.4.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -41,6 +41,26 @@
 - [Marks after acne: why colour and texture need separate goals](aknespuren.md)
 
 - [Skin ageing: choosing a skincare goal you can check](hautalter.md)
+
+- [Evening cleansing without overloading your skin](reinigung.md)
+
+- [Removing make-up and water-resistant sunscreen: when a second step helps](abschminken.md)
+
+- [Cream, emulsion or gel: choosing a texture for your routine](creme.md)
+
+- [Serum and moisturiser: when do the layers do the same job?](schichten.md)
+
+- [Skincare on a budget: which jobs should come first?](minimal.md)
+
+- [Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+- [When morning skincare pills under make-up: what to check first](morgen.md)
+
+- [Keeping brushes, sponges and towels clean in everyday use](hygiene.md)
+
+- [What does the open jar on cosmetics mean?](haltbarkeit.md)
+
+- [Packing skincare for a change of climate](reise.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

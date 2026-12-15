@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.3.0
+faq · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -46,7 +46,7 @@ Waschgewohnheiten, Produkte und die Umgebung können eine Rolle spielen. Notiere
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
-[Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
 <a id="pores"></a>
 
@@ -189,3 +189,5 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 [Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](feuchte.md)
 
 [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)

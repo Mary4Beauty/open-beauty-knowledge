@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.4.0 · 15.12.2026**
+
+- Zehn neue Kapitel zur täglichen Pflege. Themen sind Reinigung, Abschminken, Texturen, Pflegeschichten, ein begrenztes Budget, Produkttests, Pilling, Hygiene, Haltbarkeit und Reisen.
+
 **0.3.0 · 15.12.2026**
 
 - Zehn neue Kapitel zur Beobachtung der Haut, zu sichtbaren Poren, Talgfilamenten, Empfindlichkeit, Rötung, Pigment, Aknespuren und Hautalterung. FAQ, Glossar und Lesepfade führen zu den neuen Kapiteln.
@@ -19,6 +23,10 @@
 
 ## English
 
+**0.4.0 · 15 December 2026**
+
+- Ten chapters on everyday skincare, including cleansing, make-up removal, product texture, layering, a limited budget, introducing products, pilling, hygiene, shelf life and travel.
+
 **0.3.0 · 15 December 2026**
 
 - Ten chapters on observing skin, visible pores, sebaceous filaments, sensitivity, redness, pigment, acne marks and skin ageing. The FAQ, glossary and reading paths link to the new chapters.
@@ -33,6 +41,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.4.0 · 15 декабря 2026**
+
+- Десять глав о ежедневном уходе: очищение, снятие макияжа, текстуры, слои, бюджет, введение новых средств, скатывание, гигиена, срок после вскрытия и поездки.
 
 **0.3.0 · 15 декабря 2026**
 

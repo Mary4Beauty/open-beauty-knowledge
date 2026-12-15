@@ -2,7 +2,7 @@
 
 Shine describes how the surface reflects light. Tightness is what you feel. Oil at the surface, water in the outer skin layer and temporary irritation are separate aspects. A shiny area can therefore also feel tight.
 
-talg · en · 0.3.0
+talg · en · 0.4.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,7 @@ An example is, “I’d like less tightness on my cheeks after washing. On my fo
 [Visible pores: how lighting changes a comparison](poren.md)
 
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+[Evening cleansing without overloading your skin](reinigung.md)
+
+[Skincare on a budget: which jobs should come first?](minimal.md)

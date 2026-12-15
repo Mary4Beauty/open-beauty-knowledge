@@ -2,7 +2,7 @@
 
 Der Wassergehalt beschreibt, wie viel Wasser die oberste Hautschicht enthält. Der transepidermale Wasserverlust, kurz TEWL, beschreibt, wie viel Wasser pro Fläche und Zeit durch die Haut nach außen gelangt. Ein Wert beantwortet die Frage des anderen nicht.
 
-barriere · de · 0.3.0
+barriere · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -53,3 +53,7 @@ Wenn Beschwerden anhalten oder Stellen deutlich entzündet sind oder nässen, la
 [Warum die Haut gleichzeitig glänzen und spannen kann](talg.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Creme, Emulsion oder Gel: Welche Textur passt zu Ihrer Routine?](creme.md)
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)

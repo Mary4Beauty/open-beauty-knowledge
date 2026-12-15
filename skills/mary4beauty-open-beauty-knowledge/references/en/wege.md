@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.3.0
+wege · en · 0.4.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -40,6 +40,14 @@ Check the aftercare instructions against the procedure you actually received. If
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
+<a id="home-care"></a>
+
+## If you are reviewing your daily routine
+
+Start with evening cleansing. Compare the jobs your moisturisers do, then choose which products you need each day or when travelling.
+
+[Evening cleansing without overloading your skin](reinigung.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -61,3 +69,11 @@ Check the aftercare instructions against the procedure you actually received. If
 [Visible pores: how lighting changes a comparison](poren.md)
 
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+[Evening cleansing without overloading your skin](reinigung.md)
+
+[Skincare on a budget: which jobs should come first?](minimal.md)
+
+[Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+[Packing skincare for a change of climate](reise.md)

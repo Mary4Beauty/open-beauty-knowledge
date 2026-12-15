@@ -2,7 +2,7 @@
 
 „Trocken“ kann Schuppung, Rauheit oder Spannungsgefühl beschreiben. „Feuchtigkeitsarm“ lenkt den Blick auf Wasser. Die Begriffe geben noch keine Diagnose oder eindeutige Ursache vor. Entscheidend für die nächste Pflegefrage sind Ort, Dauer und Begleitsymptome.
 
-feuchte · de · 0.3.0
+feuchte · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,7 @@ Wenn Beschwerden anhalten, die Haut schmerzt, stark juckt, entzündet ist oder n
 [Warum die Haut gleichzeitig glänzen und spannen kann](talg.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Creme, Emulsion oder Gel: Welche Textur passt zu Ihrer Routine?](creme.md)
+
+[Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?](schichten.md)

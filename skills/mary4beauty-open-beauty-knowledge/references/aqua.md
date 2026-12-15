@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.3.0
+# Mary4Beauty · 0.4.0
 
 - [Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](de/aqua.md)
 - [Aquafacial step by step: what should you clarify before your appointment?](en/aqua.md)

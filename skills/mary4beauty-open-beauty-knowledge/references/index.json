@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "locales": [
     "de",
     "en",
@@ -1020,6 +1020,521 @@
         ]
       }
     },
+    "reinigung": {
+      "de": {
+        "file": "de/reinigung.md",
+        "title": "Abends das Gesicht reinigen, ohne die Haut zu überlasten",
+        "synonyms": [
+          "Abendreinigung",
+          "Gesicht waschen",
+          "milder Reiniger",
+          "Haut spannt nach dem Waschen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/reinigung/",
+        "sections": [
+          "inventory",
+          "friction",
+          "examples",
+          "trial"
+        ]
+      },
+      "en": {
+        "file": "en/reinigung.md",
+        "title": "Evening cleansing without overloading your skin",
+        "synonyms": [
+          "evening cleansing",
+          "washing your face",
+          "gentle cleanser",
+          "tight skin after washing"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/reinigung/",
+        "sections": [
+          "inventory",
+          "friction",
+          "examples",
+          "trial"
+        ]
+      },
+      "ru": {
+        "file": "ru/reinigung.md",
+        "title": "Вечернее очищение без перегрузки кожи",
+        "synonyms": [
+          "вечернее очищение",
+          "умывание лица",
+          "мягкое средство",
+          "стянутость после умывания"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/reinigung/",
+        "sections": [
+          "inventory",
+          "friction",
+          "examples",
+          "trial"
+        ]
+      }
+    },
+    "abschminken": {
+      "de": {
+        "file": "de/abschminken.md",
+        "title": "Make-up und wasserfesten Sonnenschutz entfernen: Wann ein zweiter Schritt hilft",
+        "synonyms": [
+          "Abschminken",
+          "wasserfester Sonnenschutz entfernen",
+          "Double Cleansing",
+          "Reinigungsöl"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/abschminken/",
+        "sections": [
+          "identify",
+          "study",
+          "second",
+          "eyes"
+        ]
+      },
+      "en": {
+        "file": "en/abschminken.md",
+        "title": "Removing make-up and water-resistant sunscreen: when a second step helps",
+        "synonyms": [
+          "make-up removal",
+          "remove water-resistant sunscreen",
+          "double cleansing",
+          "cleansing oil"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/abschminken/",
+        "sections": [
+          "identify",
+          "study",
+          "second",
+          "eyes"
+        ]
+      },
+      "ru": {
+        "file": "ru/abschminken.md",
+        "title": "Как снять макияж и водостойкий SPF: когда нужен второй этап",
+        "synonyms": [
+          "снятие макияжа",
+          "водостойкий SPF",
+          "двойное очищение",
+          "гидрофильное масло"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/abschminken/",
+        "sections": [
+          "identify",
+          "study",
+          "second",
+          "eyes"
+        ]
+      }
+    },
+    "creme": {
+      "de": {
+        "file": "de/creme.md",
+        "title": "Creme, Emulsion oder Gel: Welche Textur passt zu Ihrer Routine?",
+        "synonyms": [
+          "Gesichtscreme",
+          "Emulsion",
+          "Gelcreme",
+          "Feuchtigkeitspflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/creme/",
+        "sections": [
+          "texture",
+          "site",
+          "trial"
+        ]
+      },
+      "en": {
+        "file": "en/creme.md",
+        "title": "Cream, emulsion or gel: choosing a texture for your routine",
+        "synonyms": [
+          "face cream",
+          "emulsion",
+          "gel moisturiser",
+          "moisturiser texture"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/creme/",
+        "sections": [
+          "texture",
+          "site",
+          "trial"
+        ]
+      },
+      "ru": {
+        "file": "ru/creme.md",
+        "title": "Крем, эмульсия или гель: как подобрать текстуру для своего ухода",
+        "synonyms": [
+          "крем для лица",
+          "эмульсия",
+          "гель-крем",
+          "текстура увлажняющего средства"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/creme/",
+        "sections": [
+          "texture",
+          "site",
+          "trial"
+        ]
+      }
+    },
+    "schichten": {
+      "de": {
+        "file": "de/schichten.md",
+        "title": "Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?",
+        "synonyms": [
+          "Serum und Creme",
+          "Pflege schichten",
+          "doppelte Wirkstoffe",
+          "Reihenfolge"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/schichten/",
+        "sections": [
+          "jobs",
+          "overlap",
+          "adjust"
+        ]
+      },
+      "en": {
+        "file": "en/schichten.md",
+        "title": "Serum and moisturiser: when do the layers do the same job?",
+        "synonyms": [
+          "serum and moisturiser",
+          "skincare layering",
+          "ingredient overlap",
+          "product order"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/schichten/",
+        "sections": [
+          "jobs",
+          "overlap",
+          "adjust"
+        ]
+      },
+      "ru": {
+        "file": "ru/schichten.md",
+        "title": "Сыворотка и крем: когда слои выполняют одну задачу",
+        "synonyms": [
+          "сыворотка и крем",
+          "многослойный уход",
+          "дублирование компонентов",
+          "порядок нанесения"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/schichten/",
+        "sections": [
+          "jobs",
+          "overlap",
+          "adjust"
+        ]
+      }
+    },
+    "minimal": {
+      "de": {
+        "file": "de/minimal.md",
+        "title": "Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen",
+        "synonyms": [
+          "günstige Hautpflege",
+          "Minimalroutine",
+          "Pflegebudget",
+          "Basisprodukte"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/minimal/",
+        "sections": [
+          "budget",
+          "roles",
+          "buying"
+        ]
+      },
+      "en": {
+        "file": "en/minimal.md",
+        "title": "Skincare on a budget: which jobs should come first?",
+        "synonyms": [
+          "affordable skincare",
+          "minimal routine",
+          "skincare budget",
+          "basic products"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/minimal/",
+        "sections": [
+          "budget",
+          "roles",
+          "buying"
+        ]
+      },
+      "ru": {
+        "file": "ru/minimal.md",
+        "title": "Уход при ограниченном бюджете: какие задачи важнее всего",
+        "synonyms": [
+          "бюджетный уход",
+          "минимальная схема",
+          "базовые средства",
+          "экономия на косметике"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/minimal/",
+        "sections": [
+          "budget",
+          "roles",
+          "buying"
+        ]
+      }
+    },
+    "einstieg": {
+      "de": {
+        "file": "de/einstieg.md",
+        "title": "Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen",
+        "synonyms": [
+          "neues Produkt testen",
+          "Hautreaktion beobachten",
+          "Kosmetik einführen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/einstieg/",
+        "sections": [
+          "baseline",
+          "small",
+          "reactions",
+          "journal"
+        ]
+      },
+      "en": {
+        "file": "en/einstieg.md",
+        "title": "Introducing a new skincare product and tracking any reaction",
+        "synonyms": [
+          "test a new product",
+          "track skin reactions",
+          "introduce skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/einstieg/",
+        "sections": [
+          "baseline",
+          "small",
+          "reactions",
+          "journal"
+        ]
+      },
+      "ru": {
+        "file": "ru/einstieg.md",
+        "title": "Как вводить новое средство и отслеживать реакцию",
+        "synonyms": [
+          "проба нового средства",
+          "реакция кожи",
+          "постепенное введение ухода"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/einstieg/",
+        "sections": [
+          "baseline",
+          "small",
+          "reactions",
+          "journal"
+        ]
+      }
+    },
+    "morgen": {
+      "de": {
+        "file": "de/morgen.md",
+        "title": "Wenn Morgenpflege unter Make-up krümelt: Wo Sie zuerst nachsehen können",
+        "synonyms": [
+          "Pilling",
+          "Pflege krümelt",
+          "Foundation rollt sich ab",
+          "Sonnenschutz unter Make-up"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/morgen/",
+        "sections": [
+          "observe",
+          "evidence",
+          "check"
+        ]
+      },
+      "en": {
+        "file": "en/morgen.md",
+        "title": "When morning skincare pills under make-up: what to check first",
+        "synonyms": [
+          "skincare pilling",
+          "make-up balls up",
+          "sunscreen under foundation",
+          "morning routine"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/morgen/",
+        "sections": [
+          "observe",
+          "evidence",
+          "check"
+        ]
+      },
+      "ru": {
+        "file": "ru/morgen.md",
+        "title": "Почему утренний уход скатывается под макияжем и что проверить",
+        "synonyms": [
+          "скатывание косметики",
+          "катышки под макияжем",
+          "SPF под тональным средством",
+          "утренний уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/morgen/",
+        "sections": [
+          "observe",
+          "evidence",
+          "check"
+        ]
+      }
+    },
+    "hygiene": {
+      "de": {
+        "file": "de/hygiene.md",
+        "title": "Pinsel, Schwämmchen und Handtücher im Alltag sauber halten",
+        "synonyms": [
+          "Pinsel reinigen",
+          "Make-up-Schwamm",
+          "Handtücher",
+          "Schminkhygiene"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hygiene/",
+        "sections": [
+          "separate",
+          "brushes",
+          "sponge",
+          "redflags"
+        ]
+      },
+      "en": {
+        "file": "en/hygiene.md",
+        "title": "Keeping brushes, sponges and towels clean in everyday use",
+        "synonyms": [
+          "clean makeup brushes",
+          "makeup sponge",
+          "face towels",
+          "makeup hygiene"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hygiene/",
+        "sections": [
+          "separate",
+          "brushes",
+          "sponge",
+          "redflags"
+        ]
+      },
+      "ru": {
+        "file": "ru/hygiene.md",
+        "title": "Как поддерживать чистоту кистей, спонжей и полотенец",
+        "synonyms": [
+          "мытьё кистей",
+          "спонж для макияжа",
+          "полотенце для лица",
+          "гигиена макияжа"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hygiene/",
+        "sections": [
+          "separate",
+          "brushes",
+          "sponge",
+          "redflags"
+        ]
+      }
+    },
+    "haltbarkeit": {
+      "de": {
+        "file": "de/haltbarkeit.md",
+        "title": "Was bedeutet der offene Tiegel auf Kosmetik?",
+        "synonyms": [
+          "PAO",
+          "offener Tiegel",
+          "Mindesthaltbarkeitsdatum",
+          "Kosmetik nach Öffnung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/haltbarkeit/",
+        "sections": [
+          "jar",
+          "date",
+          "when",
+          "storage"
+        ]
+      },
+      "en": {
+        "file": "en/haltbarkeit.md",
+        "title": "What does the open jar on cosmetics mean?",
+        "synonyms": [
+          "PAO",
+          "open jar symbol",
+          "minimum durability date",
+          "cosmetic shelf life after opening"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/haltbarkeit/",
+        "sections": [
+          "jar",
+          "date",
+          "when",
+          "storage"
+        ]
+      },
+      "ru": {
+        "file": "ru/haltbarkeit.md",
+        "title": "Что означает открытая баночка на упаковке косметики",
+        "synonyms": [
+          "PAO",
+          "открытая баночка",
+          "минимальный срок годности",
+          "косметика после вскрытия"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/haltbarkeit/",
+        "sections": [
+          "jar",
+          "date",
+          "when",
+          "storage"
+        ]
+      }
+    },
+    "reise": {
+      "de": {
+        "file": "de/reise.md",
+        "title": "Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört",
+        "synonyms": [
+          "Reisepflege",
+          "Kosmetiktasche",
+          "Klimawechsel",
+          "Pflege im Urlaub"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/reise/",
+        "sections": [
+          "itinerary",
+          "pack",
+          "climate",
+          "return"
+        ]
+      },
+      "en": {
+        "file": "en/reise.md",
+        "title": "Packing skincare for a change of climate",
+        "synonyms": [
+          "travel skincare",
+          "toiletry bag",
+          "climate changes",
+          "holiday skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/reise/",
+        "sections": [
+          "itinerary",
+          "pack",
+          "climate",
+          "return"
+        ]
+      },
+      "ru": {
+        "file": "ru/reise.md",
+        "title": "Дорожная косметичка при смене климата: что действительно взять",
+        "synonyms": [
+          "уход в поездке",
+          "дорожная косметичка",
+          "смена климата",
+          "уход в отпуске"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/reise/",
+        "sections": [
+          "itinerary",
+          "pack",
+          "climate",
+          "return"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -1114,7 +1629,8 @@
           "first",
           "observe",
           "method",
-          "after"
+          "after",
+          "home-care"
         ]
       },
       "en": {
@@ -1128,7 +1644,8 @@
           "first",
           "observe",
           "method",
-          "after"
+          "after",
+          "home-care"
         ]
       },
       "ru": {
@@ -1142,7 +1659,8 @@
           "first",
           "observe",
           "method",
-          "after"
+          "after",
+          "home-care"
         ]
       }
     },

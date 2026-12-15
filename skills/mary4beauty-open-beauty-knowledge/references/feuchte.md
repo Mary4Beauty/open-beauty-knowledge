@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.3.0
+# Mary4Beauty · 0.4.0
 
 - [Trocken oder feuchtigkeitsarm? Zwei Wörter für die Pflege richtig einordnen](de/feuchte.md)
 - [Dry or dehydrated skin? How to interpret two similar labels](en/feuchte.md)

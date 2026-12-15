@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.3.0
+# Mary4Beauty · 0.4.0
 
 - [Häufige Fragen zur kosmetischen Hautpflege](de/faq.md)
 - [Common questions about cosmetic skincare](en/faq.md)

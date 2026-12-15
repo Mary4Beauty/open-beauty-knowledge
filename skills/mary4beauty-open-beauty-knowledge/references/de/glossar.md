@@ -2,7 +2,7 @@
 
 Definitionen und Beispiele für häufig verwechselte Begriffe.
 
-glossar · de · 0.3.0
+glossar · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -96,7 +96,7 @@ Entfernung von Rückständen von der Hautoberfläche. Ein Peelingschritt kann da
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
 <a id="exfoliation"></a>
 
@@ -231,3 +231,5 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 [Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?](filamente.md)
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)

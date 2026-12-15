@@ -2,7 +2,7 @@
 
 Der Hauttyp fasst Eigenschaften zusammen, die Ihnen wiederholt auffallen. Der Hautzustand beschreibt, wie die Haut gerade aussieht und sich anfühlt. Ein einfaches Tagebuch macht deutlich, welche Beobachtungen öfter auftreten und welche mit einer bestimmten Situation zusammenhängen.
 
-hauttyp · de · 0.3.0
+hauttyp · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,7 @@ Für eine Pflegeberatung genügen oft ein typischer Eintrag und ein Eintrag zu e
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
+
+[Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](minimal.md)
+
+[Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört](reise.md)

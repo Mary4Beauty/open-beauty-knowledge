@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introducing a new skincare product and tracking any reaction · Mary4Beauty</title>
+<meta name="description" content="Change one cosmetic product at a time where possible. Record where, when and how you used it. That makes a reaction easier to place in time and explain if you need advice.">
+<link rel="canonical" href="https://mary4beauty.github.io/open-beauty-knowledge/en/einstieg/"><link rel="alternate" hreflang="de" href="https://mary4beauty.github.io/open-beauty-knowledge/de/einstieg/">
+<link rel="alternate" hreflang="en" href="https://mary4beauty.github.io/open-beauty-knowledge/en/einstieg/">
+<link rel="alternate" hreflang="ru" href="https://mary4beauty.github.io/open-beauty-knowledge/ru/einstieg/"><link rel="alternate" hreflang="x-default" href="https://mary4beauty.github.io/open-beauty-knowledge/de/einstieg/">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1120px,90%);background:#fffcf8;color:#352230;font:17px/1.6 system-ui,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{padding:21px 0} header a,footer a,nav a{margin-right:14px}
+a{color:#7b304b;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header strong{font: bold 24px Georgia,serif;letter-spacing:-1px}
+header nav,footer,aside,article nav{font-size:15px}
+.hero{background:#f6e5e2;position:relative;overflow:hidden;padding:clamp(24px,5vw,60px);border-radius:24px}
+.hero div{position:relative;max-width:62%}
+.hero svg{width:43%;position:absolute;right:-3%;top:50%;transform:translateY(-50%)}
+h1,h2,.cards span{font:normal clamp(38px,6.6vw,82px)/1.01 Georgia,serif;letter-spacing:-.045em;margin:19px 0}
+em{color:#893e56}small{font:bold 12px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#7e3a51}
+.hero p{max-width:48ch;margin-bottom:0}
+h2{font-size:clamp(31px,4vw,47px);line-height:1.13;scroll-margin-top:28px}
+.row{margin-top:30px}
+input,button{font:inherit;font-size:16px;padding:11px 16px;border:1px solid #bb9c9e;border-radius:12px;background:white;color:inherit;min-width:0}
+button,.download{background:#713249;color:white;border:0;cursor:pointer;padding:12px 18px;border-radius:12px;display:inline-block}
+form{display:flex;gap:8px;max-width:100%} [hidden]{display:none!important}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:60px}
+.cards a{position:relative;text-decoration:none;background:#fff;border:1px solid #e6d6d4;border-radius:16px;padding:19px 23px 26px;color:inherit}
+.cards a:hover,.cards a:focus-visible{background:#f9edeb;border-color:#873f58}
+.cards span{display:block;font-size:26px;letter-spacing:-.025em;line-height:1.17;margin:16px 0 0}
+.cards b{position:absolute;right:18px;top:17px;color:#884259;font-weight:400}
+article,#projekt{max-width:720px;margin:auto;padding:45px 0;border-top:1px solid #dcc9c7}
+h3{font-size:20px;margin:26px 0 7px}p{margin:6px 0 16px}.lead{font:23px/1.45 Georgia,serif}
+aside{background:#f8efeb;padding:18px;border-radius:14px;margin:25px 0}
+aside a,article nav a{display:block;margin:5px 0}
+article nav{margin-bottom:20px}li{margin:8px 0}
+footer{padding:25px 0;border-top:1px solid #dcc9c7}
+:focus-visible{outline:3px solid #80335a;outline-offset:3px}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.hero svg{width:50%;right:-10%}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}.hero div{max-width:100%}.hero svg{width:145px;right:-32px;top:56px;opacity:.38}.hero small{display:block;max-width:70%}header{gap:4px}.row{display:block;margin-bottom:17px}form{display:grid;grid-template-columns:minmax(0,1fr) auto}input{width:100%}button{padding:10px;font-size:14px}body{overflow-wrap:anywhere}small{hyphens:none}.cards a{padding:14px 18px}.cards span{font-size:23px;margin-top:8px}article{padding:32px 0}}
+@media print{svg,form,header nav,article nav,.download,article>a{display:none}article{break-before:page}.cards a[hidden]{display:block!important}h2,h3{break-after:avoid}}
+/* Shared styles for the localized site and the downloadable reader. */
+.skip { position: absolute; left: 1.25rem; top: .75rem; transform: translateY(-200%); background: white; z-index: 1; }
+.skip:focus { transform: none; }
+header { padding: 1rem 0; }
+.hero h1 { max-width: 20ch; }
+.hero p { max-width: 55ch; }
+nav.languages { display: flex; flex-wrap: wrap; gap: .75rem; }
+nav.languages a[aria-current] { color: inherit; font-weight: bold; }
+main { padding-bottom: 2rem; }
+form[data-search] { align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+form[data-search] input { flex: 1 1 12rem; }
+.cards a { font: 1.26rem/1.26 Georgia, serif; }
+.cards { margin-bottom: 2rem; }
+article h1 { font-size: clamp(2.4rem, 5vw, 4.65rem); line-height: 1.05; }
+article h4 { font-size: 1.15rem; }
+article section { scroll-margin-block-start: 1rem; }
+article nav ul { padding-inline-start: 1.5rem; }
+article time { white-space: nowrap; }
+.downloads { display: flex; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+@media print {
+    body { width: auto; font-size: 11pt; background: white; color: black; }
+    a { color: inherit; }
+    .languages, .downloads, .skip { display: none; }
+    article { break-before: auto; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" tabindex="-1">
+<article id="chapter" lang="en">
+<nav class="languages" aria-label="Language"><a href="../../de/einstieg/" lang="de">Deutsch</a> <a href="../../en/einstieg/" lang="en" aria-current="true">English</a> <a href="../../ru/einstieg/" lang="ru">Русский</a></nav>
+<h1>Introducing a new skincare product and tracking any reaction</h1>
+<p class="lead">Change one cosmetic product at a time where possible. Record where, when and how you used it. That makes a reaction easier to place in time and explain if you need advice.</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 0.4.0</p>
+<nav aria-label="On this page"><ul>
+<li><a href="#baseline">Establish your starting point</a></li>
+<li><a href="#small">Start small and follow the directions</a></li>
+<li><a href="#reactions">Respond to changes</a></li>
+<li><a href="#journal">Keep a short record</a></li>
+</ul></nav>
+<section id="baseline"><h2>Establish your starting point</h2>
+<p>Describe what you want to improve. For tightness after washing, note which areas are affected and when it passes. Check the package and instructions before you add the product to your routine.</p>
+<p>Avoid switching your cleanser and adding a serum at the same time. A stable starting point makes the comparison easier. Change prescribed products only after discussing this with the clinician who manages your treatment.</p>
+<aside aria-label="Sources">
+<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products" hreflang="en">American Academy of Dermatology · How to test skin care products · Source language English</a>
+</aside>
+</section>
+<section id="small"><h2>Start small and follow the directions</h2>
+<p>The AAD describes trying a new product on a small patch of skin. Follow the intended contact time for a rinse-off product instead of leaving it on like a cream. A small-area trial can give useful clues. It cannot rule out a later reaction on another area or with longer use.</p>
+<p>If you have a known allergy or have had a strong reaction, discuss the product with an appropriate clinician first. A home trial cannot substitute for medical patch testing.</p>
+<aside aria-label="Sources">
+<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products" hreflang="en">American Academy of Dermatology · How to test skin care products · Source language English</a>
+</aside>
+</section>
+<section id="reactions"><h2>Respond to changes</h2>
+<p>If there is noticeable burning, itching or swelling, pause the new cosmetic product. Get medical advice for severe, worsening or persistent symptoms. Deliberately applying it again could bring back the reaction.</p>
+<p>Record changes that could be unrelated, such as new friction from clothing or a change in weather. Timing can suggest a possible trigger without proving the cause.</p>
+<aside aria-label="Sources">
+<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products" hreflang="en">American Academy of Dermatology · How to test skin care products · Source language English</a>
+</aside>
+</section>
+<section id="journal"><h2>Keep a short record</h2>
+<p>A useful line reads, “Monday evening, product name, cheek, after cleansing, itching twenty minutes later, still visible in the morning.” Give the product name and how you applied it when you speak with a professional. A picture of the label can help distinguish similar versions.</p>
+<aside aria-label="Sources">
+<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products" hreflang="en">American Academy of Dermatology · How to test skin care products · Source language English</a>
+<a href="https://mary4.beauty/en/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021" hreflang="en">Mary4Beauty · Sensitive and irritated skin · Source language English</a>
+</aside>
+</section>
+<nav class="related" aria-label="Read next"><strong>Read next</strong><ul>
+<li><a href="../sensibel/">Sensitive or irritated skin? Which details are worth recording</a></li>
+<li><a href="../minimal/">Skincare on a budget: which jobs should come first?</a></li>
+<li><a href="../schichten/">Serum and moisturiser: when do the layers do the same job?</a></li>
+<li><a href="../haltbarkeit/">What does the open jar on cosmetics mean?</a></li>
+</ul></nav>
+<a href="../">↑ Contents</a>
+</article>
+</main>
+
+</body>
+</html>

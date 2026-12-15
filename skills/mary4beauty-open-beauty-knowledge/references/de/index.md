@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.3.0
+0.4.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -41,6 +41,26 @@
 - [Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind](aknespuren.md)
 
 - [Hautalterung: Wie Sie ein überprüfbares Pflegeziel wählen](hautalter.md)
+
+- [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
+
+- [Make-up und wasserfesten Sonnenschutz entfernen: Wann ein zweiter Schritt hilft](abschminken.md)
+
+- [Creme, Emulsion oder Gel: Welche Textur passt zu Ihrer Routine?](creme.md)
+
+- [Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?](schichten.md)
+
+- [Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](minimal.md)
+
+- [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+- [Wenn Morgenpflege unter Make-up krümelt: Wo Sie zuerst nachsehen können](morgen.md)
+
+- [Pinsel, Schwämmchen und Handtücher im Alltag sauber halten](hygiene.md)
+
+- [Was bedeutet der offene Tiegel auf Kosmetik?](haltbarkeit.md)
+
+- [Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört](reise.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

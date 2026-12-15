@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.3.0
+wege · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -40,6 +40,14 @@ Vergleichen Sie die Pflegeanleitung mit der tatsächlich ausgeführten Behandlun
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
+<a id="home-care"></a>
+
+## Wenn Sie die tägliche Routine prüfen
+
+Beginnen Sie mit der Abendreinigung. Vergleichen Sie dann die Aufgaben Ihrer Feuchtigkeitspflege und prüfen Sie, welche Produkte Sie tatsächlich täglich oder auf Reisen brauchen.
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -61,3 +69,11 @@ Vergleichen Sie die Pflegeanleitung mit der tatsächlich ausgeführten Behandlun
 [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
+
+[Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](minimal.md)
+
+[Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+[Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört](reise.md)

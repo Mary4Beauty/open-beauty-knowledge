@@ -2,7 +2,7 @@
 
 Glanz zeigt, wie die Oberfläche Licht reflektiert. Spannungsgefühl beschreibt Ihr Empfinden. Talg auf der Oberfläche, Wasser in der Hornschicht und vorübergehende Reizung sind verschiedene Aspekte. Deshalb kann sich die Haut selbst an einer glänzenden Stelle straff anfühlen.
 
-talg · de · 0.3.0
+talg · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -59,3 +59,7 @@ Ein Beispiel: „An den Wangen möchte ich weniger Spannungsgefühl nach dem Was
 [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
+
+[Hautpflege mit kleinem Budget: Welche Schritte zuerst zählen](minimal.md)

@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.3.0
+glossar · en · 0.4.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -96,7 +96,7 @@ Removing residue from the surface. An exfoliation step can additionally loosen o
 
 [Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
 
-[Before your appointment: record products and recent treatments](vorher.md)
+[Evening cleansing without overloading your skin](reinigung.md)
 
 <a id="exfoliation"></a>
 
@@ -231,3 +231,5 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 [Visible pores: how lighting changes a comparison](poren.md)
 
 [Sebaceous filaments or blackheads: which spots need attention?](filamente.md)
+
+[Evening cleansing without overloading your skin](reinigung.md)

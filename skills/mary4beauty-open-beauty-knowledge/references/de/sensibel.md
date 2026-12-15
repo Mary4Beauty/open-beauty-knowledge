@@ -2,7 +2,7 @@
 
 „Empfindlich“ kann ein wiederkehrendes Muster unangenehmer Empfindungen beschreiben. „Gereizt“ bezieht sich im Alltag oft auf eine aktuelle Reaktion. Beschreiben Sie lieber, was wann und wo passiert, bevor Sie daraus einen Hauttyp oder eine Allergie ableiten.
 
-sensibel · de · 0.3.0
+sensibel · de · 0.4.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,7 @@ Bei leichter, vorübergehender Unsicherheit kann eine kosmetische Beratung helfe
 [Anhaltende Gesichtsrötung: Wann eine kosmetische Beratung an ihre Grenze kommt](roetung.md)
 
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
+
+[Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+[Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)

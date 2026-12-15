@@ -2,7 +2,7 @@
 
 Skin type groups features you notice repeatedly. Current skin condition describes how the skin looks and feels at the moment. A simple diary distinguishes recurring observations from changes you notice in particular situations.
 
-hauttyp · en · 0.3.0
+hauttyp · en · 0.4.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -59,3 +59,7 @@ One typical entry and one entry that shows a noticeable change may be enough for
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
 
 [Start your first skincare consultation with an observation](start.md)
+
+[Skincare on a budget: which jobs should come first?](minimal.md)
+
+[Packing skincare for a change of climate](reise.md)

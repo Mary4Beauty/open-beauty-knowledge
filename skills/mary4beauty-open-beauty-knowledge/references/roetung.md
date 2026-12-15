@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.3.0
+# Mary4Beauty · 0.4.0
 
 - [Anhaltende Gesichtsrötung: Wann eine kosmetische Beratung an ihre Grenze kommt](de/roetung.md)
 - [Persistent facial redness: where a cosmetic consultation reaches its limit](en/roetung.md)
