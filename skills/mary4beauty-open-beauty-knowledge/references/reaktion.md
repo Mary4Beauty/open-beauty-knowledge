@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.6.0
+# Mary4Beauty · 0.7.0
 
 - [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](de/reaktion.md)
 - [When to seek help after a cosmetic treatment](en/reaktion.md)

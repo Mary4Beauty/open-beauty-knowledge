@@ -2,7 +2,7 @@
 
 An Aquafacial combines cleansing, a vacuum step and finishing skincare. Products and add-ons vary with the service booked. Ask what will happen at your appointment and which aftercare instructions apply to it.
 
-aqua · en · 0.6.0
+aqua · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -16,7 +16,7 @@ On its service page, Mary4Beauty in Fellbach describes gentle cleansing and prep
 
 The studio lists additional steps for Premium, including an enzyme exfoliant, cooling and massage. Ask which ones are planned for your visit and which can be adjusted for sensitive skin. The name Aquafacial alone does not identify the device or the solutions used.
 
-[Mary4Beauty · Aquafacial in Fellbach](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 <a id="evidence"></a>
 
@@ -36,7 +36,7 @@ Ask which solution will be used and whether an additional exfoliation step is pl
 
 The vacuum can feel like a light pulling sensation. Ask what to expect from the device and how to ask for a pause. Report pain or strong burning immediately. If you mainly want to review your routine, ask whether you can have a consultation without a treatment afterwards.
 
-[Mary4Beauty · Aquafacial in Fellbach](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
@@ -65,3 +65,9 @@ A small study of one device cannot set a universal waiting period for exercise, 
 [Removing make-up and water-resistant sunscreen: when a second step helps](abschminken.md)
 
 [AHA and BHA: what to ask before an acid treatment](aha.md)
+
+[Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
+
+[Aquafacial Basic and Premium: what the added steps change](varianten.md)
+
+[Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)

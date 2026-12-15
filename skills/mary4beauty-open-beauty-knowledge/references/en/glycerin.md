@@ -2,7 +2,7 @@
 
 Glycerin is a humectant. A glycerin-containing formula can increase water content in the outer skin layer. Measuring that water content answers a different question from measuring water loss through the skin.
 
-glycerin · en · 0.6.0
+glycerin · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

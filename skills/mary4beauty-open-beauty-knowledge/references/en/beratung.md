@@ -2,7 +2,7 @@
 
 A useful consultation gives you a recommendation you can evaluate. You should be able to explain what you discussed, why a step was proposed, what the risks are and whether it makes sense to wait. Try those questions on a specific proposal.
 
-beratung · en · 0.6.0
+beratung · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -45,3 +45,7 @@ On Mary4Beauty's public page, Maria Petrenko describes how she discusses goals, 
 [Before your appointment: record products and recent treatments](vorher.md)
 
 [Aquafacial or microneedling: what problem are you trying to solve?](vergleich.md)
+
+[A classic facial: what each step is there to do](klassisch.md)
+
+[Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)

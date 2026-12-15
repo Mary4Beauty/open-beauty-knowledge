@@ -2,7 +2,7 @@
 
 Ask which acid formula is proposed for which purpose, how suitability will be assessed and what aftercare applies. The labels AHA and BHA alone cannot determine treatment depth or your individual response.
 
-aha · en · 0.6.0
+aha · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,7 @@ If your current skin condition makes the procedure unsuitable or the plan remain
 [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
 
 [Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)
+
+[Professional chemical peels: what affects intensity?](peeling.md)
+
+[Enzyme and mechanical exfoliation: how they work and what affects tolerance](enzym.md)

@@ -2,7 +2,7 @@
 
 Eine hilfreiche Beratung macht die Empfehlung prüfbar. Sie können erklären, welches Anliegen besprochen wurde, warum ein Schritt infrage kommt, welches Risiko besteht und ob Abwarten sinnvoll ist. Prüfen Sie das an einem konkreten Vorschlag.
 
-beratung · de · 0.6.0
+beratung · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -45,3 +45,7 @@ Maria Petrenko beschreibt auf der öffentlichen Seite von Mary4Beauty in Fellbac
 [Vor dem Kosmetiktermin: Was Sie über Produkte und frühere Behandlungen notieren können](vorher.md)
 
 [Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?](vergleich.md)
+
+[Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)
+
+[Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)

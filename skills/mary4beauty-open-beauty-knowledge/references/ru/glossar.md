@@ -2,7 +2,7 @@
 
 Определения и различия между понятиями, которые легко перепутать.
 
-glossar · ru · 0.6.0
+glossar · ru · 0.7.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -64,7 +64,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 В контексте ухода за лицом обычно видимое отверстие волосяного фолликула. Освещение и обстановка влияют на заметность.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Видимые поры: как освещение меняет сравнение кожи](poren.md)
 
@@ -94,7 +94,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Удаление загрязнений и остатков средств с поверхности. Отшелушивание может дополнительно удалять роговые клетки.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Вечернее очищение без перегрузки кожи](reinigung.md)
 
@@ -106,7 +106,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
 
-[AHA и BHA: что спросить перед кислотной процедурой](aha.md)
+[Энзимный и механический пилинг: принцип действия и переносимость](enzym.md)
 
 <a id="hydra"></a>
 
@@ -116,7 +116,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Гидродермабразия, Aquafacial и HydraFacial: что означают названия](hydro.md)
 
 <a id="aquafacial"></a>
 
@@ -124,7 +124,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Название услуги с очищением, вакуумом и завершающим уходом. Дополнительные этапы определяет исполнитель.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Aquafacial по шагам: что уточнить перед визитом](aqua.md)
 
@@ -136,7 +136,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Hydrafacial · Official website](https://www.hydrafacial.com/) (Язык источника en)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Гидродермабразия, Aquafacial и HydraFacial: что означают названия](hydro.md)
 
 <a id="needling"></a>
 
@@ -241,3 +241,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [UVA, UVB и SPF: как сравнивать маркировку солнцезащитных средств](uv.md)
 
 [Как наносить солнцезащитное средство: количество и равномерность](menge.md)
+
+[Гидродермабразия, Aquafacial и HydraFacial: что означают названия](hydro.md)
+
+[Энзимный и механический пилинг: принцип действия и переносимость](enzym.md)

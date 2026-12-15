@@ -2,7 +2,7 @@
 
 Die Zahl neben dem offenen Tiegel zählt ab dem ersten Öffnen. „6M“ bedeutet 6 Monate nach Öffnung. Ein aufgedrucktes Mindesthaltbarkeitsdatum ist dagegen ein Kalenderdatum, das für angemessene Lagerbedingungen gilt.
 
-haltbarkeit · de · 0.6.0
+haltbarkeit · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

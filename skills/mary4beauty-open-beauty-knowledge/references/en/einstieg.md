@@ -2,7 +2,7 @@
 
 Change one cosmetic product at a time where possible. Record where, when and how you used it. That makes a reaction easier to place in time and explain if you need advice.
 
-einstieg · en · 0.6.0
+einstieg · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.6.0
+glossar · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -64,7 +64,7 @@ An oily secretion that reaches the surface from sebaceous glands. Shine does not
 
 In facial skincare, usually the visible opening of a hair follicle. Lighting and surroundings affect how noticeable it looks.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Visible pores: how lighting changes a comparison](poren.md)
 
@@ -94,7 +94,7 @@ Surface structure such as visible unevenness. Shine and colour also affect what 
 
 Removing residue from the surface. An exfoliation step can additionally loosen outer skin cells.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Evening cleansing without overloading your skin](reinigung.md)
 
@@ -106,7 +106,7 @@ Loosening or removing part of the outer layer of dead skin cells. A cleanser doe
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
-[AHA and BHA: what to ask before an acid treatment](aha.md)
+[Enzyme and mechanical exfoliation: how they work and what affects tolerance](enzym.md)
 
 <a id="hydra"></a>
 
@@ -116,7 +116,7 @@ A surface treatment using liquid and suction, often with exfoliation. It does no
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
 
 <a id="aquafacial"></a>
 
@@ -124,7 +124,7 @@ A surface treatment using liquid and suction, often with exfoliation. It does no
 
 A service name for cleansing, suction and subsequent skincare. The provider defines the specific add-ons.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
 
@@ -136,7 +136,7 @@ A brand name for a particular treatment system. A similar-sounding service name 
 
 [Hydrafacial · Official website](https://www.hydrafacial.com/) (Source language en)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
 
 <a id="needling"></a>
 
@@ -241,3 +241,7 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 [UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
 
 [Applying sunscreen: amount and even coverage](menge.md)
+
+[Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
+
+[Enzyme and mechanical exfoliation: how they work and what affects tolerance](enzym.md)

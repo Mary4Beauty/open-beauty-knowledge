@@ -2,7 +2,7 @@
 
 Beschreiben Sie, was Ihnen an Ihrer Haut auffällt, seit wann und in welcher Situation. Wenn Sie daraus ein konkretes Ziel ableiten, können Sie gemeinsam klären, ob eine Beratung ausreicht oder ob Sie eine Behandlung besprechen möchten.
 
-start · de · 0.6.0
+start · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,5 @@ Fassen Sie das Ergebnis am Ende in einem Satz zusammen, etwa: „Ich beobachte z
 [Hauttyp oder aktueller Hautzustand? Ein kleines Beobachtungstagebuch](hauttyp.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)

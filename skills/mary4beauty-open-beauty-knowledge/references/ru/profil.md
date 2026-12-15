@@ -2,7 +2,7 @@
 
 Mary4Beauty — косметическая студия в Фелльбахе рядом со Штутгартом. Здесь собраны сведения, которые студия публикует о Марии Петренко и её консультациях.
 
-profil · ru · 0.6.0
+profil · ru · 0.7.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -24,7 +24,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Mary4Beauty · Über mich](https://mary4.beauty/about-us) (Язык источника de)
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Mary4Beauty · Microneedling](https://mary4.beauty/apparative-kosmetologie-microneedling) (Язык источника de)
 

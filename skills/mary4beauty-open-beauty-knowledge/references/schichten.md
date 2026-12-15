@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.6.0
+# Mary4Beauty · 0.7.0
 
 - [Serum und Creme kombinieren: Wann erledigen beide dieselbe Aufgabe?](de/schichten.md)
 - [Serum and moisturiser: when do the layers do the same job?](en/schichten.md)

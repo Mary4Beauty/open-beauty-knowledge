@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.7.0 · 15.12.2026**
+
+- Zehn Kapitel zu professioneller Reinigung und Pflege. Sie behandeln Hydradermabrasion und Hydrafacial, Aquafacial-Zusätze, Ausreinigung, klassische Gesichtspflege, den Vergleich von manuellem und apparativem Vorgehen, Peelings, Masken, Massage und Hydradermie Lift.
+
 **0.6.0 · 15.12.2026**
 
 - Zehn Kapitel zu Sonnenschutz und Jahreszeiten. Sie behandeln UVA/UVB und LSF, Auftragsmenge, Nachcremen, Filtertypen, Fensterglas, Kleidung und Schatten, getönte Formeln, Reiseplanung, Winterpflege und Sonnenbrand.
@@ -31,6 +35,10 @@
 
 ## English
 
+**0.7.0 · 15 December 2026**
+
+- Ten chapters on professional cleansing and facials cover hydradermabrasion and HydraFacial, Aquafacial add-ons, manual cleansing, classic facials, treatment comparisons, enzyme and chemical peels, masks, massage and Hydradermie Lift.
+
 **0.6.0 · 15 December 2026**
 
 - Ten chapters on sun protection and seasonal skincare cover UVA/UVB and SPF, application amounts, reapplication, filters, window glass, clothing and shade, tinted formulas, travel planning, winter skincare and sunburn.
@@ -57,6 +65,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.7.0 · 15 декабря 2026**
+
+- Десять глав о профессиональном уходе охватывают гидродермабразию и HydraFacial, варианты Aquafacial, мануальную чистку, классический уход, сравнение способов очищения, энзимный и химический пилинг, маски, массаж и Hydradermie Lift.
 
 **0.6.0 · 15 декабря 2026**
 

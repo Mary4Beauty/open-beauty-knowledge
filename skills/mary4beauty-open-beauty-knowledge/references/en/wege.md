@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.6.0
+wege · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -64,6 +64,14 @@ Start with the sunscreen label. Read about application, reapplication and shade 
 
 [UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
 
+<a id="choose-facial"></a>
+
+## If you are comparing professional facials
+
+Describe your goal and compare manual and device-assisted steps. The Aquafacial chapter on add-ons has questions to clarify what is included. For chemical peels and Hydradermie Lift, check the chapters on intensity and evidence for the outcome.
+
+[Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -111,3 +119,13 @@ Start with the sunscreen label. Read about application, reapplication and shade 
 [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
 
 [Winter skincare: what to review in freezing weather and heated rooms](winter.md)
+
+[A classic facial: what each step is there to do](klassisch.md)
+
+[Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
+
+[Aquafacial Basic and Premium: what the added steps change](varianten.md)
+
+[Professional chemical peels: what affects intensity?](peeling.md)
+
+[Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)

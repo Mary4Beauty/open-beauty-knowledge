@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.6.0
+# Mary4Beauty · 0.7.0
 
 - [Glycerin: Was Wasserbindung in der Hornschicht bedeutet](de/glycerin.md)
 - [Glycerin: what binding water in the stratum corneum means](en/glycerin.md)

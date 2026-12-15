@@ -2,7 +2,7 @@
 
 Glycerin ist ein Feuchthaltemittel. Eine glycerinhaltige Rezeptur kann den Wassergehalt der Hornschicht erhöhen. Eine Messung dieses Wassergehalts beantwortet eine andere Frage als die nach dem Wasserverlust über die Haut.
 
-glycerin · de · 0.6.0
+glycerin · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

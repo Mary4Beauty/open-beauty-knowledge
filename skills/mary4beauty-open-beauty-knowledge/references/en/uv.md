@@ -2,7 +2,7 @@
 
 SPF describes protection from sunburn-producing UV radiation measured under test conditions. Also look for the UVA information and check which market the pack was labelled for.
 
-uv · en · 0.6.0
+uv · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

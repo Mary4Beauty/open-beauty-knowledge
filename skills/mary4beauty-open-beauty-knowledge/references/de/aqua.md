@@ -2,7 +2,7 @@
 
 Beim Aquafacial werden Reinigung, ein Schritt mit Vakuum und anschließende Pflege kombiniert. Welche Produkte und Zusatzschritte dazugehören, hängt von der gebuchten Variante ab. Lassen Sie sich die Abfolge und die Nachpflege für Ihren Termin erklären.
 
-aqua · de · 0.6.0
+aqua · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -16,7 +16,7 @@ Auf der Leistungsseite beschreibt Mary4Beauty in Fellbach eine sanfte Reinigung 
 
 Für Premium nennt die Studioseite zusätzliche Schritte, etwa ein Enzympeeling, Kühlung und Massage. Lassen Sie sich sagen, welche Bestandteile für Ihren Termin vorgesehen sind und welche bei empfindlicher Haut angepasst werden können. Der Name Aquafacial allein identifiziert das eingesetzte Gerät und die verwendeten Lösungen nicht.
 
-[Mary4Beauty · Aquafacial in Fellbach](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 <a id="evidence"></a>
 
@@ -36,7 +36,7 @@ Fragen Sie, welche Lösung verwendet wird und ob ein zusätzliches Peeling vorge
 
 Das Vakuum kann sich wie ein leichtes Ziehen anfühlen. Fragen Sie vorher, was bei diesem Gerät zu erwarten ist und wie Sie eine Unterbrechung signalisieren können. Berichten Sie über Schmerzen oder starkes Brennen sofort. Wenn Sie vor allem Ihre Routine besprechen möchten, fragen Sie nach einer Beratung ohne anschließende Behandlung.
 
-[Mary4Beauty · Aquafacial in Fellbach](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
@@ -65,3 +65,9 @@ Eine kleine Untersuchung mit einem Gerät begründet keine pauschale Pause für 
 [Make-up und wasserfesten Sonnenschutz entfernen: Wann ein zweiter Schritt hilft](abschminken.md)
 
 [AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)
+
+[Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
+
+[Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
+
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)

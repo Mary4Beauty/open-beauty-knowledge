@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.6.0
+0.7.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -101,6 +101,26 @@
 - [Winter skincare: what to review in freezing weather and heated rooms](winter.md)
 
 - [Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)
+
+- [Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
+
+- [Aquafacial Basic and Premium: what the added steps change](varianten.md)
+
+- [Manual facial cleansing: questions to settle before the appointment](manuell.md)
+
+- [A classic facial: what each step is there to do](klassisch.md)
+
+- [Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
+
+- [Enzyme and mechanical exfoliation: how they work and what affects tolerance](enzym.md)
+
+- [Professional chemical peels: what affects intensity?](peeling.md)
+
+- [Facial masks and finishing skincare: how to judge a short-lived effect](masken.md)
+
+- [Cosmetic facial massage: comfort and the limits of claims](massage.md)
+
+- [Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

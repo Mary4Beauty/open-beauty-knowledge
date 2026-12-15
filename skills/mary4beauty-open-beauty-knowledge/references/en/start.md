@@ -2,7 +2,7 @@
 
 Describe what you notice about your skin, when it began and when it happens. A specific goal gives you a way to decide together whether a consultation is enough or whether you want to discuss a treatment.
 
-start · en · 0.6.0
+start · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,5 @@ At the end, sum up the outcome in one sentence, for example: “I’ll first not
 [Skin type or current skin condition? A simple observation diary](hauttyp.md)
 
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+[A classic facial: what each step is there to do](klassisch.md)

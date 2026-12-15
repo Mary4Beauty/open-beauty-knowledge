@@ -2,7 +2,7 @@
 
 Definitionen und Beispiele für häufig verwechselte Begriffe.
 
-glossar · de · 0.6.0
+glossar · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -64,7 +64,7 @@ Fetthaltiges Sekret aus Talgdrüsen, das an die Oberfläche gelangt. Glanz misst
 
 In der Gesichtspflege meist die sichtbare Öffnung eines Haarfollikels. Beleuchtung und Umgebung beeinflussen, wie stark sie auffällt.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
 
@@ -94,7 +94,7 @@ Oberflächenstruktur, etwa sichtbare Unebenheiten. Glanz und Farbe sind weitere 
 
 Entfernung von Rückständen von der Hautoberfläche. Ein Peelingschritt kann darüber hinaus Hornzellen ablösen.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
@@ -106,7 +106,7 @@ Ablösen von Teilen der obersten Hornschicht. Ein Produkt, das nur reinigt, muss
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
-[AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](aha.md)
+[Enzympeeling oder mechanisches Peeling: Wirkprinzip und Verträglichkeit](enzym.md)
 
 <a id="hydra"></a>
 
@@ -116,7 +116,7 @@ Oberflächliche Behandlung mit Flüssigkeit und Absaugung, häufig mit einem Exf
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
 
 <a id="aquafacial"></a>
 
@@ -124,7 +124,7 @@ Oberflächliche Behandlung mit Flüssigkeit und Absaugung, häufig mit einem Exf
 
 Angebotsname für eine Kombination aus Reinigung, Vakuum und anschließender Pflege. Welche Zusätze dazugehören, bestimmt der Anbieter.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
 
@@ -136,7 +136,7 @@ Markenname für ein bestimmtes Behandlungssystem. Allein der ähnliche Klang von
 
 [Hydrafacial · Official website](https://www.hydrafacial.com/) (Quellsprache en)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
 
 <a id="needling"></a>
 
@@ -241,3 +241,7 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 [UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
 
 [Sonnencreme auftragen: Menge und gleichmäßige Verteilung](menge.md)
+
+[Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
+
+[Enzympeeling oder mechanisches Peeling: Wirkprinzip und Verträglichkeit](enzym.md)

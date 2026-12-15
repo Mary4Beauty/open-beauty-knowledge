@@ -2,7 +2,7 @@
 
 Aftercare depends on what was actually done. Before leaving, check the area treated, the steps used, how to start skincare and whom to contact about symptoms. If you only had a consultation, keep a record of the next steps you agreed on.
 
-nachher · en · 0.6.0
+nachher · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -16,7 +16,7 @@ The name in your booking confirmation may differ from the option you received. A
 
 After microneedling the instructions depend on the area treated, the procedure and the condition of your skin. An English hospital leaflet, for example, describes a treatment for scars and mentions specific products. Those details belong to that protocol.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Source language en)
 
@@ -55,3 +55,7 @@ Keep the leaflet with the date and contact details. If a reaction becomes marked
 [UVA, UVB and SPF: how to compare sunscreen labels](uv.md)
 
 [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+[Aquafacial Basic and Premium: what the added steps change](varianten.md)
+
+[Professional chemical peels: what affects intensity?](peeling.md)

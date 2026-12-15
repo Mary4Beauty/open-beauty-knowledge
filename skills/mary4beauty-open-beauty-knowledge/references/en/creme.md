@@ -2,7 +2,7 @@
 
 Choose by the area of skin, the feel you want and how you use the product. A gel may spread easily and a cream may feel richer. The label alone tells you little about how the whole formula will suit you.
 
-creme · en · 0.6.0
+creme · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,5 @@ If a product stings or causes symptoms, do not persist just to rate the texture.
 [Winter skincare: what to review in freezing weather and heated rooms](winter.md)
 
 [Mineral and organic UV filters: choosing a sunscreen that suits you](filter.md)
+
+[Facial masks and finishing skincare: how to judge a short-lived effect](masken.md)

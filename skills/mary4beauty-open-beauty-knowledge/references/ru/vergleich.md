@@ -2,7 +2,7 @@
 
 Aquafacial предлагают для поверхностного очищения и ухода. При механическом микронидлинге делают мелкие проколы. Метод изучали, в частности, при впалых рубцах постакне. Начните со своей цели и выясните, нужна ли для неё процедура.
 
-vergleich · ru · 0.6.0
+vergleich · ru · 0.7.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -28,7 +28,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Страница студии помогает определить, о каком варианте идёт речь. По ней нельзя узнать, к какой дате у конкретного человека исчезнут все видимые следы. Если приближается важное событие, оцените, насколько для вас допустима неопределённость.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 

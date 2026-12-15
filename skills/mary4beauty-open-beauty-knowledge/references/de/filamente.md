@@ -2,7 +2,7 @@
 
 Talgfilamente gehören zur normalen Haut und helfen, Talg an die Oberfläche zu leiten. Mitesser sind verstopfte Haarfollikel. Weil beide als Punkte auffallen können, lohnt es sich, vor einer intensiveren Reinigung das Hautbild und das eigene Ziel genauer zu beschreiben.
 
-filamente · de · 0.6.0
+filamente · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -57,3 +57,7 @@ Wenn schmerzhafte oder entzündete Stellen zunehmen, Narben entstehen oder Sie b
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
 [Pinsel, Schwämmchen und Handtücher im Alltag sauber halten](hygiene.md)
+
+[Manuelle Ausreinigung: Was vor dem Termin geklärt sein sollte](manuell.md)
+
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)

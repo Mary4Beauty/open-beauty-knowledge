@@ -2,7 +2,7 @@
 
 “Sensitive” may describe a recurring pattern of unpleasant sensations. “Irritated” often describes a reaction happening now. Record what occurs, where and when before treating either word as a skin type or an allergy.
 
-sensibel · en · 0.6.0
+sensibel · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -73,3 +73,7 @@ For temporary, mild uncertainty, a skincare consultation may help you organise t
 [Winter skincare: what to review in freezing weather and heated rooms](winter.md)
 
 [Mineral and organic UV filters: choosing a sunscreen that suits you](filter.md)
+
+[Enzyme and mechanical exfoliation: how they work and what affects tolerance](enzym.md)
+
+[Cosmetic facial massage: comfort and the limits of claims](massage.md)

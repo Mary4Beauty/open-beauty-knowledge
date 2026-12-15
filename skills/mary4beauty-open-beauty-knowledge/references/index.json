@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "locales": [
     "de",
     "en",
@@ -2676,6 +2676,602 @@
         ]
       }
     },
+    "hydro": {
+      "de": {
+        "file": "de/hydro.md",
+        "title": "Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen",
+        "synonyms": [
+          "Hydradermabrasion",
+          "Aqua Facial",
+          "Aquafacial",
+          "HydraFacial",
+          "Wasser-Vakuum-Pflege",
+          "Vortex-Fusion"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hydro/",
+        "sections": [
+          "names",
+          "publication",
+          "studio-service",
+          "booking"
+        ]
+      },
+      "en": {
+        "file": "en/hydro.md",
+        "title": "Hydradermabrasion, Aquafacial and HydraFacial: what each name means",
+        "synonyms": [
+          "hydradermabrasion",
+          "aqua facial",
+          "Aquafacial",
+          "HydraFacial",
+          "wet vacuum facial",
+          "Vortex-Fusion"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hydro/",
+        "sections": [
+          "names",
+          "publication",
+          "studio-service",
+          "booking"
+        ]
+      },
+      "ru": {
+        "file": "ru/hydro.md",
+        "title": "Гидродермабразия, Aquafacial и HydraFacial: что означают названия",
+        "synonyms": [
+          "гидродермабразия",
+          "Aqua Facial",
+          "Aquafacial",
+          "HydraFacial",
+          "водно-вакуумный уход",
+          "Vortex-Fusion"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hydro/",
+        "sections": [
+          "names",
+          "publication",
+          "studio-service",
+          "booking"
+        ]
+      }
+    },
+    "varianten": {
+      "de": {
+        "file": "de/varianten.md",
+        "title": "Aquafacial Basic und Premium: was zusätzliche Schritte verändern",
+        "synonyms": [
+          "Aquafacial Basic",
+          "Aquafacial Premium",
+          "Zusatzschritte",
+          "Enzympeeling",
+          "Kühlung",
+          "Gesichtsmassage"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/varianten/",
+        "sections": [
+          "actual",
+          "exfoliation",
+          "comfort",
+          "light",
+          "aftercare"
+        ]
+      },
+      "en": {
+        "file": "en/varianten.md",
+        "title": "Aquafacial Basic and Premium: what the added steps change",
+        "synonyms": [
+          "Aquafacial Basic",
+          "Aquafacial Premium",
+          "add-ons",
+          "enzyme peel",
+          "cooling",
+          "facial massage"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/varianten/",
+        "sections": [
+          "actual",
+          "exfoliation",
+          "comfort",
+          "light",
+          "aftercare"
+        ]
+      },
+      "ru": {
+        "file": "ru/varianten.md",
+        "title": "Aquafacial Basic и Premium: что меняют дополнительные этапы",
+        "synonyms": [
+          "Aquafacial Basic",
+          "Aquafacial Premium",
+          "дополнительные этапы",
+          "энзимный пилинг",
+          "охлаждение",
+          "массаж лица"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/varianten/",
+        "sections": [
+          "actual",
+          "exfoliation",
+          "comfort",
+          "light",
+          "aftercare"
+        ]
+      }
+    },
+    "manuell": {
+      "de": {
+        "file": "de/manuell.md",
+        "title": "Manuelle Ausreinigung: Was vor dem Termin geklärt sein sollte",
+        "synonyms": [
+          "manuelle Ausreinigung",
+          "Mitesser",
+          "Ausreinigung",
+          "Hautstellen",
+          "Hygiene",
+          "Akne und Kosmetik"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/manuell/",
+        "sections": [
+          "goal",
+          "limits",
+          "before",
+          "after"
+        ]
+      },
+      "en": {
+        "file": "en/manuell.md",
+        "title": "Manual facial cleansing: questions to settle before the appointment",
+        "synonyms": [
+          "manual facial cleansing",
+          "manual extraction",
+          "blackheads",
+          "targeted cleansing",
+          "hygiene",
+          "acne and cosmetics"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/manuell/",
+        "sections": [
+          "goal",
+          "limits",
+          "before",
+          "after"
+        ]
+      },
+      "ru": {
+        "file": "ru/manuell.md",
+        "title": "Мануальное очищение лица: что уточнить до начала сеанса",
+        "synonyms": [
+          "мануальная чистка",
+          "ручное очищение",
+          "комедоны",
+          "локальная чистка",
+          "гигиена",
+          "акне и косметический уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/manuell/",
+        "sections": [
+          "goal",
+          "limits",
+          "before",
+          "after"
+        ]
+      }
+    },
+    "klassisch": {
+      "de": {
+        "file": "de/klassisch.md",
+        "title": "Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten",
+        "synonyms": [
+          "klassische Gesichtsbehandlung",
+          "Gesichtspflege",
+          "Hautpflege im Studio",
+          "Reinigung",
+          "Gesichtsmaske",
+          "Pflegeabschluss"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/klassisch/",
+        "sections": [
+          "goal",
+          "sequence",
+          "adjust",
+          "judgement"
+        ]
+      },
+      "en": {
+        "file": "en/klassisch.md",
+        "title": "A classic facial: what each step is there to do",
+        "synonyms": [
+          "classic facial",
+          "professional skincare",
+          "studio facial",
+          "cleansing",
+          "facial mask",
+          "finishing skincare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/klassisch/",
+        "sections": [
+          "goal",
+          "sequence",
+          "adjust",
+          "judgement"
+        ]
+      },
+      "ru": {
+        "file": "ru/klassisch.md",
+        "title": "Классический уход за лицом: для чего нужен каждый этап",
+        "synonyms": [
+          "классический уход за лицом",
+          "профессиональный уход",
+          "уход в студии",
+          "очищение",
+          "маска для лица",
+          "завершающий уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/klassisch/",
+        "sections": [
+          "goal",
+          "sequence",
+          "adjust",
+          "judgement"
+        ]
+      }
+    },
+    "reinigungsvergleich": {
+      "de": {
+        "file": "de/reinigungsvergleich.md",
+        "title": "Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?",
+        "synonyms": [
+          "manuelle Reinigung",
+          "apparative Reinigung",
+          "Vergleich",
+          "Ausreinigung",
+          "Vakuumreinigung",
+          "Belastung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/reinigungsvergleich/",
+        "sections": [
+          "target",
+          "contact",
+          "evidence",
+          "case"
+        ]
+      },
+      "en": {
+        "file": "en/reinigungsvergleich.md",
+        "title": "Manual or device-assisted cleansing: what can you compare?",
+        "synonyms": [
+          "manual cleansing",
+          "device-assisted cleansing",
+          "comparison",
+          "manual extraction",
+          "vacuum cleansing",
+          "skin contact"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/reinigungsvergleich/",
+        "sections": [
+          "target",
+          "contact",
+          "evidence",
+          "case"
+        ]
+      },
+      "ru": {
+        "file": "ru/reinigungsvergleich.md",
+        "title": "Мануальное или аппаратное очищение: какие критерии можно сравнить",
+        "synonyms": [
+          "ручное очищение",
+          "аппаратное очищение",
+          "сравнение чисток",
+          "мануальная чистка",
+          "вакуумное очищение",
+          "контакт с кожей"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/reinigungsvergleich/",
+        "sections": [
+          "target",
+          "contact",
+          "evidence",
+          "case"
+        ]
+      }
+    },
+    "enzym": {
+      "de": {
+        "file": "de/enzym.md",
+        "title": "Enzympeeling oder mechanisches Peeling: Wirkprinzip und Verträglichkeit",
+        "synonyms": [
+          "Enzympeeling",
+          "mechanisches Peeling",
+          "Protease",
+          "Papain",
+          "Bromelain",
+          "Scrub",
+          "Exfoliation"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/enzym/",
+        "sections": [
+          "mechanisms",
+          "label",
+          "trade-offs",
+          "choose"
+        ]
+      },
+      "en": {
+        "file": "en/enzym.md",
+        "title": "Enzyme and mechanical exfoliation: how they work and what affects tolerance",
+        "synonyms": [
+          "enzyme peel",
+          "mechanical exfoliation",
+          "protease",
+          "papain",
+          "bromelain",
+          "scrub",
+          "exfoliation"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/enzym/",
+        "sections": [
+          "mechanisms",
+          "label",
+          "trade-offs",
+          "choose"
+        ]
+      },
+      "ru": {
+        "file": "ru/enzym.md",
+        "title": "Энзимный и механический пилинг: принцип действия и переносимость",
+        "synonyms": [
+          "энзимный пилинг",
+          "механический пилинг",
+          "протеаза",
+          "папаин",
+          "бромелайн",
+          "скраб",
+          "отшелушивание"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/enzym/",
+        "sections": [
+          "mechanisms",
+          "label",
+          "trade-offs",
+          "choose"
+        ]
+      }
+    },
+    "peeling": {
+      "de": {
+        "file": "de/peeling.md",
+        "title": "Professionelles chemisches Peeling: Was beeinflusst die Intensität?",
+        "synonyms": [
+          "chemisches Peeling",
+          "Fruchtsäurepeeling",
+          "Peelingtiefe",
+          "professionelle Säurebehandlung",
+          "Einwirkzeit",
+          "Nachpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/peeling/",
+        "sections": [
+          "intensity",
+          "depth",
+          "consultation",
+          "handover"
+        ]
+      },
+      "en": {
+        "file": "en/peeling.md",
+        "title": "Professional chemical peels: what affects intensity?",
+        "synonyms": [
+          "chemical peel",
+          "fruit acid peel",
+          "peel depth",
+          "professional exfoliation",
+          "contact time",
+          "chemical peel aftercare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/peeling/",
+        "sections": [
+          "intensity",
+          "depth",
+          "consultation",
+          "handover"
+        ]
+      },
+      "ru": {
+        "file": "ru/peeling.md",
+        "title": "Профессиональный химический пилинг: что влияет на интенсивность",
+        "synonyms": [
+          "химический пилинг",
+          "фруктовые кислоты",
+          "глубина пилинга",
+          "профессиональный пилинг",
+          "время контакта",
+          "уход после пилинга"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/peeling/",
+        "sections": [
+          "intensity",
+          "depth",
+          "consultation",
+          "handover"
+        ]
+      }
+    },
+    "masken": {
+      "de": {
+        "file": "de/masken.md",
+        "title": "Gesichtsmasken und Pflegeabschluss: kurze Effekte richtig beurteilen",
+        "synonyms": [
+          "Gesichtsmaske",
+          "Tuchmaske",
+          "Creme-Maske",
+          "Pflegeabschluss",
+          "kurzzeitige Hydration",
+          "Hautgefühl"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/masken/",
+        "sections": [
+          "formats",
+          "measure",
+          "session",
+          "record"
+        ]
+      },
+      "en": {
+        "file": "en/masken.md",
+        "title": "Facial masks and finishing skincare: how to judge a short-lived effect",
+        "synonyms": [
+          "facial mask",
+          "sheet mask",
+          "cream mask",
+          "finishing skincare",
+          "short-term hydration",
+          "skin feel"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/masken/",
+        "sections": [
+          "formats",
+          "measure",
+          "session",
+          "record"
+        ]
+      },
+      "ru": {
+        "file": "ru/masken.md",
+        "title": "Маски и завершающий уход: как оценить кратковременный эффект",
+        "synonyms": [
+          "маска для лица",
+          "тканевая маска",
+          "кремовая маска",
+          "завершающий уход",
+          "кратковременное увлажнение",
+          "ощущения кожи"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/masken/",
+        "sections": [
+          "formats",
+          "measure",
+          "session",
+          "record"
+        ]
+      }
+    },
+    "massage": {
+      "de": {
+        "file": "de/massage.md",
+        "title": "Kosmetische Gesichtsmassage: Komfort und Grenzen der Versprechen",
+        "synonyms": [
+          "Gesichtsmassage",
+          "Wohlbefinden",
+          "Massageroller",
+          "Durchblutung",
+          "Lifting-Versprechen",
+          "Druck"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/massage/",
+        "sections": [
+          "comfort",
+          "measurement",
+          "lasting",
+          "limits"
+        ]
+      },
+      "en": {
+        "file": "en/massage.md",
+        "title": "Cosmetic facial massage: comfort and the limits of claims",
+        "synonyms": [
+          "facial massage",
+          "comfort",
+          "facial roller",
+          "skin blood flow",
+          "lifting claims",
+          "massage pressure"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/massage/",
+        "sections": [
+          "comfort",
+          "measurement",
+          "lasting",
+          "limits"
+        ]
+      },
+      "ru": {
+        "file": "ru/massage.md",
+        "title": "Косметический массаж лица: комфорт и границы обещаний",
+        "synonyms": [
+          "массаж лица",
+          "комфорт",
+          "массажный роллер",
+          "кровоток кожи",
+          "обещания лифтинга",
+          "давление при массаже"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/massage/",
+        "sections": [
+          "comfort",
+          "measurement",
+          "lasting",
+          "limits"
+        ]
+      }
+    },
+    "hydradermie": {
+      "de": {
+        "file": "de/hydradermie.md",
+        "title": "Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen",
+        "synonyms": [
+          "Hydradermie Lift",
+          "Guinot",
+          "elektrische Muskelstimulation",
+          "Kontur",
+          "Lifting",
+          "Herstellerangabe"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/hydradermie/",
+        "sections": [
+          "method",
+          "outcomes",
+          "evidence",
+          "conversation"
+        ]
+      },
+      "en": {
+        "file": "en/hydradermie.md",
+        "title": "Guinot Hydradermie Lift: how the technology relates to the outcome",
+        "synonyms": [
+          "Hydradermie Lift",
+          "Guinot",
+          "electrical muscle stimulation",
+          "facial contour",
+          "lifting",
+          "manufacturer claim"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/hydradermie/",
+        "sections": [
+          "method",
+          "outcomes",
+          "evidence",
+          "conversation"
+        ]
+      },
+      "ru": {
+        "file": "ru/hydradermie.md",
+        "title": "Hydradermie Lift от Guinot: как связаны технология и результат",
+        "synonyms": [
+          "Hydradermie Lift",
+          "Guinot",
+          "электростимуляция мышц",
+          "контур лица",
+          "лифтинг",
+          "данные производителя"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/hydradermie/",
+        "sections": [
+          "method",
+          "outcomes",
+          "evidence",
+          "conversation"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -2773,7 +3369,8 @@
           "after",
           "home-care",
           "ingredients",
-          "sun-and-seasons"
+          "sun-and-seasons",
+          "choose-facial"
         ]
       },
       "en": {
@@ -2790,7 +3387,8 @@
           "after",
           "home-care",
           "ingredients",
-          "sun-and-seasons"
+          "sun-and-seasons",
+          "choose-facial"
         ]
       },
       "ru": {
@@ -2807,7 +3405,8 @@
           "after",
           "home-care",
           "ingredients",
-          "sun-and-seasons"
+          "sun-and-seasons",
+          "choose-facial"
         ]
       }
     },

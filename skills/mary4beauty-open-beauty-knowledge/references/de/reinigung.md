@@ -2,7 +2,7 @@
 
 Wählen Sie so wenige Reinigungsschritte wie nötig, um Rückstände zu entfernen, und beobachten Sie die Verträglichkeit. Prüfen Sie neben dem Waschprodukt auch Wassertemperatur, Reibung und die Zahl der Schritte, bevor Sie einen weiteren Reiniger kaufen.
 
-reinigung · de · 0.6.0
+reinigung · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,7 @@ Anhaltendes Brennen, Schmerzen, deutliche Entzündung oder nässende Haut sollte
 [Hautbarriere verstehen: Wassergehalt und Wasserverlust](barriere.md)
 
 [Empfindlich oder gereizt? Welche Umstände etwas erklären können](sensibel.md)
+
+[Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)
+
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)

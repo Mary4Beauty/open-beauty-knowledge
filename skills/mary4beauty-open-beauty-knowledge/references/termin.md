@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.6.0
+# Mary4Beauty · 0.7.0
 
 - [Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein](de/termin.md)
 - [Planning a procedure before an important event](en/termin.md)

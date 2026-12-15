@@ -2,7 +2,7 @@
 
 Consider planned sun, swimming and exercise before booking. The procedure and whether you can follow its aftercare while travelling should guide the timing.
 
-sommer · en · 0.6.0
+sommer · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ Include the procedure, travel date and activities. For example, “Three days la
 [Shade, clothing and a hat: combining sun protection outdoors](schatten.md)
 
 [Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)
+
+[Professional chemical peels: what affects intensity?](peeling.md)

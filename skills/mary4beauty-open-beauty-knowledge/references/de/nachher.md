@@ -2,7 +2,7 @@
 
 Die richtige Anleitung richtet sich nach dem, was tatsächlich gemacht wurde. Prüfen Sie vor dem Gehen die behandelte Stelle, den Ablauf, die erste Pflege und die Anlaufstelle bei Beschwerden. Wenn es nur eine Beratung war, halten Sie die vereinbarten nächsten Schritte fest.
 
-nachher · de · 0.6.0
+nachher · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -16,7 +16,7 @@ Der Name auf der Buchungsbestätigung kann von der ausgeführten Variante abweic
 
 Nach Microneedling hängt die Anleitung von der behandelten Stelle, dem Verfahren und dem Zustand der Haut ab. Eine englische Krankenhausinformation bezieht sich zum Beispiel auf eine Behandlung von Narben und schließt ausdrücklich bestimmte Produkte ein. Diese Einzelheiten gehören zu ihrem eigenen Protokoll.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Quellsprache en)
 
@@ -55,3 +55,7 @@ Bewahren Sie das Merkblatt zusammen mit dem Datum und der Kontaktnummer auf. Wen
 [UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
 
 [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+[Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
+
+[Professionelles chemisches Peeling: Was beeinflusst die Intensität?](peeling.md)

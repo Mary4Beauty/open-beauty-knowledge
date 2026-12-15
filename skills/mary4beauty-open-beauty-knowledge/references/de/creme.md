@@ -2,7 +2,7 @@
 
 Wählen Sie nach Hautstelle, gewünschtem Hautgefühl und Alltag. Ein Gel lässt sich oft leicht verteilen, eine Creme kann sich reichhaltiger anfühlen. Der Produktname allein sagt wenig darüber aus, wie gut die gesamte Rezeptur für Sie funktioniert.
 
-creme · de · 0.6.0
+creme · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -63,3 +63,5 @@ Wenn ein Produkt brennt oder Beschwerden ausgelöst hat, setzen Sie den Versuch 
 [Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)
 
 [Mineralische und organische UV-Filter: welches Produkt passt?](filter.md)
+
+[Gesichtsmasken und Pflegeabschluss: kurze Effekte richtig beurteilen](masken.md)

@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.6.0
+0.7.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -101,6 +101,26 @@
 - [Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)
 
 - [Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](sonnenbrand.md)
+
+- [Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
+
+- [Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
+
+- [Manuelle Ausreinigung: Was vor dem Termin geklärt sein sollte](manuell.md)
+
+- [Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)
+
+- [Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
+
+- [Enzympeeling oder mechanisches Peeling: Wirkprinzip und Verträglichkeit](enzym.md)
+
+- [Professionelles chemisches Peeling: Was beeinflusst die Intensität?](peeling.md)
+
+- [Gesichtsmasken und Pflegeabschluss: kurze Effekte richtig beurteilen](masken.md)
+
+- [Kosmetische Gesichtsmassage: Komfort und Grenzen der Versprechen](massage.md)
+
+- [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

@@ -2,7 +2,7 @@
 
 Краткие ответы и ссылки на подробные материалы.
 
-faq · ru · 0.6.0
+faq · ru · 0.7.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -54,9 +54,9 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Видимые поры — часть структуры кожи. Предложение очищения не доказывает, что отверстия кожи можно устранить навсегда. Спросите, какое временное изменение имеет в виду исполнитель.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
-[Видимые поры: как освещение меняет сравнение кожи](poren.md)
+[Мануальное или аппаратное очищение: какие критерии можно сравнить](reinigungsvergleich.md)
 
 <a id="name"></a>
 
@@ -64,11 +64,11 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Aquafacial может быть названием услуги конкретной студии. HydraFacial обозначает определённую систему. По одному названию услуги нельзя установить производителя.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Гидродермабразия, Aquafacial и HydraFacial: что означают названия](hydro.md)
 
 <a id="addons"></a>
 
@@ -76,9 +76,9 @@ Aquafacial может быть названием услуги конкретн�
 
 Уточните средство, цель дополнительного этапа и возможную реакцию кожи. Дополнительные этапы полезны, когда подходят вашей цели и состоянию кожи.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
-[Aquafacial по шагам: что уточнить перед визитом](aqua.md)
+[Aquafacial Basic и Premium: что меняют дополнительные этапы](varianten.md)
 
 <a id="tools"></a>
 
@@ -136,7 +136,7 @@ Aquafacial может быть названием услуги конкретн�
 
 Спросите, какое средство предусмотрено и когда его впервые наносить после конкретной процедуры. Сообщите, если вскоре планируете находиться на ярком солнце.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Язык источника de)
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
@@ -193,3 +193,9 @@ Aquafacial может быть названием услуги конкретн�
 [Вечернее очищение без перегрузки кожи](reinigung.md)
 
 [Профессиональный уход перед солнечным отпуском: считайте от даты поездки](sommer.md)
+
+[Гидродермабразия, Aquafacial и HydraFacial: что означают названия](hydro.md)
+
+[Aquafacial Basic и Premium: что меняют дополнительные этапы](varianten.md)
+
+[Мануальное или аппаратное очищение: какие критерии можно сравнить](reinigungsvergleich.md)

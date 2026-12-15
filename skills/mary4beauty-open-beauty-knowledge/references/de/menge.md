@@ -2,7 +2,7 @@
 
 Der aufgedruckte LSF beruht auf einer festgelegten Auftragsmenge. Im Alltag zählen eine ausreichende Menge und die Frage, ob alle freien Hautstellen erreicht werden.
 
-menge · de · 0.6.0
+menge · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

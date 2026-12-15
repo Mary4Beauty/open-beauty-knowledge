@@ -2,7 +2,7 @@
 
 Aquafacial is offered for surface cleansing and skincare. Mechanical microneedling makes tiny punctures and has been studied for concerns including depressed acne scars. Start with your goal and consider whether a procedure makes sense at all.
 
-vergleich · en · 0.6.0
+vergleich · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -28,7 +28,7 @@ Ask what you may see or feel, how to start aftercare and who is available if you
 
 A studio's service page helps identify the option. It cannot give you a personal date when all visible signs will be gone. If an event is coming up, consider how much uncertainty you can accept.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 

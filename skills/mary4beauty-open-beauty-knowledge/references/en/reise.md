@@ -2,7 +2,7 @@
 
 Pack for the conditions at your destination and the jobs your usual routine needs to do. Bring a cleanser you tolerate, moisturiser if needed and suitable sun protection. Consider how heat, dry air or swimming will actually change your routine.
 
-reise · en · 0.6.0
+reise · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

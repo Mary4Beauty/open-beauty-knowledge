@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.6.0
+wege · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -64,6 +64,14 @@ Lesen Sie zuerst das Etikett Ihres Sonnenschutzmittels. Die Kapitel zu Auftrag, 
 
 [UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](uv.md)
 
+<a id="choose-facial"></a>
+
+## Wenn Sie Gesichtsbehandlungen vergleichen
+
+Beschreiben Sie das Ziel und vergleichen Sie manuelle und apparative Schritte. Im Kapitel zu Aquafacial-Varianten finden Sie Fragen zu Zusätzen. Für chemische Peelings und Hydradermie Lift gelten jeweils eigene Fragen zu Intensität oder Ergebnis.
+
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -111,3 +119,13 @@ Lesen Sie zuerst das Etikett Ihres Sonnenschutzmittels. Die Kapitel zu Auftrag, 
 [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
 
 [Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](winter.md)
+
+[Klassische Gesichtsbehandlung: Was die einzelnen Schritte leisten](klassisch.md)
+
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
+
+[Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
+
+[Professionelles chemisches Peeling: Was beeinflusst die Intensität?](peeling.md)
+
+[Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)

@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.6.0
+faq · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -54,9 +54,9 @@ Waschgewohnheiten, Produkte und die Umgebung können eine Rolle spielen. Notiere
 
 Sichtbare Poren sind Teil der Hautstruktur. Ein Angebot zur Reinigung ist kein Nachweis dafür, dass sich Hautöffnungen dauerhaft beseitigen lassen. Fragen Sie, welche vorübergehende Veränderung der Anbieter konkret meint.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[Sichtbare Poren: Was das Licht mit einem Hautvergleich macht](poren.md)
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
 
 <a id="name"></a>
 
@@ -64,11 +64,11 @@ Sichtbare Poren sind Teil der Hautstruktur. Ein Angebot zur Reinigung ist kein N
 
 Aquafacial kann ein lokaler Angebotsname sein. HydraFacial benennt ein bestimmtes System. Aus dem Angebotstitel allein lässt sich der Hersteller nicht ableiten.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
 
 <a id="addons"></a>
 
@@ -76,9 +76,9 @@ Aquafacial kann ein lokaler Angebotsname sein. HydraFacial benennt ein bestimmte
 
 Fragen Sie nach Produkt, Zweck und möglicher Hautreaktion eines Zusatzschritts. Mehr Schritte sind nur dann hilfreich, wenn sie zu Ihrem Ziel und Ihrer Haut passen.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[Aquafacial Schritt für Schritt: Was ist bei Ihrem Termin vorgesehen?](aqua.md)
+[Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
 
 <a id="tools"></a>
 
@@ -136,7 +136,7 @@ Nennen Sie das genaue Produkt und ob es verschrieben ist. Besprechen Sie Änderu
 
 Fragen Sie nach dem geplanten Mittel und wann es nach der konkreten Behandlung erstmals angewendet werden soll. Besprechen Sie auch, ob in Ihrem Kalender bald ein Aufenthalt in starker Sonne ansteht.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
@@ -193,3 +193,9 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 [Abends das Gesicht reinigen, ohne die Haut zu überlasten](reinigung.md)
 
 [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+[Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
+
+[Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
+
+[Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)

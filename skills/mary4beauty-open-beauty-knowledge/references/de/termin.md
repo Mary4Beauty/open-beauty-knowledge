@@ -2,7 +2,7 @@
 
 Klären Sie vor der Buchung, was bei der konkreten Behandlung sichtbar oder spürbar sein kann und wie viel Unsicherheit Sie akzeptieren. Wenn Ihr Termin praktisch keinen Spielraum lässt, kommen eine Beratung oder ein späterer Behandlungstermin infrage.
 
-termin · de · 0.6.0
+termin · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

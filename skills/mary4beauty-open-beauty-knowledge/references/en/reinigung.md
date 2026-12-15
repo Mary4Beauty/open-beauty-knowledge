@@ -2,7 +2,7 @@
 
 Use as few cleansing steps as you need to remove residue, and pay attention to how your skin feels. Check water temperature, rubbing and how many steps you already use before buying another cleanser.
 
-reinigung · en · 0.6.0
+reinigung · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -63,3 +63,7 @@ Have persistent burning, pain, marked inflammation or weeping skin medically ass
 [The skin barrier and the difference between water content and water loss](barriere.md)
 
 [Sensitive or irritated skin? Which details are worth recording](sensibel.md)
+
+[A classic facial: what each step is there to do](klassisch.md)
+
+[Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)

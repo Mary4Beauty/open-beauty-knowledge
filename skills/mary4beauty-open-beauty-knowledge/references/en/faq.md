@@ -2,7 +2,7 @@
 
 Short answers with a starting point for further reading.
 
-faq · en · 0.6.0
+faq · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -54,9 +54,9 @@ Washing habits, products and the environment can all play a part. Write down wha
 
 Visible pores are part of skin structure. An offer of cleansing does not demonstrate that skin openings can be permanently removed. Ask which temporary change the provider actually means.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
-[Visible pores: how lighting changes a comparison](poren.md)
+[Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
 
 <a id="name"></a>
 
@@ -64,11 +64,11 @@ Visible pores are part of skin structure. An offer of cleansing does not demonst
 
 Aquafacial can be a local service name. HydraFacial refers to a particular system. The service name alone does not identify the manufacturer.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Razi et al. · Hydradermabrasion through the lens of LC-OCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
 
 <a id="addons"></a>
 
@@ -76,9 +76,9 @@ Aquafacial can be a local service name. HydraFacial refers to a particular syste
 
 Ask what is used, what an added step is for and how your skin might respond. Extra steps are useful only if they fit your goal and your skin.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
-[Aquafacial step by step: what should you clarify before your appointment?](aqua.md)
+[Aquafacial Basic and Premium: what the added steps change](varianten.md)
 
 <a id="tools"></a>
 
@@ -136,7 +136,7 @@ Name the exact product and say whether it was prescribed. Discuss any changes to
 
 Ask what product is planned and when first to apply it after the specific procedure. Mention any upcoming plans that involve strong sun exposure.
 
-[Mary4Beauty · Aquafacial](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Source language de)
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
@@ -193,3 +193,9 @@ Seek medical advice if symptoms increase or spread. In a life-threatening emerge
 [Evening cleansing without overloading your skin](reinigung.md)
 
 [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+[Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
+
+[Aquafacial Basic and Premium: what the added steps change](varianten.md)
+
+[Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)

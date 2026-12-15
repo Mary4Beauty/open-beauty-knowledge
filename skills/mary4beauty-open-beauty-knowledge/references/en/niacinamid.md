@@ -2,7 +2,7 @@
 
 A percentage can help you identify a formula studied in research. A higher number does not guarantee a stronger result. Compare the purpose, formula, study duration and tolerance before ranking products by concentration.
 
-niacinamid · en · 0.6.0
+niacinamid · en · 0.7.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

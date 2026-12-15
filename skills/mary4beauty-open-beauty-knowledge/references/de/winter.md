@@ -2,7 +2,7 @@
 
 Wenn die Haut im Winter spannt oder sich rau anfühlt, beobachten Sie zunächst den Auslöser. Häufig lassen sich Reinigung, Schutz vor kalter Luft und die bereits verwendete Pflege gezielt anpassen.
 
-winter · de · 0.6.0
+winter · de · 0.7.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
