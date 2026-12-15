@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.7.0
+# Mary4Beauty · 0.8.0
 
 - [Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](de/sonnenbrand.md)
 - [Sunburn before a skincare appointment: when to reschedule and seek help](en/sonnenbrand.md)

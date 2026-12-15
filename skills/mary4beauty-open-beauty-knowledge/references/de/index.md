@@ -1,6 +1,6 @@
 # Hautwissen für den Alltag
 
-0.7.0
+0.8.0
 
 - [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
 
@@ -121,6 +121,26 @@
 - [Kosmetische Gesichtsmassage: Komfort und Grenzen der Versprechen](massage.md)
 
 - [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
+
+- [Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
+
+- [Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+- [Nanoneedling und Microneedling: Was genau kommt mit der Haut in Kontakt?](nano.md)
+
+- [Nadelroller zu Hause: Warum ein Studienprotokoll keine Anleitung ist](heim.md)
+
+- [Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](kombination.md)
+
+- [LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](led.md)
+
+- [Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte](laseripl.md)
+
+- [Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)
+
+- [Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden](ultraschall.md)
+
+- [Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](profil.md)
 

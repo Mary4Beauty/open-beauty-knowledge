@@ -2,7 +2,7 @@
 
 Skin that is still hot, painful, swollen or blistered after sun exposure needs time and may need medical care. Postpone cosmetic treatment on the affected skin.
 
-sonnenbrand · en · 0.7.0
+sonnenbrand · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

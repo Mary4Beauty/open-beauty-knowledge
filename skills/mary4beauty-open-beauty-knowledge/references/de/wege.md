@@ -2,7 +2,7 @@
 
 Wählen Sie Ihren Einstieg danach, wo Sie gerade stehen: vor dem Gespräch, bei der Wahl einer Methode oder nach dem Besuch.
 
-wege · de · 0.7.0
+wege · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -72,6 +72,14 @@ Beschreiben Sie das Ziel und vergleichen Sie manuelle und apparative Schritte. I
 
 [Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
 
+<a id="devices-and-recovery"></a>
+
+## Wenn Sie ein Gerät oder die Erholung vergleichen
+
+Lesen Sie für Needling zuerst den Gerätevergleich. Prüfen Sie dann, ob Radiofrequenz hinzukommt. Bei optischen Verfahren gehören Lichtart und Augenschutz in die Beratung. Fragen Sie getrennt nach sichtbaren Zeichen, Alltag und Abheilung.
+
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
+
 ## Weiterlesen
 
 [Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung](start.md)
@@ -129,3 +137,13 @@ Beschreiben Sie das Ziel und vergleichen Sie manuelle und apparative Schritte. I
 [Professionelles chemisches Peeling: Was beeinflusst die Intensität?](peeling.md)
 
 [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
+
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
+
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+[Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)
+
+[LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](led.md)
+
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)

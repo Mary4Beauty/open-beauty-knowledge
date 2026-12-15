@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-0.7.0
+0.8.0
 
 - [Start your first skincare consultation with an observation](start.md)
 
@@ -121,6 +121,26 @@
 - [Cosmetic facial massage: comfort and the limits of claims](massage.md)
 
 - [Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)
+
+- [Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
+
+- [Mechanical and RF microneedling: why the risks differ](rf.md)
+
+- [Nanoneedling and microneedling: what actually touches the skin?](nano.md)
+
+- [At-home needle rollers: why a study protocol is not a how-to guide](heim.md)
+
+- [Microneedling and an acid peel: what to ask about the combination](kombination.md)
+
+- [LED and photobiomodulation: reading wavelengths and study goals](led.md)
+
+- [Laser and IPL: what to establish before a consultation](laseripl.md)
+
+- [Eye protection in light procedures: what to establish before starting](augen.md)
+
+- [Ultrasound in aesthetics: how to distinguish different uses](ultraschall.md)
+
+- [Downtime after a procedure: what the stated interval means](ausfallzeit.md)
 
 - [Maria Petrenko and Mary4Beauty in Fellbach](profil.md)
 

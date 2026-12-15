@@ -2,7 +2,7 @@
 
 Definitions that distinguish commonly confused terms.
 
-glossar · en · 0.7.0
+glossar · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -146,7 +146,7 @@ Controlled punctures made with fine needles. This differs from a treatment that 
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[Mechanical microneedling: aims, limits and questions to ask](micro.md)
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
 
 <a id="rf"></a>
 
@@ -156,7 +156,7 @@ A form of energy delivered into tissue by certain needling devices. Mechanical p
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[Mechanical microneedling: aims, limits and questions to ask](micro.md)
+[Mechanical and RF microneedling: why the risks differ](rf.md)
 
 <a id="uva"></a>
 
@@ -206,7 +206,7 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[After your visit: do the instructions match the procedure you had?](nachher.md)
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)
 
 ## Read next
 
@@ -245,3 +245,9 @@ Instructions for care, monitoring and getting help after a procedure. After a co
 [Hydradermabrasion, Aquafacial and HydraFacial: what each name means](hydro.md)
 
 [Enzyme and mechanical exfoliation: how they work and what affects tolerance](enzym.md)
+
+[Mechanical and RF microneedling: why the risks differ](rf.md)
+
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
+
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)

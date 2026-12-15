@@ -2,7 +2,7 @@
 
 Mechanical microneedling uses fine needles to make small injuries in the skin. Studies have looked at some types of depressed acne scars. Whether the method fits your goal depends in part on the kind of skin change, the device and your risk of unwanted reactions.
 
-micro · en · 0.7.0
+micro · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,15 @@ Ask for clear instructions on the first cleanse, skincare, sun protection and wh
 [Uneven skin tone: what to establish before trying brightening skincare](pigment.md)
 
 [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
+
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
+
+[Mechanical and RF microneedling: why the risks differ](rf.md)
+
+[Nanoneedling and microneedling: what actually touches the skin?](nano.md)
+
+[At-home needle rollers: why a study protocol is not a how-to guide](heim.md)
+
+[Microneedling and an acid peel: what to ask about the combination](kombination.md)
+
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)

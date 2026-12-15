@@ -2,7 +2,7 @@
 
 Die Tiefe der Wirkung hängt vom Wirkstoff, der Rezeptur, der Anwendung und der Haut ab. Klären Sie vor dem Termin, welche Tiefe vorgesehen ist und wie Risiken und Nachpflege gehandhabt werden.
 
-peeling · de · 0.7.0
+peeling · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -67,3 +67,7 @@ Verlangen Sie Hinweise zum Reinigen, zu Sonnenschutz, anderen Wirkstoffen, zur E
 [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
 
 [Wann Sie nach einer kosmetischen Behandlung Hilfe suchen sollten](reaktion.md)
+
+[Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](kombination.md)
+
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)

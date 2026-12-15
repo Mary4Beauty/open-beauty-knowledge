@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "locales": [
     "de",
     "en",
@@ -3272,6 +3272,599 @@
         ]
       }
     },
+    "geraete": {
+      "de": {
+        "file": "de/geraete.md",
+        "title": "Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?",
+        "synonyms": [
+          "Microneedling Pen",
+          "Nadelroller",
+          "Stamp",
+          "Dermaroller",
+          "Nadelaufsatz",
+          "Gerätevergleich"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/geraete/",
+        "sections": [
+          "mechanics",
+          "example",
+          "compare",
+          "appointment"
+        ]
+      },
+      "en": {
+        "file": "en/geraete.md",
+        "title": "Microneedling pens, rollers and stamps: what can be compared?",
+        "synonyms": [
+          "microneedling pen",
+          "needle roller",
+          "stamp",
+          "dermaroller",
+          "needle cartridge",
+          "device comparison"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/geraete/",
+        "sections": [
+          "mechanics",
+          "example",
+          "compare",
+          "appointment"
+        ]
+      },
+      "ru": {
+        "file": "ru/geraete.md",
+        "title": "Pen, роллер и штамп в микронидлинге: что можно сравнить",
+        "synonyms": [
+          "микронидлинг pen",
+          "дермароллер",
+          "игольчатый штамп",
+          "картридж",
+          "сравнение аппаратов",
+          "исследование рубцов"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/geraete/",
+        "sections": [
+          "mechanics",
+          "example",
+          "compare",
+          "appointment"
+        ]
+      }
+    },
+    "rf": {
+      "de": {
+        "file": "de/rf.md",
+        "title": "Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden",
+        "synonyms": [
+          "RF-Microneedling",
+          "Radiofrequenz",
+          "mechanisches Microneedling",
+          "Gewebeerwärmung",
+          "FDA",
+          "Nebenwirkungen"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/rf/",
+        "sections": [
+          "mechanism",
+          "reported",
+          "numbers",
+          "questions"
+        ]
+      },
+      "en": {
+        "file": "en/rf.md",
+        "title": "Mechanical and RF microneedling: why the risks differ",
+        "synonyms": [
+          "RF microneedling",
+          "radiofrequency",
+          "mechanical microneedling",
+          "tissue heating",
+          "FDA",
+          "adverse events"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/rf/",
+        "sections": [
+          "mechanism",
+          "reported",
+          "numbers",
+          "questions"
+        ]
+      },
+      "ru": {
+        "file": "ru/rf.md",
+        "title": "Механический и RF-микронидлинг: чем различаются риски",
+        "synonyms": [
+          "RF-микронидлинг",
+          "радиочастота",
+          "механический микронидлинг",
+          "нагрев тканей",
+          "FDA",
+          "нежелательные явления"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/rf/",
+        "sections": [
+          "mechanism",
+          "reported",
+          "numbers",
+          "questions"
+        ]
+      }
+    },
+    "nano": {
+      "de": {
+        "file": "de/nano.md",
+        "title": "Nanoneedling und Microneedling: Was genau kommt mit der Haut in Kontakt?",
+        "synonyms": [
+          "Nanoneedling",
+          "Nanoaufsatz",
+          "nadelloser Aufsatz",
+          "Microneedling",
+          "Hautkontakt",
+          "Gerätebegriff"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/nano/",
+        "sections": [
+          "name",
+          "tip",
+          "evidence",
+          "case"
+        ]
+      },
+      "en": {
+        "file": "en/nano.md",
+        "title": "Nanoneedling and microneedling: what actually touches the skin?",
+        "synonyms": [
+          "nanoneedling",
+          "nano tip",
+          "needle-free tip",
+          "microneedling",
+          "skin contact",
+          "device terminology"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/nano/",
+        "sections": [
+          "name",
+          "tip",
+          "evidence",
+          "case"
+        ]
+      },
+      "ru": {
+        "file": "ru/nano.md",
+        "title": "Нанонидлинг и микронидлинг: что именно соприкасается с кожей?",
+        "synonyms": [
+          "нанонидлинг",
+          "нанонасадка",
+          "насадка без игл",
+          "микронидлинг",
+          "контакт с кожей",
+          "название аппарата"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/nano/",
+        "sections": [
+          "name",
+          "tip",
+          "evidence",
+          "case"
+        ]
+      }
+    },
+    "heim": {
+      "de": {
+        "file": "de/heim.md",
+        "title": "Nadelroller zu Hause: Warum ein Studienprotokoll keine Anleitung ist",
+        "synonyms": [
+          "Dermaroller zu Hause",
+          "Heim-Microneedling",
+          "Nadelroller",
+          "Infektionsrisiko",
+          "Serum und Needling",
+          "Gerätesicherheit"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/heim/",
+        "sections": [
+          "shop",
+          "risks",
+          "serum",
+          "if"
+        ]
+      },
+      "en": {
+        "file": "en/heim.md",
+        "title": "At-home needle rollers: why a study protocol is not a how-to guide",
+        "synonyms": [
+          "home dermaroller",
+          "at-home microneedling",
+          "needle roller",
+          "infection risk",
+          "serum and microneedling",
+          "device safety"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/heim/",
+        "sections": [
+          "shop",
+          "risks",
+          "serum",
+          "if"
+        ]
+      },
+      "ru": {
+        "file": "ru/heim.md",
+        "title": "Домашние игольчатые роллеры: почему исследование нельзя использовать как инструкцию",
+        "synonyms": [
+          "дермароллер дома",
+          "домашний микронидлинг",
+          "игольчатый роллер",
+          "риск инфекции",
+          "сыворотка и микронидлинг",
+          "безопасность аппаратов"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/heim/",
+        "sections": [
+          "shop",
+          "risks",
+          "serum",
+          "if"
+        ]
+      }
+    },
+    "kombination": {
+      "de": {
+        "file": "de/kombination.md",
+        "title": "Microneedling und Säurepeeling: Fragen zum Kombinationsangebot",
+        "synonyms": [
+          "Microneedling und Säure",
+          "Kombinationsbehandlung",
+          "Peeling und Needling",
+          "Behandlungsschritte",
+          "Aknenarben",
+          "Nachpflege"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/kombination/",
+        "sections": [
+          "alt",
+          "trial",
+          "check",
+          "follow-up"
+        ]
+      },
+      "en": {
+        "file": "en/kombination.md",
+        "title": "Microneedling and an acid peel: what to ask about the combination",
+        "synonyms": [
+          "microneedling and acid peel",
+          "combination treatment",
+          "peel and needling",
+          "treatment sequence",
+          "acne scars",
+          "aftercare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/kombination/",
+        "sections": [
+          "alt",
+          "trial",
+          "check",
+          "follow-up"
+        ]
+      },
+      "ru": {
+        "file": "ru/kombination.md",
+        "title": "Микронидлинг и кислотный пилинг: что спросить о сочетании",
+        "synonyms": [
+          "микронидлинг и кислоты",
+          "сочетание процедур",
+          "пилинг и микронидлинг",
+          "порядок этапов",
+          "рубцы постакне",
+          "последующий уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/kombination/",
+        "sections": [
+          "alt",
+          "trial",
+          "check",
+          "follow-up"
+        ]
+      }
+    },
+    "led": {
+      "de": {
+        "file": "de/led.md",
+        "title": "LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen",
+        "synonyms": [
+          "LED",
+          "Photobiomodulation",
+          "Rotlicht",
+          "Nahinfrarot",
+          "blaues Licht",
+          "Wellenlänge"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/led/",
+        "sections": [
+          "spectrum",
+          "studies",
+          "match",
+          "safety"
+        ]
+      },
+      "en": {
+        "file": "en/led.md",
+        "title": "LED and photobiomodulation: reading wavelengths and study goals",
+        "synonyms": [
+          "LED",
+          "photobiomodulation",
+          "red light",
+          "near infrared",
+          "blue light",
+          "wavelength"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/led/",
+        "sections": [
+          "spectrum",
+          "studies",
+          "match",
+          "safety"
+        ]
+      },
+      "ru": {
+        "file": "ru/led.md",
+        "title": "LED и фотобиомодуляция: как читать длину волны и цель исследования",
+        "synonyms": [
+          "LED",
+          "фотобиомодуляция",
+          "красный свет",
+          "ближний инфракрасный свет",
+          "синий свет",
+          "длина волны"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/led/",
+        "sections": [
+          "spectrum",
+          "studies",
+          "match",
+          "safety"
+        ]
+      }
+    },
+    "laseripl": {
+      "de": {
+        "file": "de/laseripl.md",
+        "title": "Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte",
+        "synonyms": [
+          "Laser",
+          "IPL",
+          "intensives gepulstes Licht",
+          "Haarreduktion",
+          "NiSV",
+          "Lichtbehandlung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/laseripl/",
+        "sections": [
+          "spectrum",
+          "trial",
+          "evaluation",
+          "germany"
+        ]
+      },
+      "en": {
+        "file": "en/laseripl.md",
+        "title": "Laser and IPL: what to establish before a consultation",
+        "synonyms": [
+          "laser",
+          "IPL",
+          "intense pulsed light",
+          "hair reduction",
+          "German NiSV",
+          "light treatment"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/laseripl/",
+        "sections": [
+          "spectrum",
+          "trial",
+          "evaluation",
+          "germany"
+        ]
+      },
+      "ru": {
+        "file": "ru/laseripl.md",
+        "title": "Лазер и IPL: что выяснить до консультации",
+        "synonyms": [
+          "лазер",
+          "IPL",
+          "интенсивный импульсный свет",
+          "уменьшение роста волос",
+          "NiSV",
+          "световая процедура"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/laseripl/",
+        "sections": [
+          "spectrum",
+          "trial",
+          "evaluation",
+          "germany"
+        ]
+      }
+    },
+    "augen": {
+      "de": {
+        "file": "de/augen.md",
+        "title": "Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte",
+        "synonyms": [
+          "Augenschutz",
+          "Laserbrille",
+          "IPL und Augen",
+          "LED Augenschutz",
+          "Augenbeschwerden",
+          "Lichtverfahren"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/augen/",
+        "sections": [
+          "source",
+          "protection",
+          "plan",
+          "symptoms"
+        ]
+      },
+      "en": {
+        "file": "en/augen.md",
+        "title": "Eye protection in light procedures: what to establish before starting",
+        "synonyms": [
+          "eye protection",
+          "laser eyewear",
+          "IPL eye safety",
+          "LED eye protection",
+          "eye symptoms",
+          "light procedures"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/augen/",
+        "sections": [
+          "source",
+          "protection",
+          "plan",
+          "symptoms"
+        ]
+      },
+      "ru": {
+        "file": "ru/augen.md",
+        "title": "Защита глаз при световых процедурах: что выяснить до начала",
+        "synonyms": [
+          "защита глаз",
+          "очки для лазера",
+          "безопасность IPL",
+          "защита глаз при LED",
+          "симптомы со стороны глаз",
+          "световые процедуры"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/augen/",
+        "sections": [
+          "source",
+          "protection",
+          "plan",
+          "symptoms"
+        ]
+      }
+    },
+    "ultraschall": {
+      "de": {
+        "file": "de/ultraschall.md",
+        "title": "Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden",
+        "synonyms": [
+          "Ultraschall",
+          "HIFU",
+          "MFU",
+          "Sonophorese",
+          "fokussierter Ultraschall",
+          "Bildgebung"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/ultraschall/",
+        "sections": [
+          "uses",
+          "focus",
+          "evidence",
+          "qualification"
+        ]
+      },
+      "en": {
+        "file": "en/ultraschall.md",
+        "title": "Ultrasound in aesthetics: how to distinguish different uses",
+        "synonyms": [
+          "ultrasound",
+          "HIFU",
+          "MFU",
+          "sonophoresis",
+          "focused ultrasound",
+          "imaging"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/ultraschall/",
+        "sections": [
+          "uses",
+          "focus",
+          "evidence",
+          "qualification"
+        ]
+      },
+      "ru": {
+        "file": "ru/ultraschall.md",
+        "title": "Ультразвук в косметологии: как различать виды применения",
+        "synonyms": [
+          "ультразвук",
+          "HIFU",
+          "MFU",
+          "сонофорез",
+          "фокусированный ультразвук",
+          "визуализация"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/ultraschall/",
+        "sections": [
+          "uses",
+          "focus",
+          "evidence",
+          "qualification"
+        ]
+      }
+    },
+    "ausfallzeit": {
+      "de": {
+        "file": "de/ausfallzeit.md",
+        "title": "Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint",
+        "synonyms": [
+          "Ausfallzeit",
+          "Downtime",
+          "Abheilzeit",
+          "Sportpause",
+          "Make-up nach Behandlung",
+          "Rötung",
+          "Nachsorge"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/de/ausfallzeit/",
+        "sections": [
+          "clocks",
+          "compare",
+          "log",
+          "escalation"
+        ]
+      },
+      "en": {
+        "file": "en/ausfallzeit.md",
+        "title": "Downtime after a procedure: what the stated interval means",
+        "synonyms": [
+          "downtime",
+          "recovery period",
+          "healing time",
+          "exercise after a facial",
+          "make-up after a procedure",
+          "redness",
+          "aftercare"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/en/ausfallzeit/",
+        "sections": [
+          "clocks",
+          "compare",
+          "log",
+          "escalation"
+        ]
+      },
+      "ru": {
+        "file": "ru/ausfallzeit.md",
+        "title": "Восстановление после процедуры: что означает указанный срок",
+        "synonyms": [
+          "срок восстановления",
+          "downtime",
+          "заживление",
+          "пауза в спорте",
+          "макияж после процедуры",
+          "покраснение",
+          "последующий уход"
+        ],
+        "url": "https://mary4beauty.github.io/open-beauty-knowledge/ru/ausfallzeit/",
+        "sections": [
+          "clocks",
+          "compare",
+          "log",
+          "escalation"
+        ]
+      }
+    },
     "profil": {
       "de": {
         "file": "de/profil.md",
@@ -3370,7 +3963,8 @@
           "home-care",
           "ingredients",
           "sun-and-seasons",
-          "choose-facial"
+          "choose-facial",
+          "devices-and-recovery"
         ]
       },
       "en": {
@@ -3388,7 +3982,8 @@
           "home-care",
           "ingredients",
           "sun-and-seasons",
-          "choose-facial"
+          "choose-facial",
+          "devices-and-recovery"
         ]
       },
       "ru": {
@@ -3406,7 +4001,8 @@
           "home-care",
           "ingredients",
           "sun-and-seasons",
-          "choose-facial"
+          "choose-facial",
+          "devices-and-recovery"
         ]
       }
     },

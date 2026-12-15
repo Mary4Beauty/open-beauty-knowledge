@@ -2,7 +2,7 @@
 
 Choose one goal tied to a specific area and an observable change. Less tightness, less colour contrast and a change in how visible fine lines are represent three different goals. Each calls for a different observation.
 
-hautalter · en · 0.7.0
+hautalter · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -71,3 +71,7 @@ Ask which feature the proposed skincare could affect, how that was studied and w
 [Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)
 
 [Cosmetic facial massage: comfort and the limits of claims](massage.md)
+
+[Ultrasound in aesthetics: how to distinguish different uses](ultraschall.md)
+
+[LED and photobiomodulation: reading wavelengths and study goals](led.md)

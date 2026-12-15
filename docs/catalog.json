@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "date": "2026-12-15",
   "categories": {
     "consultation": {
@@ -46,6 +46,11 @@
       "de": "Professionelle Reinigung und Pflege",
       "en": "Professional cleansing and facials",
       "ru": "Профессиональное очищение и уход"
+    },
+    "devices": {
+      "de": "Geräte und Anwendungsgrenzen",
+      "en": "Devices and practical limits",
+      "ru": "Аппаратные методы и границы применения"
     }
   },
   "chapters": [
@@ -737,7 +742,13 @@
         "vorher",
         "aknespuren",
         "pigment",
-        "sommer"
+        "sommer",
+        "geraete",
+        "rf",
+        "nano",
+        "heim",
+        "kombination",
+        "ausfallzeit"
       ],
       "role": "editorial",
       "locales": {
@@ -1239,7 +1250,8 @@
         "uv",
         "sommer",
         "varianten",
-        "peeling"
+        "peeling",
+        "ausfallzeit"
       ],
       "role": "editorial",
       "locales": {
@@ -1641,7 +1653,9 @@
         "roetung",
         "haltbarkeit",
         "sommer",
-        "sonnenbrand"
+        "sonnenbrand",
+        "augen",
+        "laseripl"
       ],
       "role": "editorial",
       "locales": {
@@ -1848,7 +1862,8 @@
         "reaktion",
         "morgen",
         "sommer",
-        "sonnenbrand"
+        "sonnenbrand",
+        "ausfallzeit"
       ],
       "role": "editorial",
       "locales": {
@@ -2038,7 +2053,9 @@
         "nachher",
         "micro",
         "termin",
-        "duft"
+        "duft",
+        "rf",
+        "augen"
       ],
       "role": "editorial",
       "locales": {
@@ -3452,7 +3469,9 @@
         "winter",
         "filter",
         "enzym",
-        "massage"
+        "massage",
+        "nano",
+        "heim"
       ],
       "role": "editorial",
       "locales": {
@@ -3925,7 +3944,8 @@
         "niacinamid",
         "vitaminc",
         "licht",
-        "uv"
+        "uv",
+        "laseripl"
       ],
       "role": "editorial",
       "locales": {
@@ -4171,7 +4191,9 @@
         "micro",
         "poren",
         "filamente",
-        "licht"
+        "licht",
+        "geraete",
+        "heim"
       ],
       "role": "editorial",
       "locales": {
@@ -4423,7 +4445,9 @@
         "peptide",
         "fenster",
         "hydradermie",
-        "massage"
+        "massage",
+        "ultraschall",
+        "led"
       ],
       "role": "editorial",
       "locales": {
@@ -10494,7 +10518,8 @@
         "erneuern",
         "sommer",
         "fenster",
-        "sonnenbrand"
+        "sonnenbrand",
+        "augen"
       ],
       "role": "editorial",
       "locales": {
@@ -10756,7 +10781,9 @@
         "pigment",
         "menge",
         "fenster",
-        "schatten"
+        "schatten",
+        "laseripl",
+        "led"
       ],
       "role": "editorial",
       "locales": {
@@ -12085,7 +12112,9 @@
         "masken",
         "massage",
         "nachher",
-        "einstieg"
+        "einstieg",
+        "led",
+        "augen"
       ],
       "role": "editorial",
       "locales": {
@@ -13366,7 +13395,9 @@
         "pigment",
         "vorher",
         "nachher",
-        "reaktion"
+        "reaktion",
+        "kombination",
+        "ausfallzeit"
       ],
       "role": "editorial",
       "locales": {
@@ -14168,7 +14199,9 @@
         "hyaluron",
         "klassisch",
         "beratung",
-        "hydro"
+        "hydro",
+        "ultraschall",
+        "rf"
       ],
       "role": "editorial",
       "locales": {
@@ -14409,6 +14442,2690 @@
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
               "language": "en",
               "label": "American Academy of Dermatology · Questions before a cosmetic procedure"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "geraete",
+      "category": "devices",
+      "sections": [
+        "mechanics",
+        "example",
+        "compare",
+        "appointment"
+      ],
+      "related": [
+        "micro",
+        "rf",
+        "nano",
+        "heim",
+        "aknespuren",
+        "beratung"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?",
+          "summary": "Pen, Roller und Stamp beschreiben Bauformen oder Bewegungsarten. Für eine Studie zählen zusätzlich der konkrete Aufsatz, die behandelte Stelle, die Anzahl der Sitzungen und die gemessene Veränderung.",
+          "synonyms": [
+            "Microneedling Pen",
+            "Nadelroller",
+            "Stamp",
+            "Dermaroller",
+            "Nadelaufsatz",
+            "Gerätevergleich"
+          ],
+          "sections": [
+            {
+              "id": "mechanics",
+              "heading": "Wie unterscheiden sich die Geräteformen?",
+              "paragraphs": [
+                "Beim Roller liegt die Nadelanordnung auf einer Rolle. Ein manueller Stamp wird abschnittsweise aufgesetzt. Bei einem motorisierten Pen bewegt der Antrieb in der Regel die Nadeln im Aufsatz. Der jeweilige Aufsatz und seine vorgesehene Verwendung ergeben sich aus dem konkreten Gerät. Aus „Pen“ oder „Roller“ auf einer Website kann man weder die tatsächliche Wirkung in der Haut noch die persönliche Eignung ableiten."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Was wurde mit einem Roller geprüft?",
+              "paragraphs": [
+                "Alam und Kollegen untersuchten bei Erwachsenen mit Aknenarben einen bestimmten Roller in drei Sitzungen. Bei der Beurteilung anhand standardisierter Fotos ging der mittlere Narbenwert auf der behandelten Seite nach sechs Monaten gegenüber dem Ausgangswert zurück. Die Arbeit enthält keine Vergleichsgruppe mit einem Pen oder Stamp. Sie liefert daher einen Hinweis für den untersuchten Rollereinsatz, aber keine Rangfolge der Geräteformen."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Was muss bei zwei Studien zusammenpassen?",
+              "paragraphs": [
+                "Prüfen Sie, ob beide Gruppen beispielsweise eingezogene Aknenarben hatten, ob beide Arbeiten dieselbe Veränderung gemessen haben und ob die Nachbeobachtung vergleichbar war. Ein Foto nach einer Serie und ein Messwert kurz nach einer einzelnen Behandlung beantworten unterschiedliche Fragen. Lesen Sie zusätzlich nach, ob nur mechanisch genadelt oder Radiofrequenz eingesetzt wurde. Diese Unterscheidung betrifft auch die Risiken."
+              ],
+              "citations": [
+                "fda",
+                "alam"
+              ]
+            },
+            {
+              "id": "appointment",
+              "heading": "Was frage ich zur tatsächlich geplanten Behandlung?",
+              "paragraphs": [
+                "Bitten Sie um den Modellnamen, den vorgesehenen Aufsatz, die hygienischen Vorkehrungen und eine Erklärung, warum das Vorgehen zu Ihrer Haut passen könnte. Fragen Sie, welche Einschränkungen nach der Behandlung gelten und ab wann Beschwerden abgeklärt werden sollen. Aus einem Gerätetyp allein ergibt sich keine sichere Anleitung zum Einsatz zu Hause."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling device types and safety"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/mechanisches-microneedling-1071",
+              "language": "de",
+              "label": "Microneedling: Pen, Roller und Stamp | Mary4Beauty"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Randomized study of a needling roller for acne scars"
+            }
+          }
+        },
+        "en": {
+          "title": "Microneedling pens, rollers and stamps: what can be compared?",
+          "summary": "Pen, roller and stamp describe device formats or types of motion. Studies also need to be read with the exact tip, treatment site, number of sessions and outcomes in mind.",
+          "synonyms": [
+            "microneedling pen",
+            "needle roller",
+            "stamp",
+            "dermaroller",
+            "needle cartridge",
+            "device comparison"
+          ],
+          "sections": [
+            {
+              "id": "mechanics",
+              "heading": "How do the designs differ?",
+              "paragraphs": [
+                "A roller carries an array of needles on a cylinder. A manual stamp is placed against separate areas in turn. On a motorised pen, the motor generally moves the needles in the cartridge. The tip and its intended use depend on the exact device. Seeing “pen” or “roller” on a website cannot establish how the device will affect your skin or whether it is suitable for you."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "What was tested with a roller?",
+              "paragraphs": [
+                "Alam and colleagues studied a particular roller in three sessions in adults with acne scars. In assessments using standardised photographs, the mean scar score on the treated side had fallen from baseline at six months. There was no comparison group treated with a pen or stamp. The findings apply to the roller use studied and do not rank those designs."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "What should two studies have in common?",
+              "paragraphs": [
+                "Check whether the groups both had, for example, depressed acne scars, whether they measured the same outcome and whether the follow-up periods were similar. A photograph after a course of treatment and a measurement shortly after one session answer different questions. Check whether the technique was mechanical only or also used radiofrequency. That distinction matters for risk as well."
+              ],
+              "citations": [
+                "fda",
+                "alam"
+              ]
+            },
+            {
+              "id": "appointment",
+              "heading": "What should I ask about the procedure proposed?",
+              "paragraphs": [
+                "Ask for the device model, the proposed tip, the hygiene arrangements and a reason why the approach could suit your skin. Ask about restrictions after treatment and when to seek help for symptoms. The device format alone cannot give you safe instructions for using it at home."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling device types and safety"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/mechanisches-microneedling-1071",
+              "language": "en",
+              "label": "Microneedling: Pen, Roller and Stamp | Mary4Beauty"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Randomized study of a needling roller for acne scars"
+            }
+          }
+        },
+        "ru": {
+          "title": "Pen, роллер и штамп в микронидлинге: что можно сравнить",
+          "summary": "Pen, роллер и штамп обозначают конструкцию или характер движения. Для сравнения исследований важны также конкретная насадка, зона воздействия, число сеансов и измеряемый показатель.",
+          "synonyms": [
+            "микронидлинг pen",
+            "дермароллер",
+            "игольчатый штамп",
+            "картридж",
+            "сравнение аппаратов",
+            "исследование рубцов"
+          ],
+          "sections": [
+            {
+              "id": "mechanics",
+              "heading": "Чем различаются конструкции?",
+              "paragraphs": [
+                "У роллера иглы расположены на вращающемся валике. Ручной штамп прикладывают к отдельным участкам. В моторизованной ручке привод обычно двигает иглы в картридже. Какая насадка предусмотрена и для чего она предназначена, определяет конкретный аппарат. По слову pen или «роллер» на сайте нельзя предсказать воздействие на вашу кожу или решить, подойдёт ли вам процедура."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            },
+            {
+              "id": "example",
+              "heading": "Что изучали с роллером?",
+              "paragraphs": [
+                "Алам и коллеги в трёх сеансах изучали определённый роллер у взрослых с рубцами после акне. При оценке по стандартным фотографиям средний балл рубцов на обработанной стороне через шесть месяцев снизился относительно начала исследования. Группы, которой делали процедуру ручкой или штампом, в работе не было. Результат относится к исследованному применению роллера и не даёт рейтинга конструкций."
+              ],
+              "citations": [
+                "alam"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Что должно совпадать в двух исследованиях?",
+              "paragraphs": [
+                "Проверьте, были ли в обеих группах, например, впалые рубцы после акне, какой показатель измеряли и сопоставимы ли сроки наблюдения. Фото после курса и замер вскоре после одного сеанса отвечают на разные вопросы. Уточните, применяли ли механическое воздействие или добавляли радиочастотную энергию. От этого различия зависят и риски."
+              ],
+              "citations": [
+                "fda",
+                "alam"
+              ]
+            },
+            {
+              "id": "appointment",
+              "heading": "Что узнать о предлагаемой процедуре?",
+              "paragraphs": [
+                "Попросите назвать модель аппарата, насадку, меры гигиены и причину, по которой этот вариант может подойти вашей коже. Узнайте об ограничениях после сеанса и о том, при каких симптомах обратиться за помощью. Сам тип аппарата не даёт безопасной инструкции для домашнего применения."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling device types and safety"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/mechanisches-microneedling-1071",
+              "language": "ru",
+              "label": "Микронидлинг: ручка, роллер и штамп | Mary4Beauty"
+            },
+            "alam": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091",
+              "language": "en",
+              "label": "Alam et al. · Randomized study of a needling roller for acne scars"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "rf",
+      "category": "devices",
+      "sections": [
+        "mechanism",
+        "reported",
+        "numbers",
+        "questions"
+      ],
+      "related": [
+        "micro",
+        "geraete",
+        "nano",
+        "ausfallzeit",
+        "reaktion",
+        "beratung",
+        "ultraschall"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden",
+          "summary": "RF-Microneedling gibt zusätzlich zur Nadelwirkung Radiofrequenzenergie ins Gewebe ab. Die US-FDA berichtet bei bestimmten RF-Anwendungen über potenziell schwere Komplikationen. Die Verfahren brauchen eine getrennte Bewertung.",
+          "synonyms": [
+            "RF-Microneedling",
+            "Radiofrequenz",
+            "mechanisches Microneedling",
+            "Gewebeerwärmung",
+            "FDA",
+            "Nebenwirkungen"
+          ],
+          "sections": [
+            {
+              "id": "mechanism",
+              "heading": "Welche Wirkung kommt bei RF hinzu?",
+              "paragraphs": [
+                "Beim mechanischen Verfahren erzeugen Nadeln punktförmige Verletzungen. Ein RF-Gerät gibt zusätzlich Hochfrequenzenergie über Nadeln ab. Die damit verbundene Erwärmung hängt vom jeweiligen System und der Anwendung ab. Eine Studie zu mechanischen Nadeln kann diese Wärmeeffekte und ihre Folgen nicht erfassen. Fragen Sie deshalb beim Stichwort „Needling“ direkt, ob Radiofrequenz enthalten ist."
+              ],
+              "citations": [
+                "fda",
+                "notice",
+                "studio"
+              ]
+            },
+            {
+              "id": "reported",
+              "heading": "Was meldete die FDA?",
+              "paragraphs": [
+                "Die US-FDA nannte in ihrer Sicherheitsmitteilung vom 15. Oktober 2025 Berichte über Verbrennungen, Narben, Fettverlust, Entstellungen und Nervenschäden nach bestimmten ästhetischen oder dermatologischen Anwendungen von RF-Microneedling. In einigen Fällen waren medizinische oder operative Maßnahmen erforderlich. Das ist eine Sicherheitsinformation aus den USA. Die Mitteilung hilft dabei, Risiken zu besprechen und ersetzt keine persönliche Beurteilung oder Auskunft zu den Anforderungen in Deutschland."
+              ],
+              "citations": [
+                "notice"
+              ]
+            },
+            {
+              "id": "numbers",
+              "heading": "Was bedeuten Berichte für mein persönliches Risiko?",
+              "paragraphs": [
+                "Eine Auswertung der Meldedatenbank MAUDE beschrieb gemeldete Ereignisse nach RF-Microneedling. Wie viele Behandlungen insgesamt mit den betreffenden Geräten durchgeführt wurden, lässt sich aus dieser Datenbank nicht ermitteln. Eine Anzahl gemeldeter Ereignisse ist deshalb keine Rate für alle Behandelten. Auch lässt sich daraus keine verlässliche Rangfolge der Geräte ableiten. Die Berichte können trotzdem zeigen, welche Komplikationen erkannt und besprochen werden müssen."
+              ],
+              "citations": [
+                "notice",
+                "reports"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Was sollte ich vor einem RF-Termin wissen?",
+              "paragraphs": [
+                "In Deutschland fallen Hochfrequenzanwendungen mit Verletzung der epidermalen Schutzbarriere unter den Arztvorbehalt nach § 6 Absatz 2 NiSV. Die Vorschrift verlangt eine Approbation und entsprechende ärztliche Weiterbildung oder Fortbildung. Bitten Sie um das genaue Gerät, den Grund für die Empfehlung und die berufliche Qualifikation für diesen Eingriff. Fragen Sie, wer bei Verdacht auf Verbrennung oder Nervenschaden die medizinische Abklärung übernimmt. Zunehmende starke Schmerzen, Blasen oder neue Taubheit nach dem Eingriff gehören zeitnah medizinisch beurteilt. Die FDA rät von RF-Microneedling zu Hause ab."
+              ],
+              "citations": [
+                "notice",
+                "fda",
+                "nisv"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices"
+            },
+            "notice": {
+              "url": "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication",
+              "language": "en",
+              "label": "FDA safety communication on RF microneedling, 15 October 2025"
+            },
+            "reports": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42430734/",
+              "language": "en",
+              "label": "Analysis of RF microneedling adverse event reports in the US FDA MAUDE database"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/microneedling-und-rf-microneedling-994",
+              "language": "de",
+              "label": "Microneedling und RF-Microneedling verstehen | Mary4Beauty"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__6.html",
+              "language": "de",
+              "label": "Deutschland · § 6 NiSV"
+            }
+          }
+        },
+        "en": {
+          "title": "Mechanical and RF microneedling: why the risks differ",
+          "summary": "RF microneedling delivers radiofrequency energy into tissue in addition to the action of needles. The US FDA has reported potentially serious complications with certain uses. The procedures need to be assessed separately.",
+          "synonyms": [
+            "RF microneedling",
+            "radiofrequency",
+            "mechanical microneedling",
+            "tissue heating",
+            "FDA",
+            "adverse events"
+          ],
+          "sections": [
+            {
+              "id": "mechanism",
+              "heading": "What does RF add?",
+              "paragraphs": [
+                "Mechanical microneedling uses needles to produce small punctures. An RF device also delivers radiofrequency energy through needles. The resulting heat depends on the system and how it is used. A study of mechanical needles cannot address those heat effects or their consequences. When a provider calls a procedure needling, ask whether it includes radiofrequency."
+              ],
+              "citations": [
+                "fda",
+                "notice",
+                "studio"
+              ]
+            },
+            {
+              "id": "reported",
+              "heading": "What did the FDA report?",
+              "paragraphs": [
+                "In a safety communication dated 15 October 2025, the US FDA described reports of burns, scarring, fat loss, disfigurement and nerve damage following certain aesthetic or dermatological uses of RF microneedling. Some cases needed medical treatment or surgery. This is US safety information. It can inform a discussion of risks but gives neither an individual assessment nor the requirements that apply in Germany."
+              ],
+              "citations": [
+                "notice"
+              ]
+            },
+            {
+              "id": "numbers",
+              "heading": "What do reports tell me about my own risk?",
+              "paragraphs": [
+                "An analysis of the FDA’s MAUDE database described reported events after RF microneedling. The database cannot tell you how many procedures the devices were used for overall. A count of reported events therefore cannot establish an event rate for everyone treated or reliably rank devices. The reports can still show which complications need to be recognised and discussed."
+              ],
+              "citations": [
+                "notice",
+                "reports"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "What should I find out before an RF appointment?",
+              "paragraphs": [
+                "In Germany, Section 6(2) NiSV reserves high-frequency applications that breach the epidermal barrier for licensed physicians with relevant medical training. Ask for the device model, the reason it is being proposed and the practitioner’s qualification to perform it. Ask who takes responsibility for medical assessment if a burn or nerve injury is suspected. Worsening severe pain, blisters or new numbness following the procedure need prompt medical assessment. The FDA advises against RF microneedling at home."
+              ],
+              "citations": [
+                "notice",
+                "fda",
+                "nisv"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices"
+            },
+            "notice": {
+              "url": "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication",
+              "language": "en",
+              "label": "FDA safety communication on RF microneedling, 15 October 2025"
+            },
+            "reports": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42430734/",
+              "language": "en",
+              "label": "Analysis of RF microneedling adverse event reports in the US FDA MAUDE database"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/microneedling-und-rf-microneedling-994",
+              "language": "en",
+              "label": "Understanding microneedling and RF microneedling | Mary4Beauty"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__6.html",
+              "language": "de",
+              "label": "Deutschland · § 6 NiSV"
+            }
+          }
+        },
+        "ru": {
+          "title": "Механический и RF-микронидлинг: чем различаются риски",
+          "summary": "При RF-микронидлинге к действию игл добавляется радиочастотная энергия в тканях. FDA США сообщает о потенциально серьёзных осложнениях при некоторых вариантах применения. Эти процедуры требуют отдельной оценки.",
+          "synonyms": [
+            "RF-микронидлинг",
+            "радиочастота",
+            "механический микронидлинг",
+            "нагрев тканей",
+            "FDA",
+            "нежелательные явления"
+          ],
+          "sections": [
+            {
+              "id": "mechanism",
+              "heading": "Что добавляет радиочастота?",
+              "paragraphs": [
+                "При механическом микронидлинге иглы создают точечные проколы. RF-аппарат дополнительно подаёт радиочастотную энергию через иглы. Связанный с этим нагрев зависит от системы и её применения. Исследование механических игл не оценивает тепловое воздействие и его последствия. При слове «нидлинг» спросите напрямую, используют ли радиочастоту."
+              ],
+              "citations": [
+                "fda",
+                "notice",
+                "studio"
+              ]
+            },
+            {
+              "id": "reported",
+              "heading": "О чём сообщила FDA?",
+              "paragraphs": [
+                "В сообщении от 15 октября 2025 года FDA США описала сообщения об ожогах, рубцах, потере жировой ткани, обезображивании и повреждении нервов после некоторых косметических или дерматологических применений RF-микронидлинга. В ряде случаев потребовалась медицинская помощь или операция. Это сообщение американского регулятора о безопасности. Оно помогает обсуждать риски и не заменяет личную оценку или проверку требований, которые действуют в Германии."
+              ],
+              "citations": [
+                "notice"
+              ]
+            },
+            {
+              "id": "numbers",
+              "heading": "Что сообщения говорят о моём риске?",
+              "paragraphs": [
+                "Анализ базы FDA MAUDE описывает зарегистрированные сообщения после RF-микронидлинга. По базе нельзя узнать, сколько всего процедур провели на соответствующих аппаратах. Число сообщений не даёт частоты события среди всех прошедших процедуру. По нему также нельзя надёжно сравнить безопасность аппаратов. Сообщения помогают понять, какие осложнения важно распознать и обсудить."
+              ],
+              "citations": [
+                "notice",
+                "reports"
+              ]
+            },
+            {
+              "id": "questions",
+              "heading": "Что узнать до сеанса?",
+              "paragraphs": [
+                "В Германии высокочастотные процедуры с нарушением эпидермального барьера подпадают под врачебное ограничение по § 6 абз. 2 NiSV. Требуются врачебная лицензия и соответствующая медицинская подготовка. Спросите, какой аппарат предлагают, почему его выбрали и какая у специалиста квалификация для этой процедуры. Уточните, кто организует врачебную оценку при подозрении на ожог или повреждение нерва. Нарастающая сильная боль, пузыри или новое онемение после процедуры требуют своевременной медицинской оценки. FDA предостерегает от домашнего RF-микронидлинга."
+              ],
+              "citations": [
+                "notice",
+                "fda",
+                "nisv"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices"
+            },
+            "notice": {
+              "url": "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication",
+              "language": "en",
+              "label": "FDA safety communication on RF microneedling, 15 October 2025"
+            },
+            "reports": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42430734/",
+              "language": "en",
+              "label": "Analysis of RF microneedling adverse event reports in the US FDA MAUDE database"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/microneedling-und-rf-microneedling-994",
+              "language": "ru",
+              "label": "Микронидлинг и RF-микронидлинг: в чём разница | Mary4Beauty"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__6.html",
+              "language": "de",
+              "label": "Deutschland · § 6 NiSV"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "nano",
+      "category": "devices",
+      "sections": [
+        "name",
+        "tip",
+        "evidence",
+        "case"
+      ],
+      "related": [
+        "micro",
+        "geraete",
+        "rf",
+        "heim",
+        "sensibel",
+        "beratung",
+        "masken"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Nanoneedling und Microneedling: Was genau kommt mit der Haut in Kontakt?",
+          "summary": "„Nano“ in einem Angebotsnamen sagt noch nicht, wie ein Aufsatz mit der Haut in Kontakt kommt. Fragen Sie nach dem Aufsatz, dem beabsichtigten Effekt und dem Produkt, das verwendet wird.",
+          "synonyms": [
+            "Nanoneedling",
+            "Nanoaufsatz",
+            "nadelloser Aufsatz",
+            "Microneedling",
+            "Hautkontakt",
+            "Gerätebegriff"
+          ],
+          "sections": [
+            {
+              "id": "name",
+              "heading": "Welchen Hinweis gibt der Name?",
+              "paragraphs": [
+                "Microneedling beschreibt hier ein mechanisches Verfahren mit feinen Nadeln, die die Haut durchdringen. „Nanoneedling“ wird als Angebotsname verwendet. Die Terminseite von Mary4Beauty beschreibt die eigene Nano-Anwendung als nadellos. Fragen Sie für jedes Angebot separat nach dem Modell und dem vorgesehenen Aufsatz, auch wenn zwei Anbieter denselben Namen verwenden."
+              ],
+              "citations": [
+                "studio",
+                "booking"
+              ]
+            },
+            {
+              "id": "tip",
+              "heading": "Worin besteht der praktische Unterschied?",
+              "paragraphs": [
+                "Ein oberflächlich arbeitender Aufsatz berührt die äußere Haut auf eine andere Weise als eine Nadel, die sie durchdringt. Zur Einordnung helfen die Fragen: Wie ist der Aufsatz geformt? Ist das Ziel oberflächliche Exfoliation oder ein anderer Effekt? Was wird während und nach dem Kontakt aufgetragen? Die FDA unterscheidet in ihren US-Informationen Geräte mit eindringenden Nadeln von bestimmten Produkten für oberflächliche kosmetische Zwecke. Die Einordnung hängt auch vom vorgesehenen Gebrauch ab."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Welcher Beleg passt zu welchem Anliegen?",
+              "paragraphs": [
+                "Eine Studie zu Aknenarben mit einer Nadelrolle erlaubt keine Prognose für ein Angebot mit oberflächlichem Kontakt. Wenn Ihr Ziel weniger Spannungsgefühl ist, fragen Sie auch nach der verwendeten Creme oder dem Serum und wie lange der Hautkomfort beurteilt wurde. Aussagen wie „verfeinert Poren“ gewinnen an Bedeutung, wenn klar ist, ob der Eindruck im Spiegel, ein Foto oder ein standardisierter Messwert gemeint ist."
+              ],
+              "citations": [
+                "alam",
+                "fda"
+              ]
+            },
+            {
+              "id": "case",
+              "heading": "Was, wenn die Haut gerade gereizt ist?",
+              "paragraphs": [
+                "Mehr Informationen über den Aufsatz helfen bei der Wahl, ersetzen aber keine Einschätzung der gereizten Haut. Beschreiben Sie die Stellen, das Brennen oder die zuletzt verwendeten Produkte. Fragen Sie, ob Beratung oder Verschiebung in Ihrer Situation sinnvoll ist. Besprechen Sie bei besonderen Umständen, etwa einer Schwangerschaft, auch die konkret eingesetzten Produkte und lassen Sie bei Bedarf medizinisch klären, was geeignet ist."
+              ],
+              "citations": [
+                "studio",
+                "booking"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/beauty-blog-3/microneedling-vs-nanoneedling-welche-intensitaet-160",
+              "language": "de",
+              "label": "Microneedling oder Nanoneedling: Vergleich | Mary4Beauty"
+            },
+            "booking": {
+              "url": "https://mary4.beauty/appointment/25",
+              "language": "de",
+              "label": "Nanoneedling in Fellbach buchen | Mary4Beauty"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
+              "language": "en",
+              "label": "FDA · Microneedling devices and superficial cosmetic products"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Randomized microneedling study for acne scars"
+            }
+          }
+        },
+        "en": {
+          "title": "Nanoneedling and microneedling: what actually touches the skin?",
+          "summary": "“Nano” in a service name tells you little about how the tip contacts the skin. Ask about the tip, intended effect and product used.",
+          "synonyms": [
+            "nanoneedling",
+            "nano tip",
+            "needle-free tip",
+            "microneedling",
+            "skin contact",
+            "device terminology"
+          ],
+          "sections": [
+            {
+              "id": "name",
+              "heading": "What can you tell from the name?",
+              "paragraphs": [
+                "Here, microneedling means a mechanical technique in which fine needles pierce the skin. “Nanoneedling” is used as a service name. The Mary4Beauty booking page describes its own nano service as needle-free. For any service, confirm the model and tip proposed, even if two providers use the same name."
+              ],
+              "citations": [
+                "studio",
+                "booking"
+              ]
+            },
+            {
+              "id": "tip",
+              "heading": "What is the practical difference?",
+              "paragraphs": [
+                "A tip that works at the surface contacts the outer skin differently from a needle that pierces it. Ask what shape the tip is, whether the goal is surface exfoliation or something else, and which products are applied during and after contact. In its US guidance, the FDA distinguishes devices with penetrating needles from certain products intended for superficial cosmetic use. Intended use also matters for this distinction."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "What evidence fits the goal?",
+              "paragraphs": [
+                "A study on acne scars using a needle roller cannot predict what happens with a service that uses only surface contact. If the goal is less tightness, ask about the serum or moisturiser and when comfort was assessed. A claim about “refined pores” is clearer if the provider explains whether it refers to what you see in the mirror, a photo or a standardised measurement."
+              ],
+              "citations": [
+                "alam",
+                "fda"
+              ]
+            },
+            {
+              "id": "case",
+              "heading": "What if my skin is already irritated?",
+              "paragraphs": [
+                "Knowing the tip helps with the choice but cannot replace an assessment of irritated skin. Describe where the irritation is, any stinging and which products you recently used. Ask whether a consultation or postponement makes sense. In circumstances such as pregnancy, discuss the products proposed and seek medical advice if you need to clarify suitability."
+              ],
+              "citations": [
+                "studio",
+                "booking"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/beauty-blog-3/microneedling-vs-nanoneedling-welche-intensitaet-160",
+              "language": "en",
+              "label": "Microneedling or nanoneedling: a comparison | Mary4Beauty"
+            },
+            "booking": {
+              "url": "https://mary4.beauty/en/appointment/25",
+              "language": "en",
+              "label": "Nanoneedling in Fellbach | Mary4Beauty"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
+              "language": "en",
+              "label": "FDA · Microneedling devices and superficial cosmetic products"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Randomized microneedling study for acne scars"
+            }
+          }
+        },
+        "ru": {
+          "title": "Нанонидлинг и микронидлинг: что именно соприкасается с кожей?",
+          "summary": "По слову «нано» в названии услуги нельзя понять, как насадка контактирует с кожей. Уточните насадку, цель и применяемое средство.",
+          "synonyms": [
+            "нанонидлинг",
+            "нанонасадка",
+            "насадка без игл",
+            "микронидлинг",
+            "контакт с кожей",
+            "название аппарата"
+          ],
+          "sections": [
+            {
+              "id": "name",
+              "heading": "Что говорит название?",
+              "paragraphs": [
+                "Под микронидлингом здесь понимают механическое воздействие тонкими иглами, которые прокалывают кожу. «Нанонидлинг» используют как название услуги. На странице записи Mary4Beauty собственный вариант описан как процедура без игл. Для каждого предложения уточняйте модель и насадку, даже если у двух поставщиков одинаковое название."
+              ],
+              "citations": [
+                "studio",
+                "booking"
+              ]
+            },
+            {
+              "id": "tip",
+              "heading": "В чём практическая разница?",
+              "paragraphs": [
+                "Насадка для поверхностного действия контактирует с наружным слоем иначе, чем игла, которая прокалывает кожу. Уточните форму насадки, цель — поверхностное отшелушивание или другая задача — и то, какие средства наносят во время контакта и после него. В информации для США FDA различает устройства с проникающими иглами и, в частности, средства для поверхностного косметического применения. Имеет значение и заявленное назначение."
+              ],
+              "citations": [
+                "fda",
+                "studio"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Какие данные подходят к вашей задаче?",
+              "paragraphs": [
+                "По работе о рубцах постакне с игольчатым роллером нельзя судить об услуге с поверхностным контактом. Если цель — меньше стянутости, уточните, какой крем или сыворотку применяют и через сколько времени оценивали комфорт. Обещание «сделать поры менее заметными» становится понятнее, если известно, о чём речь: впечатление в зеркале, фотография или стандартное измерение."
+              ],
+              "citations": [
+                "alam",
+                "fda"
+              ]
+            },
+            {
+              "id": "case",
+              "heading": "Что делать, если кожа уже раздражена?",
+              "paragraphs": [
+                "Знание насадки помогает с выбором, но не заменяет оценку раздражённой кожи. Опишите участки, жжение и недавно использованные средства. Спросите, имеет ли смысл ограничиться консультацией или перенести визит. В особых обстоятельствах, например при беременности, уточните составы и при необходимости обсудите их применимость с врачом."
+              ],
+              "citations": [
+                "studio",
+                "booking"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/бьюти-блог-3/microneedling-vs-nanoneedling-welche-intensitaet-160",
+              "language": "ru",
+              "label": "Микронидлинг и нанонидлинг: сравнение | Mary4Beauty"
+            },
+            "booking": {
+              "url": "https://mary4.beauty/ru/appointment/25",
+              "language": "ru",
+              "label": "Nanoneedling в Фелльбахе | Mary4Beauty"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
+              "language": "en",
+              "label": "FDA · Microneedling devices and superficial cosmetic products"
+            },
+            "alam": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
+              "language": "en",
+              "label": "Alam et al. · Randomized microneedling study for acne scars"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "heim",
+      "category": "devices",
+      "sections": [
+        "shop",
+        "risks",
+        "serum",
+        "if"
+      ],
+      "related": [
+        "geraete",
+        "micro",
+        "nano",
+        "rf",
+        "einstieg",
+        "reaktion"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Nadelroller zu Hause: Warum ein Studienprotokoll keine Anleitung ist",
+          "summary": "Ein privat gekauftes Gerät sagt wenig über die erwartete Wirkung aus. Professionelle Studien setzen eine festgelegte Anwendung, Auswahl der Teilnehmenden, Hygiene und Nachbeobachtung voraus.",
+          "synonyms": [
+            "Dermaroller zu Hause",
+            "Heim-Microneedling",
+            "Nadelroller",
+            "Infektionsrisiko",
+            "Serum und Needling",
+            "Gerätesicherheit"
+          ],
+          "sections": [
+            {
+              "id": "shop",
+              "heading": "Was kann ein Onlineshop nicht klären?",
+              "paragraphs": [
+                "Ein Produktfoto oder ein Versprechen zu Kollagen verrät nicht, welche Hautschicht ein Roller im Gebrauch tatsächlich erreicht oder wie sich die Haut danach verhält. Die US-FDA unterscheidet in ihren Verbraucherhinweisen zwischen bestimmten stumpfen Produkten für die Oberfläche und medizinischen Geräten zur Durchdringung der Haut. Sie hat kein medizinisches Microneedling-Gerät für den rezeptfreien Verkauf in den USA zugelassen. Diese Aussage beschreibt den US-Markt."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "risks",
+              "heading": "Wie entsteht das Risiko beim Heimgebrauch?",
+              "paragraphs": [
+                "Eindringende Nadeln verletzen die Schutzbarriere. Reizung, Pigmentveränderungen und Infektionen sind mögliche Folgen. Eine vertraut klingende Anweisung zum Reinigen zeigt nicht, dass die Hygieneanforderungen eines professionellen Eingriffs erfüllt sind. Teilen Sie Nadeln oder Rollen nicht mit anderen und versuchen Sie nicht, tiefere Wirkungen aus einem klinischen Protokoll nachzumachen. Bei laufender Entzündung oder unklaren Veränderungen sollte zuerst geklärt werden, was die Haut braucht."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "serum",
+              "heading": "Kann ich dieselbe Pflege wie sonst verwenden?",
+              "paragraphs": [
+                "Ein Serum, das auf intakter Haut gut vertragen wird, ist nicht automatisch für frisch genadelte Haut vorgesehen. Die FDA weist darauf hin, dass ihre Bewertung zugelassener Microneedling-Geräte Kombinationen zur Einbringung von Kosmetika oder anderen Stoffen nicht abdeckt. Prüfen Sie beim Versprechen „schleust Wirkstoffe ein“, welche Kombination tatsächlich untersucht wurde und für welchen Verwendungszweck das Produkt bestimmt ist."
+              ],
+              "citations": [
+                "fda",
+                "trends"
+              ]
+            },
+            {
+              "id": "if",
+              "heading": "Was tun, wenn ich einen Roller schon benutzt habe?",
+              "paragraphs": [
+                "Verzichten Sie auf weitere Durchgänge, wenn die Haut auffällig reagiert. Notieren Sie Zeitpunkt, Gerät und zusätzlich aufgetragene Produkte. Bei zunehmender Rötung oder Schwellung, starken Schmerzen, Eiter oder Fieber lassen Sie die Haut medizinisch beurteilen. Wenn Ihr Ziel eine Behandlung eingesunkener Narben ist, besprechen Sie die Art der Narbe mit einer dermatologischen Praxis, bevor Sie ein Verfahren auswählen."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
+              "language": "en",
+              "label": "FDA · Microneedling devices, benefits and risks"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars",
+              "language": "en",
+              "label": "American Academy of Dermatology · Microneedling and home-use limitations"
+            },
+            "trends": {
+              "url": "https://www.aad.org/member/clinical-quality/clinical-care/emerging-diseases/viral-trends/microneedling",
+              "language": "en",
+              "label": "American Academy of Dermatology · At-home microneedling and topical products"
+            }
+          }
+        },
+        "en": {
+          "title": "At-home needle rollers: why a study protocol is not a how-to guide",
+          "summary": "A device bought for home use tells you little about the result to expect. Professional studies use defined procedures, participant selection, hygiene measures and follow-up.",
+          "synonyms": [
+            "home dermaroller",
+            "at-home microneedling",
+            "needle roller",
+            "infection risk",
+            "serum and microneedling",
+            "device safety"
+          ],
+          "sections": [
+            {
+              "id": "shop",
+              "heading": "What can an online shop leave unanswered?",
+              "paragraphs": [
+                "A product photo or collagen claim cannot tell you which skin layer a roller will reach in practice or how the skin will react. The US FDA’s consumer guidance distinguishes certain blunt surface products from medical devices that pierce the skin. It has not authorised a medical microneedling device for over-the-counter sale in the United States. That statement describes the US market."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "risks",
+              "heading": "Where does the risk come from at home?",
+              "paragraphs": [
+                "Penetrating needles break the protective skin barrier. Irritation, pigment changes and infection are possible outcomes. Familiar-sounding instructions for cleaning a product do not establish that the hygiene requirements for a professional procedure are met. Do not share needles or rollers or try to duplicate the deeper effects of a clinical protocol. When inflammation is active or a change is unexplained, first find out what the skin needs."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "serum",
+              "heading": "Can I use the same skincare as usual?",
+              "paragraphs": [
+                "A serum that feels fine on intact skin may be unsuitable for freshly needled skin. The FDA notes that its review of authorised microneedling devices does not cover combinations for delivering cosmetics or other substances. If a product claims to deliver active ingredients, check which combination was actually studied and what use the product is intended for."
+              ],
+              "citations": [
+                "fda",
+                "trends"
+              ]
+            },
+            {
+              "id": "if",
+              "heading": "What if I have already used a roller?",
+              "paragraphs": [
+                "Avoid further passes if the skin is reacting in an unusual way. Note the time, the device and anything you applied. Seek medical advice for increasing redness or swelling, severe pain, pus or fever. If you want to treat depressed scars, discuss the type of scarring with a dermatology practice before choosing a procedure."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
+              "language": "en",
+              "label": "FDA · Microneedling devices, benefits and risks"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars",
+              "language": "en",
+              "label": "American Academy of Dermatology · Microneedling and home-use limitations"
+            },
+            "trends": {
+              "url": "https://www.aad.org/member/clinical-quality/clinical-care/emerging-diseases/viral-trends/microneedling",
+              "language": "en",
+              "label": "American Academy of Dermatology · At-home microneedling and topical products"
+            }
+          }
+        },
+        "ru": {
+          "title": "Домашние игольчатые роллеры: почему исследование нельзя использовать как инструкцию",
+          "summary": "По покупке аппарата для дома трудно судить об ожидаемом результате. Профессиональные исследования включают определённый порядок действий, отбор участников, меры гигиены и последующее наблюдение.",
+          "synonyms": [
+            "дермароллер дома",
+            "домашний микронидлинг",
+            "игольчатый роллер",
+            "риск инфекции",
+            "сыворотка и микронидлинг",
+            "безопасность аппаратов"
+          ],
+          "sections": [
+            {
+              "id": "shop",
+              "heading": "Чего не узнать в интернет-магазине?",
+              "paragraphs": [
+                "Фото товара или обещание повлиять на коллаген не показывают, какого слоя кожи роллер достигнет на практике и какой будет реакция. В памятке для потребителей FDA США различает некоторые тупые насадки для поверхностного действия и медицинские аппараты, прокалывающие кожу. FDA не разрешала безрецептурную продажу медицинских аппаратов для микронидлинга в США. Это сведения об американском рынке."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "risks",
+              "heading": "Откуда берётся риск дома?",
+              "paragraphs": [
+                "Проникающие иглы нарушают защитный барьер. Возможны раздражение, изменения пигментации и инфекция. Даже знакомая по бытовому уходу инструкция по очистке не подтверждает, что выполнены условия гигиены профессионального вмешательства. Не делитесь иглами или роллерами и не пытайтесь воспроизводить более глубокое воздействие из клинического протокола. При активном воспалении или непонятных изменениях сначала выясните, что нужно коже."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "serum",
+              "heading": "Можно ли пользоваться тем же уходом, что обычно?",
+              "paragraphs": [
+                "Сыворотка, которую вы переносите на неповреждённой коже, может не подходить для кожи сразу после проколов. FDA отмечает, что оценка разрешённых аппаратов для микронидлинга не охватывает их сочетание с косметикой или другими веществами для введения в кожу. Если обещают «доставить активные вещества», проверьте, какую комбинацию действительно изучали и для какого применения предназначено средство."
+              ],
+              "citations": [
+                "fda",
+                "trends"
+              ]
+            },
+            {
+              "id": "if",
+              "heading": "Что делать, если роллер уже использовали?",
+              "paragraphs": [
+                "При необычной реакции не повторяйте прокатывание. Запишите время, аппарат и нанесённые средства. При нарастающем покраснении или отёке, сильной боли, гное или повышении температуры обратитесь за медицинской оценкой. Если цель — коррекция впалых рубцов, прежде чем выбирать процедуру, обсудите вид рубцов с дерматологом."
+              ],
+              "citations": [
+                "fda",
+                "aad"
+              ]
+            }
+          ],
+          "sources": {
+            "fda": {
+              "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
+              "language": "en",
+              "label": "FDA · Microneedling devices, benefits and risks"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars",
+              "language": "en",
+              "label": "American Academy of Dermatology · Microneedling and home-use limitations"
+            },
+            "trends": {
+              "url": "https://www.aad.org/member/clinical-quality/clinical-care/emerging-diseases/viral-trends/microneedling",
+              "language": "en",
+              "label": "American Academy of Dermatology · At-home microneedling and topical products"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "kombination",
+      "category": "devices",
+      "sections": [
+        "alt",
+        "trial",
+        "check",
+        "follow-up"
+      ],
+      "related": [
+        "micro",
+        "peeling",
+        "aha",
+        "ausfallzeit",
+        "vorher",
+        "nachher",
+        "reaktion"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Microneedling und Säurepeeling: Fragen zum Kombinationsangebot",
+          "summary": "Zwei Schritte verändern das Risiko und die Nachpflege. Fragen Sie, ob beide für dasselbe Ziel nötig sind, wie sie zeitlich zusammenhängen und welche Untersuchungen zum tatsächlichen Ablauf passen.",
+          "synonyms": [
+            "Microneedling und Säure",
+            "Kombinationsbehandlung",
+            "Peeling und Needling",
+            "Behandlungsschritte",
+            "Aknenarben",
+            "Nachpflege"
+          ],
+          "sections": [
+            {
+              "id": "alt",
+              "heading": "Was meint „Kombination“ im Kalender?",
+              "paragraphs": [
+                "Es kann um zwei Schritte in einem Termin oder um getrennte Termine in einem Kurs gehen. Das ist für Wirkung, Hautzustand und Nachpflege relevant. Klären Sie bei einem Angebot, welcher Schritt wann vorgesehen ist und was Sie mit ihm erreichen sollen. Für Narbentextur und oberflächliche Verfärbungen können unterschiedliche Beurteilungen sinnvoll sein."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Was wurde in einer Vergleichsstudie untersucht?",
+              "paragraphs": [
+                "Eine randomisierte Studie bei atrophischen Aknenarben verglich Microneedling, ein bestimmtes chemisches Peeling und eine Kombination der beiden. Sie beurteilte Narben und Lebensqualität unter einem festgelegten Ablauf. Damit ist eine Kombination für diese Forschungsfrage untersucht, aber nicht jedes unter demselben Namen verkaufte Paket. Die Beurteilung einer Nadelanwendung allein belegt auch keine Verträglichkeit der gleichzeitig eingesetzten Produkte."
+              ],
+              "citations": [
+                "trial",
+                "fda"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Welche Fragen sollte ich im Vorgespräch stellen?",
+              "paragraphs": [
+                "Die öffentliche Seite von Mary4Beauty beschreibt ein Kombinationsangebot in Fellbach. Klären Sie für Ihren Termin die Nadelanwendung, das Peelingprodukt, das Ziel und ob die Schritte zusammen oder separat vorgesehen sind. Fragen Sie, welche Gründe heute für nur einen Schritt, einen anderen Zeitpunkt oder eine Pause sprechen könnten. Erwähnen Sie frühere Pigmentverschiebungen, Medikamente und aktuelle Reizung sowie geplante Sonne oder Reisen."
+              ],
+              "citations": [
+                "studio",
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "follow-up",
+              "heading": "Welche Nachpflege gilt für den tatsächlichen Ablauf?",
+              "paragraphs": [
+                "Bitten Sie um eine gemeinsame schriftliche Anleitung für die ausgeführten Schritte. Fragen Sie, welchen Zeitrahmen die Fachperson für mögliche Reaktionen erwartet, wann Sie Ihre gewohnten Produkte wieder nutzen können und wer bei einer ungewöhnlichen Reaktion erreichbar ist. Zwei getrennte Merkblätter für verschiedene Verfahren können einander widersprechen. Klären Sie das vor dem Termin, anstatt später selbst einen Mittelweg zu wählen."
+              ],
+              "citations": [
+                "aad",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/apparative-kosmetologie-microneedling-saurebehandlung",
+              "language": "de",
+              "label": "Microneedling mit Säurepeeling Fellbach – für ebenmäßigere Haut"
+            },
+            "trial": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8501429/",
+              "language": "en",
+              "label": "Randomized comparison of microneedling, chemical peeling and their combination for atrophic acne scars"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices and combinations"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel recovery"
+            }
+          }
+        },
+        "en": {
+          "title": "Microneedling and an acid peel: what to ask about the combination",
+          "summary": "Two steps can change the risk and aftercare. Ask whether both address your goal, when each is planned and which research matches the procedure being offered.",
+          "synonyms": [
+            "microneedling and acid peel",
+            "combination treatment",
+            "peel and needling",
+            "treatment sequence",
+            "acne scars",
+            "aftercare"
+          ],
+          "sections": [
+            {
+              "id": "alt",
+              "heading": "What does “combination” mean on the calendar?",
+              "paragraphs": [
+                "It can mean two steps at one appointment or separate appointments within a course. That matters for the effect, the condition of your skin and the aftercare. Find out when each step is planned and what it is intended to address. Scar texture and flat discolouration may call for different assessments."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "What did a comparative study examine?",
+              "paragraphs": [
+                "A randomised study in people with atrophic acne scars compared microneedling, one particular chemical peel and a combination of the two. It assessed scars and quality of life under a defined protocol. That gives information about the combination studied and cannot establish the performance of every package sold under a similar name. Evidence about needling on its own also cannot establish that products used alongside it are tolerable."
+              ],
+              "citations": [
+                "trial",
+                "fda"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "What should I ask at the consultation?",
+              "paragraphs": [
+                "The Mary4Beauty website describes a combination service in Fellbach. For your appointment, ask about the needle procedure, the peel product, the goal and whether the steps are planned together or separately. Ask what could make a single step, a different date or a pause more appropriate. Mention past pigment changes, medicines and current irritation, as well as planned sun exposure or travel."
+              ],
+              "citations": [
+                "studio",
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "follow-up",
+              "heading": "Which aftercare matches the actual steps?",
+              "paragraphs": [
+                "Ask for one set of written instructions for the steps performed. Ask how long expected reactions might last, when you can use your usual products and whom to contact for an unexpected reaction. Handouts for two separate procedures can conflict. Clarify the instructions beforehand so you have an agreed plan to follow afterwards."
+              ],
+              "citations": [
+                "aad",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/apparative-kosmetologie-microneedling-saurebehandlung",
+              "language": "en",
+              "label": "Microneedling with a Chemical Peel | Mary4Beauty"
+            },
+            "trial": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8501429/",
+              "language": "en",
+              "label": "Randomized comparison of microneedling, chemical peeling and their combination for atrophic acne scars"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices and combinations"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel recovery"
+            }
+          }
+        },
+        "ru": {
+          "title": "Микронидлинг и кислотный пилинг: что спросить о сочетании",
+          "summary": "Два этапа могут изменить риски и последующий уход. Выясните, нужны ли оба для вашей цели, в какие сроки их планируют и какие исследования сопоставимы с предложенной процедурой.",
+          "synonyms": [
+            "микронидлинг и кислоты",
+            "сочетание процедур",
+            "пилинг и микронидлинг",
+            "порядок этапов",
+            "рубцы постакне",
+            "последующий уход"
+          ],
+          "sections": [
+            {
+              "id": "alt",
+              "heading": "Что «сочетание» означает в расписании?",
+              "paragraphs": [
+                "Это могут быть два этапа за один визит или разные визиты в рамках курса. От этого зависят воздействие, состояние кожи и последующий уход. Уточните, когда предусмотрен каждый этап и какую задачу он решает. Для рельефа рубцов и плоских пятен могут понадобиться разные критерии оценки."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Что изучали в сравнительном исследовании?",
+              "paragraphs": [
+                "В рандомизированной работе при атрофических рубцах постакне сравнивали микронидлинг, определённый химический пилинг и их сочетание. При установленном протоколе оценивали рубцы и качество жизни. Работа даёт сведения о проверенной комбинации, но не о каждом пакете с похожим названием. Данные об одном игольчатом воздействии также не подтверждают переносимость средств, которые применяют вместе с ним."
+              ],
+              "citations": [
+                "trial",
+                "fda"
+              ]
+            },
+            {
+              "id": "check",
+              "heading": "Какие вопросы задать до записи?",
+              "paragraphs": [
+                "На сайте Mary4Beauty описано комбинированное предложение в Фелльбахе. Для своего визита уточните вид игольчатого воздействия, средство для пилинга, цель и то, предполагается ли выполнить этапы вместе или отдельно. Спросите, по каким причинам могут выбрать один этап, другой день или паузу. Расскажите о предыдущих изменениях пигментации, лекарствах и текущем раздражении, а также о планах на солнце или в поездке."
+              ],
+              "citations": [
+                "studio",
+                "fda",
+                "aad"
+              ]
+            },
+            {
+              "id": "follow-up",
+              "heading": "Какой уход соответствует реальному сеансу?",
+              "paragraphs": [
+                "Попросите одну письменную памятку по фактически выполненным этапам. Узнайте, как долго могут держаться ожидаемые реакции, когда возвращаться к привычным средствам и к кому обращаться при необычной реакции. Памятки по двум отдельным процедурам могут противоречить друг другу. Лучше согласовать рекомендации заранее, чтобы после визита не выбирать их самостоятельно."
+              ],
+              "citations": [
+                "aad",
+                "fda"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/apparative-kosmetologie-microneedling-saurebehandlung",
+              "language": "ru",
+              "label": "Микронидлинг с кислотным пилингом | Mary4Beauty"
+            },
+            "trial": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8501429/",
+              "language": "en",
+              "label": "Randomized comparison of microneedling, chemical peeling and their combination for atrophic acne scars"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling devices and combinations"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Chemical peel recovery"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "led",
+      "category": "devices",
+      "sections": [
+        "spectrum",
+        "studies",
+        "match",
+        "safety"
+      ],
+      "related": [
+        "laseripl",
+        "augen",
+        "varianten",
+        "hautalter",
+        "aknespuren",
+        "ausfallzeit"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen",
+          "summary": "LED bezeichnet die Lichtquelle. Photobiomodulation beschreibt einen Einsatz von Licht zur Beeinflussung biologischer Vorgänge. Für ein Ergebnis braucht man Angaben zum Gerät, zur Anwendung und zur untersuchten Frage.",
+          "synonyms": [
+            "LED",
+            "Photobiomodulation",
+            "Rotlicht",
+            "Nahinfrarot",
+            "blaues Licht",
+            "Wellenlänge"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "Was verrät die Angabe in Nanometern?",
+              "paragraphs": [
+                "Die Wellenlänge hilft dabei, Lichtarten einzuordnen. Eine sichtbare Farbe oder Zahl in Nanometern verrät aber noch nicht, wie viel Licht die Haut erreicht. Optik, Abstand und zeitlicher Verlauf gehören zur technischen Beschreibung. Zwei Geräte mit ähnlich rotem Licht können sich darin unterscheiden. Verwenden Sie die Zahlen beim Lesen einer Studie zur Identifikation des geprüften Verfahrens."
+              ],
+              "citations": [
+                "studio",
+                "lee"
+              ]
+            },
+            {
+              "id": "studies",
+              "heading": "Warum gibt es verschiedene Studienziele?",
+              "paragraphs": [
+                "Lee und Kollegen untersuchten rotes Licht bei 633 nm und nahinfrarotes Licht bei 830 nm in einer randomisierten Studie zum Erscheinungsbild alternder Haut. Unter anderem wurden Fältchen und weitere Hauteigenschaften gemessen. Kwon und Kollegen prüften eine Kombination aus blauem Licht bei 420 nm und rotem Licht bei 660 nm bei Menschen mit leichter bis mittelschwerer Akne. Bei diesem Versuch waren unter anderem Akneläsionen relevant. Ein Messwert zu Fältchen beantwortet die Frage nach entzündlichen Läsionen nicht."
+              ],
+              "citations": [
+                "lee",
+                "kwon"
+              ]
+            },
+            {
+              "id": "match",
+              "heading": "Wie prüfe ich die Übertragung auf ein Angebot?",
+              "paragraphs": [
+                "Wenn für einen LED-Schritt „glattere Haut“ versprochen wird, fragen Sie nach der gemessenen Veränderung, der Kontrollbedingung und dem Zeitpunkt der Auswertung. Klären Sie außerdem, ob Licht allein oder zusammen mit Maske, Peeling oder anderen Schritten untersucht wurde. Bei einem Kombinationsangebot können mehrere Schritte zum unmittelbaren Hautgefühl beitragen."
+              ],
+              "citations": [
+                "studio",
+                "lee",
+                "kwon"
+              ]
+            },
+            {
+              "id": "safety",
+              "heading": "Was kläre ich vor dem Einsatz?",
+              "paragraphs": [
+                "Fragen Sie nach Produktbezeichnung, Herstellerhinweisen und dem vorgesehenen Augenschutz. Wenn Sie eine Erkrankung oder Medikamente haben, die Lichtempfindlichkeit erhöhen können, besprechen Sie das vorher vertraulich. Bei entzündlichen oder anhaltenden Hautveränderungen gehört die Entscheidung über die Behandlung in eine dermatologische Abklärung."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/led-und-photobiomodulation-995",
+              "language": "de",
+              "label": "LED-Licht für die Haut verstehen | Mary4Beauty"
+            },
+            "lee": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17566756/",
+              "language": "en",
+              "label": "Lee et al. · Randomized split-face LED study on signs of skin ageing"
+            },
+            "kwon": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23278295/",
+              "language": "en",
+              "label": "Kwon et al. · Randomized trial of blue and red LED light in mild-to-moderate acne"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy",
+              "language": "en",
+              "label": "American Academy of Dermatology · Red light therapy considerations"
+            }
+          }
+        },
+        "en": {
+          "title": "LED and photobiomodulation: reading wavelengths and study goals",
+          "summary": "LED describes the light source. Photobiomodulation describes using light to influence biological processes. To assess an outcome, look for the device, how it was used and what question the research asked.",
+          "synonyms": [
+            "LED",
+            "photobiomodulation",
+            "red light",
+            "near infrared",
+            "blue light",
+            "wavelength"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "What does a number in nanometres indicate?",
+              "paragraphs": [
+                "Wavelength helps identify the type of light. A visible colour or wavelength number does not tell you how much light reaches the skin. The optics, distance and timing are also part of a technical description. Two red-looking devices can differ on those points. Use the numbers to identify the procedure studied rather than to infer settings for another device."
+              ],
+              "citations": [
+                "studio",
+                "lee"
+              ]
+            },
+            {
+              "id": "studies",
+              "heading": "Why do studies have different goals?",
+              "paragraphs": [
+                "Lee and colleagues tested 633 nm red light and 830 nm near-infrared light in a randomised study on the appearance of ageing skin. They measured fine lines and other skin characteristics. Kwon and colleagues studied a combination of 420 nm blue light and 660 nm red light in people with mild-to-moderate acne. Their trial looked at outcomes including acne lesions. A measurement of fine lines cannot answer a question about inflammatory lesions."
+              ],
+              "citations": [
+                "lee",
+                "kwon"
+              ]
+            },
+            {
+              "id": "match",
+              "heading": "Can a study be applied to an advertised service?",
+              "paragraphs": [
+                "If an LED step promises smoother skin, ask what change was measured, what it was compared with and when it was assessed. Find out whether light was studied on its own or combined with a mask, peel or other procedures. In a combined facial, several steps can contribute to how skin feels immediately afterwards."
+              ],
+              "citations": [
+                "studio",
+                "lee",
+                "kwon"
+              ]
+            },
+            {
+              "id": "safety",
+              "heading": "What should I check before using it?",
+              "paragraphs": [
+                "Ask for the device name, manufacturer guidance and recommended eye protection. If a condition or medication can make you more sensitive to light, raise it privately first. For persistent or inflamed skin changes, a dermatology assessment can help determine what treatment is appropriate."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/led-und-photobiomodulation-995",
+              "language": "en",
+              "label": "Understanding LED light for skin | Mary4Beauty"
+            },
+            "lee": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17566756/",
+              "language": "en",
+              "label": "Lee et al. · Randomized split-face LED study on signs of skin ageing"
+            },
+            "kwon": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23278295/",
+              "language": "en",
+              "label": "Kwon et al. · Randomized trial of blue and red LED light in mild-to-moderate acne"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy",
+              "language": "en",
+              "label": "American Academy of Dermatology · Red light therapy considerations"
+            }
+          }
+        },
+        "ru": {
+          "title": "LED и фотобиомодуляция: как читать длину волны и цель исследования",
+          "summary": "LED обозначает источник света. Фотобиомодуляция описывает применение света для воздействия на биологические процессы. Чтобы оценить результат, нужны данные о приборе, применении и вопросе исследования.",
+          "synonyms": [
+            "LED",
+            "фотобиомодуляция",
+            "красный свет",
+            "ближний инфракрасный свет",
+            "синий свет",
+            "длина волны"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "Что говорит число в нанометрах?",
+              "paragraphs": [
+                "Длина волны помогает определить вид света. Видимый цвет или число в нанометрах не показывают, сколько света достигает кожи. В техническом описании важны оптика, расстояние и параметры воздействия во времени. Два прибора, которые светят красным, могут по этим характеристикам различаться. По числам можно определить, какое воздействие изучали, но не подобрать настройки другого устройства."
+              ],
+              "citations": [
+                "studio",
+                "lee"
+              ]
+            },
+            {
+              "id": "studies",
+              "heading": "Почему у исследований разные цели?",
+              "paragraphs": [
+                "Ли и коллеги проверяли красный свет 633 нм и ближний инфракрасный свет 830 нм в рандомизированной работе о внешнем виде кожи с возрастными изменениями. Оценивали, в частности, мелкие морщины и другие свойства кожи. Квон и коллеги изучали сочетание синего света 420 нм и красного света 660 нм у людей с лёгкой или умеренной степенью акне. Среди показателей в этой работе были элементы акне. Замер морщин не отвечает на вопрос о воспалительных элементах."
+              ],
+              "citations": [
+                "lee",
+                "kwon"
+              ]
+            },
+            {
+              "id": "match",
+              "heading": "Как понять, относится ли исследование к услуге?",
+              "paragraphs": [
+                "Если для LED-этапа обещают более гладкую кожу, спросите, какой показатель изменился, с чем сравнивали и когда его оценивали. Выясните, изучали свет отдельно или вместе с маской, пилингом или другими этапами. В комбинированном уходе на ощущения сразу после визита могут влиять несколько действий."
+              ],
+              "citations": [
+                "studio",
+                "lee",
+                "kwon"
+              ]
+            },
+            {
+              "id": "safety",
+              "heading": "Что выяснить до применения?",
+              "paragraphs": [
+                "Уточните название прибора, рекомендации производителя и предусмотренную защиту глаз. Если заболевание или лекарства могут повышать чувствительность к свету, обсудите это заранее и конфиденциально. При стойких или воспалительных изменениях кожи выбрать лечение помогает дерматологическая оценка."
+              ],
+              "citations": [
+                "aad",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/led-und-photobiomodulation-995",
+              "language": "ru",
+              "label": "LED-свет для кожи: как это работает | Mary4Beauty"
+            },
+            "lee": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17566756/",
+              "language": "en",
+              "label": "Lee et al. · Randomized split-face LED study on signs of skin ageing"
+            },
+            "kwon": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23278295/",
+              "language": "en",
+              "label": "Kwon et al. · Randomized trial of blue and red LED light in mild-to-moderate acne"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy",
+              "language": "en",
+              "label": "American Academy of Dermatology · Red light therapy considerations"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "laseripl",
+      "category": "devices",
+      "sections": [
+        "spectrum",
+        "trial",
+        "evaluation",
+        "germany"
+      ],
+      "related": [
+        "led",
+        "augen",
+        "ausfallzeit",
+        "pigment",
+        "vorher",
+        "beratung"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte",
+          "summary": "Ein Laser und eine IPL-Lichtquelle geben Licht mit unterschiedlichen spektralen Eigenschaften ab. Die Wahl hängt vom Ziel, vom Gerät, von der Haut und von der Qualifikation der behandelnden Person ab.",
+          "synonyms": [
+            "Laser",
+            "IPL",
+            "intensives gepulstes Licht",
+            "Haarreduktion",
+            "NiSV",
+            "Lichtbehandlung"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "Wie unterscheiden sich die Lichtquellen?",
+              "paragraphs": [
+                "Ein bestimmter Laser arbeitet mit einer oder mehreren definierten Wellenlängen. IPL steht für intensive Lichtpulse, bei denen ein breiterer Spektralbereich durch Filter begrenzt werden kann. Lichtquelle und Verwendungszweck sind getrennte Angaben. Haarreduktion, die Behandlung von Gefäßveränderungen und eine abtragende Laserbehandlung beantworten keine gemeinsame Wirksamkeitsfrage."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Was zeigt ein direkter Gerätevergleich?",
+              "paragraphs": [
+                "Barros und Kollegen verglichen 2026 bei Frauen mit Hautphototypen I bis IV eine IPL-Behandlung der einen Achsel und einen Diodenlaser an der anderen. Beide Verfahren reduzierten in der Studie die Zahl der Haare. Bei der Nachbeobachtung mit 20 Teilnehmerinnen fiel die Reduktion mit dem untersuchten Diodenlaser größer aus. Das ist ein Befund zu zwei Geräten, einem Körperareal und der untersuchten Gruppe. Er liefert keine allgemeine Rangfolge für andere Indikationen oder Geräte."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "evaluation",
+              "heading": "Was gehört ins Vorgespräch?",
+              "paragraphs": [
+                "Fragen Sie nach Modell, Ziel, dem für Ihre Haut und den Bereich erwartbaren Ergebnis und dem geplanten Augenschutz. Nennen Sie kürzliche Bräunung, vorausgegangene Eingriffe, bekannte Lichtempfindlichkeit und relevante Medikamente. Eine neue oder sich verändernde pigmentierte Stelle sollte vor einem kosmetischen Eingriff medizinisch beurteilt werden. Ein verfügbares Gerät ist noch kein Grund, es für jede sichtbare Veränderung einzusetzen."
+              ],
+              "citations": [
+                "studio",
+                "injury"
+              ]
+            },
+            {
+              "id": "germany",
+              "heading": "Welche Vorgaben gelten in Deutschland?",
+              "paragraphs": [
+                "Für Lasereinrichtungen und intensive Lichtquellen regelt § 5 NiSV die erforderliche Fachkunde bei den erfassten kosmetischen und sonstigen nichtmedizinischen Anwendungen. Bestimmte Anwendungen stehen unter Arztvorbehalt. Dazu zählen etwa abtragende Laseranwendungen, bestimmte Gefäß- oder Pigmentbehandlungen und Tattooentfernung. Fragen Sie, wer den vorgesehenen Schritt durchführt, welche Qualifikation für genau diese Anwendung vorliegt und wer Komplikationen medizinisch beurteilt."
+              ],
+              "citations": [
+                "nisv",
+                "ministry"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/laser-und-ipl-997",
+              "language": "de",
+              "label": "Laser und IPL: Technik und Unterschiede im Vergleich"
+            },
+            "trial": {
+              "url": "https://link.springer.com/article/10.1007/s10103-026-04904-6",
+              "language": "en",
+              "label": "Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction"
+            },
+            "injury": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21346668/",
+              "language": "en",
+              "label": "Case reports of ocular injuries following facial IPL"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            },
+            "ministry": {
+              "url": "https://www.bundesumweltministerium.de/themen/strahlenschutz/nichtionisierende-strahlung/ueberblick-nichtionisierende-strahlung/faq-strahlenschutz-bei-kosmetischen-und-nichtmedizinischen-anwendungen",
+              "language": "de",
+              "label": "Bundesumweltministerium · NiSV FAQ"
+            }
+          }
+        },
+        "en": {
+          "title": "Laser and IPL: what to establish before a consultation",
+          "summary": "Laser and IPL sources emit light with different spectral properties. The choice depends on the goal, the device, the skin and the practitioner’s qualifications.",
+          "synonyms": [
+            "laser",
+            "IPL",
+            "intense pulsed light",
+            "hair reduction",
+            "German NiSV",
+            "light treatment"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "How do the light sources differ?",
+              "paragraphs": [
+                "An individual laser uses one or more defined wavelengths. IPL delivers intense pulses across a broader spectrum that can be restricted with filters. The light source and the intended use are distinct. Hair reduction, the treatment of vascular changes and ablative skin resurfacing have different outcomes."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "What did a direct device comparison show?",
+              "paragraphs": [
+                "In a 2026 trial, Barros and colleagues studied women with skin phototypes I to IV, treating one underarm with IPL and the other with a diode laser. Both treatments reduced hair counts in the study. At follow-up, which included 20 participants, hair reduction was greater on the side treated with the diode laser. That finding applies to the two devices, site and group studied. It cannot rank all lasers and IPL devices for different uses."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "evaluation",
+              "heading": "What should I bring to the consultation?",
+              "paragraphs": [
+                "Ask for the device model, the goal, the expected result for your skin and body site, and the eye protection planned. Mention recent tanning, previous procedures, known sensitivity to light and relevant medication. A new or changing pigmented mark should be medically assessed before cosmetic treatment. Having a device available does not make it appropriate for every visible change."
+              ],
+              "citations": [
+                "studio",
+                "injury"
+              ]
+            },
+            {
+              "id": "germany",
+              "heading": "What rules apply in Germany?",
+              "paragraphs": [
+                "Section 5 NiSV governs qualifications for laser systems and intense light sources in the cosmetic and other non-medical applications covered by the regulation. Certain uses are reserved for physicians, including ablative laser applications, certain treatment of vascular or pigmented changes and tattoo removal. Ask who will perform the step, what qualifications apply to that particular use and who will assess any complications medically."
+              ],
+              "citations": [
+                "nisv",
+                "ministry"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/laser-und-ipl-997",
+              "language": "en",
+              "label": "Laser vs. IPL: How the Technologies Differ"
+            },
+            "trial": {
+              "url": "https://link.springer.com/article/10.1007/s10103-026-04904-6",
+              "language": "en",
+              "label": "Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction"
+            },
+            "injury": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21346668/",
+              "language": "en",
+              "label": "Case reports of ocular injuries following facial IPL"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            },
+            "ministry": {
+              "url": "https://www.bundesumweltministerium.de/themen/strahlenschutz/nichtionisierende-strahlung/ueberblick-nichtionisierende-strahlung/faq-strahlenschutz-bei-kosmetischen-und-nichtmedizinischen-anwendungen",
+              "language": "de",
+              "label": "Bundesumweltministerium · NiSV FAQ"
+            }
+          }
+        },
+        "ru": {
+          "title": "Лазер и IPL: что выяснить до консультации",
+          "summary": "Лазер и источник IPL излучают свет с разными спектральными характеристиками. Выбор зависит от цели, аппарата, состояния кожи и квалификации специалиста.",
+          "synonyms": [
+            "лазер",
+            "IPL",
+            "интенсивный импульсный свет",
+            "уменьшение роста волос",
+            "NiSV",
+            "световая процедура"
+          ],
+          "sections": [
+            {
+              "id": "spectrum",
+              "heading": "Чем различаются источники света?",
+              "paragraphs": [
+                "Конкретный лазер использует одну или несколько определённых длин волн. IPL подаёт интенсивные импульсы в более широком спектре, который можно ограничивать фильтрами. Источник света и назначение аппарата — разные сведения. Для уменьшения роста волос, работы с сосудистыми изменениями и абляционной обработки кожи оценивают разные результаты."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "trial",
+              "heading": "Что показало прямое сравнение аппаратов?",
+              "paragraphs": [
+                "В 2026 году Баррос и коллеги сравнили IPL в одной подмышечной области и диодный лазер в другой у женщин с фототипами I–IV. В исследовании оба варианта уменьшали количество волос. При дальнейшем наблюдении с участием 20 женщин уменьшение было больше со стороны, которую обрабатывали исследованным диодным лазером. Результат относится к двум конкретным аппаратам, зоне и группе. По нему нельзя ранжировать все лазеры и IPL для других целей."
+              ],
+              "citations": [
+                "trial"
+              ]
+            },
+            {
+              "id": "evaluation",
+              "heading": "Что обсудить на консультации?",
+              "paragraphs": [
+                "Спросите о модели, цели, ожидаемом результате для вашей кожи и зоны и о защите глаз. Сообщите о недавнем загаре, прошлых вмешательствах, известной чувствительности к свету и значимых лекарствах. Новое или меняющееся пигментное пятно до косметической процедуры следует показать врачу. Наличие аппарата ещё не делает его подходящим для любого видимого изменения."
+              ],
+              "citations": [
+                "studio",
+                "injury"
+              ]
+            },
+            {
+              "id": "germany",
+              "heading": "Какие требования действуют в Германии?",
+              "paragraphs": [
+                "Параграф 5 NiSV регулирует квалификацию для работы с лазерными установками и источниками интенсивного света при косметическом и ином немедицинском применении, которое охватывает регламент. Некоторые применения относятся к врачебной практике, например абляционные лазеры, определённые воздействия при сосудистых и пигментных изменениях и удаление татуировок. Спросите, кто будет выполнять процедуру, какая квалификация нужна именно для неё и кто сможет оценить осложнения."
+              ],
+              "citations": [
+                "nisv",
+                "ministry"
+              ]
+            }
+          ],
+          "sources": {
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/laser-und-ipl-997",
+              "language": "ru",
+              "label": "Лазер и IPL: как понять технику и сравнить методы | Mary4Beauty"
+            },
+            "trial": {
+              "url": "https://link.springer.com/article/10.1007/s10103-026-04904-6",
+              "language": "en",
+              "label": "Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction"
+            },
+            "injury": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21346668/",
+              "language": "en",
+              "label": "Case reports of ocular injuries following facial IPL"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__5.html",
+              "language": "de",
+              "label": "Deutschland · § 5 NiSV"
+            },
+            "ministry": {
+              "url": "https://www.bundesumweltministerium.de/themen/strahlenschutz/nichtionisierende-strahlung/ueberblick-nichtionisierende-strahlung/faq-strahlenschutz-bei-kosmetischen-und-nichtmedizinischen-anwendungen",
+              "language": "de",
+              "label": "Bundesumweltministerium · NiSV FAQ"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "augen",
+      "category": "devices",
+      "sections": [
+        "source",
+        "protection",
+        "plan",
+        "symptoms"
+      ],
+      "related": [
+        "laseripl",
+        "led",
+        "reaktion",
+        "vorher",
+        "beratung",
+        "ausfallzeit"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte",
+          "summary": "Der Augenschutz muss zur Lichtquelle, zum Gerät und zum Arbeitsbereich passen. Klären Sie vor Beginn, wie er während der gesamten Behandlung erhalten bleibt und was bei Augenbeschwerden zu tun ist.",
+          "synonyms": [
+            "Augenschutz",
+            "Laserbrille",
+            "IPL und Augen",
+            "LED Augenschutz",
+            "Augenbeschwerden",
+            "Lichtverfahren"
+          ],
+          "sections": [
+            {
+              "id": "source",
+              "heading": "Warum reicht „Lichtbehandlung“ als Angabe nicht?",
+              "paragraphs": [
+                "Optische Geräte unterscheiden sich in Spektrum, Energie und Anwendungsbereich. Bei Laser und IPL sind Augenverletzungen nach Behandlungen im Gesichtsbereich dokumentiert. Fallberichte beschreiben konkrete Verletzungen, aus ihnen lässt sich keine Häufigkeit für alle Behandelten ablesen. Auch bei LED sollten die Angaben für das tatsächlich eingesetzte Modell geprüft werden. Dass eine Maske ähnlich aussieht wie eine andere, sagt noch nichts über deren Anforderungen aus."
+              ],
+              "citations": [
+                "ipl",
+                "laser",
+                "aad"
+              ]
+            },
+            {
+              "id": "protection",
+              "heading": "Welche Frage gehört zur Schutzausrüstung?",
+              "paragraphs": [
+                "Fragen Sie: „Welchen Augenschutz verwenden Sie für dieses Gerät und für diese Position im Gesicht?“ Geschlossene Lider oder eine gewöhnliche Sonnenbrille sind kein Ersatz für den passenden Schutz. Lassen Sie sich erklären, wer den Sitz prüft und was geschieht, wenn sich der Schutz verschiebt. Wenn der geplante Bereich bei korrekt sitzendem Schutz nicht zugänglich ist, muss das Vorgehen neu bewertet werden, bevor die Lichtquelle weiter eingesetzt wird."
+              ],
+              "citations": [
+                "guideline",
+                "laser"
+              ]
+            },
+            {
+              "id": "plan",
+              "heading": "Was kläre ich bei einer Stelle am Auge?",
+              "paragraphs": [
+                "Nennen Sie die genaue Stelle bereits bei der Anfrage. Fragen Sie, ob das Gerät für diesen Bereich vorgesehen ist, welche Qualifikation für die Anwendung erforderlich ist und ob eine medizinische Abklärung nötig ist. Besprechen Sie bekannte Augenerkrankungen oder besondere Lichtempfindlichkeit vertraulich. Ein Angebot an Wange oder Stirn sagt noch nicht, dass die gleiche Anwendung für die Lidregion geeignet ist."
+              ],
+              "citations": [
+                "guideline",
+                "studio"
+              ]
+            },
+            {
+              "id": "symptoms",
+              "heading": "Was tun bei Beschwerden nach einer Lichtanwendung?",
+              "paragraphs": [
+                "Melden Sie Schmerzen, neue Lichtscheu, verschwommenes Sehen, einen neuen Fleck im Gesichtsfeld oder eine auffällige Pupillenveränderung zeitnah ärztlich. Bei plötzlicher Sehverschlechterung oder starken Augenschmerzen suchen Sie unverzüglich augenärztliche Notfallhilfe. Halten Sie Zeitpunkt, Gerät und behandelte Stelle bereit, wenn diese Angaben verfügbar sind. Die Abklärung sollte dadurch nicht verzögert werden."
+              ],
+              "citations": [
+                "ipl",
+                "retina"
+              ]
+            }
+          ],
+          "sources": {
+            "ipl": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21346668/",
+              "language": "en",
+              "label": "Ophthalmic case reports after facial IPL treatment"
+            },
+            "laser": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/411555",
+              "language": "en",
+              "label": "Case report of pupil damage after a periorbital laser procedure"
+            },
+            "retina": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12648830/",
+              "language": "en",
+              "label": "Case report of retinal injury from intense pulsed light"
+            },
+            "guideline": {
+              "url": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm",
+              "language": "de",
+              "label": "Deutschland · Fachkunderichtlinie NiSV und Augenschutz"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy",
+              "language": "en",
+              "label": "American Academy of Dermatology · Red light therapy considerations"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/laser-und-ipl-997",
+              "language": "de",
+              "label": "Laser und IPL: Technik und Unterschiede im Vergleich"
+            }
+          }
+        },
+        "en": {
+          "title": "Eye protection in light procedures: what to establish before starting",
+          "summary": "Eye protection needs to suit the light source, device and treatment area. Ask how it will stay in place throughout the procedure and what to do if you develop eye symptoms.",
+          "synonyms": [
+            "eye protection",
+            "laser eyewear",
+            "IPL eye safety",
+            "LED eye protection",
+            "eye symptoms",
+            "light procedures"
+          ],
+          "sections": [
+            {
+              "id": "source",
+              "heading": "Why is “light treatment” too broad?",
+              "paragraphs": [
+                "Optical devices differ in spectrum, energy and treatment area. Eye injuries have been documented after facial laser and IPL procedures. Case reports establish which injuries occurred and cannot estimate how often injuries happen across all patients. For LED, check the instructions for the exact device in use. Two masks that look alike need not have the same requirements."
+              ],
+              "citations": [
+                "ipl",
+                "laser",
+                "aad"
+              ]
+            },
+            {
+              "id": "protection",
+              "heading": "What should I ask about protective equipment?",
+              "paragraphs": [
+                "Ask, “Which eye protection do you use with this device and for this location on the face?” Closed eyelids or ordinary sunglasses are insufficient substitutes for appropriate protection. Ask who will check its fit and what happens if it moves. If the planned area cannot be reached with properly fitted protection, the treatment plan needs reassessment before the light source is used again."
+              ],
+              "citations": [
+                "guideline",
+                "laser"
+              ]
+            },
+            {
+              "id": "plan",
+              "heading": "What if the area is close to the eye?",
+              "paragraphs": [
+                "Specify the location when you contact the provider. Ask whether the device is intended for that area, what qualifications are required and whether a medical assessment is needed. Discuss known eye conditions or sensitivity to light in private. A service suitable for the cheek or forehead may have different requirements around the eyelids."
+              ],
+              "citations": [
+                "guideline",
+                "studio"
+              ]
+            },
+            {
+              "id": "symptoms",
+              "heading": "What if symptoms appear afterwards?",
+              "paragraphs": [
+                "Seek prompt medical advice for eye pain, new sensitivity to light, blurred vision, a new spot in your field of vision or a noticeable change in the pupil. Seek emergency eye care immediately for a sudden loss of vision or severe eye pain. If available, bring the time, device name and treatment area. Do not delay assessment to get those details."
+              ],
+              "citations": [
+                "ipl",
+                "retina"
+              ]
+            }
+          ],
+          "sources": {
+            "ipl": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21346668/",
+              "language": "en",
+              "label": "Ophthalmic case reports after facial IPL treatment"
+            },
+            "laser": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/411555",
+              "language": "en",
+              "label": "Case report of pupil damage after a periorbital laser procedure"
+            },
+            "retina": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12648830/",
+              "language": "en",
+              "label": "Case report of retinal injury from intense pulsed light"
+            },
+            "guideline": {
+              "url": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm",
+              "language": "de",
+              "label": "Deutschland · Fachkunderichtlinie NiSV und Augenschutz"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy",
+              "language": "en",
+              "label": "American Academy of Dermatology · Red light therapy considerations"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/laser-und-ipl-997",
+              "language": "en",
+              "label": "Laser vs. IPL: How the Technologies Differ"
+            }
+          }
+        },
+        "ru": {
+          "title": "Защита глаз при световых процедурах: что выяснить до начала",
+          "summary": "Защита глаз должна соответствовать источнику света, аппарату и зоне. До начала спросите, как её сохраняют в течение всей процедуры и что делать при симптомах со стороны глаз.",
+          "synonyms": [
+            "защита глаз",
+            "очки для лазера",
+            "безопасность IPL",
+            "защита глаз при LED",
+            "симптомы со стороны глаз",
+            "световые процедуры"
+          ],
+          "sections": [
+            {
+              "id": "source",
+              "heading": "Почему слов «световая процедура» мало?",
+              "paragraphs": [
+                "Оптические аппараты различаются спектром, энергией и зоной применения. После лазера и IPL на лице описаны травмы глаз. Отдельные клинические случаи показывают, какие повреждения произошли, но не позволяют определить их частоту среди всех прошедших процедуру. При LED уточняйте инструкцию именно к используемой модели. Внешне похожие маски могут предъявлять разные требования."
+              ],
+              "citations": [
+                "ipl",
+                "laser",
+                "aad"
+              ]
+            },
+            {
+              "id": "protection",
+              "heading": "Что спросить о средствах защиты?",
+              "paragraphs": [
+                "Спросите: «Какую защиту глаз вы используете с этим аппаратом и для этой зоны лица?» Закрытые веки и обычные солнечные очки не заменяют подходящую защиту. Уточните, кто проверит посадку и что сделают, если защита сдвинется. Если нужный участок недоступен при правильно установленной защите, порядок действий необходимо пересмотреть до продолжения работы со светом."
+              ],
+              "citations": [
+                "guideline",
+                "laser"
+              ]
+            },
+            {
+              "id": "plan",
+              "heading": "Что уточнить, если участок рядом с глазом?",
+              "paragraphs": [
+                "Назовите точное место уже при обращении. Узнайте, предназначен ли аппарат для этой зоны, какие требования к квалификации и нужна ли врачебная оценка. Известные заболевания глаз или особую чувствительность к свету обсудите конфиденциально. При воздействии на область век требования могут отличаться от тех, которые действуют для щёк или лба."
+              ],
+              "citations": [
+                "guideline",
+                "studio"
+              ]
+            },
+            {
+              "id": "symptoms",
+              "heading": "Что делать при симптомах после процедуры?",
+              "paragraphs": [
+                "При боли в глазу, новой светобоязни, размытости зрения, пятне в поле зрения или заметном изменении зрачка своевременно обратитесь за медицинской помощью. При резком ухудшении зрения или сильной боли в глазу немедленно обратитесь за неотложной офтальмологической помощью. Если известно время, название аппарата и зона обработки, сообщите их. Не откладывайте обращение ради сбора этих сведений."
+              ],
+              "citations": [
+                "ipl",
+                "retina"
+              ]
+            }
+          ],
+          "sources": {
+            "ipl": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21346668/",
+              "language": "en",
+              "label": "Ophthalmic case reports after facial IPL treatment"
+            },
+            "laser": {
+              "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/411555",
+              "language": "en",
+              "label": "Case report of pupil damage after a periorbital laser procedure"
+            },
+            "retina": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12648830/",
+              "language": "en",
+              "label": "Case report of retinal injury from intense pulsed light"
+            },
+            "guideline": {
+              "url": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm",
+              "language": "de",
+              "label": "Deutschland · Fachkunderichtlinie NiSV und Augenschutz"
+            },
+            "aad": {
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy",
+              "language": "en",
+              "label": "American Academy of Dermatology · Red light therapy considerations"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/laser-und-ipl-997",
+              "language": "ru",
+              "label": "Лазер и IPL: как понять технику и сравнить методы | Mary4Beauty"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "ultraschall",
+      "category": "devices",
+      "sections": [
+        "uses",
+        "focus",
+        "evidence",
+        "qualification"
+      ],
+      "related": [
+        "rf",
+        "laseripl",
+        "led",
+        "hydradermie",
+        "ausfallzeit",
+        "beratung"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden",
+          "summary": "„Ultraschall“ kann für Bildgebung, eine untersuchte Unterstützung des Stofftransports oder eine gezielte Energieabgabe stehen. Fragen Sie nach Zweck, Gerät und der konkret untersuchten Wirkung.",
+          "synonyms": [
+            "Ultraschall",
+            "HIFU",
+            "MFU",
+            "Sonophorese",
+            "fokussierter Ultraschall",
+            "Bildgebung"
+          ],
+          "sections": [
+            {
+              "id": "uses",
+              "heading": "Welche Aufgabe hat der Ultraschall?",
+              "paragraphs": [
+                "Bei der Bildgebung werden zurückkehrende Schallsignale genutzt, um ein Bild zu erzeugen. Bei Sonophorese wird untersucht, ob Ultraschall den Transport bestimmter Stoffe durch die Haut beeinflusst. Bei fokussierter Energieabgabe soll eine Wirkung in einer vorgesehenen Geweberegion eintreten. Dass alle drei Schall verwenden, sagt nichts über die Gleichwertigkeit ihrer Geräte und Ergebnisse."
+              ],
+              "citations": [
+                "imaging",
+                "sono",
+                "studio"
+              ]
+            },
+            {
+              "id": "focus",
+              "heading": "Was heißt „fokussiert“ im Angebot?",
+              "paragraphs": [
+                "Die Energie wird auf eine Zielregion konzentriert. HIFU und MFU sind Begriffe für fokussierte Verfahren. Manche Systeme verbinden die Anwendung mit einer bildlichen Darstellung, andere nicht. Fragen Sie, was bei dem konkreten Gerät dargestellt wird, welche Wirkung beabsichtigt ist und warum sie zu Ihrem Anliegen passt. Aus der bloßen Gerätebezeichnung ergeben sich weder der erwartete Effekt noch ein geeigneter Anwendungsbereich."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Warum passen Messungen nicht automatisch zusammen?",
+              "paragraphs": [
+                "Mitragotri und Kollegen untersuchten Stofftransport unter anderem an isolierter menschlicher Oberhaut und in einem Tiermodell. Das liefert keine Aussage über sichtbare kosmetische Ergebnisse bei lebenden Personen. Eine andere randomisierte Studie verglich mikrofokussierten Ultraschall mit Visualisierung und monopolare Radiofrequenz auf unterschiedlichen Gesichtshälften. Diese Untersuchung beantwortet eine Vergleichsfrage zu bestimmten Geräten. Sie prüft keine Einschleusung einer Creme."
+              ],
+              "citations": [
+                "trial",
+                "sono"
+              ]
+            },
+            {
+              "id": "qualification",
+              "heading": "Was gilt bei der Auswahl in Deutschland?",
+              "paragraphs": [
+                "Für die von der NiSV erfassten kosmetischen und sonstigen nichtmedizinischen Ultraschallanwendungen gelten Anforderungen an die Fachkunde. Nach § 9 Absatz 2 dürfen Anwendungen mit Verletzung der epidermalen Schutzbarriere, gezielter thermischer Koagulation oder Fettgewebereduktion nur durch approbierte Ärztinnen oder Ärzte durchgeführt werden. Fragen Sie vor der Buchung nach Gerät und Ziel, wer für die Anwendung qualifiziert ist und wie unerwartete Beschwerden abgeklärt werden."
+              ],
+              "citations": [
+                "nisv",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "imaging": {
+              "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging",
+              "language": "en",
+              "label": "FDA · Ultrasound imaging"
+            },
+            "sono": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/8692734/",
+              "language": "en",
+              "label": "Mitragotri et al. · Experimental sonophoresis and transport through skin"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30531187/",
+              "language": "en",
+              "label": "Randomized split-face study of microfocused ultrasound and monopolar RF"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__9.html",
+              "language": "de",
+              "label": "Deutschland · § 9 NiSV zur Anwendung von Ultraschallgeräten"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/blog/hautwissen-12/fokussierter-ultraschall-hifu-mfu-1079",
+              "language": "de",
+              "label": "HIFU und MFU im Vergleich | Fokussierter Ultraschall"
+            }
+          }
+        },
+        "en": {
+          "title": "Ultrasound in aesthetics: how to distinguish different uses",
+          "summary": "“Ultrasound” may refer to imaging, research on transport through skin or focused delivery of energy. Ask which purpose, device and outcome apply.",
+          "synonyms": [
+            "ultrasound",
+            "HIFU",
+            "MFU",
+            "sonophoresis",
+            "focused ultrasound",
+            "imaging"
+          ],
+          "sections": [
+            {
+              "id": "uses",
+              "heading": "What is the ultrasound intended to do?",
+              "paragraphs": [
+                "Imaging uses returning sound signals to produce an image. Sonophoresis research asks whether ultrasound affects transport of particular substances through the skin. Focused energy delivery aims to affect a particular tissue region. All use sound, but that does not make the devices or their expected outcomes interchangeable."
+              ],
+              "citations": [
+                "imaging",
+                "sono",
+                "studio"
+              ]
+            },
+            {
+              "id": "focus",
+              "heading": "What does “focused” mean in an offer?",
+              "paragraphs": [
+                "Energy is concentrated in a target region. HIFU and MFU refer to focused methods. Some systems also produce an image during use. Ask what the particular equipment shows, what effect is intended and how it relates to your concern. The device label alone cannot tell you the expected result or which sites it can appropriately treat."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Why can measurements answer different questions?",
+              "paragraphs": [
+                "Mitragotri and colleagues studied transport using materials including isolated human epidermis and an animal model. That cannot establish visible cosmetic outcomes in living people. A separate randomised study compared microfocused ultrasound with visualisation and monopolar radiofrequency on different sides of the face. The trial answers a comparison question about two particular devices. It does not evaluate whether a cream is delivered through the skin."
+              ],
+              "citations": [
+                "trial",
+                "sono"
+              ]
+            },
+            {
+              "id": "qualification",
+              "heading": "What rules matter in Germany?",
+              "paragraphs": [
+                "The NiSV sets qualification requirements for the cosmetic and other non-medical ultrasound uses it covers. Under Section 9(2), procedures that breach the epidermal barrier, aim to produce targeted thermal coagulation or aim to reduce fatty tissue are reserved for licensed physicians. Before booking, ask for the device and purpose, who is qualified to perform the procedure and how unexpected symptoms will be assessed."
+              ],
+              "citations": [
+                "nisv",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "imaging": {
+              "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging",
+              "language": "en",
+              "label": "FDA · Ultrasound imaging"
+            },
+            "sono": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/8692734/",
+              "language": "en",
+              "label": "Mitragotri et al. · Experimental sonophoresis and transport through skin"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30531187/",
+              "language": "en",
+              "label": "Randomized split-face study of microfocused ultrasound and monopolar RF"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__9.html",
+              "language": "de",
+              "label": "Deutschland · § 9 NiSV zur Anwendung von Ultraschallgeräten"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/blog/hautwissen-12/fokussierter-ultraschall-hifu-mfu-1079",
+              "language": "en",
+              "label": "HIFU and MFU Compared | Focused Ultrasound"
+            }
+          }
+        },
+        "ru": {
+          "title": "Ультразвук в косметологии: как различать виды применения",
+          "summary": "Слово «ультразвук» может относиться к визуализации, исследованиям переноса веществ или направленной передаче энергии. Уточните цель, аппарат и то, какой эффект изучали.",
+          "synonyms": [
+            "ультразвук",
+            "HIFU",
+            "MFU",
+            "сонофорез",
+            "фокусированный ультразвук",
+            "визуализация"
+          ],
+          "sections": [
+            {
+              "id": "uses",
+              "heading": "Какую задачу выполняет ультразвук?",
+              "paragraphs": [
+                "При визуализации отражённые звуковые сигналы используют для построения изображения. В работах о сонофорезе исследуют, влияет ли ультразвук на перенос определённых веществ через кожу. При направленной передаче энергии стремятся воздействовать на выбранную область ткани. Общая звуковая природа не делает аппараты и ожидаемые результаты взаимозаменяемыми."
+              ],
+              "citations": [
+                "imaging",
+                "sono",
+                "studio"
+              ]
+            },
+            {
+              "id": "focus",
+              "heading": "Что значит «фокусированный» в описании услуги?",
+              "paragraphs": [
+                "Энергию концентрируют в целевой области. HIFU и MFU — понятия, связанные с фокусированными методами. Некоторые системы также выводят изображение во время процедуры. Спросите, что показывает конкретный аппарат, какое воздействие предполагается и как оно связано с вашей задачей. По одному названию нельзя узнать ожидаемый результат или определить подходящую зону."
+              ],
+              "citations": [
+                "studio",
+                "trial"
+              ]
+            },
+            {
+              "id": "evidence",
+              "heading": "Почему измерения отвечают на разные вопросы?",
+              "paragraphs": [
+                "Митраготри и коллеги изучали перенос веществ, в частности, на изолированном эпидермисе человека и на животной модели. По этой работе нельзя судить о видимом косметическом результате у людей. В другом рандомизированном исследовании на разных половинах лица сравнивали микрофокусированный ультразвук с визуализацией и монополярную радиочастоту. Это сравнение конкретных устройств. Оно не оценивает доставку крема через кожу."
+              ],
+              "citations": [
+                "trial",
+                "sono"
+              ]
+            },
+            {
+              "id": "qualification",
+              "heading": "Какие правила важны в Германии?",
+              "paragraphs": [
+                "NiSV определяет требования к квалификации для охваченных им косметических и других немедицинских применений ультразвука. По § 9 абз. 2 процедуры с нарушением эпидермального барьера, целенаправленной термической коагуляцией тканей или уменьшением жировой ткани относятся к компетенции врачей с лицензией. До записи спросите о модели и цели, квалификации специалиста и порядке оценки неожиданных симптомов."
+              ],
+              "citations": [
+                "nisv",
+                "studio"
+              ]
+            }
+          ],
+          "sources": {
+            "imaging": {
+              "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging",
+              "language": "en",
+              "label": "FDA · Ultrasound imaging"
+            },
+            "sono": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/8692734/",
+              "language": "en",
+              "label": "Mitragotri et al. · Experimental sonophoresis and transport through skin"
+            },
+            "trial": {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30531187/",
+              "language": "en",
+              "label": "Randomized split-face study of microfocused ultrasound and monopolar RF"
+            },
+            "nisv": {
+              "url": "https://www.gesetze-im-internet.de/nisv/__9.html",
+              "language": "de",
+              "label": "Deutschland · § 9 NiSV zur Anwendung von Ultraschallgeräten"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/blog/hautwissen-12/fokussierter-ultraschall-hifu-mfu-1079",
+              "language": "ru",
+              "label": "HIFU, MFU и MFU-V | Фокусированный ультразвук"
+            }
+          }
+        }
+      },
+      "reviewed": "2026-12-15"
+    },
+    {
+      "id": "ausfallzeit",
+      "category": "devices",
+      "sections": [
+        "clocks",
+        "compare",
+        "log",
+        "escalation"
+      ],
+      "related": [
+        "termin",
+        "nachher",
+        "reaktion",
+        "micro",
+        "peeling",
+        "laseripl",
+        "rf"
+      ],
+      "role": "editorial",
+      "locales": {
+        "de": {
+          "title": "Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint",
+          "summary": "„Ausfallzeit“ kann sichtbare Zeichen, eine Pause von bestimmten Aktivitäten oder die Abheilphase meinen. Fragen Sie, welcher Zeitraum für den konkreten Behandlungsschritt gemeint ist.",
+          "synonyms": [
+            "Ausfallzeit",
+            "Downtime",
+            "Abheilzeit",
+            "Sportpause",
+            "Make-up nach Behandlung",
+            "Rötung",
+            "Nachsorge"
+          ],
+          "sections": [
+            {
+              "id": "clocks",
+              "heading": "Welche Zeitangabe suche ich?",
+              "paragraphs": [
+                "Das Gesicht kann sich für einen Videotermin bereits normal anfühlen, während Make-up, Schwimmen oder intensive Sonne laut Nachpflege noch warten sollen. Fragen Sie deshalb getrennt nach sichtbarer Rötung, Alltagstätigkeit und Abheilung. Der Zeitpunkt, an dem ein Studienergebnis sichtbar beurteilt wurde, ist eine weitere eigene Angabe. Er legt keine Schonzeit fest."
+              ],
+              "citations": [
+                "peel",
+                "needling"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Wie hängen Dauer und Verfahren zusammen?",
+              "paragraphs": [
+                "Für chemische Peelings beschreibt die American Academy of Dermatology unterschiedliche Abheilphasen je nach Tiefe. Für Microneedling nennt sie vorübergehende Hautzeichen und Hinweise zu Aktivitäten und Produkten. Eine Spa-Angabe zu Aquafacial kann sich wiederum auf einzelne Verhaltensregeln beziehen. Vergleichen Sie die gleiche Frage für beide Angebote, zum Beispiel: „Ab wann kann ich wieder schwimmen?“ statt „Was hat weniger Ausfallzeit?“"
+              ],
+              "citations": [
+                "peel",
+                "needling",
+                "studio"
+              ]
+            },
+            {
+              "id": "log",
+              "heading": "Welche drei Dinge schreibe ich in den Kalender?",
+              "paragraphs": [
+                "Notieren Sie den Termin selbst, die früh geplante Aktivität und das Datum, ab dem diese Aktivität nach der konkreten Anleitung wieder möglich ist. Beispiele für die zweite Angabe sind ein Fototermin, Kontaktsport oder eine Reise mit viel Sonne. Lassen Sie sich dazu einen Plan für typische Reaktionen und eine Anlaufstelle bei ungewöhnlichem Verlauf aufschreiben. Puffer dienen der Terminplanung. Sie machen die individuelle Dauer nicht vorhersagbar."
+              ],
+              "citations": [
+                "peel",
+                "needling"
+              ]
+            },
+            {
+              "id": "escalation",
+              "heading": "Wann endet der übliche Verlauf?",
+              "paragraphs": [
+                "Fragen Sie, welche Beschwerden anfangs vorkommen können und woran Sie eine Verschlechterung erkennen. Eine erwartete vorübergehende Rötung sollte keine Erklärung für weiter zunehmenden starken Schmerz, neue Blasen oder Fieber sein. Holen Sie bei solchen Zeichen medizinischen Rat und warten Sie nicht auf das Ende einer pauschalen Ausfallzeit. Wenn noch Symptome bestehen, klären Sie die nächste Behandlung erneut."
+              ],
+              "citations": [
+                "fda",
+                "peel"
+              ]
+            }
+          ],
+          "sources": {
+            "peel": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Recovery after chemical peels"
+            },
+            "needling": {
+              "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars",
+              "language": "en",
+              "label": "American Academy of Dermatology · Recovery and aftercare after microneedling"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling side effects and risks"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/apparative-kosmetologie-aquafacial",
+              "language": "de",
+              "label": "Aquafacial Fellbach – Tiefenreinigung & frischer Glow"
+            }
+          }
+        },
+        "en": {
+          "title": "Downtime after a procedure: what the stated interval means",
+          "summary": "“Downtime” can mean visible signs, a pause from certain activities or the healing period. Ask which interval applies to the actual treatment step.",
+          "synonyms": [
+            "downtime",
+            "recovery period",
+            "healing time",
+            "exercise after a facial",
+            "make-up after a procedure",
+            "redness",
+            "aftercare"
+          ],
+          "sections": [
+            {
+              "id": "clocks",
+              "heading": "Which interval am I asking about?",
+              "paragraphs": [
+                "Your skin may feel fine for a video call while the aftercare still asks you to wait before using make-up, swimming or spending time in strong sun. Ask separately about visible redness, everyday activity and healing. The point at which a study assessed the visible result is another distinct piece of information. It does not determine the recovery restrictions for an individual."
+              ],
+              "citations": [
+                "peel",
+                "needling"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "How does the interval depend on the procedure?",
+              "paragraphs": [
+                "For chemical peels, the American Academy of Dermatology describes different recovery periods according to depth. For microneedling, it describes temporary skin signs and advice on activities and products. A spa’s Aquafacial guidance may instead refer to specific behaviour after the session. Ask both providers the same question, such as “When can I swim again?” The answers are easier to compare than a general downtime claim."
+              ],
+              "citations": [
+                "peel",
+                "needling",
+                "studio"
+              ]
+            },
+            {
+              "id": "log",
+              "heading": "What should I put in the calendar?",
+              "paragraphs": [
+                "Write down the procedure, the next important activity and the date the written aftercare says you can resume it. The activity could be a photo shoot, contact sport or travel involving extensive sun. Get a plan for expected reactions and a contact for an unexpected course. Leaving spare time makes scheduling easier without making your recovery duration predictable."
+              ],
+              "citations": [
+                "peel",
+                "needling"
+              ]
+            },
+            {
+              "id": "escalation",
+              "heading": "When should symptoms be reassessed?",
+              "paragraphs": [
+                "Ask what may occur initially and what would count as worsening. Expected temporary redness is not an explanation for severe pain that keeps increasing, new blisters or fever. Seek medical advice for those signs without waiting for a generic downtime period to end. If symptoms are still present, have the next procedure reassessed."
+              ],
+              "citations": [
+                "fda",
+                "peel"
+              ]
+            }
+          ],
+          "sources": {
+            "peel": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Recovery after chemical peels"
+            },
+            "needling": {
+              "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars",
+              "language": "en",
+              "label": "American Academy of Dermatology · Recovery and aftercare after microneedling"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling side effects and risks"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/en/apparative-kosmetologie-aquafacial",
+              "language": "en",
+              "label": "Aquafacial Fellbach – Deep Cleansing & a Fresh Glow"
+            }
+          }
+        },
+        "ru": {
+          "title": "Восстановление после процедуры: что означает указанный срок",
+          "summary": "Период восстановления может обозначать время видимых реакций, паузу в отдельных занятиях или срок заживления. Спросите, какой интервал имеется в виду для конкретного этапа.",
+          "synonyms": [
+            "срок восстановления",
+            "downtime",
+            "заживление",
+            "пауза в спорте",
+            "макияж после процедуры",
+            "покраснение",
+            "последующий уход"
+          ],
+          "sections": [
+            {
+              "id": "clocks",
+              "heading": "Какой срок вы хотите узнать?",
+              "paragraphs": [
+                "Кожа уже может ощущаться обычно на видеозвонке, хотя по памятке нужно ещё подождать с макияжем, купанием или ярким солнцем. Отдельно спросите о видимом покраснении, привычных занятиях и заживлении. Срок, через который в исследовании оценивали внешний результат, тоже отдельный показатель. По нему нельзя определить личный период ограничений."
+              ],
+              "citations": [
+                "peel",
+                "needling"
+              ]
+            },
+            {
+              "id": "compare",
+              "heading": "Как срок связан с видом процедуры?",
+              "paragraphs": [
+                "Для химических пилингов Американская академия дерматологии описывает разные сроки заживления в зависимости от глубины. Для микронидлинга она описывает временные реакции и даёт указания о занятиях и средствах. Памятка студии после Aquafacial может касаться отдельных действий. Задайте обоим поставщикам один и тот же вопрос, например «Когда я смогу снова плавать?» Ответы проще сопоставить, чем общие заявления о сроке восстановления."
+              ],
+              "citations": [
+                "peel",
+                "needling",
+                "studio"
+              ]
+            },
+            {
+              "id": "log",
+              "heading": "Какие три даты или события записать?",
+              "paragraphs": [
+                "Запишите сам визит, ближайшее важное занятие и дату, с которой памятка разрешает к нему вернуться. Это может быть съёмка, контактный спорт или поездка с долгим пребыванием на солнце. Попросите записать ожидаемые реакции и контакт на случай необычного течения. Запас времени помогает спланировать дела, но не делает индивидуальный срок предсказуемым."
+              ],
+              "citations": [
+                "peel",
+                "needling"
+              ]
+            },
+            {
+              "id": "escalation",
+              "heading": "Когда нужно снова оценить симптомы?",
+              "paragraphs": [
+                "Спросите, что может беспокоить вначале и как распознать ухудшение. Ожидаемое временное покраснение не объясняет нарастающую сильную боль, новые пузыри или температуру. При таких признаках обратитесь за медицинской оценкой, не дожидаясь окончания общего срока восстановления. Если симптомы сохраняются, пересмотрите решение о следующей процедуре."
+              ],
+              "citations": [
+                "fda",
+                "peel"
+              ]
+            }
+          ],
+          "sources": {
+            "peel": {
+              "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+              "language": "en",
+              "label": "American Academy of Dermatology · Recovery after chemical peels"
+            },
+            "needling": {
+              "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars",
+              "language": "en",
+              "label": "American Academy of Dermatology · Recovery and aftercare after microneedling"
+            },
+            "fda": {
+              "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices",
+              "language": "en",
+              "label": "FDA · Microneedling side effects and risks"
+            },
+            "studio": {
+              "url": "https://mary4.beauty/ru/apparative-kosmetologie-aquafacial",
+              "language": "ru",
+              "label": "Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние"
             }
           }
         }
@@ -14791,7 +17508,8 @@
         "home-care",
         "ingredients",
         "sun-and-seasons",
-        "choose-facial"
+        "choose-facial",
+        "devices-and-recovery"
       ],
       "role": "editorial",
       "related": [
@@ -14822,7 +17540,12 @@
         "reinigungsvergleich",
         "varianten",
         "peeling",
-        "hydradermie"
+        "hydradermie",
+        "geraete",
+        "rf",
+        "augen",
+        "led",
+        "ausfallzeit"
       ],
       "locales": {
         "de": {
@@ -14906,6 +17629,15 @@
               ],
               "citations": [],
               "read_next": "reinigungsvergleich"
+            },
+            {
+              "id": "devices-and-recovery",
+              "heading": "Wenn Sie ein Gerät oder die Erholung vergleichen",
+              "paragraphs": [
+                "Lesen Sie für Needling zuerst den Gerätevergleich. Prüfen Sie dann, ob Radiofrequenz hinzukommt. Bei optischen Verfahren gehören Lichtart und Augenschutz in die Beratung. Fragen Sie getrennt nach sichtbaren Zeichen, Alltag und Abheilung."
+              ],
+              "citations": [],
+              "read_next": "geraete"
             }
           ],
           "sources": {
@@ -15002,6 +17734,15 @@
               ],
               "citations": [],
               "read_next": "reinigungsvergleich"
+            },
+            {
+              "id": "devices-and-recovery",
+              "heading": "If you are comparing a device or recovery time",
+              "paragraphs": [
+                "For needling, start with the device comparison, then check whether radiofrequency is included. For light procedures, discuss the type of light and eye protection. Ask separately about visible signs, activities and healing."
+              ],
+              "citations": [],
+              "read_next": "geraete"
             }
           ],
           "sources": {
@@ -15098,6 +17839,15 @@
               ],
               "citations": [],
               "read_next": "reinigungsvergleich"
+            },
+            {
+              "id": "devices-and-recovery",
+              "heading": "Если сравниваете аппараты или сроки восстановления",
+              "paragraphs": [
+                "При микронидлинге начните с конструкции аппарата, затем выясните, добавляется ли радиочастота. Для световых методов обсудите источник света и защиту глаз. Раздельно спросите о видимых реакциях, занятиях и заживлении."
+              ],
+              "citations": [],
+              "read_next": "geraete"
             }
           ],
           "sources": {
@@ -15154,7 +17904,11 @@
         "sommer",
         "hydro",
         "varianten",
-        "reinigungsvergleich"
+        "reinigungsvergleich",
+        "geraete",
+        "rf",
+        "ausfallzeit",
+        "kombination"
       ],
       "locales": {
         "de": {
@@ -15240,7 +17994,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "varianten"
+              "read_next": "kombination"
             },
             {
               "id": "tools",
@@ -15251,7 +18005,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "geraete"
             },
             {
               "id": "rf",
@@ -15262,7 +18016,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "rf"
             },
             {
               "id": "recovery",
@@ -15273,7 +18027,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "vergleich"
+              "read_next": "ausfallzeit"
             },
             {
               "id": "event",
@@ -15454,7 +18208,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "varianten"
+              "read_next": "kombination"
             },
             {
               "id": "tools",
@@ -15465,7 +18219,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "geraete"
             },
             {
               "id": "rf",
@@ -15476,7 +18230,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "rf"
             },
             {
               "id": "recovery",
@@ -15487,7 +18241,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "vergleich"
+              "read_next": "ausfallzeit"
             },
             {
               "id": "event",
@@ -15668,7 +18422,7 @@
               "citations": [
                 "aqua"
               ],
-              "read_next": "varianten"
+              "read_next": "kombination"
             },
             {
               "id": "tools",
@@ -15679,7 +18433,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "geraete"
             },
             {
               "id": "rf",
@@ -15690,7 +18444,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "rf"
             },
             {
               "id": "recovery",
@@ -15701,7 +18455,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "vergleich"
+              "read_next": "ausfallzeit"
             },
             {
               "id": "event",
@@ -15846,7 +18600,10 @@
         "uv",
         "menge",
         "hydro",
-        "enzym"
+        "enzym",
+        "rf",
+        "geraete",
+        "ausfallzeit"
       ],
       "locales": {
         "de": {
@@ -16008,7 +18765,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "geraete"
             },
             {
               "id": "rf",
@@ -16019,7 +18776,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "rf"
             },
             {
               "id": "uva",
@@ -16074,7 +18831,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "nachher"
+              "read_next": "ausfallzeit"
             }
           ],
           "sources": {
@@ -16279,7 +19036,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "geraete"
             },
             {
               "id": "rf",
@@ -16290,7 +19047,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "rf"
             },
             {
               "id": "uva",
@@ -16345,7 +19102,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "nachher"
+              "read_next": "ausfallzeit"
             }
           ],
           "sources": {
@@ -16550,7 +19307,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "geraete"
             },
             {
               "id": "rf",
@@ -16561,7 +19318,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "micro"
+              "read_next": "rf"
             },
             {
               "id": "uva",
@@ -16616,7 +19373,7 @@
               "citations": [
                 "fda"
               ],
-              "read_next": "nachher"
+              "read_next": "ausfallzeit"
             }
           ],
           "sources": {

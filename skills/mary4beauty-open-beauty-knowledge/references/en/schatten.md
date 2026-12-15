@@ -2,7 +2,7 @@
 
 Shade cuts direct sunlight, clothing covers skin and a broad brim shades the face, ears and neck. Sunscreen complements protection on areas that stay exposed.
 
-schatten · en · 0.7.0
+schatten · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,5 @@ Check the local UV index and when UV levels are expected to peak. Arrange breaks
 [UV by windows and in cars: what glass changes](fenster.md)
 
 [Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)
+
+[Eye protection in light procedures: what to establish before starting](augen.md)

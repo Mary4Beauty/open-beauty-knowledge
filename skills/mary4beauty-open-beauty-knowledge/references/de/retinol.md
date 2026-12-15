@@ -2,7 +2,7 @@
 
 Retinol auf einer Kosmetikpackung und ein verordnetes Retinoid sind unterschiedliche Produkte mit eigenen Regeln. Lesen Sie den exakten Stoffnamen und klären Sie bei einem Arzneimittel Fragen zur Anwendung mit der verschreibenden Praxis.
 
-retinol · de · 0.7.0
+retinol · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

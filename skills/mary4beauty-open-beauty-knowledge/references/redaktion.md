@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.7.0
+# Mary4Beauty · 0.8.0
 
 - [Wie die Redaktion Quellen und Korrekturen behandelt](de/redaktion.md)
 - [How the library handles sources and corrections](en/redaktion.md)

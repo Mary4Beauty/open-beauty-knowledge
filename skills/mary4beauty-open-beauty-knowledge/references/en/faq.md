@@ -2,7 +2,7 @@
 
 Short answers with a starting point for further reading.
 
-faq · en · 0.7.0
+faq · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -78,7 +78,7 @@ Ask what is used, what an added step is for and how your skin might respond. Ext
 
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
-[Aquafacial Basic and Premium: what the added steps change](varianten.md)
+[Microneedling and an acid peel: what to ask about the combination](kombination.md)
 
 <a id="tools"></a>
 
@@ -88,7 +88,7 @@ A roller carries needles on a cylinder. A pen makes punctures with a moving need
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[Mechanical microneedling: aims, limits and questions to ask](micro.md)
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
 
 <a id="rf"></a>
 
@@ -98,7 +98,7 @@ RF adds radiofrequency energy in the tissue. Safety information needs to match t
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[Mechanical microneedling: aims, limits and questions to ask](micro.md)
+[Mechanical and RF microneedling: why the risks differ](rf.md)
 
 <a id="recovery"></a>
 
@@ -108,7 +108,7 @@ Discuss separately what you might see, how your skin might feel and which everyd
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
-[Aquafacial or microneedling: what problem are you trying to solve?](vergleich.md)
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)
 
 <a id="event"></a>
 
@@ -199,3 +199,11 @@ Seek medical advice if symptoms increase or spread. In a life-threatening emerge
 [Aquafacial Basic and Premium: what the added steps change](varianten.md)
 
 [Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
+
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
+
+[Mechanical and RF microneedling: why the risks differ](rf.md)
+
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)
+
+[Microneedling and an acid peel: what to ask about the combination](kombination.md)

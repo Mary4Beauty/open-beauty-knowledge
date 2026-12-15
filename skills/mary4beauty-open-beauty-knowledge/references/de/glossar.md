@@ -2,7 +2,7 @@
 
 Definitionen und Beispiele für häufig verwechselte Begriffe.
 
-glossar · de · 0.7.0
+glossar · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -146,7 +146,7 @@ Gezielte Einstiche mit feinen Nadeln. Die Methode unterscheidet sich von einer B
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
 
 <a id="rf"></a>
 
@@ -156,7 +156,7 @@ Form von Energie, die bei bestimmten Needling-Geräten zusätzlich ins Gewebe ab
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
 
 <a id="uva"></a>
 
@@ -206,7 +206,7 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
 
 ## Weiterlesen
 
@@ -245,3 +245,9 @@ Hinweise zur Pflege, Beobachtung und Anlaufstelle nach einer Behandlung. Für ei
 [Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](hydro.md)
 
 [Enzympeeling oder mechanisches Peeling: Wirkprinzip und Verträglichkeit](enzym.md)
+
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
+
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)

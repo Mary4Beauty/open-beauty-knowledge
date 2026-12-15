@@ -2,7 +2,7 @@
 
 Bringen Sie eine kurze Übersicht mit: welche Mittel Sie regelmäßig verwenden, welche Sie zuletzt geändert haben und was in der betreffenden Hautregion kürzlich gemacht wurde. Mit Datum und Zone ist eine Angabe leichter einzuordnen als ein Produktname allein.
 
-vorher · de · 0.7.0
+vorher · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,7 @@ Legen Sie zuletzt eine Frage fest, die Sie beantwortet haben möchten. Beispiel:
 [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
 
 [Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](sonnenbrand.md)
+
+[Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)
+
+[Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte](laseripl.md)

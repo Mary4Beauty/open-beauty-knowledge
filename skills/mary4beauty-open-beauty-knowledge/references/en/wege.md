@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 0.7.0
+wege · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -72,6 +72,14 @@ Describe your goal and compare manual and device-assisted steps. The Aquafacial 
 
 [Manual or device-assisted cleansing: what can you compare?](reinigungsvergleich.md)
 
+<a id="devices-and-recovery"></a>
+
+## If you are comparing a device or recovery time
+
+For needling, start with the device comparison, then check whether radiofrequency is included. For light procedures, discuss the type of light and eye protection. Ask separately about visible signs, activities and healing.
+
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
+
 ## Read next
 
 [Start your first skincare consultation with an observation](start.md)
@@ -129,3 +137,13 @@ Describe your goal and compare manual and device-assisted steps. The Aquafacial 
 [Professional chemical peels: what affects intensity?](peeling.md)
 
 [Guinot Hydradermie Lift: how the technology relates to the outcome](hydradermie.md)
+
+[Microneedling pens, rollers and stamps: what can be compared?](geraete.md)
+
+[Mechanical and RF microneedling: why the risks differ](rf.md)
+
+[Eye protection in light procedures: what to establish before starting](augen.md)
+
+[LED and photobiomodulation: reading wavelengths and study goals](led.md)
+
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)

@@ -2,7 +2,7 @@
 
 Bei einer kosmetischen Ausreinigung geht es um ausgewählte Hautstellen. Fragen Sie vorab, welche Stellen behandelt werden, wie die Hygiene geregelt ist und wann der Schritt ausfällt.
 
-manuell · de · 0.7.0
+manuell · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 The depth of effect depends on the active ingredient, the formula, how it is applied and the skin. Before booking, ask about the intended depth and how risks and aftercare will be managed.
 
-peeling · en · 0.7.0
+peeling · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -67,3 +67,7 @@ Ask about cleansing, sun protection, other active ingredients, recovery and whom
 [After your visit: do the instructions match the procedure you had?](nachher.md)
 
 [When to seek help after a cosmetic treatment](reaktion.md)
+
+[Microneedling and an acid peel: what to ask about the combination](kombination.md)
+
+[Downtime after a procedure: what the stated interval means](ausfallzeit.md)

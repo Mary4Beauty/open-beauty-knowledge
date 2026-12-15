@@ -2,7 +2,7 @@
 
 Schatten verringert direkte Sonne, Kleidung deckt Haut ab und eine breite Krempe beschattet Gesicht, Ohren und Nacken. Sonnenschutzmittel ergänzt die offenen Stellen.
 
-schatten · de · 0.7.0
+schatten · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -61,3 +61,5 @@ Schauen Sie vor dem Ausflug auf den örtlichen UV-Index und die Zeit der höchst
 [UV-Schutz am Fenster und im Auto: Was Glas verändert](fenster.md)
 
 [Sonnenbrand vor einem Kosmetiktermin: wann verschieben und Hilfe holen?](sonnenbrand.md)
+
+[Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)

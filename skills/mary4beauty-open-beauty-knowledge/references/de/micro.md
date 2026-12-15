@@ -2,7 +2,7 @@
 
 Beim mechanischen Microneedling setzen feine Nadeln kleine Verletzungen in der Haut. Für bestimmte eingesunkene Aknenarben gibt es Studien. Ob die Methode für Ihr Ziel infrage kommt, hängt unter anderem von der Art der Veränderung, dem Gerät und Ihrem Risiko für unerwünschte Reaktionen ab.
 
-micro · de · 0.7.0
+micro · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -65,3 +65,15 @@ Bitten Sie um eine konkrete Anleitung zu erster Reinigung, Pflege, Sonnenschutz 
 [Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten](pigment.md)
 
 [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](sommer.md)
+
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
+
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+[Nanoneedling und Microneedling: Was genau kommt mit der Haut in Kontakt?](nano.md)
+
+[Nadelroller zu Hause: Warum ein Studienprotokoll keine Anleitung ist](heim.md)
+
+[Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](kombination.md)
+
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)

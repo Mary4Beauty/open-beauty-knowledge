@@ -2,7 +2,7 @@
 
 Plan around jobs: remove residue gently, care for dry areas if needed and protect your skin from the sun. If something you already own does one of those jobs well, leave it off the shopping list.
 
-minimal · en · 0.7.0
+minimal · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

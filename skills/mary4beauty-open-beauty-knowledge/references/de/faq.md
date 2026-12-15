@@ -2,7 +2,7 @@
 
 Kurze Antworten mit Einstieg in die passende Vertiefung.
 
-faq · de · 0.7.0
+faq · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -78,7 +78,7 @@ Fragen Sie nach Produkt, Zweck und möglicher Hautreaktion eines Zusatzschritts.
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
+[Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](kombination.md)
 
 <a id="tools"></a>
 
@@ -88,7 +88,7 @@ Beim Roller sitzen Nadeln auf einer Rolle. Ein Pen setzt die Einstiche über ein
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
 
 <a id="rf"></a>
 
@@ -98,7 +98,7 @@ Bei RF kommt Radiofrequenzenergie im Gewebe hinzu. Sicherheitsinformationen müs
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab](micro.md)
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
 
 <a id="recovery"></a>
 
@@ -108,7 +108,7 @@ Besprechen Sie getrennt, was man sehen könnte, was Sie spüren könnten und was
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
-[Aquafacial oder Microneedling: Welche Frage möchten Sie lösen?](vergleich.md)
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
 
 <a id="event"></a>
 
@@ -199,3 +199,11 @@ Bei zunehmenden oder sich ausbreitenden Beschwerden holen Sie ärztlichen Rat ei
 [Aquafacial Basic und Premium: was zusätzliche Schritte verändern](varianten.md)
 
 [Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](reinigungsvergleich.md)
+
+[Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](geraete.md)
+
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+[Ausfallzeit nach einer Behandlung: Was die Zeitangabe wirklich meint](ausfallzeit.md)
+
+[Microneedling und Säurepeeling: Fragen zum Kombinationsangebot](kombination.md)

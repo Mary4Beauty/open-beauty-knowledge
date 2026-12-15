@@ -2,7 +2,7 @@
 
 Определения и различия между понятиями, которые легко перепутать.
 
-glossar · ru · 0.7.0
+glossar · ru · 0.8.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -146,7 +146,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
-[Механический микронидлинг: цели, ограничения и вопросы до процедуры](micro.md)
+[Pen, роллер и штамп в микронидлинге: что можно сравнить](geraete.md)
 
 <a id="rf"></a>
 
@@ -156,7 +156,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
-[Механический микронидлинг: цели, ограничения и вопросы до процедуры](micro.md)
+[Механический и RF-микронидлинг: чем различаются риски](rf.md)
 
 <a id="uva"></a>
 
@@ -206,7 +206,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
-[После визита: подходит ли памятка к вашей процедуре](nachher.md)
+[Восстановление после процедуры: что означает указанный срок](ausfallzeit.md)
 
 ## Читайте также
 
@@ -245,3 +245,9 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Гидродермабразия, Aquafacial и HydraFacial: что означают названия](hydro.md)
 
 [Энзимный и механический пилинг: принцип действия и переносимость](enzym.md)
+
+[Механический и RF-микронидлинг: чем различаются риски](rf.md)
+
+[Pen, роллер и штамп в микронидлинге: что можно сравнить](geraete.md)
+
+[Восстановление после процедуры: что означает указанный срок](ausfallzeit.md)

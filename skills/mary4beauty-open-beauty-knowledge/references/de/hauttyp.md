@@ -2,7 +2,7 @@
 
 Der Hauttyp fasst Eigenschaften zusammen, die Ihnen wiederholt auffallen. Der Hautzustand beschreibt, wie die Haut gerade aussieht und sich anfühlt. Ein einfaches Tagebuch macht deutlich, welche Beobachtungen öfter auftreten und welche mit einer bestimmten Situation zusammenhängen.
 
-hauttyp · de · 0.7.0
+hauttyp · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

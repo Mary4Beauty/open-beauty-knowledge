@@ -2,7 +2,7 @@
 
 Berücksichtigen Sie geplante Sonne, Wasser und Sport, bevor Sie einen Behandlungstermin buchen. Entscheidend sind das konkrete Verfahren und ob Sie die dazugehörige Nachpflege auf der Reise umsetzen können.
 
-sommer · de · 0.7.0
+sommer · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

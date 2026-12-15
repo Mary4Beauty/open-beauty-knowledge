@@ -2,7 +2,7 @@
 
 An ingredient list lets you look up a name and make a broad comparison between packages. It usually does not show exact concentrations, the full manufacturing process or measured effects of the finished product. Start with a specific question.
 
-inci · en · 0.7.0
+inci · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

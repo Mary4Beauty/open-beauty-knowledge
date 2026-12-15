@@ -2,7 +2,7 @@
 
 Wählen Sie ein Ziel, das sich einer bestimmten Stelle und einer beobachtbaren Veränderung zuordnen lässt. Weniger Spannungsgefühl, geringerer Farbkontrast und eine andere Sichtbarkeit feiner Linien sind drei verschiedene Ziele. Sie erfordern unterschiedliche Beobachtungen.
 
-hautalter · de · 0.7.0
+hautalter · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -71,3 +71,7 @@ Lassen Sie sich sagen, welches Merkmal sich mit der vorgeschlagenen Pflege verä
 [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](hydradermie.md)
 
 [Kosmetische Gesichtsmassage: Komfort und Grenzen der Versprechen](massage.md)
+
+[Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden](ultraschall.md)
+
+[LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](led.md)

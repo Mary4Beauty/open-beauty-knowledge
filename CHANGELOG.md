@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**0.8.0 · 15.12.2026**
+
+- Zehn Kapitel zu Geräten und Anwendungsgrenzen: Pen, Roller und Stamp, RF-Microneedling, Nanoneedling, Heimgeräte, Needling mit Peeling, LED, Laser und IPL, Augenschutz, Ultraschall und Ausfallzeit.
+
 **0.7.0 · 15.12.2026**
 
 - Zehn Kapitel zu professioneller Reinigung und Pflege. Sie behandeln Hydradermabrasion und Hydrafacial, Aquafacial-Zusätze, Ausreinigung, klassische Gesichtspflege, den Vergleich von manuellem und apparativem Vorgehen, Peelings, Masken, Massage und Hydradermie Lift.
@@ -35,6 +39,10 @@
 
 ## English
 
+**0.8.0 · 15 December 2026**
+
+- Ten chapters on devices and practical limits cover pens, rollers and stamps, RF microneedling, nanoneedling, home rollers, needling with peels, LED, laser and IPL, eye protection, ultrasound and downtime.
+
 **0.7.0 · 15 December 2026**
 
 - Ten chapters on professional cleansing and facials cover hydradermabrasion and HydraFacial, Aquafacial add-ons, manual cleansing, classic facials, treatment comparisons, enzyme and chemical peels, masks, massage and Hydradermie Lift.
@@ -65,6 +73,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**0.8.0 · 15 декабря 2026**
+
+- Десять глав об аппаратных методах и их границах охватывают ручки, роллеры и штампы, RF-микронидлинг, нанонидлинг, домашние роллеры, сочетание с пилингом, LED, лазер и IPL, защиту глаз, ультразвук и сроки восстановления.
 
 **0.7.0 · 15 декабря 2026**
 

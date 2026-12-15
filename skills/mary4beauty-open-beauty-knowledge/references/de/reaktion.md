@@ -2,7 +2,7 @@
 
 Wenn Beschwerden nach einer kosmetischen Behandlung zunehmen, sich ausbreiten oder deutlich stärker sind als angekündigt, holen Sie medizinischen Rat ein. Bei Atemnot oder anderen lebensbedrohlichen Anzeichen wählen Sie in Deutschland sofort 112.
 
-reaktion · de · 0.7.0
+reaktion · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -51,3 +51,7 @@ Wenn Sie den genauen Namen eines Mittels nicht kennen, sagen Sie das. Fachperson
 [Vor einem wichtigen Ereignis: Planen Sie Zeit für sichtbare Reaktionen ein](termin.md)
 
 [Duftstoffe und ätherische Öle: das Kosmetiketikett lesen](duft.md)
+
+[Mechanisches und RF-Microneedling: Warum sich die Risiken unterscheiden](rf.md)
+
+[Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)

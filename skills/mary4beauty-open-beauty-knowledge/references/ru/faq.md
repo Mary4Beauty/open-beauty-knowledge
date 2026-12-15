@@ -2,7 +2,7 @@
 
 Краткие ответы и ссылки на подробные материалы.
 
-faq · ru · 0.7.0
+faq · ru · 0.8.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -78,7 +78,7 @@ Aquafacial может быть названием услуги конкретн�
 
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
-[Aquafacial Basic и Premium: что меняют дополнительные этапы](varianten.md)
+[Микронидлинг и кислотный пилинг: что спросить о сочетании](kombination.md)
 
 <a id="tools"></a>
 
@@ -88,7 +88,7 @@ Aquafacial может быть названием услуги конкретн�
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
-[Механический микронидлинг: цели, ограничения и вопросы до процедуры](micro.md)
+[Pen, роллер и штамп в микронидлинге: что можно сравнить](geraete.md)
 
 <a id="rf"></a>
 
@@ -98,7 +98,7 @@ Aquafacial может быть названием услуги конкретн�
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
-[Механический микронидлинг: цели, ограничения и вопросы до процедуры](micro.md)
+[Механический и RF-микронидлинг: чем различаются риски](rf.md)
 
 <a id="recovery"></a>
 
@@ -108,7 +108,7 @@ Aquafacial может быть названием услуги конкретн�
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
-[Aquafacial или микронидлинг: с какой задачи начать](vergleich.md)
+[Восстановление после процедуры: что означает указанный срок](ausfallzeit.md)
 
 <a id="event"></a>
 
@@ -199,3 +199,11 @@ Aquafacial может быть названием услуги конкретн�
 [Aquafacial Basic и Premium: что меняют дополнительные этапы](varianten.md)
 
 [Мануальное или аппаратное очищение: какие критерии можно сравнить](reinigungsvergleich.md)
+
+[Pen, роллер и штамп в микронидлинге: что можно сравнить](geraete.md)
+
+[Механический и RF-микронидлинг: чем различаются риски](rf.md)
+
+[Восстановление после процедуры: что означает указанный срок](ausfallzeit.md)
+
+[Микронидлинг и кислотный пилинг: что спросить о сочетании](kombination.md)

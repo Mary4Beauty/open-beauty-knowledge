@@ -2,7 +2,7 @@
 
 Some tinted formulas containing iron oxides have been studied in melasma. The shade or SPF number alone cannot tell you what they do for the pigmentation measured in those studies.
 
-licht · en · 0.7.0
+licht · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -65,3 +65,7 @@ Pigmented marks can have different causes. Get a new or noticeably changing mark
 [UV by windows and in cars: what glass changes](fenster.md)
 
 [Shade, clothing and a hat: combining sun protection outdoors](schatten.md)
+
+[Laser and IPL: what to establish before a consultation](laseripl.md)
+
+[LED and photobiomodulation: reading wavelengths and study goals](led.md)

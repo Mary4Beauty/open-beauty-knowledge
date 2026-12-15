@@ -2,7 +2,7 @@
 
 Bring a short overview of what you use regularly, what you recently changed and which procedures you had on the area in question. A date and location make the information easier to use than a product name on its own.
 
-vorher · en · 0.7.0
+vorher · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -61,3 +61,7 @@ Finish by choosing one question to have answered. For example, “What would you
 [Professional skincare before a sunny holiday: plan backwards from the trip](sommer.md)
 
 [Sunburn before a skincare appointment: when to reschedule and seek help](sonnenbrand.md)
+
+[Eye protection in light procedures: what to establish before starting](augen.md)
+
+[Laser and IPL: what to establish before a consultation](laseripl.md)

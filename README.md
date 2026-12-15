@@ -4,7 +4,7 @@
 
 ## Deutsch
 
-Eine offene Wissensbibliothek von Mary4Beauty in Fellbach bei Stuttgart. Ausgabe 0.7.0 enthält sechzig Kapitel auf Deutsch, Englisch und Russisch, dazu Lesepfade, häufige Fragen, ein Glossar, ein Profil und Angaben zur Redaktion.
+Eine offene Wissensbibliothek von Mary4Beauty in Fellbach bei Stuttgart. Ausgabe 0.8.0 enthält siebzig Kapitel auf Deutsch, Englisch und Russisch, dazu Lesepfade, häufige Fragen, ein Glossar, ein Profil und Angaben zur Redaktion.
 
 - [Bibliothek lesen und durchsuchen](https://mary4beauty.github.io/open-beauty-knowledge/de/)
 - [Offline-HTML herunterladen](docs/offline.html?raw=1)
@@ -17,7 +17,7 @@ Die editierbare Quelle ist [chapters.json](chapters.json). Mit Python ab 3.10 er
 
 ## English
 
-An open knowledge library published by Mary4Beauty in Fellbach, near Stuttgart. Edition 0.7.0 contains sixty chapters in German, English and Russian, along with reading paths, frequently asked questions, a glossary, a studio profile and editorial information.
+An open knowledge library published by Mary4Beauty in Fellbach, near Stuttgart. Edition 0.8.0 contains seventy chapters in German, English and Russian, along with reading paths, frequently asked questions, a glossary, a studio profile and editorial information.
 
 - [Read and search the library](https://mary4beauty.github.io/open-beauty-knowledge/en/)
 - [Download the offline HTML](docs/offline.html?raw=1)
@@ -30,7 +30,7 @@ The editable source is [chapters.json](chapters.json). With Python 3.10 or later
 
 ## Русский
 
-Открытая библиотека Mary4Beauty из Фелльбаха рядом со Штутгартом. В версии 0.7.0 доступны шестьдесят глав на немецком, английском и русском, а также маршруты чтения, частые вопросы, словарь, профиль студии и сведения о редакции.
+Открытая библиотека Mary4Beauty из Фелльбаха рядом со Штутгартом. В версии 0.8.0 доступны семьдесят глав на немецком, английском и русском, а также маршруты чтения, частые вопросы, словарь, профиль студии и сведения о редакции.
 
 - [Открыть библиотеку и поиск](https://mary4beauty.github.io/open-beauty-knowledge/ru/)
 - [Скачать автономный HTML](docs/offline.html?raw=1)

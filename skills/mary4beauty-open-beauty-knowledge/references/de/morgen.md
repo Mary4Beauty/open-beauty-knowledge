@@ -2,7 +2,7 @@
 
 Notieren Sie, bei welchem Auftragsschritt sich Krümel bilden. Beim sogenannten Pilling können Hautmerkmale, Rezeptur und Auftragstechnik zusammenspielen. Prüfen Sie zuerst eine optionale Schicht oder die Anwendung, ohne den Sonnenschutz zu verringern.
 
-morgen · de · 0.7.0
+morgen · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

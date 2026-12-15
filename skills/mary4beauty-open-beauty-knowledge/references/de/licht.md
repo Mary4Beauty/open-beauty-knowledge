@@ -2,7 +2,7 @@
 
 Bei Melasma wurden bestimmte getönte Formeln mit Eisenoxiden untersucht. Der Effekt auf die untersuchte Pigmentierung lässt sich aus einem Farbton oder einer LSF-Zahl allein nicht ablesen.
 
-licht · de · 0.7.0
+licht · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -65,3 +65,7 @@ Flecken können unterschiedliche Ursachen haben. Lassen Sie eine neue oder auff�
 [UV-Schutz am Fenster und im Auto: Was Glas verändert](fenster.md)
 
 [Schatten, Kleidung und Hut: Sonnenschutz praktisch kombinieren](schatten.md)
+
+[Laser und IPL im Vergleich: Was vor der Beratung klar sein sollte](laseripl.md)
+
+[LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](led.md)

@@ -1,4 +1,4 @@
-# Mary4Beauty · 0.7.0
+# Mary4Beauty · 0.8.0
 
 - [Duftstoffe und ätherische Öle: das Kosmetiketikett lesen](de/duft.md)
 - [Fragrance and essential oils: reading a cosmetics label](en/duft.md)

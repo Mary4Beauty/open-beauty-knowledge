@@ -2,7 +2,7 @@
 
 The published Mary4Beauty Premium description adds an enzyme peel, further skincare products, cooling and massage. Choose based on which step serves your goal and how your skin tolerates it.
 
-varianten · en · 0.7.0
+varianten · en · 0.8.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -71,3 +71,7 @@ Ask which skincare or activities to pause for the products and steps you actuall
 [After your visit: do the instructions match the procedure you had?](nachher.md)
 
 [Introducing a new skincare product and tracking any reaction](einstieg.md)
+
+[LED and photobiomodulation: reading wavelengths and study goals](led.md)
+
+[Eye protection in light procedures: what to establish before starting](augen.md)

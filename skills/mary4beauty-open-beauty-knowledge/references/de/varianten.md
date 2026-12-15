@@ -2,7 +2,7 @@
 
 Im veröffentlichten Premium-Ablauf von Mary4Beauty kommen Enzympeeling, weitere Wirkstoffpflege, Kühlung und Massage hinzu. Entscheidend für die Wahl ist, welchen Schritt Sie für Ihr Anliegen brauchen und wie Sie ihn vertragen.
 
-varianten · de · 0.7.0
+varianten · de · 0.8.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -71,3 +71,7 @@ Lassen Sie sich für die tatsächlich eingesetzten Produkte und Schritte erklär
 [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](nachher.md)
 
 [Ein neues Pflegeprodukt einführen und Reaktionen nachvollziehen](einstieg.md)
+
+[LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](led.md)
+
+[Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](augen.md)
