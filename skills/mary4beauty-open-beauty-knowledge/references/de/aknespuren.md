@@ -2,7 +2,7 @@
 
 Ein flacher Fleck nach abgeheilter Akne kann sich vor allem durch seine Farbe vom Umfeld unterscheiden. Eine eingesunkene oder erhabene Narbe verändert das Relief. Beides kann zugleich vorkommen. Für eine Beratung ist wichtig, welche Veränderung Sie zuerst besprechen möchten.
 
-aknespuren · de · 1.0.3
+aknespuren · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -19,6 +19,16 @@ Beschreiben Sie, ob immer neue entzündete Stellen hinzukommen. Noch aktive Besc
 [American Academy of Dermatology · Acne scars signs and symptoms](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) (Quellsprache en)
 
 [Mary4Beauty · Aknenarben und andere Narben: Formen und Flecken](https://mary4.beauty/blog/hautwissen-12/aknenarben-und-andere-narben-1054) (Quellsprache de)
+
+Studien zu eingesunkenen Aknenarben belegen keine entsprechende Wirkung bei flachen Verfärbungen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Flache Spur: vor allem Farbe
+
+- Eingesunkene Narbe: Veränderung des Reliefs
+
+[American Academy of Dermatology · Acne scars signs and symptoms](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) (Quellsprache en)
+
+[Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
 
 <a id="relief"></a>
 

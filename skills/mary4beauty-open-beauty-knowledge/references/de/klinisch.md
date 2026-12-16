@@ -2,7 +2,7 @@
 
 Die Formulierung beantwortet noch nicht, was beobachtet wurde. Prüfen Sie Produkt, Personen, Vergleich, Ergebnis und Zeitraum. Bei kosmetischen Aussagen in der EU müssen die Nachweise zur konkreten Behauptung passen.
 
-klinisch · de · 1.0.3
+klinisch · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -21,6 +21,18 @@ Schreiben Sie den Satz vollständig ab. „Klinisch getestet“ bezeichnet zunä
 ## Wer wurde getestet und womit verglichen?
 
 Fragen Sie, welche Endformulierung getestet wurde, wie viele Menschen teilnahmen und welche Hautmerkmale sie hatten. Ein Hautverträglichkeitstest in einer kleinen Auswahl gesunder Personen beantwortet nicht automatisch die Frage nach langfristiger täglicher Nutzung bei empfindlicher Haut. Bei einer Wirksamkeitsaussage ist zusätzlich interessant, ob der Vergleich gegen keine Anwendung, dieselbe Basis oder ein anderes Produkt erfolgte.
+
+[CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
+
+[Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Quellsprache en)
+
+Der Ausdruck „klinisch getestet“ allein lässt Nutzen und Qualität der Prüfung offen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Welche Menschen und welche Formel?
+
+- Was wurde verglichen und gemessen?
+
+- Wie lange lief die Prüfung?
 
 [CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
 

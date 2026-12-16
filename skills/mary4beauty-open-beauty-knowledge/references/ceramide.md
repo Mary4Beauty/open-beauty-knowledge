@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Ceramide und Lipide: Was bedeutet „stärkt die Hautbarriere“?](de/ceramide.md)
 - [Ceramides and lipids: what does “supports the skin barrier” mean?](en/ceramide.md)

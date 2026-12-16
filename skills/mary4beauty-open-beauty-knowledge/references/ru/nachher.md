@@ -2,7 +2,7 @@
 
 Последующий уход зависит от того, что фактически сделали. Перед уходом уточните обработанную зону, выполненные этапы, первый уход и контакт на случай жалоб. Если была только консультация, запишите согласованные дальнейшие шаги.
 
-nachher · ru · 1.0.3
+nachher · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -19,6 +19,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Язык источника en)
+
+Последующий уход зависит от того, что действительно делали на процедуре. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Записать выполненные этапы
+
+- Получить подходящую памятку
+
+- Уточнить тревожные признаки и контакты
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+[Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Язык источника en)
+
+[American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Язык источника en)
 
 <a id="instruction"></a>
 

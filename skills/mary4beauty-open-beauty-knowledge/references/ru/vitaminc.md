@@ -2,7 +2,7 @@
 
 Надпись «витамин C» на лицевой стороне не указывает точное вещество или формулу. Проверьте форму в перечне ингредиентов, условия хранения и наличие данных для конкретного средства.
 
-vitaminc · ru · 1.0.3
+vitaminc · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -47,6 +47,20 @@ Ascorbic Acid и, например, Magnesium Ascorbyl Phosphate — разны�
 [Hautwissen · Витамин C в уходе за кожей](https://mary4.beauty/ru/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066) (Язык источника ru)
 
 [Stability, transdermal penetration and cutaneous effects of ascorbic acid](https://pubmed.ncbi.nlm.nih.gov/23174055/) (Язык источника en)
+
+Надпись «витамин C» не раскрывает стабильность и эффект готовой формулы. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Какая химическая форма?
+
+- Как хранить средство?
+
+- Какие данные есть о продукте?
+
+[Hautwissen · Витамин C в уходе за кожей](https://mary4.beauty/ru/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066) (Язык источника ru)
+
+[Stability, transdermal penetration and cutaneous effects of ascorbic acid](https://pubmed.ncbi.nlm.nih.gov/23174055/) (Язык источника en)
+
+[Pinnell et al. · Percutaneous absorption studies](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1524-4725.2001.00264.x) (Язык источника en)
 
 ## Читайте также
 

@@ -2,7 +2,7 @@
 
 Сравнивайте услуги для одной и той же цели. Запишите, что входит в сеанс, за что могут взять доплату и сколько стоит выбранный вариант целиком.
 
-kosten · ru · 1.0.3
+kosten · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -47,6 +47,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Deutschland · § 3 Preisangabenverordnung](https://www.gesetze-im-internet.de/pangv_2022/__3.html) (Язык источника de)
 
 [Уход за лицом: как оценить цену и ожидаемый результат](https://mary4.beauty/ru/blog/бьюти-блог-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Язык источника ru)
+
+Сопоставляйте предложения после уточнения объёма и возможных доплат. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Включённые этапы и длительность
+
+- Доплаты за дополнительные этапы
+
+- Общая сумма до согласия
+
+[Deutschland · § 3 Preisangabenverordnung](https://www.gesetze-im-internet.de/pangv_2022/__3.html) (Язык источника de)
+
+[Уход за лицом: как оценить цену и ожидаемый результат](https://mary4.beauty/ru/blog/бьюти-блог-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Язык источника ru)
+
+[Процедуры и цены | Косметологический кабинет Марии Петренко](https://mary4.beauty/ru/preise) (Язык источника ru)
 
 ## Читайте также
 

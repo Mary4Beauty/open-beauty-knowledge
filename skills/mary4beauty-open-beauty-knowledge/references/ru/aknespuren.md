@@ -2,7 +2,7 @@
 
 Плоское пятно после воспаления может отличаться в первую очередь цветом. Впалый или выпуклый рубец меняет рельеф. Оба изменения могут сочетаться на одном участке. Перед консультацией решите, какое хотите обсудить первым.
 
-aknespuren · ru · 1.0.3
+aknespuren · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -19,6 +19,16 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [American Academy of Dermatology · Acne scars signs and symptoms](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) (Язык источника en)
 
 [Mary4Beauty · Рубцы после акне и пятна: как они различаются](https://mary4.beauty/ru/blog/hautwissen-12/aknenarben-und-andere-narben-1054) (Язык источника ru)
+
+Исследования впалых рубцов не подтверждают такой же эффект для плоских пятен. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Плоский след: прежде всего цвет
+
+- Впалый рубец: изменение рельефа
+
+[American Academy of Dermatology · Acne scars signs and symptoms](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) (Язык источника en)
+
+[Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Язык источника en)
 
 <a id="relief"></a>
 

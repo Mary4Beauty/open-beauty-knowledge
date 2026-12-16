@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Hautalterung: Wie Sie ein überprüfbares Pflegeziel wählen](de/hautalter.md)
 - [Skin ageing: choosing a skincare goal you can check](en/hautalter.md)

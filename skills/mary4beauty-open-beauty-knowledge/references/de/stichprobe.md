@@ -2,7 +2,7 @@
 
 Keine beobachtete Nebenwirkung in einer kleinen Gruppe ist kein Beleg dafür, dass sie nie auftritt. Entscheidend sind die Zahl der beobachteten Personen, die Dauer und die Erfassung des konkreten Ereignisses.
 
-stichprobe · de · 1.0.3
+stichprobe · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -23,6 +23,18 @@ Unterscheiden Sie, wie viele Menschen eingeladen, behandelt und ausgewertet wurd
 Stellen Sie sich eine Studie vor, in der 30 Personen unabhängig beobachtet wurden und ein bestimmtes Ereignis kein einziges Mal auftrat. Unter einem einfachen statistischen Modell liegt die obere einseitige 95-%-Grenze für die unbekannte Häufigkeit bei rund 9,5 %. Die Faustregel von Hanley und Lippman-Hand ergibt näherungsweise drei geteilt durch 30, also 10 %. Die Zahl ist eine Grenze für die Unsicherheit im Rechenbeispiel. Sie ist keine gemessene Komplikationsrate und keine Prognose für einen Kosmetiktermin.
 
 [Hanley and Lippman-Hand · Interpreting zero events](https://jamanetwork.com/journals/jama/article-abstract/385438) (Quellsprache en)
+
+Null beobachtete Fälle belegen kein Nullrisiko. Bei kleinen Gruppen bleiben seltene Ereignisse leicht unentdeckt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Wie viele Personen wurden beobachtet?
+
+- Wie lange dauerte die Beobachtung?
+
+- Wie wurden Reaktionen erfasst?
+
+[Hanley and Lippman-Hand · Interpreting zero events](https://jamanetwork.com/journals/jama/article-abstract/385438) (Quellsprache en)
+
+[CONSORT 2025 · Participants, harms and reporting](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
 
 <a id="follow-up"></a>
 

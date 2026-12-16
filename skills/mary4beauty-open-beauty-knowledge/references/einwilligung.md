@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Informiert entscheiden: Einwilligung vor dem Termin und das Recht zu stoppen](de/einwilligung.md)
 - [Making an informed choice: consent before the session and the right to stop](en/einwilligung.md)

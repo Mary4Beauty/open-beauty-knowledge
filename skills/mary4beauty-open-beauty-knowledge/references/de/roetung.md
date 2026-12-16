@@ -2,7 +2,7 @@
 
 Wenn sich eine Rötung wiederholt, kaum zurückgeht oder von Augenbeschwerden begleitet wird, ist eine ärztliche Einordnung sinnvoll. Eine kosmetische Beratung kann helfen, Pflegeprodukte und Unverträglichkeiten zu besprechen. Sie kann die Ursache nicht sicher bestimmen.
 
-roetung · de · 1.0.3
+roetung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -37,6 +37,16 @@ Die American Academy of Dermatology beschreibt solche Unterschiede bei Rosazea. 
 Wenn die Veränderung bestehen bleibt oder wenn Augenrötung, Lichtempfindlichkeit oder Fremdkörpergefühl hinzukommen, lassen Sie das medizinisch beurteilen. Erwähnen Sie mögliche Augenbeschwerden ausdrücklich. Bei Augenschmerzen oder einer Sehänderung holen Sie zeitnah medizinische Hilfe.
 
 Planen Sie eine Behandlung zur optischen Korrektur erst, wenn klarer ist, was behandelt werden soll. Bis dahin kann ein Gespräch über Produkte, Reibung oder aktuelle Veränderungen helfen, weitere Informationen zu sammeln.
+
+[American Academy of Dermatology · Rosacea signs and symptoms](https://www.aad.org/public/diseases/rosacea/what-is/symptoms) (Quellsprache en)
+
+[Mary4Beauty · Rötungen, Couperose und Rosazea: Beobachtungen richtig einordnen](https://mary4.beauty/blog/hautwissen-12/roetungen-couperose-und-rosazea-1035) (Quellsprache de)
+
+Die Dauer hilft bei der Entscheidung, wann kosmetische Beratung allein nicht ausreicht. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Kurzzeitig: Anlass und Dauer notieren
+
+- Anhaltend oder wiederkehrend: ärztlich abklären
 
 [American Academy of Dermatology · Rosacea signs and symptoms](https://www.aad.org/public/diseases/rosacea/what-is/symptoms) (Quellsprache en)
 

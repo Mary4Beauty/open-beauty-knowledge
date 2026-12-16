@@ -2,7 +2,7 @@
 
 Отзыв может описать отдельный визит. Он не показывает частоту результата, квалификацию специалиста или уровень риска. Превращайте конкретные наблюдения из отзывов в вопросы для консультации.
 
-bewertungen · ru · 1.0.3
+bewertungen · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 «Специалист объяснил, какой пилинг мы пропустим» — конкретное наблюдение. «Потрясающий результат» не объясняет, что сделали, когда человек заметил изменения и в чём они состояли. Соотнесите рассказ с услугой, датой, местом и интересующей вас частью визита.
 
 [American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
+
+Из отдельных отзывов можно взять вопросы для консультации. Надёжно оценить эффективность по ним нельзя. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Полезно: отзывы об общении и организации визита
+
+- Открыто: эффект, частота и применимость к вам
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
+
+[Your Europe · Consumer reviews and unfair commercial practices](https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-commercial-practices/index_en.htm) (Язык источника en)
+
+[Deutschland · § 5b UWG, wesentliche Informationen zu Verbraucherbewertungen](https://www.gesetze-im-internet.de/uwg_2004/__5b.html) (Язык источника de)
 
 <a id="selection"></a>
 

@@ -2,7 +2,7 @@
 
 Перед уходом выясните, кто отвечает на обычные вопросы, каким каналом пользоваться и в каких случаях нужна медицинская оценка.
 
-kontakt · ru · 1.0.3
+kontakt · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
+
+Договорённость о связи полезна для вопросов об уходе. Срочные симптомы требуют медицинской помощи. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Согласовать способ связи до ухода
+
+- Кратко описать симптомы
+
+- При ухудшении обратиться за медицинской помощью
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
+
+[Kassenärztliche Bundesvereinigung · 116117 und 112](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php) (Язык источника de)
 
 <a id="message"></a>
 

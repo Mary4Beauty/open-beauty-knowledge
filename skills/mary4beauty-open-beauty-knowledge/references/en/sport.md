@@ -2,7 +2,7 @@
 
 Tell the practitioner which activity you have planned. Heat, water, sweat and friction affect skin in different ways. Ask about restrictions for the exact treatment steps proposed.
 
-sport · en · 1.0.3
+sport · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ Describe the activity in more detail than “exercise”. Walking, a long sessio
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Chelsea and Westminster Hospital NHS · Aftercare for microneedling of scars](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Source language en)
+
+Ask about the planned activity in light of the procedure you had and how your skin is recovering. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Exercise and sweat
+
+- Swimming and water
+
+- Sauna and heat
+
+[Chelsea and Westminster Hospital NHS · Aftercare for microneedling of scars](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Source language en)
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+[American Academy of Dermatology · Recovery from microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Source language en)
 
 <a id="difference"></a>
 

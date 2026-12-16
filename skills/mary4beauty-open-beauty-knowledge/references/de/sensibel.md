@@ -2,7 +2,7 @@
 
 „Empfindlich“ kann ein wiederkehrendes Muster unangenehmer Empfindungen beschreiben. „Gereizt“ bezieht sich im Alltag oft auf eine aktuelle Reaktion. Beschreiben Sie lieber, was wann und wo passiert, bevor Sie daraus einen Hauttyp oder eine Allergie ableiten.
 
-sensibel · de · 1.0.3
+sensibel · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,18 @@ Beschreiben Sie daher beides getrennt. „Es brennt beidseits an den Wangen. Ich
 Notieren Sie, ob das Gefühl direkt beim Auftragen, nach dem Waschen oder erst später auftritt. Denken Sie an kürzlich veränderte Pflege, Wind, Reibung oder andere Belastungen in derselben Zone. Ein einzelner zeitlicher Zusammenhang ist ein Hinweis für die Beratung und kein Nachweis einer Unverträglichkeit.
 
 Unterscheiden Sie ein dauerhaft wiederkehrendes Muster von einer neuen Situation. Wenn Sie eine Reaktion schon von keinem Ihrer früheren Produkte kennen, nennen Sie im Gespräch die zuletzt geänderten Schritte einzeln.
+
+[Mary4Beauty · Empfindliche und gereizte Haut: die Begriffe verstehen](https://mary4.beauty/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021) (Quellsprache de)
+
+Ein Zeitverlauf macht Ihre Beobachtung konkret, ohne die Ursache vorwegzunehmen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Auslöser und Zeitpunkt notieren
+
+- Gefühl und sichtbare Zeichen festhalten
+
+- Dauer und Wiederholung prüfen
+
+[International Forum for the Study of Itch · Sensitive skin position paper](https://doi.org/10.1111/jdv.16000) (Quellsprache en)
 
 [Mary4Beauty · Empfindliche und gereizte Haut: die Begriffe verstehen](https://mary4.beauty/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021) (Quellsprache de)
 

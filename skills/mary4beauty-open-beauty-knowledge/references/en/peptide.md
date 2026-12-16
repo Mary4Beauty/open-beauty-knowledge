@@ -2,7 +2,7 @@
 
 “Peptides” is a family name for short chains of amino acids. Any visible effect depends on the specific peptide, the formula and the outcome studied.
 
-peptide · en · 1.0.3
+peptide · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -23,6 +23,18 @@ The amino-acid sequence distinguishes one peptide from another. Chemical additio
 In a double-blind study by Robinson and colleagues, 93 white women aged 35 to 55 used two formulas for 12 weeks. They applied a moisturiser to one randomly assigned side of the face and the same base with 3 ppm pal-KTTKS to the other. The authors reported improvements in the appearance of fine lines and wrinkles with the peptide formula. The comparison applies to the formula and group studied. The research team worked for Procter & Gamble.
 
 [Robinson et al. · Palmitoyl pentapeptide in a split-face study](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Source language en)
+
+Results for one peptide or product do not apply to the entire class. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Identify the peptide
+
+- Find the formula studied
+
+- Check the measured outcome
+
+[Robinson et al. · Palmitoyl pentapeptide in a split-face study](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Source language en)
+
+[Hautwissen · Peptides in Skincare](https://mary4.beauty/en/blog/hautwissen-12/peptide-in-der-hautpflege-1068) (Source language en)
 
 <a id="application"></a>
 

@@ -2,7 +2,7 @@
 
 A degree documents education, a course certificate documents specific training, and a medical licence documents state authorisation. Ask what evidence is relevant to the procedure proposed.
 
-qualifikation · en · 1.0.3
+qualifikation · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,18 @@ The requirements for skincare and for a procedure reserved for a physician diffe
 [Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt](https://www.anerkennung-in-deutschland.de/html/de/10655.php) (Source language de)
 
 [Deutschland · § 5 NiSV](https://www.gesetze-im-internet.de/nisv/__5.html) (Source language de)
+
+Check issuer, scope and validity. An educational credential does not automatically establish a licence. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Education or training: which document?
+
+- Licence or required expertise: what scope?
+
+[Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt](https://www.anerkennung-in-deutschland.de/html/de/10655.php) (Source language de)
+
+[Deutschland · § 5 NiSV](https://www.gesetze-im-internet.de/nisv/__5.html) (Source language de)
+
+[About me | Maria Petrenko Beauty Studio – Expertise & Trust](https://mary4.beauty/en/about-us) (Source language en)
 
 <a id="example"></a>
 

@@ -2,7 +2,7 @@
 
 Guinot описывает Hydradermie Lift как косметический уход с электрической стимуляцией мышц. Для выводов о заметном и длительном изменении нужны данные по предлагаемой версии и подходящий срок оценки.
 
-hydradermie · ru · 1.0.3
+hydradermie · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -27,6 +27,18 @@ Guinot описывает сочетание подготовки, электр�
 [Guinot · Manufacturer description of Hydradermie Lift](https://backend.guinot.com/en_gb/face-treatments/instant-lift-treatment/salon-treatment/hydradermie-lift-treatment) (Язык источника en)
 
 [Kavanagh et al. · Randomized trial of a facial NMES device](https://pubmed.ncbi.nlm.nih.gov/23174048/) (Язык источника en)
+
+Название марки и описание аппарата не доказывают желаемый эффект. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Производитель: описание системы
+
+- Исследование: результат в заданных условиях
+
+[Guinot · Manufacturer description of Hydradermie Lift](https://backend.guinot.com/en_gb/face-treatments/instant-lift-treatment/salon-treatment/hydradermie-lift-treatment) (Язык источника en)
+
+[Kavanagh et al. · Randomized trial of a facial NMES device](https://pubmed.ncbi.nlm.nih.gov/23174048/) (Язык источника en)
+
+[Guinot Hydradermie Lift в Фелльбахе | Mary4Beauty](https://mary4.beauty/ru/appointment/30) (Язык источника ru)
 
 <a id="evidence"></a>
 

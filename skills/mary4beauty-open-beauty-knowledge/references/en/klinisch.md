@@ -2,7 +2,7 @@
 
 The phrase alone does not tell you what was observed. Check the product, participants, comparison, outcome and follow-up. In the EU, evidence for cosmetic claims must fit the specific claim.
 
-klinisch · en · 1.0.3
+klinisch · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -21,6 +21,18 @@ Write down the whole sentence. “Clinically tested” indicates that testing to
 ## Who took part and what was compared?
 
 Ask which finished formula was tested, how many people took part and what their skin was like. A tolerability test in a small group of healthy people cannot automatically answer a question about long-term, daily use on sensitive skin. For an effectiveness claim, find out whether the comparison was with no application, the same base or a different product.
+
+[CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
+
+[Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Source language en)
+
+The phrase “clinically tested” alone tells you little about benefit or test quality. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Which people and which formula?
+
+- What was compared and measured?
+
+- How long did testing last?
 
 [CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
 

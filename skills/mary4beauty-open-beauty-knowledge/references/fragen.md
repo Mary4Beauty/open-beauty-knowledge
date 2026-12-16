@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Fragen für die Kosmetikberatung: Arbeitsblatt zum Ausdrucken](de/fragen.md)
 - [Questions for a skincare consultation: printable worksheet](en/fragen.md)

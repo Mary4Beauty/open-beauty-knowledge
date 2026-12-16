@@ -2,7 +2,7 @@
 
 Glycerin ist ein Feuchthaltemittel. Eine glycerinhaltige Rezeptur kann den Wassergehalt der Hornschicht erhöhen. Eine Messung dieses Wassergehalts beantwortet eine andere Frage als die nach dem Wasserverlust über die Haut.
 
-glycerin · de · 1.0.3
+glycerin · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -25,6 +25,16 @@ Glycerin und Glycerol bezeichnen denselben Stoff. In Kosmetik übernimmt er häu
 Eine Feuchtigkeitsmessung mit dem Corneometer reagiert auf die elektrischen Eigenschaften der äußeren Hautschicht. Die Messung des transepidermalen Wasserverlusts, kurz TEWL, bezieht sich auf den Wasserfluss nach außen. Ein veränderter Wert in einer dieser Messungen bedeutet nicht automatisch eine gleichgerichtete Veränderung in der anderen.
 
 In einer Untersuchung mit Glycerin und Petrolatum wurden diese Aufgaben getrennt betrachtet. Die Ergebnisse unterstützen, dass verschiedene Rezepturbestandteile unterschiedliche Messgrößen beeinflussen können.
+
+[Lodén et al. · Glycerin cream and barrier properties](https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x) (Quellsprache en)
+
+[Combined effects of glycerol and petrolatum](https://pubmed.ncbi.nlm.nih.gov/31532576/) (Quellsprache en)
+
+Ein Messwert für Hautfeuchte beantwortet nicht automatisch die Frage nach dem Wasserverlust. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Feuchtemessung: Wasser im Hornschichtbereich
+
+- TEWL: Wasserverlust durch die Haut
 
 [Lodén et al. · Glycerin cream and barrier properties](https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x) (Quellsprache en)
 

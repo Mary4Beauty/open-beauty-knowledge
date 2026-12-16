@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/hals/" lang="de">Deutsch</a> <a href="../../en/hals/" lang="en" aria-current="true">English</a> <a href="../../ru/hals/" lang="ru">Русский</a></nav>
 <h1>Care for the face, neck and upper chest</h1>
 <p class="lead">Plan explicitly for the neck and upper chest. Check exposures such as collars, fragrance and sunlight by area, and confirm which areas and steps are included before an appointment.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -295,6 +347,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="routine"><h2>Check product use and sun protection</h2>
 <p>A face product you tolerate may feel different on another area. Check the directions and introduce a new product cautiously on intact skin. WHO recommends combining sun protection measures. Clothing and shade help, and uncovered areas such as the neck or upper chest may need sunscreen as well. If symptoms recur, note exposures outside your usual face routine, including fragrance and laundry products, for your discussion.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Face: products used daily. Neck: collar, fragrance or shaving. Upper chest: clothing and sun exposure" class="diagram diagram-checks"><ul aria-hidden="true"><li>Face: products used daily</li><li>Neck: collar, fragrance or shaving</li><li>Upper chest: clothing and sun exposure</li></ul></div><figcaption><p>Products, sun and friction affect these areas differently. Confirm which areas the visit includes.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer" hreflang="en">WHO · Protecting against skin cancer · Source language English</a> · <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products" hreflang="en">American Academy of Dermatology · How to test skin care products · Source language English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35710358/" hreflang="en">High-frequency ultrasound study of skin thickness at eight sites · Source language English</a> · <a href="https://mary4.beauty/en/gesichtsbehandlungen-klassische-behandlung" hreflang="en">Classic Facial in Fellbach | Mary4Beauty · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer" hreflang="en">WHO · Protecting against skin cancer · Source language English</a>
 <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products" hreflang="en">American Academy of Dermatology · How to test skin care products · Source language English</a>
@@ -317,7 +370,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

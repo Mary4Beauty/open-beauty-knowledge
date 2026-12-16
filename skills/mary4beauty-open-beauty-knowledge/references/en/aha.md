@@ -2,7 +2,7 @@
 
 Ask which acid formula is proposed for which purpose, how suitability will be assessed and what aftercare applies. The labels AHA and BHA alone cannot determine treatment depth or your individual response.
 
-aha · en · 1.0.3
+aha · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -37,6 +37,20 @@ Say if your skin currently stings, is inflamed or has recently been treated. Tel
 Having tolerated a milder cosmetic product in the past does not settle those questions for a different formulation.
 
 [FDA · Safety advisory on chemical peels](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision) (Source language en)
+
+[Hautwissen · AHA, BHA and PHA in skincare: key differences](https://mary4.beauty/en/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048) (Source language en)
+
+The letters AHA or BHA do not determine treatment depth or your response. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Which acid and formula?
+
+- What goal and skin condition?
+
+- What aftercare is planned?
+
+[FDA · Safety advisory on chemical peels](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision) (Source language en)
+
+[FDA · Alpha hydroxy acids](https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids) (Source language en)
 
 [Hautwissen · AHA, BHA and PHA in skincare: key differences](https://mary4.beauty/en/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048) (Source language en)
 

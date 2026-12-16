@@ -2,7 +2,7 @@
 
 Glass can substantially reduce UVB while still transmitting UVA, depending on the glazing. The pane, your position and the time you spend in direct sun all matter.
 
-fenster · en · 1.0.3
+fenster · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Duarte and colleagues compared the UVA and UVB transmission of different types of glass in an experiment. The tested panes blocked UVB in their setup, while measured UVA transmission varied. Smooth ordinary glass let through the most UVA among their samples. Results depend on the setup, the glass and the wavelengths measured. The brightness of a room gives little information about the UVA reaching your position.
 
 [Duarte et al. · Experimental UV transmission through different types of glass](https://pubmed.ncbi.nlm.nih.gov/19614895/) (Source language en)
+
+Actual exposure depends on the glazing, your position and time in direct light. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- UVB: greatly reduced by many types of glass
+
+- UVA: transmission depends on the glass
+
+[Duarte et al. · Experimental UV transmission through different types of glass](https://pubmed.ncbi.nlm.nih.gov/19614895/) (Source language en)
+
+[UVA and UVB transmission through windows in different vehicles](https://link.springer.com/article/10.1007/s00403-024-03771-x) (Source language en)
 
 <a id="vehicles"></a>
 

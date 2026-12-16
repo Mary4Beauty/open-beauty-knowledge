@@ -2,7 +2,7 @@
 
 Trennen Sie den Zeitraum der Behandlung, den Messzeitpunkt und die Zeit, in der ein Ergebnis nach dem Ende der Behandlung beobachtet wurde. „Nach sechs Monaten“ kann in verschiedenen Studien Verschiedenes meinen.
 
-dauer · de · 1.0.3
+dauer · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,20 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Schreiben Sie auf, wann die Ausgangslage gemessen wurde, wann die Anwendung oder Serie endete und wann die anschließende Messung stattfand. „Zwölf Wochen“ kann die Dauer eines Kurses oder den Abstand zur letzten Behandlung bezeichnen. Für eine Aussage zur Haltbarkeit eines Effekts brauchen Sie vor allem den Abstand zwischen der letzten Anwendung und der späteren Prüfung.
 
 [CONSORT 2025 · Outcomes, timing and participant flow](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
+
+Ein Ergebnis unmittelbar nach der Anwendung und ein späterer Befund sind nicht austauschbar. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ausgangsmessung
+
+- Letzter Behandlungstermin
+
+- Nachuntersuchung
+
+[CONSORT 2025 · Outcomes, timing and participant flow](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
+
+[Razi et al. · Imaging before, directly after and two weeks after hydradermabrasion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
+
+[Alam et al. · Needling course and scar follow-up](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Quellsprache en)
 
 <a id="example"></a>
 

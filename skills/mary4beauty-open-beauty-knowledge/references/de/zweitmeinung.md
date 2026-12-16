@@ -2,7 +2,7 @@
 
 Vergleichen Sie Begründungen für dasselbe Ziel. Wenn zwei Fachpersonen unterschiedliche Wege nennen, prüfen Sie, ob sie dieselbe Veränderung sehen, dasselbe Verfahren meinen und ähnliche Risiken berücksichtigen.
 
-zweitmeinung · de · 1.0.3
+zweitmeinung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -25,6 +25,20 @@ Zwei Empfehlungen können von verschiedenen Zielen ausgehen. Eine Person bewerte
 Beschreiben Sie dieselbe Beobachtung, Ihr Ziel, relevante frühere Verfahren und den Zeitrahmen. Bringen Sie, sofern nötig, dieselben Fotos oder Unterlagen auf einem geeigneten vertraulichen Weg mit. Bitten Sie um eine Einschätzung in eigenen Worten. Fragen Sie: „Was spricht dafür, was dagegen und nach welchem Befund würden Sie Ihre Empfehlung ändern?“
 
 [IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Quellsprache de)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Ein einheitlicher Ausgangspunkt macht unterschiedliche Empfehlungen besser vergleichbar. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Dieselbe Frage und Vorgeschichte vorlegen
+
+- Gründe für die Empfehlungen vergleichen
+
+- Unklarheiten festhalten
+
+[IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Quellsprache de)
+
+[Gesundheitsportal des Bundes · Information und Aufklärung](https://gesund.bund.de/recht-auf-information-und-aufklaerung) (Quellsprache de)
 
 [American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 

@@ -2,7 +2,7 @@
 
 Öffnen Sie den konkreten Link und suchen Sie die Stelle, die Ihre Frage beantwortet. Stimmen Verfahren, Produkt, Personengruppe, Ziel und Zeitpunkt nicht überein, schränken Sie die Aussage ein.
 
-quellen · de · 1.0.3
+quellen · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -47,6 +47,20 @@ Passen Messgröße oder Anwendung nur teilweise, nennen Sie den beobachteten Bef
 [Pavicic et al. · Topical hyaluronic acid formulas around the eyes](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Quellsprache en)
 
 [Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Quellsprache en)
+
+Eine passende Quelle muss den konkreten Satz stützen und nicht nur dasselbe Thema behandeln. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Behauptung präzisieren
+
+- Originalquelle und Messgröße prüfen
+
+- Aussage an belegte Grenzen anpassen
+
+[Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Quellsprache en)
+
+[Pavicic et al. · Topical hyaluronic acid formulas around the eyes](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Quellsprache en)
+
+[CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
 
 ## Weiterlesen
 

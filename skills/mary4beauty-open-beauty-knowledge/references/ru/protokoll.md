@@ -2,7 +2,7 @@
 
 Запишите, какое средство, когда и куда нанесли, что изменилось и что ещё происходило в это время. Для листа не нужны имя и общедоступные фотографии.
 
-protokoll · ru · 1.0.3
+protokoll · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -33,6 +33,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 | Другие средства или воздействия |  |
 | Когда прошло или вернулось |  |
 | Что я предпринял(а) |  |
+
+[American Academy of Dermatology · Skin reactions and new products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Язык источника en)
+
+[GDPR · Article 5, purpose limitation and data minimisation](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Язык источника en)
+
+Хронология важна для журнала, но сама по себе не доказывает причину. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Записать средство, участок и время
+
+- Описать начало, динамику и другие воздействия
+
+- При необходимости передать нужное конфиденциально
 
 [American Academy of Dermatology · Skin reactions and new products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Язык источника en)
 

@@ -2,7 +2,7 @@
 
 Bei Melasma wurden bestimmte getönte Formeln mit Eisenoxiden untersucht. Der Effekt auf die untersuchte Pigmentierung lässt sich aus einem Farbton oder einer LSF-Zahl allein nicht ablesen.
 
-licht · de · 1.0.3
+licht · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -31,6 +31,18 @@ Boukari und Kollegen untersuchten eine andere Frage. Sie verglichen über sechs 
 [Boukari et al. · Randomized comparison in melasma relapse prevention](https://pubmed.ncbi.nlm.nih.gov/25443629/) (Quellsprache en)
 
 [Boukari et al. · Conference abstract on the randomized comparison](https://onlinelibrary.wiley.com/doi/10.1111/pcmr.12292) (Quellsprache en)
+
+Studien bei Melasma untersuchten konkrete getönte Formeln. Die Farbe allein sagt nicht, wie ein Produkt wirkt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- LSF: Schutz vor UV-bedingtem Sonnenbrand
+
+- Getönte Formel: möglicher Einfluss sichtbaren Lichts
+
+[Castanedo-Cazares et al. · UV and visible-light photoprotection in melasma](https://pubmed.ncbi.nlm.nih.gov/24313385/) (Quellsprache en)
+
+[Boukari et al. · Randomized comparison in melasma relapse prevention](https://pubmed.ncbi.nlm.nih.gov/25443629/) (Quellsprache en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
 
 <a id="tint"></a>
 

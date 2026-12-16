@@ -2,7 +2,7 @@
 
 Compare what each layer is meant to do. If both products are there for moisturising and one tolerated product already meets that goal, try leaving out the other layer.
 
-schichten · en · 1.0.3
+schichten · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,16 @@ Some jobs can complement each other. One formula may focus on binding water and 
 When several products list a similar ingredient, you usually cannot calculate the combined amount from their ingredient lists. If several products exfoliate, pay attention to dryness or irritation. The AAD notes that using several products for signs of ageing at once can cause irritation.
 
 If your reason for keeping a layer is simply that it is thinner or thicker, first check its purpose. A layer can also get in the way if it rolls off as you spread the next product.
+
+[Mary4Beauty · Moisturiser and the skin barrier](https://mary4.beauty/en/blog/hautwissen-12/feuchtigkeitspflege-und-barriereschutz-1046) (Source language en)
+
+[American Academy of Dermatology · Using skincare products](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/maximize-anti-aging-products) (Source language en)
+
+If both layers do the same job, see whether one is enough. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Serum: what is its job?
+
+- Cream: what is its job?
 
 [Mary4Beauty · Moisturiser and the skin barrier](https://mary4.beauty/en/blog/hautwissen-12/feuchtigkeitspflege-und-barriereschutz-1046) (Source language en)
 

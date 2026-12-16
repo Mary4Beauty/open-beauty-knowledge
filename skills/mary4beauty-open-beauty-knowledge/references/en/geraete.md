@@ -2,7 +2,7 @@
 
 Pen, roller and stamp describe device formats or types of motion. Studies also need to be read with the exact tip, treatment site, number of sessions and outcomes in mind.
 
-geraete · en · 1.0.3
+geraete · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -31,6 +31,18 @@ Alam and colleagues studied a particular roller in three sessions in adults with
 ## What should two studies have in common?
 
 Check whether the groups both had, for example, depressed acne scars, whether they measured the same outcome and whether the follow-up periods were similar. A photograph after a course of treatment and a measurement shortly after one session answer different questions. Check whether the technique was mechanical only or also used radiofrequency. That distinction matters for risk as well.
+
+[FDA · Microneedling device types and safety](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
+
+[Alam et al. · Randomized study of a needling roller for acne scars](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Source language en)
+
+Study results apply first to the device and method that were tested. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Pen: moving cartridge head
+
+- Roller: rotating drum
+
+- Stamp: stamp-like contact
 
 [FDA · Microneedling device types and safety](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
 

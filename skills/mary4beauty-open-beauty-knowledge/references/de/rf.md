@@ -2,7 +2,7 @@
 
 RF-Microneedling gibt zusätzlich zur Nadelwirkung Radiofrequenzenergie ins Gewebe ab. Die US-FDA berichtet bei bestimmten RF-Anwendungen über potenziell schwere Komplikationen. Die Verfahren brauchen eine getrennte Bewertung.
 
-rf · de · 1.0.3
+rf · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -19,6 +19,16 @@ Beim mechanischen Verfahren erzeugen Nadeln punktförmige Verletzungen. Ein RF-G
 [FDA safety communication on RF microneedling, 15 October 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) (Quellsprache en)
 
 [Microneedling und RF-Microneedling verstehen | Mary4Beauty](https://mary4.beauty/blog/hautwissen-12/microneedling-und-rf-microneedling-994) (Quellsprache de)
+
+Die zusätzliche Energie ändert das Risikoprofil. Sicherheitsdaten müssen zum Gerätetyp passen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Mechanisch: feine Einstiche
+
+- RF: Einstiche plus Radiofrequenzenergie
+
+[FDA · Microneedling devices](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
+
+[FDA safety communication on RF microneedling, 15 October 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) (Quellsprache en)
 
 <a id="reported"></a>
 

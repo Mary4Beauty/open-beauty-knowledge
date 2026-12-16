@@ -2,7 +2,7 @@
 
 Compare services that serve the same goal. Write down what is included, which extras may cost more and the total price for the option you choose.
 
-kosten · en · 1.0.3
+kosten · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,6 +47,20 @@ Record the total, included steps, optional extras and payment date. Before addin
 [Deutschland · § 3 Preisangabenverordnung](https://www.gesetze-im-internet.de/pangv_2022/__3.html) (Source language de)
 
 [Facial Treatments: Price, Results and Marketing](https://mary4.beauty/en/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Source language en)
+
+Compare offers once scope and potential additional charges are clear. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Included steps and duration
+
+- Separately priced extras
+
+- Total price before agreeing
+
+[Deutschland · § 3 Preisangabenverordnung](https://www.gesetze-im-internet.de/pangv_2022/__3.html) (Source language de)
+
+[Facial Treatments: Price, Results and Marketing](https://mary4.beauty/en/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Source language en)
+
+[Treatments & Prices | Maria Petrenko Beauty Studio](https://mary4.beauty/en/preise) (Source language en)
 
 ## Read next
 

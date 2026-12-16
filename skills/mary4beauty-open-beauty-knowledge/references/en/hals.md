@@ -2,7 +2,7 @@
 
 Plan explicitly for the neck and upper chest. Check exposures such as collars, fragrance and sunlight by area, and confirm which areas and steps are included before an appointment.
 
-hals · en · 1.0.3
+hals · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -31,6 +31,22 @@ A face product you tolerate may feel different on another area. Check the direct
 [WHO · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
 [American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Source language en)
+
+Products, sun and friction affect these areas differently. Confirm which areas the visit includes. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Face: products used daily
+
+- Neck: collar, fragrance or shaving
+
+- Upper chest: clothing and sun exposure
+
+[WHO · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Source language en)
+
+[High-frequency ultrasound study of skin thickness at eight sites](https://pubmed.ncbi.nlm.nih.gov/35710358/) (Source language en)
+
+[Classic Facial in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-klassische-behandlung) (Source language en)
 
 <a id="visit"></a>
 

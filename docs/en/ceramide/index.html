@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/ceramide/" lang="de">Deutsch</a> <a href="../../en/ceramide/" lang="en" aria-current="true">English</a> <a href="../../ru/ceramide/" lang="ru">Русский</a></nav>
 <h1>Ceramides and lipids: what does “supports the skin barrier” mean?</h1>
 <p class="lead">Ceramides are part of the lipid mixture in the stratum corneum. In a skincare product they are part of a formula. A barrier claim is easier to assess when you know which formula was tested and what changed.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -292,6 +344,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="claim"><h2>Ask which result the claim refers to</h2>
 <p>“Supports the barrier” may refer to a measure of water loss, hydration of the outer layer or how the skin feels. Ask, “Did you measure lower water loss after use, or did the skin feel more comfortable?” Both observations can be useful. They answer different questions.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Identify the finished formula → Find what was measured → Read the result in context" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Identify the finished formula</li><li>Find what was measured</li><li>Read the result in context</li></ol></div><figcaption><p>An ingredient name alone cannot establish measurable improvement in the barrier.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://mary4.beauty/en/blog/hautwissen-12/ceramide-und-lipide-1067" hreflang="en">Hautwissen · Ceramides and Lipids in Skincare · Source language English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34921679/" hreflang="en">Danby et al. · Stratum corneum lipids and barrier function · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en/blog/hautwissen-12/ceramide-und-lipide-1067" hreflang="en">Hautwissen · Ceramides and Lipids in Skincare · Source language English</a>
 <a href="https://pubmed.ncbi.nlm.nih.gov/34921679/" hreflang="en">Danby et al. · Stratum corneum lipids and barrier function · Source language English</a>
@@ -321,7 +374,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

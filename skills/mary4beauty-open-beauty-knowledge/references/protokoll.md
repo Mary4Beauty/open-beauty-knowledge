@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Hautreaktion auf Pflege notieren: ein privates Protokoll zum Ausfüllen](de/protokoll.md)
 - [Recording a skincare reaction: a private log to fill in](en/protokoll.md)

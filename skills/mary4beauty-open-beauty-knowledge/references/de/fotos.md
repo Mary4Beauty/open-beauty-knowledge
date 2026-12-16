@@ -2,7 +2,7 @@
 
 Vergleichen Sie die gleiche Stelle bei ähnlichem Abstand, Winkel, Licht und Ausdruck. Prüfen Sie auch die zeitliche Zuordnung, Nachbearbeitung und ob die gezeigten Fälle ausgewählt wurden.
 
-fotos · de · 1.0.3
+fotos · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Vergleichen Sie zuerst die Position von Augen, Nasenspitze und Kinn im Bild. Ein
 [Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Quellsprache en)
 
 [JAMA Dermatology · Digital photography guidance](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862) (Quellsprache en)
+
+Vergleichbare Fotos halten die Aufnahmebedingungen möglichst konstant. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Abstand und Kamerawinkel
+
+- Licht und Bildbearbeitung
+
+- Zeitpunkt relativ zur Anwendung
+
+[Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Quellsprache en)
+
+[JAMA Dermatology · Digital photography guidance](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862) (Quellsprache en)
+
+[Alam et al. · Standardised photographs and blinded rating of acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
 
 <a id="lighting"></a>
 

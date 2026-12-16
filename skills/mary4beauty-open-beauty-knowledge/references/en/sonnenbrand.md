@@ -2,7 +2,7 @@
 
 Skin that is still hot, painful, swollen or blistered after sun exposure needs time and may need medical care. Postpone cosmetic treatment on the affected skin.
 
-sonnenbrand · en · 1.0.3
+sonnenbrand · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -23,6 +23,20 @@ After intense sun, skin may feel hot or sore. Redness can be less apparent on da
 ## What helps before a procedure is back on the table?
 
 Get out of direct sun and protect the area from further exposure. A cool shower or a cool damp compress can ease discomfort. Avoid putting ice directly on the burn, opening blisters or pulling away peeling skin. Postpone peels, mechanical rubbing and other irritating treatment on the affected area. Consider treatment again after the skin has healed and feels normal.
+
+[NHS · Sunburn and when to seek help](https://www.nhs.uk/conditions/sunburn/) (Source language en)
+
+[American Academy of Dermatology · Caring for sunburn](https://www.aad.org/public/everyday-care/injured-skin/burns/treat-sunburn) (Source language en)
+
+[American Academy of Dermatology · Chemical peel FAQs](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
+
+Skin condition determines the next step, regardless of the booking date. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Recognize signs of sunburn
+
+- Defer irritating cosmetic procedures
+
+- Seek help if symptoms are severe
 
 [NHS · Sunburn and when to seek help](https://www.nhs.uk/conditions/sunburn/) (Source language en)
 

@@ -2,7 +2,7 @@
 
 New, changing or persistently inflamed areas need assessment before cosmetic treatment. A skincare consultation can help with straightforward care questions when there are no such signs.
 
-grenzen · en · 1.0.3
+grenzen · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,22 @@ A new spot, one that changes, itches or bleeds, and deep painful inflammation or
 [American Academy of Dermatology · Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) (Source language en)
 
 [Gesundheitsportal des Bundes · Rosazea](https://gesund.bund.de/rosazea) (Source language de)
+
+These observations can make medical assessment more important than cosmetic planning. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- New or changing spot
+
+- Persistent or worsening inflammation
+
+- Rapid deterioration with significant symptoms
+
+[American Academy of Dermatology · Which changing spots to have examined](https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma) (Source language en)
+
+[American Academy of Dermatology · Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) (Source language en)
+
+[Gesundheitsportal des Bundes · Rosazea](https://gesund.bund.de/rosazea) (Source language de)
+
+[Kassenärztliche Bundesvereinigung · Dringende Hilfe und Notfälle](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php) (Source language de)
 
 <a id="notes"></a>
 

@@ -2,7 +2,7 @@
 
 Обсудите этапы, риски, альтернативы и последующий уход до начала. Если план изменился, обсудите его снова. Заранее договоритесь, как попросить паузу во время процедуры.
 
-einwilligung · ru · 1.0.3
+einwilligung · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -27,6 +27,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
 
 [Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630d.html) (Язык источника de)
+
+Прежнее согласие не заменяет обсуждения изменённого плана. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Понять запланированные этапы
+
+- Заново обсудить изменения
+
+- При необходимости сделать паузу или остановиться
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
+
+[Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630d.html) (Язык источника de)
+
+[Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630e.html) (Язык источника de)
 
 <a id="stop"></a>
 

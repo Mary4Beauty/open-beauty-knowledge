@@ -2,7 +2,7 @@
 
 Bei einer kosmetischen Ausreinigung geht es um ausgewählte Hautstellen. Fragen Sie vorab, welche Stellen behandelt werden, wie die Hygiene geregelt ist und wann der Schritt ausfällt.
 
-manuell · de · 1.0.3
+manuell · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Markieren Sie im Gespräch die Stelle, die Sie stört. Eine sichtbare Pore, ein 
 [Manuelle Gesichtsausreinigung in Fellbach | Mary4Beauty](https://mary4.beauty/gesichtsbehandlungen-manuelle-ausreinigung) (Quellsprache de)
 
 [American Academy of Dermatology · Dermatological acne extraction and skin injury risks](https://www.aad.org/public/diseases/acne/skin-care/popping) (Quellsprache en)
+
+Bei der manuellen Ausreinigung gehören Ziel, Hautzustand und Abbruchmöglichkeiten ins Vorgespräch. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Welche Stelle wird behandelt?
+
+- Wie wird die Haut vorbereitet?
+
+- Wann soll der Schritt ausfallen?
+
+[Manuelle Gesichtsausreinigung in Fellbach | Mary4Beauty](https://mary4.beauty/gesichtsbehandlungen-manuelle-ausreinigung) (Quellsprache de)
+
+[American Academy of Dermatology · Dermatological acne extraction and skin injury risks](https://www.aad.org/public/diseases/acne/skin-care/popping) (Quellsprache en)
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 
 <a id="limits"></a>
 

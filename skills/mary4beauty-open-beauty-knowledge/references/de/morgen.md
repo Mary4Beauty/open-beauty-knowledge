@@ -2,7 +2,7 @@
 
 Notieren Sie, bei welchem Auftragsschritt sich Krümel bilden. Beim sogenannten Pilling können Hautmerkmale, Rezeptur und Auftragstechnik zusammenspielen. Prüfen Sie zuerst eine optionale Schicht oder die Anwendung, ohne den Sonnenschutz zu verringern.
 
-morgen · de · 1.0.3
+morgen · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -33,6 +33,18 @@ Lua und Kollegen untersuchten 528 Frauen aus Guangzhou, die schon Pilling erlebt
 Lassen Sie an einem vergleichbaren Morgen ein optionales Serum weg oder ändern Sie die Verteilbewegung, wenn die Hinweise des Herstellers das zulassen. Beobachten Sie, ob der nächste Schritt besser funktioniert. Einen notwendigen Lichtschutzauftrag sollten Sie wegen Krümeln nicht dünner machen.
 
 Wenn der Schutzfilm sichtbar ungleichmäßig geworden ist, wählen Sie für den nächsten Versuch eine einfachere Kombination und beachten die Anwendungshinweise. Ein ruhiger Auftrag und eine andere verträgliche Rezeptur können praktikablere Lösungen sein als mehr Produkte übereinander.
+
+[Lua et al. · Understanding skincare product pilling](https://onlinelibrary.wiley.com/doi/full/10.1111/srt.13828) (Quellsprache en)
+
+[WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+
+Testen Sie einzeln, etwa Menge, Reihenfolge oder Verteilen des Make-ups. Das Abrollen allein misst keinen Sonnenschutz. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Betroffene Schicht feststellen
+
+- Einen Schritt ändern
+
+- Sonnenschutzfilm im Blick behalten
 
 [Lua et al. · Understanding skincare product pilling](https://onlinelibrary.wiley.com/doi/full/10.1111/srt.13828) (Quellsprache en)
 

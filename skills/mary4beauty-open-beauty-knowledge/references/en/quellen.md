@@ -2,7 +2,7 @@
 
 Open the exact link and find the part that answers your question. If the procedure, product, group, outcome or timing differs, narrow the claim to match the evidence.
 
-quellen · en · 1.0.3
+quellen · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,6 +47,20 @@ If the measurement or procedure only partly matches, name the observed finding a
 [Pavicic et al. · Topical hyaluronic acid formulas around the eyes](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Source language en)
 
 [Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Source language en)
+
+A source must support the specific sentence, beyond addressing the same topic. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- State the precise claim
+
+- Check original source and outcome
+
+- Rewrite within the evidence
+
+[Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Source language en)
+
+[Pavicic et al. · Topical hyaluronic acid formulas around the eyes](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Source language en)
+
+[CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
 
 ## Read next
 

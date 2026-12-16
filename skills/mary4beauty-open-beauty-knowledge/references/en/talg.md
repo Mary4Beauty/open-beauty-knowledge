@@ -2,7 +2,7 @@
 
 Shine describes how the surface reflects light. Tightness is what you feel. Oil at the surface, water in the outer skin layer and temporary irritation are separate aspects. A shiny area can therefore also feel tight.
 
-talg · en · 1.0.3
+talg · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 If your forehead shines and your cheeks feel tight after washing, you are observing two areas. Keep those notes distinct when discussing a routine for your face. If the same area shines and feels tight, record the appearance and the sensation separately.
 
 Sebum can contribute to surface shine. Recently applied products, sweat and lighting can also change the appearance. Shine alone cannot tell you how much water is in the outer layer of skin or how tight it feels.
+
+[gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
+
+[American Academy of Dermatology · Oily skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin) (Source language en)
+
+Shine and tightness can coexist. Track each observation separately. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Shine at the surface
+
+- Tightness after washing
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
 

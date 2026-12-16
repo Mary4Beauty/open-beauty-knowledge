@@ -2,7 +2,7 @@
 
 Skin type groups features you notice repeatedly. Current skin condition describes how the skin looks and feels at the moment. A simple diary distinguishes recurring observations from changes you notice in particular situations.
 
-hauttyp · en · 1.0.3
+hauttyp · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Separate “What do I notice often?” from “What is different today?”. The first might say, “My nose and forehead look shiny most afternoons, while my cheeks stay matte.” The second might say, “Today my cheeks feel rough after cycling in the wind.” Together those observations may prompt a discussion of combination skin, while the rough feeling still deserves its own question.
 
 Skincare terms can help you narrow down options. The AAD's guide distinguishes signs such as visible shine and dry areas. These categories cannot determine which product or treatment intensity you will tolerate.
+
+[Mary4Beauty · Skin type and skin condition: understanding the descriptions](https://mary4.beauty/en/blog/hautwissen-12/hauttyp-und-hautzustand-1023) (Source language en)
+
+[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
+
+Separate notes keep one day’s experience from defining a lasting skin type. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Over time: recurring features
+
+- Today: how the skin feels and what was happening
 
 [Mary4Beauty · Skin type and skin condition: understanding the descriptions](https://mary4.beauty/en/blog/hautwissen-12/hauttyp-und-hautzustand-1023) (Source language en)
 

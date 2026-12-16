@@ -2,7 +2,7 @@
 
 Cosmetic manual cleansing can target selected areas. Before the session, ask which areas are suitable, how hygiene is handled and when the practitioner would skip this step.
 
-manuell · en · 1.0.3
+manuell · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ Point out the area that bothers you during the consultation. A visible pore, a s
 [Manual Facial Cleansing in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-manuelle-ausreinigung) (Source language en)
 
 [American Academy of Dermatology · Dermatological acne extraction and skin injury risks](https://www.aad.org/public/diseases/acne/skin-care/popping) (Source language en)
+
+Discuss the goal, the skin’s condition and when to skip manual extraction before the visit. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Which area will be treated?
+
+- How will the skin be prepared?
+
+- When should the step be skipped?
+
+[Manual Facial Cleansing in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-manuelle-ausreinigung) (Source language en)
+
+[American Academy of Dermatology · Dermatological acne extraction and skin injury risks](https://www.aad.org/public/diseases/acne/skin-care/popping) (Source language en)
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 
 <a id="limits"></a>
 

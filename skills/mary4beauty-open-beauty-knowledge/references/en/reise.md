@@ -2,7 +2,7 @@
 
 Pack for the conditions at your destination and the jobs your usual routine needs to do. Bring a cleanser you tolerate, moisturiser if needed and suitable sun protection. Consider how heat, dry air or swimming will actually change your routine.
 
-reise · en · 1.0.3
+reise · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ Consider when you will be outdoors, whether you will be around water or exposed 
 Use clothing, a hat and shade alongside sunscreen. For activities around water, take a product labelled for those conditions and follow the directions about reapplying it.
 
 [CDC Yellow Book · Sun exposure in travelers](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/sun-exposure-in-travelers.html) (Source language en)
+
+Pack for the tasks and conditions of the trip so the routine remains practical. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Climate and planned activities
+
+- Familiar products you already tolerate
+
+- Suitable sun protection
+
+[CDC Yellow Book · Sun exposure in travelers](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/sun-exposure-in-travelers.html) (Source language en)
+
+[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
+
+[FDA · Shelf life and expiration dating](https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics) (Source language en)
 
 <a id="pack"></a>
 

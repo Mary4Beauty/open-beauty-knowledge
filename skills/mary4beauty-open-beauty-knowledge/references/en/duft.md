@@ -2,7 +2,7 @@
 
 “Parfum” can refer to a fragrance blend. Under EU rules, certain fragrance allergens also appear under their own names in the ingredients list.
 
-duft · en · 1.0.3
+duft · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -13,6 +13,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 ## What appears alongside “parfum”?
 
 “Parfum” and “aroma” can group fragrance or flavour compositions under one name. Names such as Limonene and Linalool can also appear separately on the ingredients list. Some of these substances occur naturally in plant-derived fragrance materials. If the list includes a citrus essential oil, continue reading the rest of the label, even if the front of the pack emphasises a plant-based formula.
+
+[Commission Regulation (EU) 2023/1545](https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf) (Source language en)
+
+[European Commission · Fragrance allergen labelling](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) (Source language en)
+
+EU labelling distinguishes the general term from fragrance allergens that require separate listing. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- “Parfum”: fragrance mixture
+
+- Individual name: separately listed fragrance allergen
 
 [Commission Regulation (EU) 2023/1545](https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf) (Source language en)
 

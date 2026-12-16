@@ -2,7 +2,7 @@
 
 „Trocken“ kann Schuppung, Rauheit oder Spannungsgefühl beschreiben. „Feuchtigkeitsarm“ lenkt den Blick auf Wasser. Die Begriffe geben noch keine Diagnose oder eindeutige Ursache vor. Entscheidend für die nächste Pflegefrage sind Ort, Dauer und Begleitsymptome.
 
-feuchte · de · 1.0.3
+feuchte · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,16 @@ Das Positionspapier von Augustin und Kollegen richtet sich an die medizinische V
 Beispiel A: Die Haut an beiden Wangen wirkt über mehrere Tage rau und schuppig, auch vor der Reinigung. Beispiel B: Das Gesicht glänzt nachmittags, die Haut fühlt sich aber kurz nach dem Waschen auf den Wangen straff an. Beide Personen könnten sagen: „Meine Haut fühlt sich trocken an.“ Die zweite Beschreibung enthält zusätzlich eine zeitlich und örtlich begrenzte Beobachtung.
 
 Befragen Sie in beiden Fällen die Routine. Hat sich das Reinigungsmittel geändert? Spielt trockene Heizungsluft eine Rolle? Hält das Gefühl nur kurz an oder stört es unabhängig vom Waschen? Die Antworten führen zu konkreteren Rückfragen, ohne einzelne Merkmale als sicheren Hinweis auf eine Ursache zu behandeln.
+
+[Augustin et al. · Position paper on xerosis cutis](https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906) (Quellsprache en)
+
+[gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
+
+„Trocken“ und „dehydriert“ können verschiedene Beobachtungen bezeichnen. Beschreiben Sie die Stelle und den Verlauf. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Rauigkeit oder Schuppen
+
+- Spannen bei sonst glänzender Haut
 
 [Augustin et al. · Position paper on xerosis cutis](https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906) (Quellsprache en)
 

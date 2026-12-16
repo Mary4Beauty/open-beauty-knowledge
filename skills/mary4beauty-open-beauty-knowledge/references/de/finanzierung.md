@@ -2,7 +2,7 @@
 
 Finanzierung, Sachleistungen und Verbindungen der Forschenden sind verschiedene Angaben. Lesen Sie, wer was beigetragen hat und welche Entscheidungen der Geld- oder Sachgeber beeinflussen konnte.
 
-finanzierung · de · 1.0.3
+finanzierung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -39,6 +39,18 @@ In der Haarreduktionsstudie von Barros und Kollegen ist ein leihweise bereitgest
 ## Was prüfe ich unabhängig von der Finanzierung?
 
 Prüfen Sie Registrierung, Vergleichsgruppe, Messzeitpunkte und wie viele Teilnehmende in der Auswertung blieben. Schauen Sie, ob unabhängige Gruppen bei ähnlichem Vorgehen einen vergleichbaren Befund beobachteten. Wenn die Rolle des Sponsors fehlt, können Sie den Befund beschreiben und diese Lücke nennen. Eine Vermutung über Einfluss ist kein Ersatz für die konkrete Angabe.
+
+[CONSORT 2025 · Funding and conflicts of interest](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
+
+[ICMJE · Disclosure of funding and relationships](https://icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html) (Quellsprache en)
+
+Die Rolle des Geldgebers hilft bei der Einordnung. Sie ersetzt die Prüfung der Studienmethode nicht. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Wer stellte Geld oder Material?
+
+- Welche Rolle hatte der Sponsor?
+
+- Wer wertete Daten aus und entschied über die Veröffentlichung?
 
 [CONSORT 2025 · Funding and conflicts of interest](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
 

@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [„Klinisch getestet“ auf Kosmetik: Welche Angaben fehlen auf dem Etikett?](de/klinisch.md)
 - [“Clinically tested” on cosmetics: what details are missing?](en/klinisch.md)

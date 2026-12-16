@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Begriffe aus Beratung und Pflege](de/glossar.md)
 - [Terms used in consultations and skincare](en/glossar.md)

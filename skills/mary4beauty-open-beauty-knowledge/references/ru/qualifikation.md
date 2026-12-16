@@ -2,7 +2,7 @@
 
 Диплом подтверждает образование, свидетельство о курсе — конкретное обучение, врачебная лицензия — допуск к профессии. Спросите, какой документ относится к предлагаемой процедуре.
 
-qualifikation · ru · 1.0.3
+qualifikation · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -27,6 +27,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt](https://www.anerkennung-in-deutschland.de/html/de/10655.php) (Язык источника de)
 
 [Deutschland · § 5 NiSV](https://www.gesetze-im-internet.de/nisv/__5.html) (Язык источника de)
+
+Проверьте, кто выдал документ, его область и срок. Диплом сам по себе не подтверждает профессиональный допуск. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Образование или курс: какой документ?
+
+- Допуск или требуемая подготовка: на что распространяется?
+
+[Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt](https://www.anerkennung-in-deutschland.de/html/de/10655.php) (Язык источника de)
+
+[Deutschland · § 5 NiSV](https://www.gesetze-im-internet.de/nisv/__5.html) (Язык источника de)
+
+[Обо мне | Косметолог Мария Петренко в Фелльбахе](https://mary4.beauty/ru/about-us) (Язык источника ru)
 
 <a id="example"></a>
 

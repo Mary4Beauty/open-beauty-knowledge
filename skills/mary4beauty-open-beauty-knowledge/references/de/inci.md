@@ -2,7 +2,7 @@
 
 Mit der Zutatenliste können Sie einen Stoffnamen finden und zwei Packungen grob vergleichen. Sie zeigt meist keine genauen Konzentrationen, kein vollständiges Herstellungsverfahren und keine gemessene Wirkung des fertigen Produkts. Beginnen Sie deshalb mit einer konkreten Frage.
 
-inci · de · 1.0.3
+inci · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -29,6 +29,16 @@ Nach Artikel 19 der EU-Kosmetikverordnung werden Inhaltsstoffe nach ihrem Gewich
 Wenn Niacinamide in zwei Listen unterschiedlich weit vorne steht, können Sie daraus keine konkrete Prozentdifferenz berechnen. Die Liste zeigt auch nicht, welche Stoffe während der Herstellung wie verarbeitet wurden.
 
 [EU Cosmetics Regulation 1223/2009 · Articles 19 and 33](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Quellsprache en)
+
+Eine INCI-Liste hilft beim Vergleichen, ersetzt aber keine Prüfung des fertigen Produkts. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Sichtbar: Stoffnamen und Reihenfolge nach Kennzeichnungsregeln
+
+- Offen: genaue Konzentration und Wirkung der Formel
+
+[EU Cosmetics Regulation 1223/2009 · Articles 19 and 33](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Quellsprache en)
+
+[European Commission · Glossary of cosmetic ingredients](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en) (Quellsprache en)
 
 <a id="claims"></a>
 

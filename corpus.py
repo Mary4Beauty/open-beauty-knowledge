@@ -95,15 +95,28 @@ def validate_table(table, label):
 
 
 def validate_figure(figure, label, sources):
-    keys(figure, label, ("asset", "width", "height", "alt", "caption", "citations"))
-    for name in ("asset", "alt", "caption"):
+    common = ("alt", "caption", "citations")
+    is_image = "asset" in figure
+    fields = ("asset", "width", "height") if is_image else ("layout", "nodes")
+    keys(figure, label, (*common, *fields))
+    for name in ("alt", "caption"):
         text(figure[name], f"{label}/{name}")
-    require(re.fullmatch(r"[a-z0-9][a-z0-9-]*\.webp", figure["asset"]), f"{label}: expected a WebP filename")
-    size = tuple(figure[axis] for axis in ("width", "height"))
-    require(all(type(value) is int and value > 0 for value in size), f"{label}: invalid dimensions")
     cited = id_list(figure["citations"], f"{label}/citations")
     require(cited and cited <= sources, f"{label}: expected known figure sources")
-    return figure["asset"], size, cited, number_counts((figure["alt"], figure["caption"]))
+    values = [figure["alt"], figure["caption"]]
+    if is_image:
+        text(figure["asset"], f"{label}/asset")
+        require(re.fullmatch(r"[a-z0-9][a-z0-9-]*\.webp", figure["asset"]), f"{label}: expected a WebP filename")
+        size = tuple(figure[axis] for axis in ("width", "height"))
+        require(all(type(value) is int and value > 0 for value in size), f"{label}: invalid dimensions")
+        return figure["asset"], size, cited, number_counts(values)
+    layout, nodes = figure["layout"], figure["nodes"]
+    require(layout in ("sequence", "compare", "checks"), f"{label}: unknown diagram layout")
+    require(isinstance(nodes, list) and 2 <= len(nodes) <= 4, f"{label}: expected 2–4 nodes")
+    for node in nodes:
+        text(node, f"{label}/nodes")
+    require(len(set(nodes)) == len(nodes), f"{label}: duplicated node text")
+    return layout, len(nodes), cited, number_counts([*values, *nodes])
 
 
 def validate_locale(content, label, sections, base, sources, minimum_sections, fingerprints):
@@ -144,7 +157,7 @@ def validate_locale(content, label, sections, base, sources, minimum_sections, f
         if "figure" in section:
             properties = validate_figure(section["figure"], figure_label, sources)
             base_properties = validate_figure(base_section["figure"], figure_label, sources)
-            require(properties == base_properties, f"{figure_label}: asset, dimensions or source parity")
+            require(properties == base_properties, f"{figure_label}: figure structure or source parity")
         cited = id_list(section["citations"], f"{label}/{expected}/citations")
         require(cited <= sources, f"{label}/{expected}: unknown source ID")
         require(cited == set(base_section["citations"]), f"{label}/{expected}: source parity")

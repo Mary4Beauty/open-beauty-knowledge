@@ -2,7 +2,7 @@
 
 При RF-микронидлинге к действию игл добавляется радиочастотная энергия в тканях. FDA США сообщает о потенциально серьёзных осложнениях при некоторых вариантах применения. Эти процедуры требуют отдельной оценки.
 
-rf · ru · 1.0.3
+rf · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -19,6 +19,16 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [FDA safety communication on RF microneedling, 15 October 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) (Язык источника en)
 
 [Микронидлинг и RF-микронидлинг: в чём разница | Mary4Beauty](https://mary4.beauty/ru/blog/hautwissen-12/microneedling-und-rf-microneedling-994) (Язык источника ru)
+
+Дополнительная энергия меняет риски. Данные безопасности должны относиться к типу устройства. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Механический метод: мелкие проколы
+
+- RF: проколы и радиочастотная энергия
+
+[FDA · Microneedling devices](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Язык источника en)
+
+[FDA safety communication on RF microneedling, 15 October 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) (Язык источника en)
 
 <a id="reported"></a>
 

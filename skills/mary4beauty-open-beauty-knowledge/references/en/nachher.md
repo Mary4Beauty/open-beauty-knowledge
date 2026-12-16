@@ -2,7 +2,7 @@
 
 Aftercare depends on what was actually done. Before leaving, check the area treated, the steps used, how to start skincare and whom to contact about symptoms. If you only had a consultation, keep a record of the next steps you agreed on.
 
-nachher · en · 1.0.3
+nachher · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -19,6 +19,20 @@ After microneedling the instructions depend on the area treated, the procedure a
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Source language en)
+
+Aftercare depends on what actually happened at the appointment. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Record the steps performed
+
+- Get matching aftercare
+
+- Check warning signs and whom to contact
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+[Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Source language en)
+
+[American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Source language en)
 
 <a id="instruction"></a>
 

@@ -143,15 +143,35 @@ def markdown_table(table):
                       row(["---"] * len(table["headers"])), *(row(cells) for cells in table["rows"])])
 
 
+def figure_credit(figure, locale):
+    image_credit, references = FIGURE_LABELS[locale]
+    diagram_credit = {
+        "de": "Schaubild der Mary4Beauty-Redaktion",
+        "en": "Diagram by the Mary4Beauty editorial team",
+        "ru": "Схема редакции Mary4Beauty",
+    }
+    return image_credit if "asset" in figure else diagram_credit[locale], references
+
+
 def html_figure(figure, sources, locale, embedded):
-    file = figure["asset"]
-    src = embedded[file] if embedded is not None else f"../../illustrations/{file}"
-    credit, references = FIGURE_LABELS[locale]
+    alt = e(figure["alt"])
+    if "asset" in figure:
+        file = figure["asset"]
+        src = embedded[file] if embedded is not None else f"../../illustrations/{file}"
+        visual = f'<img src="{e(src)}" width="{figure["width"]}" height="{figure["height"]}" alt="{alt}">'
+    else:
+        layout = figure["layout"]
+        items = "".join(f"<li>{e(node)}</li>" for node in figure["nodes"])
+        tag = "ol" if layout == "sequence" else "ul"
+        visual = (
+            f'<div role="img" aria-label="{alt}" class="diagram diagram-{layout}">'
+            f'<{tag} aria-hidden="true">{items}</{tag}></div>'
+        )
+    credit, references = figure_credit(figure, locale)
     citations = " · ".join(source_link(sources[key], locale) for key in figure["citations"])
     return (
         '<figure class="knowledge-figure">'
-        f'<img src="{e(src)}" width="{figure["width"]}" height="{figure["height"]}" alt="{e(figure["alt"])}">'
-        f'<figcaption><p>{e(figure["caption"])}</p>'
+        f'{visual}<figcaption><p>{e(figure["caption"])}</p>'
         f'<p class="figure-credit">{e(credit)}. {e(references)}. {citations}</p></figcaption>'
         '</figure>'
     )
@@ -216,6 +236,7 @@ def section_search_text(section):
     yield from section["paragraphs"]
     if figure := section.get("figure"):
         yield figure["caption"]
+        yield from figure.get("nodes", ())
     if table := section.get("table"):
         yield table["caption"]
         yield from table["headers"]
@@ -426,8 +447,9 @@ def markdown(entry, entries, locale, version):
               for sid in section["citations"]),
         ])
         if figure := section.get("figure"):
-            credit, references = FIGURE_LABELS[locale]
+            credit, references = figure_credit(figure, locale)
             output.append(f'{figure["caption"]} {credit}. {references}.')
+            output.extend(f"- {node}" for node in figure.get("nodes", ()))
             for key in figure["citations"]:
                 source = data["sources"][key]
                 output.append(f'[{source["label"]}]({source["url"]}) ({labels["source-language"]} {source["language"]})')

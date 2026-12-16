@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/start/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/start/" lang="en">English</a> <a href="../../ru/start/" lang="ru">Русский</a></nav>
 <h1>Der erste Kosmetiktermin beginnt mit Ihrer Beobachtung</h1>
 <p class="lead">Beschreiben Sie, was Ihnen an Ihrer Haut auffällt, seit wann und in welcher Situation. Wenn Sie daraus ein konkretes Ziel ableiten, können Sie gemeinsam klären, ob eine Beratung ausreicht oder ob Sie eine Behandlung besprechen möchten.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.3</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="Abschnitte">
 <strong>Abschnitte</strong><ul>
@@ -302,6 +354,7 @@ article tr { break-inside: avoid; }
 <p>Welche spürbaren oder sichtbaren Reaktionen sind möglich, und was sollte ich bei der Terminwahl bedenken?</p>
 <p>Welche Hinweise gelten danach für mich, und an wen kann ich mich bei Beschwerden wenden?</p>
 <p>Die Fragen greifen ein Prinzip der American Academy of Dermatology auf: Klären Sie vor einer Entscheidung Nutzen, Risiken und Erwartungen. Die AAD richtet sich an Menschen, die kosmetische Behandlungen im dermatologischen Kontext erwägen. Hier dient sie als Orientierung für das Gespräch.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Beobachtung notieren → Ziel benennen → Beratung oder Behandlung besprechen" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Beobachtung notieren</li><li>Ziel benennen</li><li>Beratung oder Behandlung besprechen</li></ol></div><figcaption><p>Eine konkrete Beobachtung und ein überprüfbares Ziel geben dem Erstgespräch eine Richtung.</p><p class="figure-credit">Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung. <a href="https://www.aad.org/public/cosmetic/safety/ask-questions" hreflang="en">American Academy of Dermatology · Fragen vor einer kosmetischen Behandlung · Quellsprache English</a> · <a href="https://mary4.beauty/about-us" hreflang="de">Über uns | Kosmetikstudio Maria Petrenko – Expertise &amp; Vertrauen · Quellsprache Deutsch</a></p></figcaption></figure>
 <aside aria-label="Quellen">
 <a href="https://www.aad.org/public/cosmetic/safety/ask-questions" hreflang="en">American Academy of Dermatology · Fragen vor einer kosmetischen Behandlung · Quellsprache English</a>
 </aside>
@@ -324,7 +377,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Inhalt</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.3</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.1.0</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

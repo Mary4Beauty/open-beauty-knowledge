@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Zwei Kosmetikangebote vergleichen: Leistungsumfang und Gesamtpreis](de/kosten.md)
 - [Comparing two cosmetic services: what is included and what will I pay?](en/kosten.md)

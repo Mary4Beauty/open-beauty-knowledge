@@ -2,7 +2,7 @@
 
 Сравнивайте обоснования одной и той же цели. Если два специалиста предлагают разные варианты, проверьте, одинаково ли они описывают изменение, процедуру и значимые риски.
 
-zweitmeinung · ru · 1.0.3
+zweitmeinung · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -25,6 +25,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Опишите одно и то же наблюдение, цель, важные прошлые процедуры и сроки. Если нужны снимки или документы, передайте одинаковый комплект подходящим конфиденциальным способом. Попросите дать самостоятельную оценку. Например: «Что говорит за и против этого варианта и при каком наблюдении вы изменили бы рекомендацию?»
 
 [IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Язык источника de)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
+
+Единые исходные сведения помогают сопоставить разные рекомендации. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Дать один и тот же вопрос и анамнез
+
+- Сопоставить основания рекомендаций
+
+- Записать, что осталось неясным
+
+[IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Язык источника de)
+
+[Gesundheitsportal des Bundes · Information und Aufklärung](https://gesund.bund.de/recht-auf-information-und-aufklaerung) (Язык источника de)
 
 [American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
 

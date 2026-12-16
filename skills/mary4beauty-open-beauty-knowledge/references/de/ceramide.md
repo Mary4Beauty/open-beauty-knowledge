@@ -2,7 +2,7 @@
 
 Ceramide gehören zu den Lipiden der Hornschicht. In einem Pflegeprodukt sind sie Teil einer Rezeptur. Ein Versprechen zur Barriere lässt sich besser einordnen, wenn bekannt ist, welche Formel getestet wurde und welcher Messwert sich verändert hat.
 
-ceramide · de · 1.0.3
+ceramide · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -21,6 +21,18 @@ Die äußerste Hautschicht enthält Hornzellen und Lipide in den Zwischenräumen
 ## Fragen Sie nach dem gemeinten Ergebnis
 
 „Unterstützt die Barriere“ kann sich auf einen Messwert für Wasserverlust, auf Feuchtigkeit der Hornschicht oder auf das Hautgefühl beziehen. Formulieren Sie die Frage genauer: „Wurde nach der Anwendung weniger Wasserverlust gemessen oder hat sich die Haut einfach angenehmer angefühlt?“ Beide Beobachtungen können nützlich sein. Sie beantworten aber verschiedene Fragen.
+
+[Hautwissen · Ceramide und Lipide in der Hautpflege](https://mary4.beauty/blog/hautwissen-12/ceramide-und-lipide-1067) (Quellsprache de)
+
+[Danby et al. · Stratum corneum lipids and barrier function](https://pubmed.ncbi.nlm.nih.gov/34921679/) (Quellsprache en)
+
+Der Inhaltsstoffname allein belegt keine messbare Verbesserung der Barriere. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Fertige Formel identifizieren
+
+- Messgröße finden
+
+- Ergebnis im Studienkontext lesen
 
 [Hautwissen · Ceramide und Lipide in der Hautpflege](https://mary4.beauty/blog/hautwissen-12/ceramide-und-lipide-1067) (Quellsprache de)
 

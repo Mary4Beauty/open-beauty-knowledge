@@ -2,7 +2,7 @@
 
 It depends on the procedure and the skin. Ask about the treated area and what to do if redness, peeling or broken skin remains when you planned to wear make-up.
 
-makeup · en · 1.0.3
+makeup · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,22 @@ The American Academy of Dermatology gives a 24-hour wait before make-up after mi
 [Chelsea and Westminster Hospital NHS · Microneedling of scars and makeup](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Source language en)
 
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+When to resume makeup depends on the procedure and skin condition. There is no single waiting period. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Which steps were performed?
+
+- What reactions are still visible?
+
+- What does the individual aftercare say?
+
+[American Academy of Dermatology · Microneedling recovery and makeup](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Source language en)
+
+[Chelsea and Westminster Hospital NHS · Microneedling of scars and makeup](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Source language en)
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+[American Academy of Dermatology · Makeup after peels of different depths](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
 
 <a id="first"></a>
 

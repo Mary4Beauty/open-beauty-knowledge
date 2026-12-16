@@ -2,7 +2,7 @@
 
 Класс фильтров описывает вещества в составе. При выборе нужны сведения о защите от UVA и UVB, переносимости готовой формулы и возможности равномерно распределить средство.
 
-filter · ru · 1.0.3
+filter · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -45,6 +45,16 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 [Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость](https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Язык источника ru)
+
+Тип фильтра сам по себе не показывает защиту готовой формулы от UVA и UVB. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Тип фильтра: какие вещества в составе
+
+- Готовое средство: маркировка и удобство
+
+[Cole et al. · Optical measurements of zinc oxide and titanium dioxide](https://onlinelibrary.wiley.com/doi/10.1111/phpp.12214) (Язык источника en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 ## Читайте также
 

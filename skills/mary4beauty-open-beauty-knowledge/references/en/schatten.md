@@ -2,7 +2,7 @@
 
 Shade cuts direct sunlight, clothing covers skin and a broad brim shades the face, ears and neck. Sunscreen complements protection on areas that stay exposed.
 
-schatten · en · 1.0.3
+schatten · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,6 +47,18 @@ Check the local UV index and when UV levels are expected to peak. Arrange breaks
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
 [Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme](https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/) (Source language de)
+
+Combine measures to suit the setting and activity. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Shade reduces direct radiation
+
+- Clothing and hat cover skin
+
+- Sunscreen complements protection on exposed areas
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+[Gambichler et al. · Wetness and textile ultraviolet protection factor](https://pubmed.ncbi.nlm.nih.gov/11982919/) (Source language en)
 
 ## Read next
 

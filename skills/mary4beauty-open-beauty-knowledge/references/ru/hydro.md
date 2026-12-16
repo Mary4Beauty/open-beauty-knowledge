@@ -2,7 +2,7 @@
 
 Гидродермабразия — группа методик. Aquafacial может обозначать конкретную услугу. HydraFacial — система определённого производителя. Для сравнения выясните, как именно проходит сеанс.
 
-hydro · ru · 1.0.3
+hydro · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Hydrafacial · Manufacturer description of the system](https://www.hydrafacial.com/pages/frequently-asked-questions) (Язык источника en)
 
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+В исследовании проверяйте конкретную систему и те этапы, которые изучались. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Гидродермабразия: название метода
+
+- HydraFacial: торговое название
+
+- Aquafacial: название услуги студии
+
+[Hydrafacial · Manufacturer description of the system](https://www.hydrafacial.com/pages/frequently-asked-questions) (Язык источника en)
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+[Razi et al. · Optical imaging after hydradermabrasion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
 
 <a id="publication"></a>
 

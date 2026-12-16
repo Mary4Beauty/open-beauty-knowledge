@@ -2,7 +2,7 @@
 
 Match discomfort to the actual contact point and note when it starts and settles. Have the fit of your glasses checked and preserve any required seal on protective masks.
 
-brille · en · 1.0.3
+brille · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -31,6 +31,16 @@ In a small randomized study, 21 women wore face masks daily for one week. The re
 For repeated pressure from a glasses arm, ask an optical professional to check the frame fit and contact surfaces. Clean the frame according to its maker’s instructions. If respiratory protection is required, discuss discomfort and suitable model or size options with whoever manages it. Keep the required seal in place. After a cosmetic visit, show the studio exactly where your mask or glasses rest when you ask about aftercare.
 
 [American Academy of Dermatology · Skin problems from face masks](https://www.aad.org/public/everyday-care/skin-care-secrets/face/prevent-face-mask-skin-problems) (Source language en)
+
+A mark at a contact point identifies the location. It does not establish the cause. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Glasses: have the contact points and fit checked
+
+- Protective mask: report discomfort and preserve the required seal
+
+[American Academy of Dermatology · Skin problems from face masks](https://www.aad.org/public/everyday-care/skin-care-secrets/face/prevent-face-mask-skin-problems) (Source language en)
+
+[Randomized split-face study · Face masks and skin barrier](https://pubmed.ncbi.nlm.nih.gov/36428277/) (Source language en)
 
 <a id="limits"></a>
 

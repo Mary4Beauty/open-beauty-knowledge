@@ -2,7 +2,7 @@
 
 A single appointment can help you assess tolerability and how the provider works. A package needs a reasoned goal, a point to review progress and clear terms for changes.
 
-paket · en · 1.0.3
+paket · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -37,6 +37,20 @@ Compare the total cost, number and contents of sessions, expiry date, rescheduli
 [Treatments & Prices | Maria Petrenko Beauty Studio](https://mary4.beauty/en/preise) (Source language en)
 
 [Facial Treatments: Price, Results and Marketing](https://mary4.beauty/en/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Source language en)
+
+A package price does not establish whether further sessions serve your goal. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- What is the goal of another visit?
+
+- What does the package cover?
+
+- When will the plan be reviewed?
+
+[Treatments & Prices | Maria Petrenko Beauty Studio](https://mary4.beauty/en/preise) (Source language en)
+
+[Facial Treatments: Price, Results and Marketing](https://mary4.beauty/en/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Source language en)
+
+[Alam et al. · Microneedling study with a series of sessions](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
 
 <a id="review"></a>
 

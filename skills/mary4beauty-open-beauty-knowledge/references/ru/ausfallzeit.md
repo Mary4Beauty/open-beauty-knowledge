@@ -2,7 +2,7 @@
 
 Период восстановления может обозначать время видимых реакций, паузу в отдельных занятиях или срок заживления. Спросите, какой интервал имеется в виду для конкретного этапа.
 
-ausfallzeit · ru · 1.0.3
+ausfallzeit · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -13,6 +13,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 ## Какой срок вы хотите узнать?
 
 Кожа уже может ощущаться обычно на видеозвонке, хотя по памятке нужно ещё подождать с макияжем, купанием или ярким солнцем. Отдельно спросите о видимом покраснении, привычных занятиях и заживлении. Срок, через который в исследовании оценивали внешний результат, тоже отдельный показатель. По нему нельзя определить личный период ограничений.
+
+[American Academy of Dermatology · Recovery after chemical peels](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Язык источника en)
+
+[American Academy of Dermatology · Recovery and aftercare after microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Язык источника en)
+
+Сроки могут отличаться. Уточните, что именно подразумевают под восстановлением. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Видимые признаки
+
+- Ощущения и обычные занятия
+
+- Последующий уход и ограничения
 
 [American Academy of Dermatology · Recovery after chemical peels](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Язык источника en)
 

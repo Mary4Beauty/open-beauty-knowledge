@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Enzympeeling oder mechanisches Peeling: Wirkprinzip und Verträglichkeit](de/enzym.md)
 - [Enzyme and mechanical exfoliation: how they work and what affects tolerance](en/enzym.md)

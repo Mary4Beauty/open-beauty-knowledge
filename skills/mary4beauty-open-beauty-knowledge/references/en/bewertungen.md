@@ -2,7 +2,7 @@
 
 A review can describe a visit. It cannot establish how common an outcome is, verify a qualification or measure risk. Use specific observations to prepare questions for a consultation.
 
-bewertungen · en · 1.0.3
+bewertungen · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 “The practitioner explained which peel step we would skip” gives a concrete observation. “Wonderful results” tells you little about what was done, when something changed or what the person noticed. Tie an account to the service, date, place and part of the visit you care about.
 
 [American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+Individual reviews can suggest questions. They cannot reliably estimate effectiveness. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Useful: descriptions of communication and service
+
+- Unknown: effectiveness, frequency and whether it applies to you
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+[Your Europe · Consumer reviews and unfair commercial practices](https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-commercial-practices/index_en.htm) (Source language en)
+
+[Deutschland · § 5b UWG, wesentliche Informationen zu Verbraucherbewertungen](https://www.gesetze-im-internet.de/uwg_2004/__5b.html) (Source language de)
 
 <a id="selection"></a>
 

@@ -2,7 +2,7 @@
 
 Ein privat gekauftes Gerät sagt wenig über die erwartete Wirkung aus. Professionelle Studien setzen eine festgelegte Anwendung, Auswahl der Teilnehmenden, Hygiene und Nachbeobachtung voraus.
 
-heim · de · 1.0.3
+heim · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -23,6 +23,18 @@ Ein Produktfoto oder ein Versprechen zu Kollagen verrät nicht, welche Hautschic
 ## Wie entsteht das Risiko beim Heimgebrauch?
 
 Eindringende Nadeln verletzen die Schutzbarriere. Reizung, Pigmentveränderungen und Infektionen sind mögliche Folgen. Eine vertraut klingende Anweisung zum Reinigen zeigt nicht, dass die Hygieneanforderungen eines professionellen Eingriffs erfüllt sind. Teilen Sie Nadeln oder Rollen nicht mit anderen und versuchen Sie nicht, tiefere Wirkungen aus einem klinischen Protokoll nachzumachen. Bei laufender Entzündung oder unklaren Veränderungen sollte zuerst geklärt werden, was die Haut braucht.
+
+[FDA · Microneedling devices, benefits and risks](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+[American Academy of Dermatology · Microneedling and home-use limitations](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
+
+Eine Studie mit einem professionellen Gerät ist keine Anleitung für die Heimanwendung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ist das Produkt für Heimgebrauch vorgesehen?
+
+- Welche Risiken bestehen bei Hautverletzung?
+
+- Welche professionelle Alternative gibt es?
 
 [FDA · Microneedling devices, benefits and risks](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 

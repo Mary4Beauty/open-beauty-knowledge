@@ -2,7 +2,7 @@
 
 Hydradermabrasion beschreibt eine Verfahrensfamilie. Aquafacial kann ein konkretes Pflegeangebot bezeichnen. Hinter HydraFacial steht ein benanntes Herstellersystem. Für den Vergleich brauchen Sie den tatsächlichen Ablauf.
 
-hydro · de · 1.0.3
+hydro · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Hydradermabrasion bezeichnet in der Literatur Varianten einer feuchten apparativ
 [Hydrafacial · Manufacturer description of the system](https://www.hydrafacial.com/pages/frequently-asked-questions) (Quellsprache en)
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+Prüfen Sie beim Lesen einer Studie, welches System und welche Schritte untersucht wurden. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Hydradermabrasion: Methodenbezeichnung
+
+- HydraFacial: Markenname
+
+- Aquafacial: Leistungsname im Studio
+
+[Hydrafacial · Manufacturer description of the system](https://www.hydrafacial.com/pages/frequently-asked-questions) (Quellsprache en)
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+[Razi et al. · Optical imaging after hydradermabrasion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Quellsprache en)
 
 <a id="publication"></a>
 

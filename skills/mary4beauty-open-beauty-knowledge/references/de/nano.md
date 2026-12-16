@@ -2,7 +2,7 @@
 
 „Nano“ in einem Angebotsnamen sagt noch nicht, wie ein Aufsatz mit der Haut in Kontakt kommt. Fragen Sie nach dem Aufsatz, dem beabsichtigten Effekt und dem Produkt, das verwendet wird.
 
-nano · de · 1.0.3
+nano · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,20 @@ Ein oberflächlich arbeitender Aufsatz berührt die äußere Haut auf eine ander
 [FDA · Microneedling devices and superficial cosmetic products](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 [Microneedling oder Nanoneedling: Vergleich | Mary4Beauty](https://mary4.beauty/blog/beauty-blog-3/microneedling-vs-nanoneedling-welche-intensitaet-160) (Quellsprache de)
+
+Begriffe wie Nano oder Needling ersetzen keine Beschreibung der Kontaktfläche. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Kontaktfläche genau benennen
+
+- Nach Eindringen in die Haut fragen
+
+- Evidenz für diesen Kopf suchen
+
+[FDA · Microneedling devices and superficial cosmetic products](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+[Microneedling oder Nanoneedling: Vergleich | Mary4Beauty](https://mary4.beauty/blog/beauty-blog-3/microneedling-vs-nanoneedling-welche-intensitaet-160) (Quellsprache de)
+
+[Nanoneedling in Fellbach buchen | Mary4Beauty](https://mary4.beauty/appointment/25) (Quellsprache de)
 
 <a id="evidence"></a>
 

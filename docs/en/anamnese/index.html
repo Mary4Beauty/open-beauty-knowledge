@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/anamnese/" lang="de">Deutsch</a> <a href="../../en/anamnese/" lang="en" aria-current="true">English</a> <a href="../../ru/anamnese/" lang="ru">Русский</a></nav>
 <h1>Health questions before a facial: which details should stay private?</h1>
 <p class="lead">Use public messages for general appointment questions. Discuss symptoms, medications, intolerances and identifiable photos through an agreed confidential channel.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -299,6 +351,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="purpose"><h2>What questions help with data handling?</h2>
 <p>Ask why the information is needed, who can access it and how it is stored or deleted. Under the GDPR, personal data should be limited to what is necessary for the purpose. Health data are a specially protected category. For photos or documents, ask about the specific purpose instead of assuming a general agreement covers it. Taking a photo to document progress and publishing it are different uses.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="General question: no identifying health details. Personal history: private channel" class="diagram diagram-compare"><ul aria-hidden="true"><li>General question: no identifying health details</li><li>Personal history: private channel</li></ul></div><figcaption><p>Share only the information needed for the specific consultation.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/" hreflang="en">EU General Data Protection Regulation · Articles 5 and 9 · Source language English</a> · <a href="https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en" hreflang="en">European Data Protection Board · Legal bases and special categories · Source language English</a> · <a href="https://www.aad.org/public/cosmetic/safety/ask-questions" hreflang="en">American Academy of Dermatology · Consultation and safety questions · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/" hreflang="en">EU General Data Protection Regulation · Articles 5 and 9 · Source language English</a>
 <a href="https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en" hreflang="en">European Data Protection Board · Legal bases and special categories · Source language English</a>
@@ -323,7 +376,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

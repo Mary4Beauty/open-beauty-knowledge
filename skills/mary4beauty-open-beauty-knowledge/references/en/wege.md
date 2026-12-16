@@ -2,7 +2,7 @@
 
 Choose where to begin based on what you need now: preparing for a conversation, considering a procedure or checking aftercare.
 
-wege · en · 1.0.3
+wege · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

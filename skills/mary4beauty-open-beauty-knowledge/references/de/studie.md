@@ -2,7 +2,7 @@
 
 Lesen Sie zuerst, wer teilgenommen hat, welches Verfahren geprüft wurde, womit es verglichen wurde und wann die Forschenden das Ergebnis gemessen haben. Erst danach lässt sich die Schlussfolgerung einordnen.
 
-studie · de · 1.0.3
+studie · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Notieren Sie die Teilnehmenden, das Verfahren, die Vergleichsbedingung und den wichtigsten Messwert mit seinem Zeitpunkt. Auf „Dabei wurde die Haut verbessert“ folgen dadurch konkrete Fragen: Welche Hautveränderung, wie bewertet und nach wie langer Zeit? Ein gut berichtetes Abstract beantwortet mehr davon als ein Werbetext, aber manche Details finden Sie erst im vollständigen Artikel.
 
 [CONSORT 2025 · Reporting randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
+
+Lesen Sie die Schlussfolgerung erst im Zusammenhang mit der Frage, die die Studie tatsächlich untersucht hat. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Fragestellung und Teilnehmende
+
+- Intervention und Vergleich
+
+- Messgröße und Ergebnis
+
+[CONSORT 2025 · Reporting randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Quellsprache en)
+
+[Alam et al. · Randomized trial of needling for acne scars](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Quellsprache en)
 
 <a id="example"></a>
 

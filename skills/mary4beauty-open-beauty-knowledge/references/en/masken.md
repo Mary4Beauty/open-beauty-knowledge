@@ -2,7 +2,7 @@
 
 Cooling, reduced tightness and a glossy product film can all be noticed just after application. A later comparison helps you judge which effects persist.
 
-masken · en · 1.0.3
+masken · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,6 +47,18 @@ Compare feel and appearance immediately, later the same day and after your usual
 [American Academy of Dermatology · Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) (Source language en)
 
 [Half-face study of a cosmetic mask and moisturiser following medical mask use](https://pubmed.ncbi.nlm.nih.gov/38400600/) (Source language en)
+
+A measurement just after a mask does not establish a lasting effect. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Immediately afterward: comfort and hydration
+
+- Later: duration of the observed change
+
+[American Academy of Dermatology · Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) (Source language en)
+
+[Half-face study of a cosmetic mask and moisturiser following medical mask use](https://pubmed.ncbi.nlm.nih.gov/38400600/) (Source language en)
+
+[Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Source language en)
 
 ## Read next
 

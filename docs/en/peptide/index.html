@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/peptide/" lang="de">Deutsch</a> <a href="../../en/peptide/" lang="en" aria-current="true">English</a> <a href="../../ru/peptide/" lang="ru">Русский</a></nav>
 <h1>Peptides in skincare: what does the evidence support?</h1>
 <p class="lead">“Peptides” is a family name for short chains of amino acids. Any visible effect depends on the specific peptide, the formula and the outcome studied.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -292,6 +344,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="study"><h2>What did a study of pal-KTTKS find?</h2>
 <p>In a double-blind study by Robinson and colleagues, 93 white women aged 35 to 55 used two formulas for 12 weeks. They applied a moisturiser to one randomly assigned side of the face and the same base with 3 ppm pal-KTTKS to the other. The authors reported improvements in the appearance of fine lines and wrinkles with the peptide formula. The comparison applies to the formula and group studied. The research team worked for Procter &amp; Gamble.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Identify the peptide → Find the formula studied → Check the measured outcome" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Identify the peptide</li><li>Find the formula studied</li><li>Check the measured outcome</li></ol></div><figcaption><p>Results for one peptide or product do not apply to the entire class.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://pubmed.ncbi.nlm.nih.gov/18492182/" hreflang="en">Robinson et al. · Palmitoyl pentapeptide in a split-face study · Source language English</a> · <a href="https://mary4.beauty/en/blog/hautwissen-12/peptide-in-der-hautpflege-1068" hreflang="en">Hautwissen · Peptides in Skincare · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://pubmed.ncbi.nlm.nih.gov/18492182/" hreflang="en">Robinson et al. · Palmitoyl pentapeptide in a split-face study · Source language English</a>
 </aside>
@@ -322,7 +375,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

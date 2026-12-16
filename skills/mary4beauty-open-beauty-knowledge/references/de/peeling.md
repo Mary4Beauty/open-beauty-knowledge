@@ -2,7 +2,7 @@
 
 Die Tiefe der Wirkung hängt vom Wirkstoff, der Rezeptur, der Anwendung und der Haut ab. Klären Sie vor dem Termin, welche Tiefe vorgesehen ist und wie Risiken und Nachpflege gehandhabt werden.
 
-peeling · de · 1.0.3
+peeling · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -13,6 +13,20 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 ## Warum reicht eine Prozentangabe nicht?
 
 Die Konzentration ist ein Faktor. Auch Säuretyp, pH-Wert, Grundlage, Einwirkzeit und die Art des Auftrags beeinflussen die Wirkung. Auf gereizter, kürzlich behandelter oder verletzter Haut kann die Einschätzung anders ausfallen. Zwei Produkte mit demselben Prozentsatz lassen sich deshalb ohne weitere Informationen nicht als gleich intensiv einordnen. Diese Faktoren sind Gesprächspunkte vor einer Behandlung und keine Anleitung zum Mischen oder Auftragen.
+
+[Chemische Peelings: Säuren, Wirkung und Grenzen](https://mary4.beauty/blog/hautwissen-12/chemische-peelings-999) (Quellsprache de)
+
+[FDA · Warning on unsupervised use of chemical peel products](https://content.govdelivery.com/accounts/USFDA/bulletins/3abc8a5) (Quellsprache en)
+
+[Skin injuries following layperson application of chemical peel products](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724979/) (Quellsprache en)
+
+Die Säurebezeichnung allein reicht zur Einschätzung eines professionellen Peelings nicht aus. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Formel und vorgesehenen Schritt erfragen
+
+- Risiken und Erholung klären
+
+- Nachpflege vor der Einwilligung besprechen
 
 [Chemische Peelings: Säuren, Wirkung und Grenzen](https://mary4.beauty/blog/hautwissen-12/chemische-peelings-999) (Quellsprache de)
 

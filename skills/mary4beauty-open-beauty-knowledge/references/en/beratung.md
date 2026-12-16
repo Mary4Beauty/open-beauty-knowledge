@@ -2,7 +2,7 @@
 
 A useful consultation gives you a recommendation you can evaluate. You should be able to explain what you discussed, why a step was proposed, what the risks are and whether it makes sense to wait. Try those questions on a specific proposal.
 
-beratung · en · 1.0.3
+beratung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 If you say that your cheeks feel tight after washing, a helpful follow-up relates to that example. When did it start, have you added a product, and what would you like to change? This helps you tell whether the proposed service addresses the concern you brought in.
 
 Ask for a short explanation of each suggested step. What observation supports it? What outcome is realistic? What are the alternatives? The American Academy of Dermatology offers questions about cosmetic treatments in a dermatology setting. The same approach can help you discuss cosmetic skincare choices.
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+A reasoned recommendation connects your goal with steps you can understand. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Why this step?
+
+- What alternatives are available?
+
+- What risks and costs should I expect?
 
 [American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 

@@ -2,7 +2,7 @@
 
 “Sensitive” may describe a recurring pattern of unpleasant sensations. “Irritated” often describes a reaction happening now. Record what occurs, where and when before treating either word as a skin type or an allergy.
 
-sensibel · en · 1.0.3
+sensibel · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,18 @@ Describe the two separately. “Both cheeks sting and I cannot see a change” i
 Note whether the feeling starts as soon as you apply something, just after washing or later on. Consider recent changes in skincare, wind, friction or other exposures in the same area. A coincidence in time gives you something to discuss and cannot prove that a product is unsuitable for you.
 
 Distinguish a recurring pattern from a new episode. If you have never noticed this reaction with your previous products, name the recent changes one by one when you talk to a professional.
+
+[Mary4Beauty · Sensitive and irritated skin: understanding the differences](https://mary4.beauty/en/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021) (Source language en)
+
+A timeline makes the observation concrete while keeping the cause open. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Record the possible trigger and timing
+
+- Note sensations and visible signs
+
+- Check duration and recurrence
+
+[International Forum for the Study of Itch · Sensitive skin position paper](https://doi.org/10.1111/jdv.16000) (Source language en)
 
 [Mary4Beauty · Sensitive and irritated skin: understanding the differences](https://mary4.beauty/en/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021) (Source language en)
 

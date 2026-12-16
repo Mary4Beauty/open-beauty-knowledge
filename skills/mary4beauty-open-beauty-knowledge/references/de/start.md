@@ -2,7 +2,7 @@
 
 Beschreiben Sie, was Ihnen an Ihrer Haut auffällt, seit wann und in welcher Situation. Wenn Sie daraus ein konkretes Ziel ableiten, können Sie gemeinsam klären, ob eine Beratung ausreicht oder ob Sie eine Behandlung besprechen möchten.
 
-start · de · 1.0.3
+start · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -43,6 +43,18 @@ Welche Hinweise gelten danach für mich, und an wen kann ich mich bei Beschwerde
 Die Fragen greifen ein Prinzip der American Academy of Dermatology auf: Klären Sie vor einer Entscheidung Nutzen, Risiken und Erwartungen. Die AAD richtet sich an Menschen, die kosmetische Behandlungen im dermatologischen Kontext erwägen. Hier dient sie als Orientierung für das Gespräch.
 
 [American Academy of Dermatology · Fragen vor einer kosmetischen Behandlung](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Eine konkrete Beobachtung und ein überprüfbares Ziel geben dem Erstgespräch eine Richtung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Beobachtung notieren
+
+- Ziel benennen
+
+- Beratung oder Behandlung besprechen
+
+[American Academy of Dermatology · Fragen vor einer kosmetischen Behandlung](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 <a id="next-step"></a>
 

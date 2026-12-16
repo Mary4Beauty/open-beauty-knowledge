@@ -2,7 +2,7 @@
 
 Eine klassische Gesichtsbehandlung verbindet Reinigung und abgestimmte Pflege. Peeling, Massage und Maske können eigene Aufgaben übernehmen. Vereinbaren Sie, welche davon für das aktuelle Anliegen sinnvoll sind.
 
-klassisch · de · 1.0.3
+klassisch · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -23,6 +23,16 @@ Nennen Sie eine konkrete Beobachtung, etwa Spannungsgefühl nach dem Waschen, de
 ## Wie hängen die Schritte zusammen?
 
 Im veröffentlichten klassischen Angebot von Mary4Beauty folgt auf die Reinigung ein sanftes Peeling, dazu kommen Massage, Maske und Pflegeabschluss. Die Reinigung bereitet die Haut vor. Ein Peeling bearbeitet die Oberfläche. Massage und Maske können Komfort und Hautgefühl beeinflussen. Bei der abschließenden Pflege lässt sich erklären, was auf der Haut bleibt. Fragen Sie auch, ob eine manuelle Ausreinigung extra vereinbart werden muss.
+
+[Klassische Gesichtsbehandlung in Fellbach | Mary4Beauty](https://mary4.beauty/gesichtsbehandlungen-klassische-behandlung) (Quellsprache de)
+
+Die Abfolge beschreibt das Studioangebot. Einzelne Schritte lassen sich dem Hautzustand anpassen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ziel und Hautzustand klären
+
+- Reinigung und passende Schritte besprechen
+
+- Abschlusspflege abstimmen
 
 [Klassische Gesichtsbehandlung in Fellbach | Mary4Beauty](https://mary4.beauty/gesichtsbehandlungen-klassische-behandlung) (Quellsprache de)
 

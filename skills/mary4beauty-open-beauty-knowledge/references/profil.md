@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Maria Petrenko und Mary4Beauty in Fellbach](de/profil.md)
 - [Maria Petrenko and Mary4Beauty in Fellbach](en/profil.md)

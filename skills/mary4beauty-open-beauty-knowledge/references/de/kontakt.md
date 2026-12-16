@@ -2,7 +2,7 @@
 
 Klären Sie vor dem Heimweg, wer bei normalen Fragen erreichbar ist, welchen Kanal Sie nutzen und wann Beschwerden medizinisch abgeklärt werden sollten.
 
-kontakt · de · 1.0.3
+kontakt · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Lassen Sie sich sagen, welche Schritte durchgeführt wurden und welche schriftli
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Ein vereinbarter Kontakt hilft bei Rückfragen zur Pflege. Dringliche Beschwerden brauchen einen medizinischen Weg. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Kontaktweg vor dem Gehen vereinbaren
+
+- Symptome knapp beschreiben
+
+- Bei Verschlechterung medizinische Hilfe einholen
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+[Kassenärztliche Bundesvereinigung · 116117 und 112](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php) (Quellsprache de)
 
 <a id="message"></a>
 

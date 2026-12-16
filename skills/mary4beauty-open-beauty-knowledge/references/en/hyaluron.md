@@ -2,7 +2,7 @@
 
 Hyaluronic acid in skincare can bind water near the skin surface and affect how it feels. You cannot infer the effect of an injected filler from a cream. Visible changes depend on the formula tested and the outcome measured.
 
-hyaluron · en · 1.0.3
+hyaluron · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -13,6 +13,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 ## Distinguish a cream from an injection
 
 A cream label might say Hyaluronic Acid or Sodium Hyaluronate. This identifies a form of the substance, but generally gives neither the molecular weight nor the behaviour of the finished formula. A filler is placed beneath the surface. A topical cream is applied differently and does not serve the same purpose.
+
+[Hautwissen · Hyaluronic Acid in Skincare: Formulas and Measurements](https://mary4.beauty/en/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037) (Source language en)
+
+[Pavicic et al. · Hyaluronic acid formulations](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Source language en)
+
+Evidence about a topical formula does not transfer to injectable fillers. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Topical skincare: moisture near the surface
+
+- Injectable filler: a different procedure
 
 [Hautwissen · Hyaluronic Acid in Skincare: Formulas and Measurements](https://mary4.beauty/en/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037) (Source language en)
 

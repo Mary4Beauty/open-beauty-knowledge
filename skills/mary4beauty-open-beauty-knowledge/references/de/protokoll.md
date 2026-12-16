@@ -2,7 +2,7 @@
 
 Schreiben Sie auf, welches Mittel Sie wo und wann verwendet haben, wie sich die Haut verändert hat und was gleichzeitig anders war. Das Blatt braucht keinen Namen und keine öffentlichen Fotos.
 
-protokoll · de · 1.0.3
+protokoll · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -33,6 +33,18 @@ Ein Eintrag für meine private Notiz
 | Weitere Anwendungen oder Belastungen |  |
 | Ende oder Wiederauftreten |  |
 | Was ich unternommen habe |  |
+
+[American Academy of Dermatology · Skin reactions and new products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
+
+[GDPR · Article 5, purpose limitation and data minimisation](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Quellsprache en)
+
+Eine zeitliche Reihenfolge gehört ins Protokoll und ist noch kein Beweis für die Ursache. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Mittel, Hautstelle und Zeitpunkt notieren
+
+- Beginn, Verlauf und weiteres Umfeld beschreiben
+
+- Bei Bedarf vertraulich und gezielt teilen
 
 [American Academy of Dermatology · Skin reactions and new products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
 

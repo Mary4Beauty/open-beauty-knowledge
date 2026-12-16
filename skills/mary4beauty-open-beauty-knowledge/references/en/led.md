@@ -2,7 +2,7 @@
 
 LED describes the light source. Photobiomodulation describes using light to influence biological processes. To assess an outcome, look for the device, how it was used and what question the research asked.
 
-led · en · 1.0.3
+led · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -33,6 +33,20 @@ Lee and colleagues tested 633 nm red light and 830 nm near-infrared light in a r
 ## Can a study be applied to an advertised service?
 
 If an LED step promises smoother skin, ask what change was measured, what it was compared with and when it was assessed. Find out whether light was studied on its own or combined with a mask, peel or other procedures. In a combined facial, several steps can contribute to how skin feels immediately afterwards.
+
+[Understanding LED light for skin | Mary4Beauty](https://mary4.beauty/en/blog/hautwissen-12/led-und-photobiomodulation-995) (Source language en)
+
+[Lee et al. · Randomized split-face LED study on signs of skin ageing](https://pubmed.ncbi.nlm.nih.gov/17566756/) (Source language en)
+
+[Kwon et al. · Randomized trial of blue and red LED light in mild-to-moderate acne](https://pubmed.ncbi.nlm.nih.gov/23278295/) (Source language en)
+
+Light colour alone is insufficient to assess the benefits of an LED procedure. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Find the study’s light parameters
+
+- Compare the people studied
+
+- Check outcome and follow-up
 
 [Understanding LED light for skin | Mary4Beauty](https://mary4.beauty/en/blog/hautwissen-12/led-und-photobiomodulation-995) (Source language en)
 

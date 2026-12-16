@@ -2,7 +2,7 @@
 
 Two steps can change the risk and aftercare. Ask whether both address your goal, when each is planned and which research matches the procedure being offered.
 
-kombination · en · 1.0.3
+kombination · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -39,6 +39,22 @@ The Mary4Beauty website describes a combination service in Fellbach. For your ap
 [FDA · Microneedling devices and combinations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
 
 [American Academy of Dermatology · Chemical peel recovery](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
+
+Results from one combination protocol do not carry over to arbitrary peels and devices. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Name both procedures
+
+- Ask why they are combined and what evidence exists
+
+- Consider separate visits or deferring
+
+[Microneedling with a Chemical Peel | Mary4Beauty](https://mary4.beauty/en/apparative-kosmetologie-microneedling-saurebehandlung) (Source language en)
+
+[FDA · Microneedling devices and combinations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
+
+[American Academy of Dermatology · Chemical peel recovery](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
+
+[Randomized comparison of microneedling, chemical peeling and their combination for atrophic acne scars](https://pmc.ncbi.nlm.nih.gov/articles/PMC8501429/) (Source language en)
 
 <a id="follow-up"></a>
 

@@ -2,7 +2,7 @@
 
 Отделяйте время проведения процедур, момент измерения и срок наблюдения за результатом после окончания воздействия. «Через шесть месяцев» в разных работах может означать разные вещи.
 
-dauer · ru · 1.0.3
+dauer · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -15,6 +15,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Отметьте, когда измеряли исходное состояние, когда закончился сеанс или курс и когда провели последующий замер. «Двенадцать недель» могут означать длительность курса или время с последней процедуры. Для вывода о сохранении эффекта особенно важен интервал от окончания процедур до более поздней оценки.
 
 [CONSORT 2025 · Outcomes, timing and participant flow](https://www.bmj.com/content/389/bmj-2024-081123.full) (Язык источника en)
+
+Результат сразу после процедуры и более позднее наблюдение не взаимозаменяемы. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Исходный замер
+
+- Последний сеанс
+
+- Контрольное наблюдение
+
+[CONSORT 2025 · Outcomes, timing and participant flow](https://www.bmj.com/content/389/bmj-2024-081123.full) (Язык источника en)
+
+[Razi et al. · Imaging before, directly after and two weeks after hydradermabrasion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Язык источника en)
+
+[Alam et al. · Needling course and scar follow-up](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Язык источника en)
 
 <a id="example"></a>
 

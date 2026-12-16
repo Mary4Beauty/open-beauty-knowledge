@@ -2,7 +2,7 @@
 
 Bei längerer Zeit draußen, nach Schwimmen, starkem Schwitzen oder Abtrocknen braucht die Schutzschicht Aufmerksamkeit. Planen Sie den erneuten Auftrag anhand der Anleitung und der konkreten Aktivität.
 
-erneuern · de · 1.0.3
+erneuern · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -35,6 +35,20 @@ Lesen Sie vor dem ersten Auftrag, wie viel Vorlauf die Packung nennt. Nach dem S
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
 [FDA · OTC sunscreen labelling and water resistance](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Quellsprache en)
+
+Wasser, Schweiß und Abtrocknen können den Schutzfilm beeinträchtigen. Beachten Sie die Anleitung des Produkts. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Nach dem Schwimmen
+
+- Nach starkem Schwitzen
+
+- Nach dem Abtrocknen
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+
+[FDA · OTC sunscreen labelling and water resistance](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Quellsprache en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
 
 <a id="routine"></a>
 

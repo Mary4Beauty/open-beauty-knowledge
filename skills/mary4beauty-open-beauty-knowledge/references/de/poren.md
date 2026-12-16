@@ -2,7 +2,7 @@
 
 Seitliches Licht hebt kleine Vertiefungen und Erhebungen durch Schatten hervor. Gleichmäßigeres Licht kann dieselbe Haut glatter erscheinen lassen. Für einen brauchbaren Vergleich sollten Beleuchtung, Abstand und Hautregion gleich bleiben.
 
-poren · de · 1.0.3
+poren · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -25,6 +25,18 @@ Auch durch Glanz kann die Oberfläche anders wirken. Aus einem einzigen Blick im
 Wenn Sie Fotos verwenden möchten, wählen Sie dieselbe Wangenstelle, Tageszeit und Position der Lichtquelle. Bleiben Sie bei ungefähr gleich großem Bildausschnitt und derselben Kameraperspektive. Notieren Sie, ob die Haut frisch eingecremt, geschminkt oder bereits eine Weile unbehandelt war. Verwenden Sie für den Vergleich keine Glättungsfilter.
 
 Ein kurzes Vorher-Nachher-Paar am selben Tag mit absichtlich verändertem Licht hilft, die Größe dieses Effekts für Ihre Aufnahmen einzuschätzen. Für einen Vergleich über Wochen verwenden Sie dann wieder dieselben Bedingungen. Fotos bleiben eine visuelle Dokumentation. Sie ersetzen keine standardisierte Vermessung.
+
+[Mary4Beauty · Vergrößerte Poren und Hauttextur im Gesicht](https://mary4.beauty/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053) (Quellsprache de)
+
+[Flament et al. · Facial skin pores](https://pmc.ncbi.nlm.nih.gov/articles/PMC4337418/) (Quellsprache en)
+
+Bei vergleichbaren Fotos lässt sich der Einfluss der Beleuchtung besser einordnen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Gleiches Licht
+
+- Ähnlicher Abstand und Winkel
+
+- Vergleichbare Tageszeit
 
 [Mary4Beauty · Vergrößerte Poren und Hauttextur im Gesicht](https://mary4.beauty/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053) (Quellsprache de)
 

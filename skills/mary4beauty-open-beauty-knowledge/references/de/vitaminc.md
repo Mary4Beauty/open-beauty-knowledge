@@ -2,7 +2,7 @@
 
 „Vitamin C“ auf der Vorderseite benennt noch keine genaue Substanz oder Rezeptur. Prüfen Sie die in der Zutatenliste angegebene Form, die empfohlenen Lagerbedingungen und ob es Daten für das konkrete Produkt gibt.
 
-vitaminc · de · 1.0.3
+vitaminc · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -47,6 +47,20 @@ Fragen Sie: „Welche Form ist enthalten, wie wurde die fertige Mischung geprüf
 [Hautwissen · Vitamin C in der Hautpflege](https://mary4.beauty/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066) (Quellsprache de)
 
 [Stability, transdermal penetration and cutaneous effects of ascorbic acid](https://pubmed.ncbi.nlm.nih.gov/23174055/) (Quellsprache en)
+
+Die Aufschrift Vitamin C genügt nicht, um Stabilität oder Wirkung der fertigen Formel zu beurteilen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Welche chemische Form?
+
+- Wie wird die Formel gelagert?
+
+- Welche Daten gibt es zum Produkt?
+
+[Hautwissen · Vitamin C in der Hautpflege](https://mary4.beauty/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066) (Quellsprache de)
+
+[Stability, transdermal penetration and cutaneous effects of ascorbic acid](https://pubmed.ncbi.nlm.nih.gov/23174055/) (Quellsprache en)
+
+[Pinnell et al. · Percutaneous absorption studies](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1524-4725.2001.00264.x) (Quellsprache en)
 
 ## Weiterlesen
 

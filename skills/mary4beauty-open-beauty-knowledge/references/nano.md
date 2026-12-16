@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Nanoneedling und Microneedling: Was genau kommt mit der Haut in Kontakt?](de/nano.md)
 - [Nanoneedling and microneedling: what actually touches the skin?](en/nano.md)

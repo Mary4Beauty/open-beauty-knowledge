@@ -2,7 +2,7 @@
 
 Planen Sie Hals und Dekolleté bewusst ein. Prüfen Sie Auslöser wie Kragen, Parfüm und Sonne je nach Zone. Klären Sie vor dem Termin, welche Hautstellen und Schritte vorgesehen sind.
 
-hals · de · 1.0.3
+hals · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -31,6 +31,22 @@ Ein gut vertragenes Gesichtsprodukt kann sich auf einer anderen Zone anders anf�
 [WHO · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
 [American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
+
+Hautpflege, Sonne und Reibung betreffen die Zonen unterschiedlich. Klären Sie den Umfang der Behandlung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Gesicht: tägliche Produkte
+
+- Hals: Kragen, Duft oder Rasur
+
+- Dekolleté: Kleidung und Sonnenexposition
+
+[WHO · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
+
+[High-frequency ultrasound study of skin thickness at eight sites](https://pubmed.ncbi.nlm.nih.gov/35710358/) (Quellsprache en)
+
+[Klassische Gesichtsbehandlung in Fellbach | Mary4Beauty](https://mary4.beauty/gesichtsbehandlungen-klassische-behandlung) (Quellsprache de)
 
 <a id="visit"></a>
 

@@ -2,7 +2,7 @@
 
 After time outdoors, swimming, heavy sweating or towel drying, give the protective layer some attention. Use the instructions on the pack and the activity you have planned to decide when to reapply.
 
-erneuern · en · 1.0.3
+erneuern · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -35,6 +35,20 @@ Before the first application, read the instructions to see how far in advance to
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
 [FDA · OTC sunscreen labelling and water resistance](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Source language en)
+
+Water, sweat and towelling can affect the protective film. Follow the product’s instructions. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- After swimming
+
+- After heavy sweating
+
+- After towelling
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+[FDA · OTC sunscreen labelling and water resistance](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Source language en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Source language en)
 
 <a id="routine"></a>
 

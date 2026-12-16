@@ -2,7 +2,7 @@
 
 Compare the reasons for recommendations about the same goal. If two practitioners suggest different approaches, check whether they see the same change, mean the same procedure and consider similar risks.
 
-zweitmeinung · en · 1.0.3
+zweitmeinung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -25,6 +25,20 @@ Two recommendations can start from different goals. One practitioner may conside
 Describe the same observation, goal, relevant previous procedures and time frame. Use a suitable confidential route for the same photos or documents if they are needed. Ask for each practitioner’s own assessment. Try, “What points towards or away from this option, and what finding would make you change your recommendation?”
 
 [IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Source language de)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+A common starting point helps you compare different recommendations. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Present the same question and history
+
+- Compare the reasons for each recommendation
+
+- Record what remains uncertain
+
+[IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Source language de)
+
+[Gesundheitsportal des Bundes · Information und Aufklärung](https://gesund.bund.de/recht-auf-information-und-aufklaerung) (Source language de)
 
 [American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 

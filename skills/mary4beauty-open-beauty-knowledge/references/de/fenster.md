@@ -2,7 +2,7 @@
 
 Glas kann UVB stark abschwächen, während je nach Verglasung weiterhin UVA hindurchkommt. Entscheidend für den Alltag sind die konkrete Scheibe, der Platz und die Zeit in direkter Sonne.
 
-fenster · de · 1.0.3
+fenster · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Duarte und Kollegen verglichen experimentell die Durchlässigkeit unterschiedlicher Glassorten für UVA und UVB. In ihrem Aufbau hielten die geprüften Scheiben UVB zurück, während die UVA-Messung Unterschiede zeigte. Glattes gewöhnliches Glas ließ in dieser Auswahl am meisten UVA durch. Die Werte hängen vom Aufbau, vom Glas und von den gemessenen Wellenlängen ab. Die Helligkeit im Raum verrät deshalb wenig darüber, wie viel UVA gerade ankommt.
 
 [Duarte et al. · Experimental UV transmission through different types of glass](https://pubmed.ncbi.nlm.nih.gov/19614895/) (Quellsprache en)
+
+Für die tatsächliche Belastung zählen Glastyp, Position und Zeit im direkten Licht. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- UVB: durch viele Glasscheiben stark abgeschwächt
+
+- UVA: Durchlässigkeit hängt vom Glas ab
+
+[Duarte et al. · Experimental UV transmission through different types of glass](https://pubmed.ncbi.nlm.nih.gov/19614895/) (Quellsprache en)
+
+[UVA and UVB transmission through windows in different vehicles](https://link.springer.com/article/10.1007/s00403-024-03771-x) (Quellsprache en)
 
 <a id="vehicles"></a>
 

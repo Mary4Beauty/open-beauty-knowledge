@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/haltbarkeit/" lang="de">Deutsch</a> <a href="../../en/haltbarkeit/" lang="en" aria-current="true">English</a> <a href="../../ru/haltbarkeit/" lang="ru">Русский</a></nav>
 <h1>What does the open jar on cosmetics mean?</h1>
 <p class="lead">The number beside the open jar counts from the first time you open it. “6M” means 6 months after opening. A printed date of minimum durability is a calendar date based on appropriate storage conditions.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -292,6 +344,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="date"><h2>Treat a calendar date as a separate instruction</h2>
 <p>For EU cosmetics, Article 19 of Regulation 1223/2009 governs these labels. Where minimum durability is more than 30 months, a calendar date is not mandatory. Instead those products carry a period after opening where applicable. Annex VII gives an open jar symbol for that period. It specifies a different symbol or wording for the minimum durability date.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Open jar: time from opening. Minimum durability: calendar date" class="diagram diagram-compare"><ul aria-hidden="true"><li>Open jar: time from opening</li><li>Minimum durability: calendar date</li></ul></div><figcaption><p>The jar symbol and printed date describe different limits on keeping the product.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19" hreflang="en">EU Cosmetics Regulation 1223/2009 · Article 19 and Annex VII · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19" hreflang="en">EU Cosmetics Regulation 1223/2009 · Article 19 and Annex VII · Source language English</a>
 </aside>
@@ -322,7 +375,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

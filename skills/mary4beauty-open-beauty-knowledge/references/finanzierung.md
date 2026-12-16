@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Wer hat die Studie unterstützt? Finanzierung und Interessenkonflikte lesen](de/finanzierung.md)
 - [Who supported the study? How to read funding and conflicts of interest](en/finanzierung.md)

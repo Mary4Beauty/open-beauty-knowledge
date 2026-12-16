@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/menge/" lang="de">Deutsch</a> <a href="../../en/menge/" lang="en" aria-current="true">English</a> <a href="../../ru/menge/" lang="ru">Русский</a></nav>
 <h1>Applying sunscreen: amount and even coverage</h1>
 <p class="lead">The SPF on the pack is based on a specified test amount. In everyday use, both the amount and whether you cover all exposed areas matter.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -299,6 +351,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="missed"><h2>How can I spot gaps?</h2>
 <p>Follow a regular route, for example forehead and hairline, sides of the face, ears, throat and back of the neck. Then check exposed skin along the edges of your clothes. An open collar or rolled sleeves change the area you need to cover. Follow the product’s instructions when applying near the eyes. UV-protective sunglasses protect your eyes and cover some surrounding skin.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Amount applied. Even coverage. Exposed areas easy to miss" class="diagram diagram-checks"><ul aria-hidden="true"><li>Amount applied</li><li>Even coverage</li><li>Exposed areas easy to miss</li></ul></div><figcaption><p>SPF is tested at a specified amount. In practice, coverage of exposed skin matters too.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647" hreflang="en">European Commission Recommendation 2006/647/EC · Source language English</a> · <a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916" hreflang="en">Heerfordt et al. · Two consecutive sunscreen applications · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916" hreflang="en">Heerfordt et al. · Two consecutive sunscreen applications · Source language English</a>
 <a href="https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032" hreflang="en">Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean · Source language English</a>
@@ -321,7 +374,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

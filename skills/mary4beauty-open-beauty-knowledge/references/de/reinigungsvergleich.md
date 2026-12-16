@@ -2,7 +2,7 @@
 
 Vergleichen Sie die behandelte Fläche, die Art des Kontakts und das Ziel. Bei manueller Auswahl einzelner Stellen und apparativer Flächenbehandlung können verschiedene Nachpflegefragen entstehen.
 
-reinigungsvergleich · de · 1.0.3
+reinigungsvergleich · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -29,6 +29,16 @@ Fragen Sie beim manuellen Schritt, welche Stellen bearbeitet und bei Reizung aus
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [American Academy of Dermatology · Dermatological acne extraction](https://www.aad.org/public/diseases/acne/skin-care/popping) (Quellsprache en)
+
+Vergleichen Sie Behandlungsfläche, Kontakt und Nachpflege anhand der tatsächlichen Methode. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Manuell: einzelne Stellen unter direktem Kontakt
+
+- Apparativ: gewünschte Schritte und Aufsatz klären
+
+[Manuelle Gesichtsausreinigung in Fellbach | Mary4Beauty](https://mary4.beauty/gesichtsbehandlungen-manuelle-ausreinigung) (Quellsprache de)
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 <a id="evidence"></a>
 

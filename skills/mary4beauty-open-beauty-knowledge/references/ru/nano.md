@@ -2,7 +2,7 @@
 
 По слову «нано» в названии услуги нельзя понять, как насадка контактирует с кожей. Уточните насадку, цель и применяемое средство.
 
-nano · ru · 1.0.3
+nano · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -27,6 +27,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [FDA · Microneedling devices and superficial cosmetic products](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
 [Микронидлинг и нанонидлинг: сравнение | Mary4Beauty](https://mary4.beauty/ru/blog/бьюти-блог-3/microneedling-vs-nanoneedling-welche-intensitaet-160) (Язык источника ru)
+
+Слова «нано» и «нидлинг» не описывают того, что касается кожи. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Уточнить контактную поверхность
+
+- Спросить о проникновении в кожу
+
+- Найти данные именно об этой насадке
+
+[FDA · Microneedling devices and superficial cosmetic products](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+
+[Микронидлинг и нанонидлинг: сравнение | Mary4Beauty](https://mary4.beauty/ru/blog/бьюти-блог-3/microneedling-vs-nanoneedling-welche-intensitaet-160) (Язык источника ru)
+
+[Nanoneedling в Фелльбахе | Mary4Beauty](https://mary4.beauty/ru/appointment/25) (Язык источника ru)
 
 <a id="evidence"></a>
 

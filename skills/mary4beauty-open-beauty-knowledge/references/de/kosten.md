@@ -2,7 +2,7 @@
 
 Vergleichen Sie Leistungen für dasselbe Ziel. Schreiben Sie auf, was enthalten ist, welche Zusatzkosten anfallen können und welcher Gesamtpreis für die gewählte Variante gilt.
 
-kosten · de · 1.0.3
+kosten · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -47,6 +47,20 @@ Notieren Sie Betrag, enthaltene Schritte, optionale Zusätze und Zeitpunkt der Z
 [Deutschland · § 3 Preisangabenverordnung](https://www.gesetze-im-internet.de/pangv_2022/__3.html) (Quellsprache de)
 
 [Gesichtsbehandlung: Preis, Wirkung und Marketing abwägen](https://mary4.beauty/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Quellsprache de)
+
+Vergleichen Sie Angebote erst, wenn Umfang und mögliche Zusatzkosten geklärt sind. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Enthaltene Schritte und Dauer
+
+- Separat berechnete Zusätze
+
+- Gesamtpreis vor der Zusage
+
+[Deutschland · § 3 Preisangabenverordnung](https://www.gesetze-im-internet.de/pangv_2022/__3.html) (Quellsprache de)
+
+[Gesichtsbehandlung: Preis, Wirkung und Marketing abwägen](https://mary4.beauty/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Quellsprache de)
+
+[Behandlungen & Preise | Kosmetikstudio Maria Petrenko](https://mary4.beauty/preise) (Quellsprache de)
 
 ## Weiterlesen
 

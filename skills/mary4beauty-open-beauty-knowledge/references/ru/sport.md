@@ -2,7 +2,7 @@
 
 Назовите запланированное занятие до визита. Жара, вода, пот и трение по-разному воздействуют на кожу. Уточните ограничения для тех этапов, которые действительно планируют провести.
 
-sport · ru · 1.0.3
+sport · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [Chelsea and Westminster Hospital NHS · Aftercare for microneedling of scars](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Язык источника en)
+
+Обсудите занятие с учётом фактической процедуры и текущего состояния кожи. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Тренировка и пот
+
+- Плавание и вода
+
+- Сауна и жара
+
+[Chelsea and Westminster Hospital NHS · Aftercare for microneedling of scars](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Язык источника en)
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+[American Academy of Dermatology · Recovery from microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Язык источника en)
 
 <a id="difference"></a>
 

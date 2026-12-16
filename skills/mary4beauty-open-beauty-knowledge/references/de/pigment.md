@@ -2,7 +2,7 @@
 
 Klären Sie zuerst, welche Stelle Sie meinen, seit wann sie sichtbar ist und ob sie sich verändert. Ein neuer, auffälliger oder sich verändernder Fleck gehört ärztlich beurteilt, bevor Sie versuchen, ihn aufzuhellen.
 
-pigment · de · 1.0.3
+pigment · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -39,6 +39,18 @@ Fragen Sie: „Welche Veränderungen können kosmetisch besprochen werden, und w
 Wenn eine auffällige Stelle nicht abgeklärt ist, hat die Untersuchung Vorrang. Verwenden Sie für die Einschätzung keine reizende Behandlung als Versuch. Wenn ein Zustand medizinisch eingeordnet ist und es Ihnen um das Erscheinungsbild geht, formulieren Sie ein begrenztes Ziel und fragen Sie, worauf die konkrete Empfehlung beruht.
 
 Nennen Sie Produkte und Verfahren, auf die Ihre Haut bereits mit stärkerer Verfärbung oder Reizung reagiert hat. Eine solche Vorgeschichte kann verändern, welche Optionen überhaupt sinnvoll zu besprechen sind.
+
+[NHS · Moles](https://www.nhs.uk/conditions/moles/) (Quellsprache en)
+
+[American Academy of Dermatology · Melasma diagnosis and treatment](https://www.aad.org/public/diseases/a-z/melasma-treatment) (Quellsprache en)
+
+Eine unklare oder sich verändernde Stelle sollte vor einem aufhellenden Verfahren abgeklärt werden. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ort und Entwicklung notieren
+
+- Auffällige Veränderungen ärztlich klären
+
+- Pflegeziel erst danach festlegen
 
 [NHS · Moles](https://www.nhs.uk/conditions/moles/) (Quellsprache en)
 

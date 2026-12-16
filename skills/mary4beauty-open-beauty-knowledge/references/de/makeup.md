@@ -2,7 +2,7 @@
 
 Das hängt vom Eingriff und der Haut ab. Fragen Sie nach der Regel für die behandelte Stelle und dem Vorgehen, wenn Rötung, Schälen oder offene Haut zur geplanten Zeit noch bestehen.
 
-makeup · de · 1.0.3
+makeup · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -29,6 +29,22 @@ Die American Academy of Dermatology nennt nach Microneedling 24 Stunden bis zum 
 [Chelsea and Westminster Hospital NHS · Microneedling of scars and makeup](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Quellsprache en)
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+Die Rückkehr zu Make-up richtet sich nach Verfahren und Hautzustand, nicht nach einer einheitlichen Frist. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Welche Schritte wurden durchgeführt?
+
+- Welche Reaktionen sind noch sichtbar?
+
+- Was steht in der individuellen Nachpflege?
+
+[American Academy of Dermatology · Microneedling recovery and makeup](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
+
+[Chelsea and Westminster Hospital NHS · Microneedling of scars and makeup](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Quellsprache en)
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+[American Academy of Dermatology · Makeup after peels of different depths](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Quellsprache en)
 
 <a id="first"></a>
 

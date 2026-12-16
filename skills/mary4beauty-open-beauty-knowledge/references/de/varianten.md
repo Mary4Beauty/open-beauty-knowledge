@@ -2,7 +2,7 @@
 
 Im veröffentlichten Premium-Ablauf von Mary4Beauty kommen Enzympeeling, weitere Wirkstoffpflege, Kühlung und Massage hinzu. Entscheidend für die Wahl ist, welchen Schritt Sie für Ihr Anliegen brauchen und wie Sie ihn vertragen.
 
-varianten · de · 1.0.3
+varianten · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -13,6 +13,14 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 ## Was ist im veröffentlichten Ablauf beschrieben?
 
 Mary4Beauty nennt bei Aquafacial in Fellbach die Vorbereitung der Haut, Vakuumreinigung, abgestimmte Pflege und einen pflegenden Abschluss. Für Premium nennt die Studioseite zusätzliche Produkte und Arbeitsschritte. Fragen Sie vor dem Termin, welche davon tatsächlich eingeplant sind. „Premium“ ist kein einheitlicher Branchenstandard, nach dem man die Intensität zwischen verschiedenen Studios vergleichen kann.
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+Die Bezeichnung Premium gibt allein keine Auskunft über individuelle Eignung oder Verträglichkeit. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Basic: angebotenen Ablauf bestätigen
+
+- Premium: zusätzliche Schritte einzeln besprechen
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 

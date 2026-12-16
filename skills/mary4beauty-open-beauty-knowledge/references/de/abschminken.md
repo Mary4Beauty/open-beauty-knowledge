@@ -2,7 +2,7 @@
 
 Ein zweiter Schritt kann sinnvoll sein, wenn nach der ersten Reinigung noch Make-up oder ein störender Film zurückbleibt. Wählen Sie zunächst ein Mittel, das das konkrete Produkt löst. Bei einem milden Reiniger, der die Rückstände schon entfernt, ist kein zweiter Waschgang vorgeschrieben.
 
-abschminken · de · 1.0.3
+abschminken · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -41,6 +41,16 @@ Vergleichen Sie auf ähnlichen Abenden, ob sich die Entfernung mit wenig Reibung
 [American Academy of Dermatology · How to remove makeup](https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup) (Quellsprache en)
 
 [Mary4Beauty · Hautreinigung und Make-up-Entfernung](https://mary4.beauty/blog/hautwissen-12/gesicht-reinigen-und-abschminken-1047) (Quellsprache de)
+
+Wie hartnäckig die Rückstände sind, hängt von der verwendeten Formel ab. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Nach sanfter Reinigung keine Reste: dabei bleiben
+
+- Sichtbare Reste: passenden zweiten Schritt prüfen
+
+[American Academy of Dermatology · How to remove makeup](https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup) (Quellsprache en)
+
+[Chen et al. · The optimal cleansing method for the removal of sunscreen](https://pubmed.ncbi.nlm.nih.gov/31157512/) (Quellsprache en)
 
 <a id="eyes"></a>
 

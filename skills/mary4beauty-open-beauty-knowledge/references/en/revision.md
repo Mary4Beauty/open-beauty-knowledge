@@ -2,7 +2,7 @@
 
 Compare your goal, tolerability and effort. Choose one next action and record when you will revisit it and what would make you act sooner.
 
-revision · en · 1.0.3
+revision · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -19,6 +19,18 @@ Put the observation that mattered most beside your starting goal. A product can 
 ## Choose one action and give a reason
 
 Keep a routine when it is manageable and the result or skin feel is useful to you. If one question remains and there are no warning signs, you can change a single optional cosmetic step while keeping the rest steady. For recurrent irritation, you can pause the suspected cosmetic and seek advice. Ask a clinician if you are unsure whether a change needs medical treatment. The German institute IQWiG describes how reliable information on options, benefits and harms can inform health decisions.
+
+[IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Source language de)
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Source language en)
+
+Compare your goal, tolerability and effort, then choose a point to check again. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Continue: manageable and helpful
+
+- Change one thing: test one open question
+
+- Pause or ask: symptoms or uncertainty
 
 [IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Source language de)
 

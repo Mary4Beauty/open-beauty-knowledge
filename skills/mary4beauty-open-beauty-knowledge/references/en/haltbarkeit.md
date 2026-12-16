@@ -2,7 +2,7 @@
 
 The number beside the open jar counts from the first time you open it. “6M” means 6 months after opening. A printed date of minimum durability is a calendar date based on appropriate storage conditions.
 
-haltbarkeit · en · 1.0.3
+haltbarkeit · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -21,6 +21,14 @@ On cosmetic packaging, PAO indicates the intended period of use after opening. M
 ## Treat a calendar date as a separate instruction
 
 For EU cosmetics, Article 19 of Regulation 1223/2009 governs these labels. Where minimum durability is more than 30 months, a calendar date is not mandatory. Instead those products carry a period after opening where applicable. Annex VII gives an open jar symbol for that period. It specifies a different symbol or wording for the minimum durability date.
+
+[EU Cosmetics Regulation 1223/2009 · Article 19 and Annex VII](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Source language en)
+
+The jar symbol and printed date describe different limits on keeping the product. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Open jar: time from opening
+
+- Minimum durability: calendar date
 
 [EU Cosmetics Regulation 1223/2009 · Article 19 and Annex VII](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Source language en)
 

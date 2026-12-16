@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Hydradermabrasion, Aquafacial und HydraFacial: was die Namen bezeichnen](de/hydro.md)
 - [Hydradermabrasion, Aquafacial and HydraFacial: what each name means](en/hydro.md)

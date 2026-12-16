@@ -2,7 +2,7 @@
 
 Fragen Sie, was die Haut berührt, welches Material für den Termin neu ist und wie wiederverwendbare Teile behandelt werden. Bei Verfahren mit Hautverletzung gelten besondere Anforderungen.
 
-studiohygiene · de · 1.0.3
+studiohygiene · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,20 @@ Achten Sie darauf, ob der Arbeitsplatz für den Termin vorbereitet ist und neue 
 [Baden-Württemberg · Hygiene-Verordnung](https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen) (Quellsprache de)
 
 [Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene](https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene) (Quellsprache de)
+
+Konkrete Fragen nach Material und Vorbereitung sind aussagekräftiger als ein allgemeiner Eindruck von Sauberkeit. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Aufbereitung von Kontaktflächen
+
+- Trennung sauberer und benutzter Materialien
+
+- Neuer steriler Kartuschenkopf, falls erforderlich
+
+[Baden-Württemberg · Hygiene-Verordnung](https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen) (Quellsprache de)
+
+[Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene](https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene) (Quellsprache de)
+
+[FDA · Microneedling cartridge and device hygiene](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
 
 <a id="cartridge"></a>
 

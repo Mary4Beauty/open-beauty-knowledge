@@ -2,7 +2,7 @@
 
 Der Hauttyp fasst Eigenschaften zusammen, die Ihnen wiederholt auffallen. Der Hautzustand beschreibt, wie die Haut gerade aussieht und sich anfühlt. Ein einfaches Tagebuch macht deutlich, welche Beobachtungen öfter auftreten und welche mit einer bestimmten Situation zusammenhängen.
 
-hauttyp · de · 1.0.3
+hauttyp · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Trennen Sie „Was beobachte ich häufiger?“ von „Was ist heute anders?“. Ein Beispiel für die erste Zeile wäre „Nase und Stirn glänzen an vielen Nachmittagen; die Wangen bleiben matt“. In der zweiten könnte stehen „Heute fühlen sich die Wangen nach dem Radfahren im Wind rau an“. Aus beiden Beschreibungen kann eine Mischhaut-Routine als Gesprächsidee entstehen. Das raue Gefühl braucht dennoch eine eigene Einordnung.
 
 Pflegebegriffe helfen bei der Vorauswahl. Die AAD unterscheidet in ihrer Orientierung etwa sichtbaren Glanz und trockene Bereiche. Keine dieser Kategorien gibt automatisch vor, welches Produkt oder welche Intensität einer Behandlung Sie vertragen.
+
+[Mary4Beauty · Hauttyp und Hautzustand: Beschreibungen der Haut verstehen](https://mary4.beauty/blog/hautwissen-12/hauttyp-und-hautzustand-1023) (Quellsprache de)
+
+[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Quellsprache en)
+
+Getrennte Notizen verhindern, dass ein einzelner Tag als dauerhafter Hauttyp gedeutet wird. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Über längere Zeit: wiederkehrende Merkmale
+
+- Heute: Hautgefühl und Begleitumstände
 
 [Mary4Beauty · Hauttyp und Hautzustand: Beschreibungen der Haut verstehen](https://mary4.beauty/blog/hautwissen-12/hauttyp-und-hautzustand-1023) (Quellsprache de)
 

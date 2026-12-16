@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/rasur/" lang="de">Deutsch</a> <a href="../../en/rasur/" lang="en" aria-current="true">English</a> <a href="../../ru/rasur/" lang="ru">Русский</a></nav>
 <h1>Shaving before a facial appointment</h1>
 <p class="lead">Tell the studio when and where you last shaved and whether the area stings, has a cut or shows bumps. Ask how the planned treatment step would affect that particular area.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -300,6 +352,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="before"><h2>Discuss the exact area before the visit</h2>
 <p>A message to Mary4Beauty might say, “The beard line on my neck has stung when I wash since I shaved. There’s also a small cut. What would you do on that area, and could we skip it or reschedule?” Mention a new aftershave and any previous reactions relevant to the specific step. The library gives no universal waiting period between shaving and treatment. Skin condition, location and method are what the studio needs to assess the request.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Name the area and when you shaved → Describe cuts or stinging → Confirm the planned step for that area" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Name the area and when you shaved</li><li>Describe cuts or stinging</li><li>Confirm the planned step for that area</li></ol></div><figcaption><p>The studio needs to know the area, skin condition and proposed step to answer your question.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://mary4.beauty/en" hreflang="en">Beauty Studio in Fellbach near Stuttgart | Mary4Beauty · Source language English</a> · <a href="https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-shave" hreflang="en">American Academy of Dermatology · How to shave · Source language English</a> · <a href="https://www.aad.org/public/diseases/a-z/folliculitis" hreflang="en">American Academy of Dermatology · Folliculitis · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en" hreflang="en">Beauty Studio in Fellbach near Stuttgart | Mary4Beauty · Source language English</a>
 </aside>
@@ -321,7 +374,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

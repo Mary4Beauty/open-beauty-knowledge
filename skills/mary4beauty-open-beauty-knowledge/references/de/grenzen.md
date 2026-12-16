@@ -2,7 +2,7 @@
 
 Neue, sich verändernde oder anhaltend entzündliche Hautstellen gehören vor einer kosmetischen Behandlung beurteilt. Bei einer einfachen Frage zur Pflege ohne solche Hinweise kann eine kosmetische Beratung helfen.
 
-grenzen · de · 1.0.3
+grenzen · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -29,6 +29,22 @@ Ein neuer Fleck, eine Stelle, die sich verändert, juckt oder blutet, sowie schm
 [American Academy of Dermatology · Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) (Quellsprache en)
 
 [Gesundheitsportal des Bundes · Rosazea](https://gesund.bund.de/rosazea) (Quellsprache de)
+
+Diese Beobachtungen können ärztliche Abklärung wichtiger machen als kosmetische Planung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Neue oder sich verändernde Stelle
+
+- Anhaltende oder zunehmende Entzündung
+
+- Rasche Verschlechterung mit deutlichen Beschwerden
+
+[American Academy of Dermatology · Which changing spots to have examined](https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma) (Quellsprache en)
+
+[American Academy of Dermatology · Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) (Quellsprache en)
+
+[Gesundheitsportal des Bundes · Rosazea](https://gesund.bund.de/rosazea) (Quellsprache de)
+
+[Kassenärztliche Bundesvereinigung · Dringende Hilfe und Notfälle](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php) (Quellsprache de)
 
 <a id="notes"></a>
 

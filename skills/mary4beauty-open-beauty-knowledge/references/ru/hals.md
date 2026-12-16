@@ -2,7 +2,7 @@
 
 Продумайте уход за шеей и декольте отдельно. Учитывайте воротник, парфюм и солнце там, где они воздействуют на кожу. До визита уточните, какие участки и этапы входят в процедуру.
 
-hals · ru · 1.0.3
+hals · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -31,6 +31,22 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [WHO · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
 [American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Язык источника en)
+
+Уход, солнце и трение по-разному действуют на зоны. Уточните, что входит в процедуру. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Лицо: ежедневные средства
+
+- Шея: воротник, парфюм или бритьё
+
+- Декольте: одежда и солнце
+
+[WHO · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Язык источника en)
+
+[High-frequency ultrasound study of skin thickness at eight sites](https://pubmed.ncbi.nlm.nih.gov/35710358/) (Язык источника en)
+
+[Классический уход за лицом в Фелльбахе | Mary4Beauty](https://mary4.beauty/ru/gesichtsbehandlungen-klassische-behandlung) (Язык источника ru)
 
 <a id="visit"></a>
 

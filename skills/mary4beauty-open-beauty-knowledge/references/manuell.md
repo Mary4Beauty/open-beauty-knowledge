@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Manuelle Ausreinigung: Was vor dem Termin geklärt sein sollte](de/manuell.md)
 - [Manual facial cleansing: questions to settle before the appointment](en/manuell.md)

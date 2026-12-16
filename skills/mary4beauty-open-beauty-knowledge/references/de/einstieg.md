@@ -2,7 +2,7 @@
 
 Ändern Sie möglichst nur ein Kosmetikprodukt auf einmal. Halten Sie fest, wo, wann und wie Sie es verwendet haben. Dann können Sie eine Reaktion zeitlich zuordnen und bei Bedarf verständlich beschreiben.
 
-einstieg · de · 1.0.3
+einstieg · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Benennen Sie, was besser werden soll. Bei Spannungsgefühl nach dem Waschen können Sie notieren, welche Bereiche betroffen sind und wann das Gefühl nachlässt. Prüfen Sie Packung und Anwendungshinweise, bevor Sie das neue Produkt in den Ablauf aufnehmen.
 
 Verwenden Sie nicht gleichzeitig noch einen anderen Reiniger und ein neues Serum. Eine ruhigere Ausgangslage macht den Vergleich leichter. Bestehende verschriebene Mittel sollten nur nach Rücksprache mit der behandelnden Stelle verändert werden.
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
+
+Eine einzelne Änderung lässt Beobachtungen leichter zuordnen. Sie beweist die Ursache einer Reaktion nicht. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Gewohnte Routine notieren
+
+- Ein neues Kosmetikum einzeln einführen
+
+- Auffällige Reaktion und Zeitpunkt festhalten
 
 [American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
 

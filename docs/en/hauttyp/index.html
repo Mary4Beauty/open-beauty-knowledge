@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/hauttyp/" lang="de">Deutsch</a> <a href="../../en/hauttyp/" lang="en" aria-current="true">English</a> <a href="../../ru/hauttyp/" lang="ru">Русский</a></nav>
 <h1>Skin type or current skin condition? A simple observation diary</h1>
 <p class="lead">Skin type groups features you notice repeatedly. Current skin condition describes how the skin looks and feels at the moment. A simple diary distinguishes recurring observations from changes you notice in particular situations.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -287,6 +339,7 @@ article tr { break-inside: avoid; }
 <section id="two-rows"><h2>Write two lines instead of choosing one label</h2>
 <p>Separate “What do I notice often?” from “What is different today?”. The first might say, “My nose and forehead look shiny most afternoons, while my cheeks stay matte.” The second might say, “Today my cheeks feel rough after cycling in the wind.” Together those observations may prompt a discussion of combination skin, while the rough feeling still deserves its own question.</p>
 <p>Skincare terms can help you narrow down options. The AAD&#x27;s guide distinguishes signs such as visible shine and dry areas. These categories cannot determine which product or treatment intensity you will tolerate.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Over time: recurring features. Today: how the skin feels and what was happening" class="diagram diagram-compare"><ul aria-hidden="true"><li>Over time: recurring features</li><li>Today: how the skin feels and what was happening</li></ul></div><figcaption><p>Separate notes keep one day’s experience from defining a lasting skin type.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://mary4.beauty/en/blog/hautwissen-12/hauttyp-und-hautzustand-1023" hreflang="en">Mary4Beauty · Skin type and skin condition: understanding the descriptions · Source language English</a> · <a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget" hreflang="en">American Academy of Dermatology · Skin care on a budget · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en/blog/hautwissen-12/hauttyp-und-hautzustand-1023" hreflang="en">Mary4Beauty · Skin type and skin condition: understanding the descriptions · Source language English</a>
 <a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget" hreflang="en">American Academy of Dermatology · Skin care on a budget · Source language English</a>
@@ -324,7 +377,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

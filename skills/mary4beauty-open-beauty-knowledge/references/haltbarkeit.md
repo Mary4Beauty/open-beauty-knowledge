@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Was bedeutet der offene Tiegel auf Kosmetik?](de/haltbarkeit.md)
 - [What does the open jar on cosmetics mean?](en/haltbarkeit.md)

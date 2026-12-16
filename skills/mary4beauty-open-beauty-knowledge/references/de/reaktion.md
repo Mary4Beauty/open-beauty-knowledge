@@ -2,7 +2,7 @@
 
 Wenn Beschwerden nach einer kosmetischen Behandlung zunehmen, sich ausbreiten oder deutlich stärker sind als angekündigt, holen Sie medizinischen Rat ein. Bei Atemnot oder anderen lebensbedrohlichen Anzeichen wählen Sie in Deutschland sofort 112.
 
-reaktion · de · 1.0.3
+reaktion · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,20 @@ Wenn Sie nur wissen möchten, welche Pflege erlaubt ist und sich die Haut wie an
 Schmerzhafte, heiße und geschwollene Haut kann auf eine Infektion hinweisen. Zunehmende oder sich ausbreitende Beschwerden, Fieber oder ein deutliches Krankheitsgefühl sind Gründe, sich zeitnah medizinisch beurteilen zu lassen. Die Farbe allein reicht zur Einschätzung nicht aus. Rötung kann auf dunkler Haut weniger auffällig sein.
 
 Ist in Deutschland außerhalb der Sprechzeiten eine rasche ärztliche Einschätzung nötig, aber keine Lebensgefahr erkennbar, erreichen Sie den ärztlichen Bereitschaftsdienst unter 116117. Bei Atemnot, Bewusstseinsstörungen oder einer anderen lebensbedrohlichen Lage gilt 112. Warten Sie in dieser Situation nicht auf eine Rückmeldung des Studios.
+
+[NHS · Cellulitis](https://www.nhs.uk/conditions/cellulitis/) (Quellsprache en)
+
+[gesund.bund.de · Nummern für den Notfall](https://gesund.bund.de/notfallnummern) (Quellsprache de)
+
+Der Verlauf und die Schwere bestimmen, wie dringend Hilfe nötig ist. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Verlauf beobachten
+
+- Bei Verschlechterung ärztlich abklären
+
+- Bei schweren akuten Symptomen Notfallhilfe
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 [NHS · Cellulitis](https://www.nhs.uk/conditions/cellulitis/) (Quellsprache en)
 

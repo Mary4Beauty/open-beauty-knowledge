@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/pigment/" lang="de">Deutsch</a> <a href="../../en/pigment/" lang="en" aria-current="true">English</a> <a href="../../ru/pigment/" lang="ru">Русский</a></nav>
 <h1>Uneven skin tone: what to establish before trying brightening skincare</h1>
 <p class="lead">First identify the area, how long it has been visible and whether it is changing. Have a new, unusual or changing mark medically assessed before trying to lighten it.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -303,6 +355,7 @@ article tr { break-inside: avoid; }
 <section id="sequence"><h2>Put the steps in order</h2>
 <p>When an unusual mark has not been assessed, arrange an examination first. Do not use an irritating treatment as a test. Once the condition has been assessed, if your concern is its appearance, choose a limited goal and ask what supports the specific recommendation.</p>
 <p>Mention any products or procedures that previously left your skin more discoloured or irritated. That history can change which options are worth discussing.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Record location and changes → Get concerning changes medically assessed → Then set a skincare goal" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Record location and changes</li><li>Get concerning changes medically assessed</li><li>Then set a skincare goal</li></ol></div><figcaption><p>A spot that is unclear or changing should be assessed before pursuing lightening care.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://www.nhs.uk/conditions/moles/" hreflang="en">NHS · Moles · Source language English</a> · <a href="https://www.aad.org/public/diseases/a-z/melasma-treatment" hreflang="en">American Academy of Dermatology · Melasma diagnosis and treatment · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://www.nhs.uk/conditions/moles/" hreflang="en">NHS · Moles · Source language English</a>
 <a href="https://www.aad.org/public/diseases/a-z/melasma-treatment" hreflang="en">American Academy of Dermatology · Melasma diagnosis and treatment · Source language English</a>
@@ -330,7 +383,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 Funding, equipment or other in-kind support, and researchers’ relationships are distinct disclosures. Check who provided what and which decisions the supporter could influence.
 
-finanzierung · en · 1.0.3
+finanzierung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -39,6 +39,18 @@ In the hair reduction study by Barros and colleagues, HTM lent the IPL device. T
 ## What should I still check?
 
 Look at registration, the comparison group, timing of measurements and how many participants remained in the analysis. Check whether independent groups using similar methods obtained a comparable result. If the role of the sponsor is missing, keep that gap visible alongside the finding. Do not infer a specific influence without evidence.
+
+[CONSORT 2025 · Funding and conflicts of interest](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
+
+[ICMJE · Disclosure of funding and relationships](https://icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html) (Source language en)
+
+Sponsor involvement is relevant context. The study methods still need to be checked. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Who supplied funds or materials?
+
+- What role did the sponsor have?
+
+- Who analysed the data and decided on publication?
 
 [CONSORT 2025 · Funding and conflicts of interest](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
 

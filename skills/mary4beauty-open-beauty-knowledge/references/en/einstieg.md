@@ -2,7 +2,7 @@
 
 Change one cosmetic product at a time where possible. Record where, when and how you used it. That makes a reaction easier to place in time and explain if you need advice.
 
-einstieg · en · 1.0.3
+einstieg · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Describe what you want to improve. For tightness after washing, note which areas are affected and when it passes. Check the package and instructions before you add the product to your routine.
 
 Avoid switching your cleanser and adding a serum at the same time. A stable starting point makes the comparison easier. Change prescribed products only after discussing this with the clinician who manages your treatment.
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Source language en)
+
+One change makes observations easier to interpret, but does not establish what caused a reaction. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Record your usual routine
+
+- Introduce one new cosmetic at a time
+
+- Note any reaction and when it started
 
 [American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Source language en)
 

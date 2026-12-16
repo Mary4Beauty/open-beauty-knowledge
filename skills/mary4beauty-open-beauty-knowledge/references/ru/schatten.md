@@ -2,7 +2,7 @@
 
 Тень уменьшает прямое воздействие солнца, одежда закрывает кожу, а широкие поля затеняют лицо, уши и шею. Солнцезащитное средство дополняет защиту открытых участков.
 
-schatten · ru · 1.0.3
+schatten · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -47,6 +47,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
 [Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme](https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/) (Язык источника de)
+
+Сочетайте меры с учётом места и занятия. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Тень уменьшает прямое облучение
+
+- Одежда и шляпа закрывают кожу
+
+- Средство дополняет защиту открытых участков
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+
+[Gambichler et al. · Wetness and textile ultraviolet protection factor](https://pubmed.ncbi.nlm.nih.gov/11982919/) (Язык источника en)
 
 ## Читайте также
 

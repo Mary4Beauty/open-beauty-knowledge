@@ -2,7 +2,7 @@
 
 „Ausfallzeit“ kann sichtbare Zeichen, eine Pause von bestimmten Aktivitäten oder die Abheilphase meinen. Fragen Sie, welcher Zeitraum für den konkreten Behandlungsschritt gemeint ist.
 
-ausfallzeit · de · 1.0.3
+ausfallzeit · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -13,6 +13,18 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 ## Welche Zeitangabe suche ich?
 
 Das Gesicht kann sich für einen Videotermin bereits normal anfühlen, während Make-up, Schwimmen oder intensive Sonne laut Nachpflege noch warten sollen. Fragen Sie deshalb getrennt nach sichtbarer Rötung, Alltagstätigkeit und Abheilung. Der Zeitpunkt, an dem ein Studienergebnis sichtbar beurteilt wurde, ist eine weitere eigene Angabe. Er legt keine Schonzeit fest.
+
+[American Academy of Dermatology · Recovery after chemical peels](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Quellsprache en)
+
+[American Academy of Dermatology · Recovery and aftercare after microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
+
+Diese Zeitverläufe können verschieden sein. Fragen Sie, was die genannte Dauer meint. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Sichtbare Zeichen
+
+- Hautgefühl und Alltag
+
+- Nachpflege und Einschränkungen
 
 [American Academy of Dermatology · Recovery after chemical peels](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Quellsprache en)
 

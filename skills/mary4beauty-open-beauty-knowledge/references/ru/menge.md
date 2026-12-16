@@ -2,7 +2,7 @@
 
 Указанный на упаковке SPF измеряют при заданном количестве средства. При обычном нанесении важно и количество, и покрытие всех открытых участков.
 
-menge · ru · 1.0.3
+menge · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -35,6 +35,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Heerfordt et al. · Two consecutive sunscreen applications](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916) (Язык источника en)
 
 [Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость](https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Язык источника ru)
+
+SPF испытывают с заданным количеством. В быту важно покрыть все открытые участки. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Количество средства
+
+- Равномерное покрытие
+
+- Открытые места, которые легко пропустить
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
+
+[Heerfordt et al. · Two consecutive sunscreen applications](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916) (Язык источника en)
 
 <a id="makeup"></a>
 

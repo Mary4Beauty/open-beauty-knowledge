@@ -2,7 +2,7 @@
 
 Wählen Sie ein Ziel, das sich einer bestimmten Stelle und einer beobachtbaren Veränderung zuordnen lässt. Weniger Spannungsgefühl, geringerer Farbkontrast und eine andere Sichtbarkeit feiner Linien sind drei verschiedene Ziele. Sie erfordern unterschiedliche Beobachtungen.
 
-hautalter · de · 1.0.3
+hautalter · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -39,6 +39,18 @@ Notieren Sie eine Stelle und ein Merkmal. Beispiel: „Mich interessiert, ob die
 Vereinbaren Sie, wann Sie die Routine erneut beurteilen und was Anlass zu einer früheren Rückfrage wäre. Ein Produktwechsel oder eine akute Hautreaktion gehört in die Notizen, damit spätere Beobachtungen verständlich bleiben.
 
 [Mary4Beauty · Hautalterung und Photoaging: Was Zeit und UV verändern](https://mary4.beauty/blog/hautwissen-12/hautalterung-und-photoaging-1024) (Quellsprache de)
+
+Ein vereinbartes Merkmal lässt sich besser beurteilen als die allgemeine Erwartung, jünger auszusehen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ein Ziel wählen
+
+- Ausgangszustand dokumentieren
+
+- Unter ähnlichen Bedingungen vergleichen
+
+[Mary4Beauty · Hautalterung und Photoaging: Was Zeit und UV verändern](https://mary4.beauty/blog/hautwissen-12/hautalterung-und-photoaging-1024) (Quellsprache de)
+
+[Hughes et al. · Sunscreen and prevention of skin aging](https://pubmed.ncbi.nlm.nih.gov/23732711/) (Quellsprache en)
 
 <a id="decision"></a>
 

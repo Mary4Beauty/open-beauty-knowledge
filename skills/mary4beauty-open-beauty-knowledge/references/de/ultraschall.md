@@ -2,7 +2,7 @@
 
 „Ultraschall“ kann für Bildgebung, eine untersuchte Unterstützung des Stofftransports oder eine gezielte Energieabgabe stehen. Fragen Sie nach Zweck, Gerät und der konkret untersuchten Wirkung.
 
-ultraschall · de · 1.0.3
+ultraschall · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -13,6 +13,20 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 ## Welche Aufgabe hat der Ultraschall?
 
 Bei der Bildgebung werden zurückkehrende Schallsignale genutzt, um ein Bild zu erzeugen. Bei Sonophorese wird untersucht, ob Ultraschall den Transport bestimmter Stoffe durch die Haut beeinflusst. Bei fokussierter Energieabgabe soll eine Wirkung in einer vorgesehenen Geweberegion eintreten. Dass alle drei Schall verwenden, sagt nichts über die Gleichwertigkeit ihrer Geräte und Ergebnisse.
+
+[FDA · Ultrasound imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging) (Quellsprache en)
+
+[Mitragotri et al. · Experimental sonophoresis and transport through skin](https://pubmed.ncbi.nlm.nih.gov/8692734/) (Quellsprache en)
+
+[HIFU und MFU im Vergleich | Fokussierter Ultraschall](https://mary4.beauty/blog/hautwissen-12/fokussierter-ultraschall-hifu-mfu-1079) (Quellsprache de)
+
+Aus dem Wort Ultraschall allein lassen sich weder der Zweck noch das Risikoprofil ableiten. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Bildgebung: Strukturen darstellen
+
+- Kosmetische Anwendung: spezifizierter Zweck
+
+- Fokussierte Verfahren: eigenes Wirkprinzip
 
 [FDA · Ultrasound imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging) (Quellsprache en)
 

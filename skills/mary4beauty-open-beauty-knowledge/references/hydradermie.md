@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Hydradermie Lift von Guinot: Wie Technik und Ergebnis zusammenhängen](de/hydradermie.md)
 - [Guinot Hydradermie Lift: how the technology relates to the outcome](en/hydradermie.md)

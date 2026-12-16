@@ -2,7 +2,7 @@
 
 A clear proposal links what you observe to a goal, a reason for the treatment and a plan for alternatives. Listen for those steps in the discussion.
 
-praxis · en · 1.0.3
+praxis · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -43,6 +43,18 @@ Ask for a one-sentence explanation: “We suggest this step because we observed 
 ## What information should I leave with?
 
 Write down what you decided, how you will recognise the result and when you will review it. Note what change would be a reason to get back in touch. Those details let you revisit the decision at the next appointment. They are also what give a general promise of an individual plan practical meaning.
+
+[Introductory Facial | Mary4Beauty](https://mary4.beauty/en/kennenlernbehandlung) (Source language en)
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+A clear proposal is one you can explain in your own words before deciding. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Goal and rationale
+
+- Steps you can observe
+
+- Alternatives including no treatment
 
 [Introductory Facial | Mary4Beauty](https://mary4.beauty/en/kennenlernbehandlung) (Source language en)
 

@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Abends das Gesicht reinigen, ohne die Haut zu überlasten](de/reinigung.md)
 - [Evening cleansing without overloading your skin](en/reinigung.md)

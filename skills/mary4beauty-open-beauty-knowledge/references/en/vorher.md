@@ -2,7 +2,7 @@
 
 Bring a short overview of what you use regularly, what you recently changed and which procedures you had on the area in question. A date and location make the information easier to use than a product name on its own.
 
-vorher · en · 1.0.3
+vorher · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -35,6 +35,16 @@ The FDA identifies current skin problems and some therapies as subjects to discu
 If medication may be relevant to the planned procedure, discuss names and how you use them in a private setting. Talk to the prescribing clinician about any changes. A generic preparation sheet should not prompt you to change a treatment plan on your own.
 
 Finish by choosing one question to have answered. For example, “What would you change if my cheeks are still irritated today?” That makes the list a practical starting point for a decision.
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+A private timeline helps the consultation. Discuss medication changes with the prescribing clinician. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Personal list: products and appointment dates
+
+- Private discussion: relevant medicines and reactions
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 

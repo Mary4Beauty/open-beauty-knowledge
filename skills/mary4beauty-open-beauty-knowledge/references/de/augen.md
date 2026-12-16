@@ -2,7 +2,7 @@
 
 Der Augenschutz muss zur Lichtquelle, zum Gerät und zum Arbeitsbereich passen. Klären Sie vor Beginn, wie er während der gesamten Behandlung erhalten bleibt und was bei Augenbeschwerden zu tun ist.
 
-augen · de · 1.0.3
+augen · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -29,6 +29,20 @@ Fragen Sie: „Welchen Augenschutz verwenden Sie für dieses Gerät und für die
 [Deutschland · Fachkunderichtlinie NiSV und Augenschutz](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm) (Quellsprache de)
 
 [Case report of pupil damage after a periorbital laser procedure](https://jamanetwork.com/journals/jamadermatology/fullarticle/411555) (Quellsprache en)
+
+Augenschutz muss zur konkreten Strahlungsquelle und Behandlung passen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Lichtquelle und Anwendungsbereich benennen
+
+- Passenden Augenschutz bestätigen lassen
+
+- Bei Beschwerden nach der Anwendung ärztlich abklären
+
+[Deutschland · Fachkunderichtlinie NiSV und Augenschutz](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm) (Quellsprache de)
+
+[Case report of pupil damage after a periorbital laser procedure](https://jamanetwork.com/journals/jamadermatology/fullarticle/411555) (Quellsprache en)
+
+[Ophthalmic case reports after facial IPL treatment](https://pubmed.ncbi.nlm.nih.gov/21346668/) (Quellsprache en)
 
 <a id="plan"></a>
 

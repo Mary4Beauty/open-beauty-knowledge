@@ -2,7 +2,7 @@
 
 Berücksichtigen Sie geplante Sonne, Wasser und Sport, bevor Sie einen Behandlungstermin buchen. Entscheidend sind das konkrete Verfahren und ob Sie die dazugehörige Nachpflege auf der Reise umsetzen können.
 
-sommer · de · 1.0.3
+sommer · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,22 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Notieren Sie den ersten Tag mit längerer Zeit im Freien. Oft ist er wichtiger als der Tag der Anreise. Dazu gehören auch Bootsausflüge, Wanderungen, Schwimmen und Zeit ohne verlässlichen Schatten. Prüfen Sie den UV-Index für den Zielort kurz vor der Reise. Zu Hause eingeübte Pausen oder Routinen lassen sich auf einem anderen Tagesprogramm womöglich nicht einhalten.
 
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+
+[Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten](https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Quellsprache de)
+
+Planen Sie von der Reise rückwärts und berücksichtigen Sie die ungewisse Erholung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Reisedatum und UV-Belastung klären
+
+- Geplantes Verfahren und Nachpflege besprechen
+
+- Bei engem Zeitfenster verschieben
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+
+[FDA · Microneedling devices and suitability considerations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
+
+[American Academy of Dermatology · Chemical peel recovery by depth](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Quellsprache en)
 
 [Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten](https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Quellsprache de)
 

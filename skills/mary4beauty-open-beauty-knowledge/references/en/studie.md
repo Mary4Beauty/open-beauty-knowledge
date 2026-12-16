@@ -2,7 +2,7 @@
 
 Start with who took part, what was tested, what it was compared with and when the researchers measured the outcome. Use those details to interpret the conclusion.
 
-studie · en · 1.0.3
+studie · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Record the participants, the procedure, the comparison condition and the main outcome with its timing. When a claim says the skin improved, these notes turn it into concrete questions. What skin feature, judged how and after how long? A well-reported abstract answers more of those questions than promotional copy. Some details still require the full paper.
 
 [CONSORT 2025 · Reporting randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
+
+Read the conclusion in the context of what the study actually asked. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Question and participants
+
+- Intervention and comparison
+
+- Outcome and result
+
+[CONSORT 2025 · Reporting randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
+
+[Alam et al. · Randomized trial of needling for acne scars](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Source language en)
 
 <a id="example"></a>
 

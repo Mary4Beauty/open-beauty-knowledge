@@ -2,7 +2,7 @@
 
 До записи уточните, что можно увидеть или почувствовать после конкретной процедуры. Оцените, насколько вам допустима неопределённость. Если событие совсем близко и времени на восстановление мало, можно выбрать консультацию или перенести процедуру.
 
-termin · ru · 1.0.3
+termin · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -29,6 +29,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Если график гибкий, расскажите о прошлых реакциях и обсудите этапы новой процедуры. Хорошо перенесённый прежний визит поможет в разговоре. Уточните, отличаются ли в этот раз средства, дополнительные этапы или состояние кожи.
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+
+Фиксированная дата события не делает срок восстановления предсказуемым. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Учесть дату события и состояние кожи
+
+- Спросить о реакциях и неопределённости
+
+- Отложить визит, если видимые следы помешают
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
 
 <a id="plan"></a>
 

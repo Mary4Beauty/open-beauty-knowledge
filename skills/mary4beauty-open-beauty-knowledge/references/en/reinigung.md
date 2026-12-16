@@ -2,7 +2,7 @@
 
 Use as few cleansing steps as you need to remove residue, and pay attention to how your skin feels. Check water temperature, rubbing and how many steps you already use before buying another cleanser.
 
-reinigung · en · 1.0.3
+reinigung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,16 @@ Give each step a job. A cleanser can loosen residue. Rinsing takes it off the sk
 The American Academy of Dermatology recommends washing gently with lukewarm water and fingertips, then patting the skin dry. Its guide addresses general face washing. How well a particular cleanser removes a particular residue is a separate question.
 
 If your skin feels tight afterwards, check whether you wash for longer or rub harder than usual. A rough cloth used alongside a physical scrub adds two sources of friction. You can compare how your skin feels before and after washing when other conditions are similar.
+
+[American Academy of Dermatology · Face washing 101](https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101) (Source language en)
+
+Scrubbing harder or washing longer makes it harder to work out why skin feels tight. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Check for residue
+
+- Cleanse gently
+
+- Notice how skin feels afterward
 
 [American Academy of Dermatology · Face washing 101](https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101) (Source language en)
 

@@ -2,7 +2,7 @@
 
 Choose by the area of skin, the feel you want and how you use the product. A gel may spread easily and a cream may feel richer. The label alone tells you little about how the whole formula will suit you.
 
-creme · en · 1.0.3
+creme · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 An emulsion contains mixed water and oil phases. A cream can also be an emulsion. Gel mainly describes a gel-like consistency. Two products with the same label can differ considerably in thickeners, fats and ingredients that bind water.
 
 The AAD distinguishes lighter lotions and gels from generally richer creams. That gives you a starting point. It cannot rank two specific products without knowing their formulas and how you use them.
+
+[American Academy of Dermatology · Selecting a moisturizer](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer) (Source language en)
+
+[Mary4Beauty · Moisturiser and the skin barrier](https://mary4.beauty/en/blog/hautwissen-12/feuchtigkeitspflege-und-barriereschutz-1046) (Source language en)
+
+Cream, emulsion or gel alone does not tell you how the finished product will feel. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Skin area and season
+
+- How the texture spreads
+
+- Comfort after applying
 
 [American Academy of Dermatology · Selecting a moisturizer](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer) (Source language en)
 

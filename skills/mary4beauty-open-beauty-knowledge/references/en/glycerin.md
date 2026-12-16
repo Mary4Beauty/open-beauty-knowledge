@@ -2,7 +2,7 @@
 
 Glycerin is a humectant. A glycerin-containing formula can increase water content in the outer skin layer. Measuring that water content answers a different question from measuring water loss through the skin.
 
-glycerin · en · 1.0.3
+glycerin · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -25,6 +25,16 @@ Glycerin and glycerol are names for the same substance. In cosmetics it often he
 A corneometer reading responds to electrical properties of the outer layer. A transepidermal water loss measurement, or TEWL, relates to water moving out through the skin. A change in one measurement does not automatically imply a change in the same direction in the other.
 
 A study involving glycerol and petrolatum examined the jobs separately. Its results support the possibility that different parts of a formula influence different measurements.
+
+[Lodén et al. · Glycerin cream and barrier properties](https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x) (Source language en)
+
+[Combined effects of glycerol and petrolatum](https://pubmed.ncbi.nlm.nih.gov/31532576/) (Source language en)
+
+A hydration reading cannot by itself answer a question about water loss. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Hydration reading: water content near the surface
+
+- TEWL: water loss through skin
 
 [Lodén et al. · Glycerin cream and barrier properties](https://onlinelibrary.wiley.com/doi/10.1046/j.1467-2494.2001.00060.x) (Source language en)
 

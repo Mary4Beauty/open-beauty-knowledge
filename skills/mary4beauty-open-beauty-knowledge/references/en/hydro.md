@@ -2,7 +2,7 @@
 
 Hydradermabrasion is a family of techniques. Aquafacial may be the name of a specific service. HydraFacial is a named manufacturer system. Compare the steps actually offered.
 
-hydro · en · 1.0.3
+hydro · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ In research, hydradermabrasion covers forms of wet, device-assisted exfoliation.
 [Hydrafacial · Manufacturer description of the system](https://www.hydrafacial.com/pages/frequently-asked-questions) (Source language en)
 
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+When reading a study, check the device and steps it actually examined. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Hydradermabrasion: method term
+
+- HydraFacial: brand name
+
+- Aquafacial: studio service name
+
+[Hydrafacial · Manufacturer description of the system](https://www.hydrafacial.com/pages/frequently-asked-questions) (Source language en)
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+[Razi et al. · Optical imaging after hydradermabrasion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
 
 <a id="publication"></a>
 

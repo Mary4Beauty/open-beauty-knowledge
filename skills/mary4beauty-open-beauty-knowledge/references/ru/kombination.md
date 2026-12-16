@@ -2,7 +2,7 @@
 
 Два этапа могут изменить риски и последующий уход. Выясните, нужны ли оба для вашей цели, в какие сроки их планируют и какие исследования сопоставимы с предложенной процедурой.
 
-kombination · ru · 1.0.3
+kombination · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -39,6 +39,22 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [FDA · Microneedling devices and combinations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Язык источника en)
 
 [American Academy of Dermatology · Chemical peel recovery](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Язык источника en)
+
+Результат одного сочетания не переносится на любые пилинги и аппараты. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Назвать обе процедуры
+
+- Спросить, зачем их совмещают и как это проверяли
+
+- Рассмотреть разные визиты или перенос
+
+[Микронидлинг с кислотным пилингом | Mary4Beauty](https://mary4.beauty/ru/apparative-kosmetologie-microneedling-saurebehandlung) (Язык источника ru)
+
+[FDA · Microneedling devices and combinations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Язык источника en)
+
+[American Academy of Dermatology · Chemical peel recovery](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Язык источника en)
+
+[Randomized comparison of microneedling, chemical peeling and their combination for atrophic acne scars](https://pmc.ncbi.nlm.nih.gov/articles/PMC8501429/) (Язык источника en)
 
 <a id="follow-up"></a>
 

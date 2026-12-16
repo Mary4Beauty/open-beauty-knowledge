@@ -2,7 +2,7 @@
 
 Öffentliche Nachrichten eignen sich für allgemeine Terminfragen. Beschwerden, Medikamente, Unverträglichkeiten und Fotos mit persönlichem Bezug gehören in ein vereinbartes vertrauliches Gespräch.
 
-anamnese · de · 1.0.3
+anamnese · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -35,6 +35,18 @@ Fragen Sie, wofür Daten benötigt werden, wer Zugriff bekommt und wie sie gespe
 [EU General Data Protection Regulation · Articles 5 and 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Quellsprache en)
 
 [European Data Protection Board · Legal bases and special categories](https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en) (Quellsprache en)
+
+Teilen Sie nur Angaben, die für die konkrete Beratung benötigt werden. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Allgemeine Frage: ohne identifizierende Gesundheitsdaten
+
+- Individuelle Vorgeschichte: vertraulicher Kanal
+
+[EU General Data Protection Regulation · Articles 5 and 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Quellsprache en)
+
+[European Data Protection Board · Legal bases and special categories](https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en) (Quellsprache en)
+
+[American Academy of Dermatology · Consultation and safety questions](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 
 <a id="meds"></a>
 

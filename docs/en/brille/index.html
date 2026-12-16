@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/brille/" lang="de">Deutsch</a> <a href="../../en/brille/" lang="en" aria-current="true">English</a> <a href="../../ru/brille/" lang="ru">Русский</a></nav>
 <h1>Pressure and friction from glasses and masks</h1>
 <p class="lead">Match discomfort to the actual contact point and note when it starts and settles. Have the fit of your glasses checked and preserve any required seal on protective masks.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -298,6 +350,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="adjust"><h2>Address the exact point of contact</h2>
 <p>For repeated pressure from a glasses arm, ask an optical professional to check the frame fit and contact surfaces. Clean the frame according to its maker’s instructions. If respiratory protection is required, discuss discomfort and suitable model or size options with whoever manages it. Keep the required seal in place. After a cosmetic visit, show the studio exactly where your mask or glasses rest when you ask about aftercare.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Glasses: have the contact points and fit checked. Protective mask: report discomfort and preserve the required seal" class="diagram diagram-compare"><ul aria-hidden="true"><li>Glasses: have the contact points and fit checked</li><li>Protective mask: report discomfort and preserve the required seal</li></ul></div><figcaption><p>A mark at a contact point identifies the location. It does not establish the cause.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/face/prevent-face-mask-skin-problems" hreflang="en">American Academy of Dermatology · Skin problems from face masks · Source language English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36428277/" hreflang="en">Randomized split-face study · Face masks and skin barrier · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/face/prevent-face-mask-skin-problems" hreflang="en">American Academy of Dermatology · Skin problems from face masks · Source language English</a>
 </aside>
@@ -319,7 +372,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

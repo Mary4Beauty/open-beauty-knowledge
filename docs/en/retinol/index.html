@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/retinol/" lang="de">Deutsch</a> <a href="../../en/retinol/" lang="en" aria-current="true">English</a> <a href="../../ru/retinol/" lang="ru">Русский</a></nav>
 <h1>Cosmetic retinol and prescribed retinoids: how to tell them apart</h1>
 <p class="lead">Retinol on a cosmetic package and a prescribed retinoid are different products with their own rules. Read the exact ingredient name. For a prescribed medicine, discuss use with the prescribing clinician.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -286,6 +338,7 @@ article tr { break-inside: avoid; }
 </ul></nav><div class="article-text">
 <section id="identify"><h2>Identify the product precisely</h2>
 <p>Retinol, Retinyl Acetate and Retinyl Palmitate are ingredient names used in cosmetics. Retinoid is the broader category. It includes prescribed medicines such as tretinoin or adapalene. Calling both “vitamin A skincare” can obscure differences in purpose, warnings and use.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Cosmetic retinol: check ingredient and label. Prescribed retinoid: check the clinician’s instructions" class="diagram diagram-compare"><ul aria-hidden="true"><li>Cosmetic retinol: check ingredient and label</li><li>Prescribed retinoid: check the clinician’s instructions</li></ul></div><figcaption><p>The product category determines which rules and advice apply.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7" hreflang="en">Commission Regulation (EU) 2024/996 · Annex III, entry 376 · Source language English</a> · <a href="https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products" hreflang="en">EMA · Retinoid-containing medicines · Source language English</a> · <a href="https://mary4.beauty/en/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034" hreflang="en">Hautwissen · Retinol and Retinoids: Names, Formulas and Research · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034" hreflang="en">Hautwissen · Retinol and Retinoids: Names, Formulas and Research · Source language English</a>
 <a href="https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7" hreflang="en">Commission Regulation (EU) 2024/996 · Annex III, entry 376 · Source language English</a>
@@ -321,7 +374,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Manuell oder apparativ reinigen: Welche Kriterien sind vergleichbar?](de/reinigungsvergleich.md)
 - [Manual or device-assisted cleansing: what can you compare?](en/reinigungsvergleich.md)

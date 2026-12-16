@@ -2,7 +2,7 @@
 
 Describe what you notice about your skin, when it began and when it happens. A specific goal gives you a way to decide together whether a consultation is enough or whether you want to discuss a treatment.
 
-start · en · 1.0.3
+start · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -43,6 +43,18 @@ Which aftercare instructions would apply to me, and who should I contact if I ha
 These questions draw on a principle from the American Academy of Dermatology: discuss benefits, risks and expectations before deciding. The AAD addresses people considering cosmetic treatments in a dermatology setting. Its guidance helps structure this conversation.
 
 [American Academy of Dermatology · Questions to ask before a cosmetic treatment](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+One specific observation and a goal you can check give the first consultation a focus. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Record an observation
+
+- State your goal
+
+- Discuss advice or treatment
+
+[American Academy of Dermatology · Questions to ask before a cosmetic treatment](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+[About me | Maria Petrenko Beauty Studio – Expertise & Trust](https://mary4.beauty/en/about-us) (Source language en)
 
 <a id="next-step"></a>
 

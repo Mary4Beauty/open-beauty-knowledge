@@ -2,7 +2,7 @@
 
 Before you leave, establish who handles routine questions, which channel to use and when symptoms should be assessed medically.
 
-kontakt · en · 1.0.3
+kontakt · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ Ask which steps were performed and which written instructions apply to that comb
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+A contact route helps with aftercare questions. Urgent symptoms need medical help. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Agree on a contact route before leaving
+
+- Describe symptoms briefly
+
+- Seek medical help if they worsen
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+[Kassenärztliche Bundesvereinigung · 116117 und 112](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php) (Source language de)
 
 <a id="message"></a>
 

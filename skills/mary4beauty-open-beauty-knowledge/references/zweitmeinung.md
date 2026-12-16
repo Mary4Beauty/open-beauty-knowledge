@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Eine zweite Einschätzung einholen: Widersprüche bei Empfehlungen klären](de/zweitmeinung.md)
 - [Getting a second opinion when recommendations conflict](en/zweitmeinung.md)

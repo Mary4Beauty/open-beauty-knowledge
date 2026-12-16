@@ -2,7 +2,7 @@
 
 Ein Abschluss belegt einen Bildungsweg, ein Kurs eine bestimmte Fortbildung und eine Approbation eine staatliche Berufszulassung. Fragen Sie, welchen konkreten Nachweis die vorgeschlagene Behandlung erfordert.
 
-qualifikation · de · 1.0.3
+qualifikation · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,18 @@ Bei einer kosmetischen Pflege und einem ärztlich vorbehaltenen Eingriff gelten 
 [Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt](https://www.anerkennung-in-deutschland.de/html/de/10655.php) (Quellsprache de)
 
 [Deutschland · § 5 NiSV](https://www.gesetze-im-internet.de/nisv/__5.html) (Quellsprache de)
+
+Prüfen Sie Aussteller, Umfang und Gültigkeit. Ein Bildungsnachweis bestätigt nicht automatisch eine Berufserlaubnis. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ausbildung oder Kurs: welches Dokument?
+
+- Berufserlaubnis oder Fachkunde: welcher Geltungsbereich?
+
+[Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt](https://www.anerkennung-in-deutschland.de/html/de/10655.php) (Quellsprache de)
+
+[Deutschland · § 5 NiSV](https://www.gesetze-im-internet.de/nisv/__5.html) (Quellsprache de)
+
+[Über uns | Kosmetikstudio Maria Petrenko – Expertise & Vertrauen](https://mary4.beauty/about-us) (Quellsprache de)
 
 <a id="example"></a>
 

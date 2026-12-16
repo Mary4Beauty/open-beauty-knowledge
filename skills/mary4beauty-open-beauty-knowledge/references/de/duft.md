@@ -2,7 +2,7 @@
 
 „Parfum“ kann eine Duftmischung bezeichnen. Bestimmte Duftallergene stehen unter den EU-Regeln zusätzlich mit ihrem eigenen Namen in der Zutatenliste.
 
-duft · de · 1.0.3
+duft · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -13,6 +13,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 ## Was steht neben „Parfum“?
 
 „Parfum“ und „Aroma“ können Duft- oder Aromakompositionen zusammenfassen. Namen wie Limonene und Linalool können zusätzlich in der Zutatenliste stehen. Solche Stoffe kommen auch in pflanzlichen Duftrohstoffen vor. Ein ätherisches Zitrusöl auf der Liste ist deshalb ein Grund, den Rest des Etiketts mitzulesen, auch wenn vorn auf der Packung mit einer pflanzlichen Rezeptur geworben wird.
+
+[Commission Regulation (EU) 2023/1545](https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf) (Quellsprache en)
+
+[European Commission · Fragrance allergen labelling](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) (Quellsprache en)
+
+Die EU-Kennzeichnung unterscheidet Sammelbegriff und einzeln anzugebende Duftstoffe. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- „Parfum“: Duftmischung
+
+- Einzelname: gesondert bezeichnetes Duftallergen
 
 [Commission Regulation (EU) 2023/1545](https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng/pdf) (Quellsprache en)
 

@@ -2,7 +2,7 @@
 
 RF microneedling delivers radiofrequency energy into tissue in addition to the action of needles. The US FDA has reported potentially serious complications with certain uses. The procedures need to be assessed separately.
 
-rf · en · 1.0.3
+rf · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -19,6 +19,16 @@ Mechanical microneedling uses needles to produce small punctures. An RF device a
 [FDA safety communication on RF microneedling, 15 October 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) (Source language en)
 
 [Understanding microneedling and RF microneedling | Mary4Beauty](https://mary4.beauty/en/blog/hautwissen-12/microneedling-und-rf-microneedling-994) (Source language en)
+
+Added energy changes the risks. Safety evidence must match the device type. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Mechanical: small punctures
+
+- RF: punctures plus radiofrequency energy
+
+[FDA · Microneedling devices](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
+
+[FDA safety communication on RF microneedling, 15 October 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) (Source language en)
 
 <a id="reported"></a>
 

@@ -2,7 +2,7 @@
 
 Прежде чем бронировать визит, учтите предстоящее солнце, купание и нагрузки. Дату подбирают с учётом конкретной процедуры и возможности выполнить рекомендации по восстановлению в поездке.
 
-sommer · ru · 1.0.3
+sommer · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -15,6 +15,22 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Запишите первый день, когда предстоит долго быть на улице. Он часто важнее дня приезда. Отметьте прогулки на лодке, походы, купание и время без надёжной тени. Незадолго до поездки проверьте УФ-индекс в месте отдыха. На новом распорядке бывает трудно соблюдать те же паузы и привычки, что дома.
 
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+
+[Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость](https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Язык источника ru)
+
+Планируйте от даты поездки с учётом неопределённости восстановления. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Уточнить дату поездки и УФ-нагрузку
+
+- Обсудить процедуру и последующий уход
+
+- При коротком интервале отложить
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+
+[FDA · Microneedling devices and suitability considerations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Язык источника en)
+
+[American Academy of Dermatology · Chemical peel recovery by depth](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Язык источника en)
 
 [Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость](https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Язык источника ru)
 

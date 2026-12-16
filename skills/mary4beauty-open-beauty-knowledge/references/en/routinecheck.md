@@ -2,7 +2,7 @@
 
 Record which products you use, when you use them and which active ingredients or jobs repeat. First check whether an overlap matters for your skin or goal.
 
-routinecheck · en · 1.0.3
+routinecheck · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -48,6 +48,20 @@ Imagine an evening cleanser contains salicylic acid and you also use a salicylic
 [American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Source language en)
 
 [EU Cosmetics Regulation · Ingredients list, Article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Source language en)
+
+The same ingredient name does not establish the same concentration or formula. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- List products used on the same area
+
+- Mark repeated ingredients or roles
+
+- Record differences in use and response
+
+[American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Source language en)
+
+[EU Cosmetics Regulation · Ingredients list, Article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Source language en)
+
+[European Commission · Glossary of common ingredient names](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en) (Source language en)
 
 <a id="decision"></a>
 

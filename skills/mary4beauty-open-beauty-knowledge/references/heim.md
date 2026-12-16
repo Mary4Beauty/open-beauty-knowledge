@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Nadelroller zu Hause: Warum ein Studienprotokoll keine Anleitung ist](de/heim.md)
 - [At-home needle rollers: why a study protocol is not a how-to guide](en/heim.md)

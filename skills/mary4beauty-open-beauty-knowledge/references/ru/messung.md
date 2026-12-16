@@ -2,7 +2,7 @@
 
 Прибор может уловить изменение, которое не сразу видно. Фотографии и ощущения кожи отвечают на другие вопросы. Для понятного результата нужны показатель и срок его оценки.
 
-messung · ru · 1.0.3
+messung · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [CONSORT 2025 · Outcomes and measurement](https://www.bmj.com/content/389/bmj-2024-081124.full) (Язык источника en)
 
 [Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Язык источника en)
+
+Каждый результат отвечает на свою часть вопроса. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Прибор: заданный показатель
+
+- Фото: видимый внешний вид
+
+- Самоотчёт: личные ощущения
+
+[CONSORT 2025 · Outcomes and measurement](https://www.bmj.com/content/389/bmj-2024-081124.full) (Язык источника en)
+
+[Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Язык источника en)
+
+[Alam et al. · Standardised photographic assessment of scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Язык источника en)
 
 <a id="measure"></a>
 

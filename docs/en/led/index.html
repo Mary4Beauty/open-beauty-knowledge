@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/led/" lang="de">Deutsch</a> <a href="../../en/led/" lang="en" aria-current="true">English</a> <a href="../../ru/led/" lang="ru">Русский</a></nav>
 <h1>LED and photobiomodulation: reading wavelengths and study goals</h1>
 <p class="lead">LED describes the light source. Photobiomodulation describes using light to influence biological processes. To assess an outcome, look for the device, how it was used and what question the research asked.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -300,6 +352,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="match"><h2>Can a study be applied to an advertised service?</h2>
 <p>If an LED step promises smoother skin, ask what change was measured, what it was compared with and when it was assessed. Find out whether light was studied on its own or combined with a mask, peel or other procedures. In a combined facial, several steps can contribute to how skin feels immediately afterwards.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Find the study’s light parameters → Compare the people studied → Check outcome and follow-up" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Find the study’s light parameters</li><li>Compare the people studied</li><li>Check outcome and follow-up</li></ol></div><figcaption><p>Light colour alone is insufficient to assess the benefits of an LED procedure.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://mary4.beauty/en/blog/hautwissen-12/led-und-photobiomodulation-995" hreflang="en">Understanding LED light for skin | Mary4Beauty · Source language English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17566756/" hreflang="en">Lee et al. · Randomized split-face LED study on signs of skin ageing · Source language English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23278295/" hreflang="en">Kwon et al. · Randomized trial of blue and red LED light in mild-to-moderate acne · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en/blog/hautwissen-12/led-und-photobiomodulation-995" hreflang="en">Understanding LED light for skin | Mary4Beauty · Source language English</a>
 <a href="https://pubmed.ncbi.nlm.nih.gov/17566756/" hreflang="en">Lee et al. · Randomized split-face LED study on signs of skin ageing · Source language English</a>
@@ -326,7 +379,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

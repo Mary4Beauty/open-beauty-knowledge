@@ -2,7 +2,7 @@
 
 Во время косметического мануального очищения работают с отдельными участками. Заранее обсудите, какие зоны подходят, как обеспечивают гигиену и когда этот этап пропускают.
 
-manuell · ru · 1.0.3
+manuell · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Ручная чистка лица в Фелльбахе | Mary4Beauty](https://mary4.beauty/ru/gesichtsbehandlungen-manuelle-ausreinigung) (Язык источника ru)
 
 [American Academy of Dermatology · Dermatological acne extraction and skin injury risks](https://www.aad.org/public/diseases/acne/skin-care/popping) (Язык источника en)
+
+До мануального очищения обсудите цель, состояние кожи и возможность отказаться от этапа. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- На каком участке планируется работа?
+
+- Как подготовят кожу?
+
+- Когда этап пропустят?
+
+[Ручная чистка лица в Фелльбахе | Mary4Beauty](https://mary4.beauty/ru/gesichtsbehandlungen-manuelle-ausreinigung) (Язык источника ru)
+
+[American Academy of Dermatology · Dermatological acne extraction and skin injury risks](https://www.aad.org/public/diseases/acne/skin-care/popping) (Язык источника en)
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
 
 <a id="limits"></a>
 

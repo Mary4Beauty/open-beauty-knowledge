@@ -2,7 +2,7 @@
 
 Hyaluronsäure in kosmetischer Pflege kann Wasser an der Hautoberfläche binden und das Hautgefühl beeinflussen. Daraus lässt sich keine Wirkung wie bei einem injizierten Filler ableiten. Für sichtbare Veränderungen kommt es auf die geprüfte Rezeptur und den Messwert an.
 
-hyaluron · de · 1.0.3
+hyaluron · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -13,6 +13,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 ## Trennen Sie Creme und Injektion
 
 Auf der Packung einer Creme können etwa Hyaluronic Acid oder Sodium Hyaluronate stehen. Die Liste zeigt damit eine Stoffform, aber normalerweise weder das Molekulargewicht noch das genaue Verhalten der fertigen Rezeptur. Bei einem Filler wird ein Material unter die Oberfläche gebracht. Eine Creme auf der Haut ist eine andere Anwendung und erfüllt nicht dieselbe Aufgabe.
+
+[Hautwissen · Hyaluronsäure in der Hautpflege: Was Formeln und Messwerte zeigen](https://mary4.beauty/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037) (Quellsprache de)
+
+[Pavicic et al. · Hyaluronic acid formulations](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Quellsprache en)
+
+Daten zu einer aufgetragenen Formel lassen sich nicht auf injizierte Filler übertragen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Äußerliche Pflege: Feuchte an der Oberfläche
+
+- Injektionsfiller: anderes Verfahren
 
 [Hautwissen · Hyaluronsäure in der Hautpflege: Was Formeln und Messwerte zeigen](https://mary4.beauty/blog/hautwissen-12/hyaluronsaeure-in-der-hautpflege-1037) (Quellsprache de)
 

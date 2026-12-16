@@ -2,7 +2,7 @@
 
 Die Zahl neben dem offenen Tiegel zählt ab dem ersten Öffnen. „6M“ bedeutet 6 Monate nach Öffnung. Ein aufgedrucktes Mindesthaltbarkeitsdatum ist dagegen ein Kalenderdatum, das für angemessene Lagerbedingungen gilt.
 
-haltbarkeit · de · 1.0.3
+haltbarkeit · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -21,6 +21,14 @@ Bei einem geöffneten Produkt bezeichnet PAO die vorgesehene Verwendungsdauer na
 ## Lesen Sie ein Datum als eigene Angabe
 
 Bei Kosmetik in der EU regelt Artikel 19 der Verordnung 1223/2009 diese Kennzeichnungen. Bei einer Mindesthaltbarkeit von mehr als 30 Monaten ist das Kalenderdatum nicht verpflichtend. Stattdessen ist für solche Produkte die Verwendungsdauer nach Öffnung anzugeben, sofern sie relevant ist. Das Symbol in Anhang VII zeigt einen geöffneten Tiegel. Für das Mindesthaltbarkeitsdatum nennt die Verordnung ein anderes Zeichen oder einen hinweisenden Text.
+
+[EU Cosmetics Regulation 1223/2009 · Article 19 and Annex VII](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Quellsprache en)
+
+Symbol und Datum beantworten unterschiedliche Fragen zur Haltbarkeit. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Offener Tiegel: Zeitraum ab Öffnung
+
+- Mindesthaltbarkeitsdatum: Kalendertag
 
 [EU Cosmetics Regulation 1223/2009 · Article 19 and Annex VII](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Quellsprache en)
 

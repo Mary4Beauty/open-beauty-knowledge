@@ -2,7 +2,7 @@
 
 Ретинол на косметической упаковке и назначенный ретиноид — разные средства с разными правилами. Прочтите точное название вещества. Применение назначенного лекарства обсуждайте со специалистом, который его назначил.
 
-retinol · ru · 1.0.3
+retinol · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,18 @@ Retinol, Retinyl Acetate и Retinyl Palmitate — названия ингред�
 [Hautwissen · Ретинол и ретиноиды: названия, формулы и исследования](https://mary4.beauty/ru/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034) (Язык источника ru)
 
 [Commission Regulation (EU) 2024/996 · Annex III, entry 376](https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7) (Язык источника en)
+
+От вида средства зависят правила применения и то, с кем обсуждать изменения. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Косметический ретинол: проверить вещество и этикетку
+
+- Назначенный ретиноид: уточнить указания врача
+
+[Commission Regulation (EU) 2024/996 · Annex III, entry 376](https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7) (Язык источника en)
+
+[EMA · Retinoid-containing medicines](https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products) (Язык источника en)
+
+[Hautwissen · Ретинол и ретиноиды: названия, формулы и исследования](https://mary4.beauty/ru/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034) (Язык источника ru)
 
 <a id="limits"></a>
 

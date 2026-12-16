@@ -2,7 +2,7 @@
 
 Sebaceous filaments are normal and help carry sebum to the skin surface. Blackheads are blocked hair follicles. Both can look like small dots, so describe the pattern and what bothers you before deciding on more intensive cleansing.
 
-filamente · en · 1.0.3
+filamente · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Evenly spaced, flat greyish or yellowish spots on the nose may be sebaceous filaments. Open comedones can look larger and darker. A blocked follicle can also form a closed comedone that looks pale or skin-coloured. A dark spot does not show that the skin was poorly washed.
 
 Colour and location are clues. It can be difficult to identify a single spot confidently from a phone photo. Notice whether the pattern repeats, whether individual spots are raised and whether you also have pain, redness or new inflammation.
+
+[Cleveland Clinic · Sebaceous filaments](https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments) (Source language en)
+
+[NHS · Acne](https://www.nhs.uk/Conditions/Acne/) (Source language en)
+
+The distribution helps you describe what you see. Persistent or inflamed changes may need medical assessment. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Sebaceous filaments: often evenly distributed
+
+- Blackheads: individual blocked pores
 
 [Cleveland Clinic · Sebaceous filaments](https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments) (Source language en)
 

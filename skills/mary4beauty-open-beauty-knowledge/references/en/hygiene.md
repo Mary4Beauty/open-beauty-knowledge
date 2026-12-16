@@ -2,7 +2,7 @@
 
 Store clean tools separately from used ones. Clean brushes and sponges according to the material and how you use them, and let them dry fully. Use your own clean cosmetics and tools around the eyes.
 
-hygiene · en · 1.0.3
+hygiene · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Make a place for clean, dry tools and another for used ones. Keep a brush with make-up residue away from freshly cleaned brushes. Avoid sharing mascara or eye make-up tools with other people.
 
 Keep a clean personal face towel to hand and let a damp towel dry in the open. This is a practical routine without expecting all surfaces to be sterile.
+
+[American Academy of Dermatology · Cleaning makeup brushes](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes) (Source language en)
+
+[FDA · Eye cosmetic safety](https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety) (Source language en)
+
+Separate storage and thorough drying complement cleaning. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Keep personal tools separate
+
+- Let tools dry after cleaning
+
+- Store them clean and dry
 
 [American Academy of Dermatology · Cleaning makeup brushes](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes) (Source language en)
 

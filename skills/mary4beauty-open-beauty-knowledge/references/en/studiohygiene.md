@@ -2,7 +2,7 @@
 
 Ask what will touch your skin, which items are new for your appointment and how reusable parts are processed. Procedures that breach the skin carry specific hygiene requirements.
 
-studiohygiene · en · 1.0.3
+studiohygiene · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,20 @@ Look at whether the workspace is prepared and whether new supplies are kept sepa
 [Baden-Württemberg · Hygiene-Verordnung](https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen) (Source language de)
 
 [Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene](https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene) (Source language de)
+
+Questions about specific supplies and preparation tell you more than a general impression of cleanliness. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Preparation of contact surfaces
+
+- Separation of clean and used supplies
+
+- New sterile cartridge when required
+
+[Baden-Württemberg · Hygiene-Verordnung](https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen) (Source language de)
+
+[Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene](https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene) (Source language de)
+
+[FDA · Microneedling cartridge and device hygiene](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
 
 <a id="cartridge"></a>
 

@@ -2,7 +2,7 @@
 
 Срок зависит от вмешательства и состояния кожи. Уточните правила для обработанного участка и что делать, если к нужной дате ещё есть покраснение, шелушение или повреждение кожи.
 
-makeup · ru · 1.0.3
+makeup · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -29,6 +29,22 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Chelsea and Westminster Hospital NHS · Microneedling of scars and makeup](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Язык источника en)
 
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+Возвращение к макияжу зависит от процедуры и состояния кожи. Единого срока нет. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Какие этапы выполнили?
+
+- Какие реакции ещё заметны?
+
+- Что сказано в индивидуальной памятке?
+
+[American Academy of Dermatology · Microneedling recovery and makeup](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Язык источника en)
+
+[Chelsea and Westminster Hospital NHS · Microneedling of scars and makeup](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Язык источника en)
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+[American Academy of Dermatology · Makeup after peels of different depths](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Язык источника en)
 
 <a id="first"></a>
 

@@ -2,7 +2,7 @@
 
 Второй этап может пригодиться, если после первого остались макияж или неприятная плёнка. Сначала подберите средство, которое удаляет конкретный продукт. Если одного мягкого очищения хватает, повторное умывание не обязательно.
 
-abschminken · ru · 1.0.3
+abschminken · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -41,6 +41,16 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [American Academy of Dermatology · How to remove makeup](https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup) (Язык источника en)
 
 [Mary4Beauty · Очищение лица и снятие макияжа](https://mary4.beauty/ru/blog/hautwissen-12/gesicht-reinigen-und-abschminken-1047) (Язык источника ru)
+
+Стойкость остатков зависит от формулы нанесённого средства. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- После мягкого очищения остатков нет: этого достаточно
+
+- Остатки видны: подумать о втором этапе
+
+[American Academy of Dermatology · How to remove makeup](https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup) (Язык источника en)
+
+[Chen et al. · The optimal cleansing method for the removal of sunscreen](https://pubmed.ncbi.nlm.nih.gov/31157512/) (Язык источника en)
 
 <a id="eyes"></a>
 

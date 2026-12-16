@@ -2,7 +2,7 @@
 
 По списку ингредиентов можно найти название вещества и в общих чертах сравнить две упаковки. Обычно список не показывает точных концентраций, полного процесса изготовления и измеренного эффекта готового продукта. Начните с конкретного вопроса.
 
-inci · ru · 1.0.3
+inci · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -29,6 +29,16 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Если Niacinamide находится на разных местах в двух списках, подсчитать разницу в процентах по этим позициям нельзя. Порядок также не показывает, как обрабатывались компоненты при изготовлении.
 
 [EU Cosmetics Regulation 1223/2009 · Articles 19 and 33](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Язык источника en)
+
+INCI помогает сравнить составы. Эффект готового средства проверяют отдельно. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Видно: названия и порядок по правилам маркировки
+
+- Неясно: точные концентрации и эффект формулы
+
+[EU Cosmetics Regulation 1223/2009 · Articles 19 and 33](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Язык источника en)
+
+[European Commission · Glossary of cosmetic ingredients](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en) (Язык источника en)
 
 <a id="claims"></a>
 

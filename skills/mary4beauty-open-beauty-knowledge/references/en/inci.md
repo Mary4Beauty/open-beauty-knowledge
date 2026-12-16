@@ -2,7 +2,7 @@
 
 An ingredient list lets you look up a name and make a broad comparison between packages. It usually does not show exact concentrations, the full manufacturing process or measured effects of the finished product. Start with a specific question.
 
-inci · en · 1.0.3
+inci · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,16 @@ Under Article 19 of the EU Cosmetics Regulation, ingredients are listed in desce
 If Niacinamide appears at different points on two lists, you cannot calculate a percentage difference. The list also cannot tell you how ingredients were processed during manufacture.
 
 [EU Cosmetics Regulation 1223/2009 · Articles 19 and 33](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Source language en)
+
+INCI helps compare ingredients. The finished product still needs its own evidence. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Visible: ingredient names and listing order
+
+- Unknown: precise amounts and effect of the formula
+
+[EU Cosmetics Regulation 1223/2009 · Articles 19 and 33](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Source language en)
+
+[European Commission · Glossary of cosmetic ingredients](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en) (Source language en)
 
 <a id="claims"></a>
 

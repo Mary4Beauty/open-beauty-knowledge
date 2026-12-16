@@ -2,7 +2,7 @@
 
 A comparison group shows how results develop without the tested ingredient or under a different routine. When testing a peptide in a serum, a closely matched base is a useful comparison.
 
-kontrolle · en · 1.0.3
+kontrolle · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -21,6 +21,16 @@ Weather, the rest of the routine and the film from a new formula can all affect 
 ## What does a comparison with the same base look like?
 
 Over twelve weeks Robinson and colleagues tested a moisturiser and the same base with added palmitoyl pentapeptide. One formulation was randomly assigned to each side of the face. This allowed the researchers to ask whether the formula with the added ingredient differed from the base under the study conditions. The same principle can be used to assess a serum if there is a properly matched base to compare it with.
+
+[Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Source language en)
+
+A suitable control formula helps separate the contribution of the tested change from other effects. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Test group: base formula with the ingredient
+
+- Comparison group: same base without the ingredient
+
+[CONSORT 2025 · Explanation and elaboration](https://www.bmj.com/content/389/bmj-2024-081124.full) (Source language en)
 
 [Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Source language en)
 

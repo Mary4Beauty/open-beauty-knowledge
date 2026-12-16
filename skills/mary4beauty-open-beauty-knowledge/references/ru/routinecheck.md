@@ -2,7 +2,7 @@
 
 Запишите, какими средствами и когда пользуетесь и какие активные компоненты или задачи повторяются. Сначала выясните, важно ли это совпадение для кожи и вашей цели.
 
-routinecheck · ru · 1.0.3
+routinecheck · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -48,6 +48,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Язык источника en)
 
 [EU Cosmetics Regulation · Ingredients list, Article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Язык источника en)
+
+Совпадающее название вещества не означает одинаковой концентрации или формулы. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Перечислить средства для одной зоны
+
+- Отметить совпадающие ингредиенты или задачи
+
+- Указать различия в применении и реакции
+
+[American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Язык источника en)
+
+[EU Cosmetics Regulation · Ingredients list, Article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Язык источника en)
+
+[European Commission · Glossary of common ingredient names](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en) (Язык источника en)
 
 <a id="decision"></a>
 

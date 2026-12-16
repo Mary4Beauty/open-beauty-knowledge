@@ -2,7 +2,7 @@
 
 Beim Enzympeeling können Proteasen bestimmte Proteine spalten. Beim mechanischen Peeling werden oberflächliche Zellen durch Kontakt gelöst. Wie die Haut reagiert, hängt auch von Produkt, Anwendung und Ausgangszustand ab.
 
-enzym · de · 1.0.3
+enzym · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,18 @@ Bei einem Enzympeeling können Proteasen wie Papain oder Bromelain dazu beitrage
 [Enzympeeling und mechanisches Peeling im Vergleich](https://mary4.beauty/blog/hautwissen-12/enzympeeling-und-mechanisches-peeling-1022) (Quellsprache de)
 
 [American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Quellsprache en)
+
+Formulierung, Hautzustand und Anwendung bestimmen mit, wie ein Peeling vertragen wird. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Enzymatisch: oberflächliche Ablösung durch eine Formel
+
+- Mechanisch: Ablösung durch Reibung
+
+[Enzympeeling und mechanisches Peeling im Vergleich](https://mary4.beauty/blog/hautwissen-12/enzympeeling-und-mechanisches-peeling-1022) (Quellsprache de)
+
+[American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Quellsprache en)
+
+[Proteolytic activity of cosmetic enzyme peel products · Acta Biochimica Polonica](https://abp.ptbioch.edu.pl/index.php/abp/article/download/6485/5564?inline=1) (Quellsprache en)
 
 <a id="label"></a>
 

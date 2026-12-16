@@ -2,7 +2,7 @@
 
 Klären Sie vor der Buchung, was bei der konkreten Behandlung sichtbar oder spürbar sein kann und wie viel Unsicherheit Sie akzeptieren. Wenn Ihr Termin praktisch keinen Spielraum lässt, kommen eine Beratung oder ein späterer Behandlungstermin infrage.
 
-termin · de · 1.0.3
+termin · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -29,6 +29,18 @@ Wenn Sie am nächsten Morgen fotografiert werden und eine sichtbare Reaktion fü
 Wenn der Kalender flexibel ist, beschreiben Sie vorherige Reaktionen und sprechen Sie über die tatsächlich vorgesehenen Schritte. Auch ein früher gut vertragener Termin kann als Anhaltspunkt dienen. Prüfen Sie, ob Produkte, zusätzliche Schritte oder Ihr Hautzustand heute anders sind.
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+Ein fester Veranstaltungstermin macht die Erholungsdauer nicht vorhersagbar. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Veranstaltung und Hautzustand klären
+
+- Reaktionen und Unsicherheit besprechen
+
+- Termin verschieben, falls Sichtbarkeit stört
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 
 <a id="plan"></a>
 

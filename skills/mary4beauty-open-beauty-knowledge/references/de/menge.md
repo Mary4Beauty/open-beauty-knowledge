@@ -2,7 +2,7 @@
 
 Der aufgedruckte LSF beruht auf einer festgelegten Auftragsmenge. Im Alltag zählen eine ausreichende Menge und die Frage, ob alle freien Hautstellen erreicht werden.
 
-menge · de · 1.0.3
+menge · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -35,6 +35,18 @@ Folgen Sie beim Verteilen einer festen Reihenfolge, etwa Stirn und Haaransatz, s
 [Heerfordt et al. · Two consecutive sunscreen applications](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916) (Quellsprache en)
 
 [Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten](https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Quellsprache de)
+
+Der SPF-Test nutzt eine festgelegte Auftragsmenge. Im Alltag zählt auch, ob alle freien Stellen erreicht werden. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Auftragsmenge
+
+- Gleichmäßige Verteilung
+
+- Leicht übersehene freie Stellen
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
+
+[Heerfordt et al. · Two consecutive sunscreen applications](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916) (Quellsprache en)
 
 <a id="makeup"></a>
 

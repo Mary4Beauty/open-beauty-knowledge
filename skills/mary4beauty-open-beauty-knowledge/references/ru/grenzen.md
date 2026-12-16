@@ -2,7 +2,7 @@
 
 Новые, меняющиеся или стойко воспалённые участки нужно оценить до косметической процедуры. При обычном вопросе об уходе без таких признаков может помочь косметическая консультация.
 
-grenzen · ru · 1.0.3
+grenzen · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -29,6 +29,22 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [American Academy of Dermatology · Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) (Язык источника en)
 
 [Gesundheitsportal des Bundes · Rosazea](https://gesund.bund.de/rosazea) (Язык источника de)
+
+При таких наблюдениях важнее медицинская оценка, чем планирование косметической процедуры. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Новый или меняющийся участок
+
+- Стойкое или усиливающееся воспаление
+
+- Быстрое ухудшение с выраженными симптомами
+
+[American Academy of Dermatology · Which changing spots to have examined](https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma) (Язык источника en)
+
+[American Academy of Dermatology · Acne diagnosis and treatment](https://www.aad.org/public/diseases/acne/derm-treat/treat) (Язык источника en)
+
+[Gesundheitsportal des Bundes · Rosazea](https://gesund.bund.de/rosazea) (Язык источника de)
+
+[Kassenärztliche Bundesvereinigung · Dringende Hilfe und Notfälle](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php) (Язык источника de)
 
 <a id="notes"></a>
 

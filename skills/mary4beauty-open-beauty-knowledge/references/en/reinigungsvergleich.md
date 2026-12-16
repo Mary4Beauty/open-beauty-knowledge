@@ -2,7 +2,7 @@
 
 Compare the area treated, what touches the skin and the objective. Targeting selected spots by hand and treating a wider area with a device can raise different aftercare questions.
 
-reinigungsvergleich · en · 1.0.3
+reinigungsvergleich · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,16 @@ For manual cleansing, ask which areas would be treated and which would be left a
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 [American Academy of Dermatology · Dermatological acne extraction](https://www.aad.org/public/diseases/acne/skin-care/popping) (Source language en)
+
+Compare area, type of contact and aftercare for the actual methods offered. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Manual: direct contact at individual spots
+
+- Device-based: confirm the steps and tip used
+
+[Manual Facial Cleansing in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-manuelle-ausreinigung) (Source language en)
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
 <a id="evidence"></a>
 

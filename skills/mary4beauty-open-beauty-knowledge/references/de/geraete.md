@@ -2,7 +2,7 @@
 
 Pen, Roller und Stamp beschreiben Bauformen oder Bewegungsarten. Für eine Studie zählen zusätzlich der konkrete Aufsatz, die behandelte Stelle, die Anzahl der Sitzungen und die gemessene Veränderung.
 
-geraete · de · 1.0.3
+geraete · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -31,6 +31,18 @@ Alam und Kollegen untersuchten bei Erwachsenen mit Aknenarben einen bestimmten R
 ## Was muss bei zwei Studien zusammenpassen?
 
 Prüfen Sie, ob beide Gruppen beispielsweise eingezogene Aknenarben hatten, ob beide Arbeiten dieselbe Veränderung gemessen haben und ob die Nachbeobachtung vergleichbar war. Ein Foto nach einer Serie und ein Messwert kurz nach einer einzelnen Behandlung beantworten unterschiedliche Fragen. Lesen Sie zusätzlich nach, ob nur mechanisch genadelt oder Radiofrequenz eingesetzt wurde. Diese Unterscheidung betrifft auch die Risiken.
+
+[FDA · Microneedling device types and safety](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
+
+[Alam et al. · Randomized study of a needling roller for acne scars](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Quellsprache en)
+
+Ergebnisse einer Untersuchung gelten zunächst für das getestete Gerät und Verfahren. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Pen: beweglicher Kartuschenkopf
+
+- Roller: rotierende Rolle
+
+- Stamp: stempelartiger Kontakt
 
 [FDA · Microneedling device types and safety](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
 

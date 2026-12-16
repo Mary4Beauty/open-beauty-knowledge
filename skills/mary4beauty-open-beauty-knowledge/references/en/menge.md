@@ -2,7 +2,7 @@
 
 The SPF on the pack is based on a specified test amount. In everyday use, both the amount and whether you cover all exposed areas matter.
 
-menge · en · 1.0.3
+menge · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -35,6 +35,18 @@ Follow a regular route, for example forehead and hairline, sides of the face, ea
 [Heerfordt et al. · Two consecutive sunscreen applications](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916) (Source language en)
 
 [Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean](https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Source language en)
+
+SPF is tested at a specified amount. In practice, coverage of exposed skin matters too. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Amount applied
+
+- Even coverage
+
+- Exposed areas easy to miss
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Source language en)
+
+[Heerfordt et al. · Two consecutive sunscreen applications](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916) (Source language en)
 
 <a id="makeup"></a>
 

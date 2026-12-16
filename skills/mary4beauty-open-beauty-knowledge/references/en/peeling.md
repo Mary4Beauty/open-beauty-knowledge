@@ -2,7 +2,7 @@
 
 The depth of effect depends on the active ingredient, the formula, how it is applied and the skin. Before booking, ask about the intended depth and how risks and aftercare will be managed.
 
-peeling · en · 1.0.3
+peeling · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -13,6 +13,20 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 ## Why is a percentage insufficient?
 
 Concentration is one factor. The acid type, pH, base, contact time and application method also affect how a peel acts. The assessment can change if the skin is irritated, has been treated recently or is injured. Two products with the same percentage cannot be assumed to have the same intensity. These factors are questions to discuss before treatment, rather than directions for mixing or applying a peel.
+
+[Chemical Peels: Acids, Effects and Limits](https://mary4.beauty/en/blog/hautwissen-12/chemische-peelings-999) (Source language en)
+
+[FDA · Warning on unsupervised use of chemical peel products](https://content.govdelivery.com/accounts/USFDA/bulletins/3abc8a5) (Source language en)
+
+[Skin injuries following layperson application of chemical peel products](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724979/) (Source language en)
+
+The acid’s name is insufficient to assess a professional peel. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Ask about the formula and planned step
+
+- Clarify risks and recovery
+
+- Discuss aftercare before consenting
 
 [Chemical Peels: Acids, Effects and Limits](https://mary4.beauty/en/blog/hautwissen-12/chemische-peelings-999) (Source language en)
 

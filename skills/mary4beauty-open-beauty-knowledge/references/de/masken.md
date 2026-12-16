@@ -2,7 +2,7 @@
 
 Kühlung, weniger Spannungsgefühl und ein glänzender Pflegefilm sind Beobachtungen direkt nach dem Auftragen. Für die Frage, wie lange eine Wirkung bleibt, braucht es einen späteren Vergleich.
 
-masken · de · 1.0.3
+masken · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -47,6 +47,18 @@ Vergleichen Sie Gefühl und Aussehen sofort, später am selben Tag und nach dem 
 [American Academy of Dermatology · Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) (Quellsprache en)
 
 [Half-face study of a cosmetic mask and moisturiser following medical mask use](https://pubmed.ncbi.nlm.nih.gov/38400600/) (Quellsprache en)
+
+Eine kurzfristige Messung nach der Maske belegt keinen anhaltenden Effekt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Unmittelbar danach: Gefühl und Feuchte
+
+- Später: Dauer der beobachteten Veränderung
+
+[American Academy of Dermatology · Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) (Quellsprache en)
+
+[Half-face study of a cosmetic mask and moisturiser following medical mask use](https://pubmed.ncbi.nlm.nih.gov/38400600/) (Quellsprache en)
+
+[Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Quellsprache en)
 
 ## Weiterlesen
 

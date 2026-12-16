@@ -2,7 +2,7 @@
 
 A small group with no observed side effects cannot establish that an event never occurs. The number of people observed, length of follow-up and method for collecting that event all matter.
 
-stichprobe · en · 1.0.3
+stichprobe · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -23,6 +23,18 @@ Distinguish between people invited, treated and analysed. In a study with repeat
 Imagine 30 people were independently observed and a particular event was never seen. Under a simple statistical model, the upper one-sided 95% confidence limit for the unknown frequency is about 9.5%. The Hanley and Lippman-Hand rule gives roughly three divided by 30, or 10%. That number expresses uncertainty in the example. It is neither an observed complication rate nor a prediction for a skincare appointment.
 
 [Hanley and Lippman-Hand · Interpreting zero events](https://jamanetwork.com/journals/jama/article-abstract/385438) (Source language en)
+
+Zero observed events does not establish zero risk. A small group can easily miss rare events. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- How many people were observed?
+
+- How long were they followed?
+
+- How were reactions recorded?
+
+[Hanley and Lippman-Hand · Interpreting zero events](https://jamanetwork.com/journals/jama/article-abstract/385438) (Source language en)
+
+[CONSORT 2025 · Participants, harms and reporting](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
 
 <a id="follow-up"></a>
 

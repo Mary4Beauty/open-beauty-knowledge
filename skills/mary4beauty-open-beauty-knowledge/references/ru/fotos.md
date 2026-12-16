@@ -2,7 +2,7 @@
 
 Сравнивайте один и тот же участок при близких расстоянии, ракурсе, свете и мимике. Уточните даты, обработку снимков и критерии отбора показанных случаев.
 
-fotos · ru · 1.0.3
+fotos · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Язык источника en)
 
 [JAMA Dermatology · Digital photography guidance](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862) (Язык источника en)
+
+Для сравнения фотографий нужны максимально близкие условия съёмки. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Расстояние и угол съёмки
+
+- Освещение и обработка
+
+- Момент относительно процедуры
+
+[Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Язык источника en)
+
+[JAMA Dermatology · Digital photography guidance](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862) (Язык источника en)
+
+[Alam et al. · Standardised photographs and blinded rating of acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Язык источника en)
 
 <a id="lighting"></a>
 

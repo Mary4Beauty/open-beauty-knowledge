@@ -2,7 +2,7 @@
 
 Packen Sie nach den Bedingungen vor Ort und nach den Aufgaben Ihrer gewohnten Pflege. Nehmen Sie gut verträgliche Reinigung, bei Bedarf Feuchtigkeitspflege und geeigneten Sonnenschutz mit. Überlegen Sie, was Hitze, trockene Luft oder Schwimmen am tatsächlichen Ablauf ändern.
 
-reise · de · 1.0.3
+reise · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Schauen Sie, wann Sie voraussichtlich draußen sind, wo Wasser oder Wind ins Spi
 Ergänzen Sie Sonnenschutz durch Kleidung, Kopfbedeckung und Schatten. Planen Sie bei wasserreichen Aktivitäten ein Produkt ein, dessen Kennzeichnung zur Anwendung passt, und beachten Sie die Angaben zum erneuten Auftragen.
 
 [CDC Yellow Book · Sun exposure in travelers](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/sun-exposure-in-travelers.html) (Quellsprache en)
+
+Packen Sie nach Aufgabe und Reisebedingungen, damit die Routine unterwegs praktikabel bleibt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Klima und geplante Aktivitäten
+
+- Bewährte Mittel für den Alltag
+
+- Passenden Sonnenschutz einplanen
+
+[CDC Yellow Book · Sun exposure in travelers](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/sun-exposure-in-travelers.html) (Quellsprache en)
+
+[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Quellsprache en)
+
+[FDA · Shelf life and expiration dating](https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics) (Quellsprache en)
 
 <a id="pack"></a>
 

@@ -2,7 +2,7 @@
 
 Ein nachvollziehbarer Vorschlag verbindet Ihre Beobachtung mit einem Ziel, einer Begründung und einem Plan für Alternativen. Beobachten Sie, ob das Gespräch diese Schritte erkennbar macht.
 
-praxis · de · 1.0.3
+praxis · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -43,6 +43,18 @@ Bitten Sie um eine Erklärung in einem Satz: „Wir empfehlen diesen Schritt, we
 ## Was kann ich vor dem Gehen festhalten?
 
 Schreiben Sie auf, was entschieden wurde, woran Sie das Ergebnis erkennen sollen und wann Sie es besprechen. Notieren Sie auch, welche Veränderung eine Rückfrage nötig machen würde. Diese Punkte helfen, beim nächsten Besuch die Entscheidung wieder aufzunehmen. Eine allgemeine Zusage eines „individuellen Plans“ gewinnt erst mit diesen konkreten Angaben ihren praktischen Wert.
+
+[Kennenlernbehandlung | Mary4Beauty](https://mary4.beauty/kennenlernbehandlung) (Quellsprache de)
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Ein nachvollziehbarer Vorschlag lässt sich vor der Entscheidung in eigenen Worten wiedergeben. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Ziel und Begründung
+
+- Beobachtbare Schritte
+
+- Alternative einschließlich Verzicht
 
 [Kennenlernbehandlung | Mary4Beauty](https://mary4.beauty/kennenlernbehandlung) (Quellsprache de)
 

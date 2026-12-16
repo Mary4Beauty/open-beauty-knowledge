@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/abschminken/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/abschminken/" lang="en">English</a> <a href="../../ru/abschminken/" lang="ru">Русский</a></nav>
 <h1>Make-up und wasserfesten Sonnenschutz entfernen: Wann ein zweiter Schritt hilft</h1>
 <p class="lead">Ein zweiter Schritt kann sinnvoll sein, wenn nach der ersten Reinigung noch Make-up oder ein störender Film zurückbleibt. Wählen Sie zunächst ein Mittel, das das konkrete Produkt löst. Bei einem milden Reiniger, der die Rückstände schon entfernt, ist kein zweiter Waschgang vorgeschrieben.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.3</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="Abschnitte">
 <strong>Abschnitte</strong><ul>
@@ -302,6 +354,7 @@ article tr { break-inside: avoid; }
 <section id="second"><h2>Entscheiden Sie nach der Aufgabe des zweiten Schritts</h2>
 <p>Wenn der erste Schritt gut abspülbar ist und die Aufgabe erfüllt, können Sie es dabei belassen. Wenn noch sichtbare Reste oder ein störender Film vorhanden sind, nutzen Sie einen passenden milden zweiten Schritt. Beschränken Sie einen Spezialentferner bei Bedarf auf die Stelle, an der er gefragt ist, zum Beispiel die Wimpern.</p>
 <p>Vergleichen Sie auf ähnlichen Abenden, ob sich die Entfernung mit wenig Reibung verbessert und wie sich die Haut danach anfühlt. Schärferes oder wiederholtes Reiben ist kein verlässlicher Ersatz für ein passendes Mittel.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Nach sanfter Reinigung keine Reste: dabei bleiben. Sichtbare Reste: passenden zweiten Schritt prüfen" class="diagram diagram-compare"><ul aria-hidden="true"><li>Nach sanfter Reinigung keine Reste: dabei bleiben</li><li>Sichtbare Reste: passenden zweiten Schritt prüfen</li></ul></div><figcaption><p>Wie hartnäckig die Rückstände sind, hängt von der verwendeten Formel ab.</p><p class="figure-credit">Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung. <a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup" hreflang="en">American Academy of Dermatology · How to remove makeup · Quellsprache English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31157512/" hreflang="en">Chen et al. · The optimal cleansing method for the removal of sunscreen · Quellsprache English</a></p></figcaption></figure>
 <aside aria-label="Quellen">
 <a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup" hreflang="en">American Academy of Dermatology · How to remove makeup · Quellsprache English</a>
 <a href="https://mary4.beauty/blog/hautwissen-12/gesicht-reinigen-und-abschminken-1047" hreflang="de">Mary4Beauty · Hautreinigung und Make-up-Entfernung · Quellsprache Deutsch</a>
@@ -322,7 +375,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Inhalt</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.3</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.1.0</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

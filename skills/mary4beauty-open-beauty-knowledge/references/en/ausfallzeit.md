@@ -2,7 +2,7 @@
 
 “Downtime” can mean visible signs, a pause from certain activities or the healing period. Ask which interval applies to the actual treatment step.
 
-ausfallzeit · en · 1.0.3
+ausfallzeit · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -13,6 +13,18 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 ## Which interval am I asking about?
 
 Your skin may feel fine for a video call while the aftercare still asks you to wait before using make-up, swimming or spending time in strong sun. Ask separately about visible redness, everyday activity and healing. The point at which a study assessed the visible result is another distinct piece of information. It does not determine the recovery restrictions for an individual.
+
+[American Academy of Dermatology · Recovery after chemical peels](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
+
+[American Academy of Dermatology · Recovery and aftercare after microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Source language en)
+
+These timelines can differ. Ask what the quoted recovery period actually measures. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Visible signs
+
+- Comfort and daily activities
+
+- Aftercare and restrictions
 
 [American Academy of Dermatology · Recovery after chemical peels](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
 

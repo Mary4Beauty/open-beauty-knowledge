@@ -2,7 +2,7 @@
 
 Notice which application step produces little rolls or flakes. Pilling can depend on skin, formula and application technique. Start with one optional layer or how you apply it, while keeping sun protection in place.
 
-morgen · en · 1.0.3
+morgen · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -33,6 +33,18 @@ Lua and colleagues studied 528 women from Guangzhou who had experienced pilling 
 On a comparable morning, leave out an optional serum or adjust your application technique where the product instructions allow. Notice whether the next step works better. Do not reduce the sunscreen you need because it pills.
 
 If the protective layer looks visibly patchy, try a simpler combination next time and follow the product instructions. Less rubbing and a different tolerated formula may be more practical than adding more products.
+
+[Lua et al. · Understanding skincare product pilling](https://onlinelibrary.wiley.com/doi/full/10.1111/srt.13828) (Source language en)
+
+[WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+Test one variable, such as amount, order or how you apply makeup. Pilling alone does not measure protection. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Identify the layer that pills
+
+- Change one step
+
+- Keep sun protection in view
 
 [Lua et al. · Understanding skincare product pilling](https://onlinelibrary.wiley.com/doi/full/10.1111/srt.13828) (Source language en)
 

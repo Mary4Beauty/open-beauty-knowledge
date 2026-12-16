@@ -2,7 +2,7 @@
 
 An enzyme peel can use proteases to break down certain proteins. Mechanical exfoliation loosens surface cells through physical contact. The product, application and skin condition also affect the response.
 
-enzym · en · 1.0.3
+enzym · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,18 @@ Proteases such as papain or bromelain can help loosen connections at the skin su
 [Enzyme and mechanical exfoliation compared](https://mary4.beauty/en/blog/hautwissen-12/enzympeeling-und-mechanisches-peeling-1022) (Source language en)
 
 [American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Source language en)
+
+Formula, skin condition and use all affect how well exfoliation is tolerated. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Enzymatic: a formula helps loosen the surface layer
+
+- Mechanical: friction removes surface material
+
+[Enzyme and mechanical exfoliation compared](https://mary4.beauty/en/blog/hautwissen-12/enzympeeling-und-mechanisches-peeling-1022) (Source language en)
+
+[American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Source language en)
+
+[Proteolytic activity of cosmetic enzyme peel products · Acta Biochimica Polonica](https://abp.ptbioch.edu.pl/index.php/abp/article/download/6485/5564?inline=1) (Source language en)
 
 <a id="label"></a>
 

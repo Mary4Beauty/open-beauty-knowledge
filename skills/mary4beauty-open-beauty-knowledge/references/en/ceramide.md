@@ -2,7 +2,7 @@
 
 Ceramides are part of the lipid mixture in the stratum corneum. In a skincare product they are part of a formula. A barrier claim is easier to assess when you know which formula was tested and what changed.
 
-ceramide · en · 1.0.3
+ceramide · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -21,6 +21,18 @@ The outer skin layer contains cells with lipids between them. Ceramides are one 
 ## Ask which result the claim refers to
 
 “Supports the barrier” may refer to a measure of water loss, hydration of the outer layer or how the skin feels. Ask, “Did you measure lower water loss after use, or did the skin feel more comfortable?” Both observations can be useful. They answer different questions.
+
+[Hautwissen · Ceramides and Lipids in Skincare](https://mary4.beauty/en/blog/hautwissen-12/ceramide-und-lipide-1067) (Source language en)
+
+[Danby et al. · Stratum corneum lipids and barrier function](https://pubmed.ncbi.nlm.nih.gov/34921679/) (Source language en)
+
+An ingredient name alone cannot establish measurable improvement in the barrier. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Identify the finished formula
+
+- Find what was measured
+
+- Read the result in context
 
 [Hautwissen · Ceramides and Lipids in Skincare](https://mary4.beauty/en/blog/hautwissen-12/ceramide-und-lipide-1067) (Source language en)
 

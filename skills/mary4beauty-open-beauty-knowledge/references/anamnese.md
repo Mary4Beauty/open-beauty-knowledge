@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Anamnese vor der Kosmetik: Welche Informationen privat bleiben](de/anamnese.md)
 - [Health questions before a facial: which details should stay private?](en/anamnese.md)

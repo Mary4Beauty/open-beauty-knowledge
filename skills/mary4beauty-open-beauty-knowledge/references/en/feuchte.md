@@ -2,7 +2,7 @@
 
 “Dry” can describe flaking, roughness or tightness. “Dehydrated” draws attention to water. Neither label identifies a diagnosis or a particular cause. Where it happens, how long it lasts and what other symptoms are present matter for your next skincare question.
 
-feuchte · en · 1.0.3
+feuchte · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,16 @@ The position paper by Augustin and colleagues is intended for the clinical manag
 Example A: Both cheeks look rough and flaky for several days, including before cleansing. Example B: The face shines in the afternoon, but the cheeks feel tight shortly after washing. Either person might say, “My skin feels dry.” The second description also pinpoints a time and area.
 
 In both cases, ask what has changed in the routine. Are you using a different cleanser? Have you been in dry heated rooms? Does the feeling pass quickly or persist independent of washing? The answers give you better follow-up questions without treating a single feature as proof of the cause.
+
+[Augustin et al. · Position paper on xerosis cutis](https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906) (Source language en)
+
+[gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
+
+“Dry” and “dehydrated” can refer to different observations. Record the area and what changes over time. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Roughness or flaking
+
+- Tightness despite a shiny surface
 
 [Augustin et al. · Position paper on xerosis cutis](https://onlinelibrary.wiley.com/doi/full/10.1111/ddg.13906) (Source language en)
 

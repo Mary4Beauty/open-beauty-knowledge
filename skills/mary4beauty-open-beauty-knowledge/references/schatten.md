@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Schatten, Kleidung und Hut: Sonnenschutz praktisch kombinieren](de/schatten.md)
 - [Shade, clothing and a hat: combining sun protection outdoors](en/schatten.md)

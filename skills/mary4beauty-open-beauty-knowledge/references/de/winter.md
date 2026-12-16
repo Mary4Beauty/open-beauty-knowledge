@@ -2,7 +2,7 @@
 
 Wenn die Haut im Winter spannt oder sich rau anfühlt, beobachten Sie zunächst den Auslöser. Häufig lassen sich Reinigung, Schutz vor kalter Luft und die bereits verwendete Pflege gezielt anpassen.
 
-winter · de · 1.0.3
+winter · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -31,6 +31,18 @@ Eine Studie am Unterarm fand im Winter einen geringeren Wassergehalt der Hornsch
 ## Welche Änderung lässt sich zuerst ausprobieren?
 
 Wenn die Haut direkt nach dem Waschen spannt, beginnen Sie dort. Kürzeres, lauwarmes Waschen und eine milde Reinigung können sinnvoll sein. Tragen Sie eine vertraute Creme auf, solange die Haut noch leicht feucht ist, wenn Sie das gut vertragen. Ist dagegen vor allem eine Stelle nach Wind rau, denken Sie an Handschuhe oder eine Abdeckung, die dort möglichst wenig reibt. Ändern Sie zuerst einen Punkt und beobachten Sie die Reaktion.
+
+[American Academy of Dermatology · Dry skin overview](https://www.aad.org/public/diseases/a-z/dry-skin-overview) (Quellsprache en)
+
+[American Academy of Dermatology · Winter skincare](https://www.aad.org/public/everyday-care/skin-care-basics/care/winter-skin-survival-kit) (Quellsprache en)
+
+Eine Änderung nach der anderen macht den Beitrag der Routine leichter erkennbar. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Kälte oder trockene Heizungsluft beobachten
+
+- Einen Pflegeschritt ändern
+
+- Hautgefühl erneut prüfen
 
 [American Academy of Dermatology · Dry skin overview](https://www.aad.org/public/diseases/a-z/dry-skin-overview) (Quellsprache en)
 

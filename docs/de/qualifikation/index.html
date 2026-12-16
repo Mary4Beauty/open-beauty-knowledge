@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/qualifikation/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/qualifikation/" lang="en">English</a> <a href="../../ru/qualifikation/" lang="ru">Русский</a></nav>
 <h1>Ausbildung, Fortbildung und Berufsstatus: Nachweise vor der Behandlung lesen</h1>
 <p class="lead">Ein Abschluss belegt einen Bildungsweg, ein Kurs eine bestimmte Fortbildung und eine Approbation eine staatliche Berufszulassung. Fragen Sie, welchen konkreten Nachweis die vorgeschlagene Behandlung erfordert.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.3</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="Abschnitte">
 <strong>Abschnitte</strong><ul>
@@ -293,6 +345,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="scope"><h2>Welche Frage gehört zur Berechtigung?</h2>
 <p>Bei einer kosmetischen Pflege und einem ärztlich vorbehaltenen Eingriff gelten nicht dieselben Voraussetzungen. In Deutschland unterscheidet die offizielle Anerkennungsinformation zwischen Approbation und der Anerkennung einer Facharztbezeichnung. Bei Lasern und intensiven Lichtquellen regelt die NiSV Fachkunde und nennt Anwendungen unter Arztvorbehalt. Für die Entscheidung prüfen Sie die genaue Maßnahme und die Person, die sie ausführen soll.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Ausbildung oder Kurs: welches Dokument?. Berufserlaubnis oder Fachkunde: welcher Geltungsbereich?" class="diagram diagram-compare"><ul aria-hidden="true"><li>Ausbildung oder Kurs: welches Dokument?</li><li>Berufserlaubnis oder Fachkunde: welcher Geltungsbereich?</li></ul></div><figcaption><p>Prüfen Sie Aussteller, Umfang und Gültigkeit. Ein Bildungsnachweis bestätigt nicht automatisch eine Berufserlaubnis.</p><p class="figure-credit">Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung. <a href="https://www.anerkennung-in-deutschland.de/html/de/10655.php" hreflang="de">Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt · Quellsprache Deutsch</a> · <a href="https://www.gesetze-im-internet.de/nisv/__5.html" hreflang="de">Deutschland · § 5 NiSV · Quellsprache Deutsch</a> · <a href="https://mary4.beauty/about-us" hreflang="de">Über uns | Kosmetikstudio Maria Petrenko – Expertise &amp; Vertrauen · Quellsprache Deutsch</a></p></figcaption></figure>
 <aside aria-label="Quellen">
 <a href="https://www.anerkennung-in-deutschland.de/html/de/10655.php" hreflang="de">Bundesportal zur Anerkennung · Ärztin/Arzt oder Fachärztin/Facharzt · Quellsprache Deutsch</a>
 <a href="https://www.gesetze-im-internet.de/nisv/__5.html" hreflang="de">Deutschland · § 5 NiSV · Quellsprache Deutsch</a>
@@ -323,7 +376,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Inhalt</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.3</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.1.0</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

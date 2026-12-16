@@ -2,7 +2,7 @@
 
 First identify the area, how long it has been visible and whether it is changing. Have a new, unusual or changing mark medically assessed before trying to lighten it.
 
-pigment · en · 1.0.3
+pigment · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -39,6 +39,18 @@ Ask, “Which changes can we discuss as cosmetic concerns and which should a der
 When an unusual mark has not been assessed, arrange an examination first. Do not use an irritating treatment as a test. Once the condition has been assessed, if your concern is its appearance, choose a limited goal and ask what supports the specific recommendation.
 
 Mention any products or procedures that previously left your skin more discoloured or irritated. That history can change which options are worth discussing.
+
+[NHS · Moles](https://www.nhs.uk/conditions/moles/) (Source language en)
+
+[American Academy of Dermatology · Melasma diagnosis and treatment](https://www.aad.org/public/diseases/a-z/melasma-treatment) (Source language en)
+
+A spot that is unclear or changing should be assessed before pursuing lightening care. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Record location and changes
+
+- Get concerning changes medically assessed
+
+- Then set a skincare goal
 
 [NHS · Moles](https://www.nhs.uk/conditions/moles/) (Source language en)
 

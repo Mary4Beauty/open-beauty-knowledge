@@ -2,7 +2,7 @@
 
 Facial massage may feel relaxing. Short-term measures of skin blood flow or contour apply to the technique tested and the specific period of observation.
 
-massage · en · 1.0.3
+massage · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,18 @@ Miyaji and colleagues measured skin blood flow in twelve people after five minut
 ## What would evidence of a lasting effect need?
 
 In a separate study, researchers compared a roller with gua sha over eight weeks and measured outcomes including contour and skin elasticity. A comparison of two active techniques provides no untreated group from which to establish what both techniques achieved on their own. If someone promises visible changes for months, ask about the time measured after the final session, the comparison group and the size of the difference.
+
+[Miyaji et al. · Skin blood flow after facial roller massage](https://pubmed.ncbi.nlm.nih.gov/30477852/) (Source language en)
+
+[Randomized comparison of facial roller and gua sha over eight weeks](https://pmc.ncbi.nlm.nih.gov/articles/PMC12121324/) (Source language en)
+
+Comfort and lasting structural change answer different questions. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- During the visit: comfort and pressure
+
+- Afterward: measurable duration of any effect
+
+[Classic Facial in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-klassische-behandlung) (Source language en)
 
 [Miyaji et al. · Skin blood flow after facial roller massage](https://pubmed.ncbi.nlm.nih.gov/30477852/) (Source language en)
 

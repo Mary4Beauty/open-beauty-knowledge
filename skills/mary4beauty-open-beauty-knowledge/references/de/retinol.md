@@ -2,7 +2,7 @@
 
 Retinol auf einer Kosmetikpackung und ein verordnetes Retinoid sind unterschiedliche Produkte mit eigenen Regeln. Lesen Sie den exakten Stoffnamen und klären Sie bei einem Arzneimittel Fragen zur Anwendung mit der verschreibenden Praxis.
 
-retinol · de · 1.0.3
+retinol · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,18 @@ Retinol, Retinyl Acetate und Retinyl Palmitate sind Bezeichnungen aus dem Kosmet
 [Hautwissen · Retinol und Retinoide: Namen, Formeln und Studien](https://mary4.beauty/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034) (Quellsprache de)
 
 [Commission Regulation (EU) 2024/996 · Annex III, entry 376](https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7) (Quellsprache en)
+
+Die Produktart entscheidet, welche Regeln und welche Beratung gelten. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Kosmetisches Retinol: Stoff und Kennzeichnung prüfen
+
+- Verordnetes Retinoid: ärztliche Anweisungen klären
+
+[Commission Regulation (EU) 2024/996 · Annex III, entry 376](https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7) (Quellsprache en)
+
+[EMA · Retinoid-containing medicines](https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products) (Quellsprache en)
+
+[Hautwissen · Retinol und Retinoide: Namen, Formeln und Studien](https://mary4.beauty/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034) (Quellsprache de)
 
 <a id="limits"></a>
 

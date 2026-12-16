@@ -2,7 +2,7 @@
 
 Ein einzelner Termin kann helfen, Verträglichkeit und Zusammenarbeit einzuschätzen. Für ein Paket brauchen Sie ein begründetes Ziel, überprüfbare Zwischenziele und verständliche Bedingungen für Änderungen.
 
-paket · de · 1.0.3
+paket · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -37,6 +37,20 @@ Vergleichen Sie die Gesamtkosten, Zahl und Inhalt der Sitzungen, das Gültigkeit
 [Behandlungen & Preise | Kosmetikstudio Maria Petrenko](https://mary4.beauty/preise) (Quellsprache de)
 
 [Gesichtsbehandlung: Preis, Wirkung und Marketing abwägen](https://mary4.beauty/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Quellsprache de)
+
+Ein Paketpreis beantwortet nicht, ob weitere Sitzungen dem persönlichen Ziel dienen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Was ist das Ziel eines weiteren Termins?
+
+- Was umfasst das Paket?
+
+- Wann wird der Plan neu bewertet?
+
+[Behandlungen & Preise | Kosmetikstudio Maria Petrenko](https://mary4.beauty/preise) (Quellsprache de)
+
+[Gesichtsbehandlung: Preis, Wirkung und Marketing abwägen](https://mary4.beauty/blog/beauty-blog-3/preis-vs-wert-gesichtsbehandlungen-sinnvoll-vergleichen-177) (Quellsprache de)
+
+[Alam et al. · Microneedling study with a series of sessions](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
 
 <a id="review"></a>
 

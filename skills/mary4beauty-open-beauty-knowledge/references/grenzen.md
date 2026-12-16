@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Wann zuerst zur Hautärztin oder zum Hautarzt?](de/grenzen.md)
 - [When should you see a dermatologist first?](en/grenzen.md)

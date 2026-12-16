@@ -2,7 +2,7 @@
 
 Zwei Schritte verändern das Risiko und die Nachpflege. Fragen Sie, ob beide für dasselbe Ziel nötig sind, wie sie zeitlich zusammenhängen und welche Untersuchungen zum tatsächlichen Ablauf passen.
 
-kombination · de · 1.0.3
+kombination · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -39,6 +39,22 @@ Die öffentliche Seite von Mary4Beauty beschreibt ein Kombinationsangebot in Fel
 [FDA · Microneedling devices and combinations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
 
 [American Academy of Dermatology · Chemical peel recovery](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Quellsprache en)
+
+Ein Ergebnis aus einem Kombinationsprotokoll lässt sich nicht auf beliebige Peelings und Geräte übertragen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Beide Verfahren benennen
+
+- Begründung und Evidenz zur Kombination erfragen
+
+- Getrennte Termine oder Verschieben erwägen
+
+[Microneedling mit Säurepeeling Fellbach – für ebenmäßigere Haut](https://mary4.beauty/apparative-kosmetologie-microneedling-saurebehandlung) (Quellsprache de)
+
+[FDA · Microneedling devices and combinations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Quellsprache en)
+
+[American Academy of Dermatology · Chemical peel recovery](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Quellsprache en)
+
+[Randomized comparison of microneedling, chemical peeling and their combination for atrophic acne scars](https://pmc.ncbi.nlm.nih.gov/articles/PMC8501429/) (Quellsprache en)
 
 <a id="follow-up"></a>
 

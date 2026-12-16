@@ -2,7 +2,7 @@
 
 Bewahren Sie saubere Utensilien getrennt von benutzten auf. Reinigen Sie Pinsel und Schwämmchen entsprechend Material und Gebrauch und lassen Sie sie vollständig trocknen. Verwenden Sie für die Augenpartie eigene, saubere Kosmetik und Werkzeuge.
 
-hygiene · de · 1.0.3
+hygiene · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Richten Sie einen Platz für trockenes, sauberes Zubehör und einen getrennten Platz für benutzte Sachen ein. Ein Pinsel mit Produktresten gehört nicht zwischen frisch gereinigte Pinsel. Vermeiden Sie es, Mascara und Hilfsmittel für das Augen-Make-up mit anderen Personen zu teilen.
 
 Halten Sie ein eigenes sauberes Gesichtshandtuch griffbereit und lassen Sie ein feuchtes Handtuch offen trocknen. Das schafft eine klare Routine ohne die Erwartung, dass alle Oberflächen steril sein müssten.
+
+[American Academy of Dermatology · Cleaning makeup brushes](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes) (Quellsprache en)
+
+[FDA · Eye cosmetic safety](https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety) (Quellsprache en)
+
+Getrennte Aufbewahrung und vollständiges Trocknen ergänzen die Reinigung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Persönliche Werkzeuge trennen
+
+- Nach Reinigung trocknen lassen
+
+- Sauber und trocken aufbewahren
 
 [American Academy of Dermatology · Cleaning makeup brushes](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes) (Quellsprache en)
 

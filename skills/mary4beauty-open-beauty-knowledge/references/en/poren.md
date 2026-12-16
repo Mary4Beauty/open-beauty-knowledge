@@ -2,7 +2,7 @@
 
 Side lighting casts shadows around shallow depressions and raised areas. More even light may make the same skin look smoother. For a useful comparison, keep the lighting, distance and area of skin consistent.
 
-poren · en · 1.0.3
+poren · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -25,6 +25,18 @@ Shine can also change the appearance of the surface. A single look under bright 
 If you use photographs, choose the same part of the cheek, time of day and position of the light. Keep about the same framing and camera angle. Note whether you had just applied skincare or make-up, or had left the area alone for some time. Keep smoothing filters out of the comparison.
 
 A pair of photos taken on the same day with intentionally different lighting can show how large the lighting effect is in your own images. Then use consistent conditions for comparisons over several weeks. Photos provide a visual record. They cannot substitute for standardised measurements.
+
+[Mary4Beauty · Visible pores and facial skin texture](https://mary4.beauty/en/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053) (Source language en)
+
+[Flament et al. · Facial skin pores](https://pmc.ncbi.nlm.nih.gov/articles/PMC4337418/) (Source language en)
+
+Comparable photos make it easier to account for the effect of lighting. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Same lighting
+
+- Similar distance and angle
+
+- Similar time of day
 
 [Mary4Beauty · Visible pores and facial skin texture](https://mary4.beauty/en/blog/hautwissen-12/sichtbare-poren-und-hauttextur-1053) (Source language en)
 

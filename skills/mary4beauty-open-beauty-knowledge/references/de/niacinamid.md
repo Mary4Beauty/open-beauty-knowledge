@@ -2,7 +2,7 @@
 
 Eine Prozentangabe hilft beim Wiedererkennen einer untersuchten Rezeptur. Höhere Prozentwerte garantieren keine stärkere Wirkung. Vergleichen Sie Ziel, Formulierung, Studiendauer und Verträglichkeit, bevor Sie Produkte nach einer Zahl sortieren.
 
-niacinamid · de · 1.0.3
+niacinamid · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -25,6 +25,18 @@ Niacinamid, auch Nicotinamid, ist eine Form von Vitamin B3. Wenn auf einem Serum
 Draelos und Kollegen untersuchten eine Pflege mit 2 % Niacinamid im Zusammenhang mit Talgmessungen. Bissett und Kollegen verglichen über 12 Wochen eine Creme mit 5 % Niacinamid mit ihrer Basiscreme auf gegenüberliegenden Gesichtshälften. Dort ging es unter anderem um feine Linien, Pigmentflecken und Textur. Die Autoren gehörten zu einem Kosmetikunternehmen.
 
 Die Arbeiten untersuchten unterschiedliche Fragen. Man kann daraus nicht ableiten, dass 5 % auf einer Skala von schwächer zu stärker über 2 % stehen. Für einen direkten Konzentrationsvergleich wären gleiche Formulierung, gleiche Zielgröße und vergleichbare Teilnehmende erforderlich.
+
+[Draelos et al. · Niacinamide and sebum](https://pubmed.ncbi.nlm.nih.gov/16766489/) (Quellsprache en)
+
+[Bissett et al. · Niacinamide and skin appearance](https://pubmed.ncbi.nlm.nih.gov/18492135/) (Quellsprache en)
+
+Größere Prozentzahlen machen verschiedene Studienprodukte nicht automatisch vergleichbar. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Untersuchte Konzentration
+
+- Fertige Formel und Beobachtungszeit
+
+- Verträglichkeit und gemessenes Ziel
 
 [Draelos et al. · Niacinamide and sebum](https://pubmed.ncbi.nlm.nih.gov/16766489/) (Quellsprache en)
 

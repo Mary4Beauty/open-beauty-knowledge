@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/sensibel/" lang="de">Deutsch</a> <a href="../../en/sensibel/" lang="en" aria-current="true">English</a> <a href="../../ru/sensibel/" lang="ru">Русский</a></nav>
 <h1>Sensitive or irritated skin? Which details are worth recording</h1>
 <p class="lead">“Sensitive” may describe a recurring pattern of unpleasant sensations. “Irritated” often describes a reaction happening now. Record what occurs, where and when before treating either word as a skin type or an allergy.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.3</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -295,6 +347,7 @@ article tr { break-inside: avoid; }
 <section id="timeline"><h2>Make a short timeline</h2>
 <p>Note whether the feeling starts as soon as you apply something, just after washing or later on. Consider recent changes in skincare, wind, friction or other exposures in the same area. A coincidence in time gives you something to discuss and cannot prove that a product is unsuitable for you.</p>
 <p>Distinguish a recurring pattern from a new episode. If you have never noticed this reaction with your previous products, name the recent changes one by one when you talk to a professional.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Record the possible trigger and timing → Note sensations and visible signs → Check duration and recurrence" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Record the possible trigger and timing</li><li>Note sensations and visible signs</li><li>Check duration and recurrence</li></ol></div><figcaption><p>A timeline makes the observation concrete while keeping the cause open.</p><p class="figure-credit">Diagram by the Mary4Beauty editorial team. Sources for the illustration. <a href="https://doi.org/10.1111/jdv.16000" hreflang="en">International Forum for the Study of Itch · Sensitive skin position paper · Source language English</a> · <a href="https://mary4.beauty/en/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021" hreflang="en">Mary4Beauty · Sensitive and irritated skin: understanding the differences · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en/blog/hautwissen-12/empfindliche-und-gereizte-haut-1021" hreflang="en">Mary4Beauty · Sensitive and irritated skin: understanding the differences · Source language English</a>
 </aside>
@@ -335,7 +388,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.3</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.1.0</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

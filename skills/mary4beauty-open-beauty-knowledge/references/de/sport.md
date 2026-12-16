@@ -2,7 +2,7 @@
 
 Nennen Sie die geplante Aktivität vor dem Termin. Hitze, Wasser, Schweiß und Reibung belasten die Haut auf unterschiedliche Weise. Fragen Sie nach Vorgaben für die tatsächlich vorgesehenen Behandlungsschritte.
 
-sport · de · 1.0.3
+sport · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Benennen Sie die Tätigkeit genauer als „Sport“. Ein Spaziergang, langes Tra
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Chelsea and Westminster Hospital NHS · Aftercare for microneedling of scars](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Quellsprache en)
+
+Besprechen Sie die geplante Aktivität mit Blick auf den tatsächlichen Behandlungsschritt und den Zustand der Haut. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Training und Schweiß
+
+- Schwimmen und Wasser
+
+- Sauna und Hitze
+
+[Chelsea and Westminster Hospital NHS · Aftercare for microneedling of scars](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling/) (Quellsprache en)
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+[American Academy of Dermatology · Recovery from microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
 
 <a id="difference"></a>
 

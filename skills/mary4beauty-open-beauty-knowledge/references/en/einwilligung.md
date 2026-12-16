@@ -2,7 +2,7 @@
 
 Clarify the procedure, risks, alternatives and aftercare before it starts. Discuss any proposed change. Agree on a way to ask for a pause during treatment.
 
-einwilligung · en · 1.0.3
+einwilligung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,20 @@ If a peel, light treatment or another product is suggested during the appointmen
 [American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 
 [Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630d.html) (Source language de)
+
+Earlier agreement does not settle a change to the planned procedure. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Understand the planned steps
+
+- Discuss any changes again
+
+- Pause or stop if needed
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+[Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630d.html) (Source language de)
+
+[Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630e.html) (Source language de)
 
 <a id="stop"></a>
 

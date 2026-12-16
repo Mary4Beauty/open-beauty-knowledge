@@ -2,7 +2,7 @@
 
 Schreiben Sie auf, welches Produkt Sie wann verwenden und welche aktiven Bestandteile oder Aufgaben sich wiederholen. Prüfen Sie zuerst, ob eine Doppelung für Ihre Haut oder Ihr Ziel eine Rolle spielt.
 
-routinecheck · de · 1.0.3
+routinecheck · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -48,6 +48,20 @@ Angenommen, ein abendlicher Reiniger enthält Salicylsäure und zusätzlich wird
 [American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Quellsprache en)
 
 [EU Cosmetics Regulation · Ingredients list, Article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Quellsprache en)
+
+Derselbe Inhaltsstoffname belegt weder dieselbe Konzentration noch dieselbe Formel. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Produkte für dieselbe Hautzone auflisten
+
+- Wiederkehrende INCI oder Aufgaben markieren
+
+- Unterschied in Anwendung und Reaktion notieren
+
+[American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Quellsprache en)
+
+[EU Cosmetics Regulation · Ingredients list, Article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19) (Quellsprache en)
+
+[European Commission · Glossary of common ingredient names](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en) (Quellsprache en)
 
 <a id="decision"></a>
 

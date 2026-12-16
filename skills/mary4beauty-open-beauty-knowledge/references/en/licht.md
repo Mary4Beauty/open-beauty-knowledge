@@ -2,7 +2,7 @@
 
 Some tinted formulas containing iron oxides have been studied in melasma. The shade or SPF number alone cannot tell you what they do for the pigmentation measured in those studies.
 
-licht · en · 1.0.3
+licht · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -31,6 +31,18 @@ Boukari and colleagues asked a different question. They compared tinted and unti
 [Boukari et al. · Randomized comparison in melasma relapse prevention](https://pubmed.ncbi.nlm.nih.gov/25443629/) (Source language en)
 
 [Boukari et al. · Conference abstract on the randomized comparison](https://onlinelibrary.wiley.com/doi/10.1111/pcmr.12292) (Source language en)
+
+Melasma studies tested specific tinted formulas. A product’s colour alone does not establish its effect. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- SPF: protection from UV-induced sunburn
+
+- Tinted formula: possible effect on visible light
+
+[Castanedo-Cazares et al. · UV and visible-light photoprotection in melasma](https://pubmed.ncbi.nlm.nih.gov/24313385/) (Source language en)
+
+[Boukari et al. · Randomized comparison in melasma relapse prevention](https://pubmed.ncbi.nlm.nih.gov/25443629/) (Source language en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Source language en)
 
 <a id="tint"></a>
 

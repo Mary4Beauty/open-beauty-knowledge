@@ -2,7 +2,7 @@
 
 If facial redness keeps returning, barely settles or comes with eye symptoms, seek medical assessment. A cosmetic consultation can help you discuss skincare products and reactions. It cannot reliably establish the cause.
 
-roetung · en · 1.0.3
+roetung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -37,6 +37,16 @@ The American Academy of Dermatology describes such differences in people with ro
 If the change persists or you also have red eyes, light sensitivity or a gritty feeling, seek medical assessment. Mention eye symptoms specifically. Seek prompt medical help if you have eye pain or a change in vision.
 
 Plan a cosmetic correction once it is clearer what needs addressing. In the meantime, you can discuss current products, friction and recent changes to gather more useful information.
+
+[American Academy of Dermatology · Rosacea signs and symptoms](https://www.aad.org/public/diseases/rosacea/what-is/symptoms) (Source language en)
+
+[Mary4Beauty · Facial Redness, Couperose and Rosacea: How They Differ](https://mary4.beauty/en/blog/hautwissen-12/roetungen-couperose-und-rosazea-1035) (Source language en)
+
+Duration can help you decide when cosmetic advice alone is insufficient. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Brief: note the circumstances and duration
+
+- Persistent or recurrent: seek medical assessment
 
 [American Academy of Dermatology · Rosacea signs and symptoms](https://www.aad.org/public/diseases/rosacea/what-is/symptoms) (Source language en)
 

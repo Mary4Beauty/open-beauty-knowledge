@@ -2,7 +2,7 @@
 
 Wählen Sie nach Hautstelle, gewünschtem Hautgefühl und Alltag. Ein Gel lässt sich oft leicht verteilen, eine Creme kann sich reichhaltiger anfühlen. Der Produktname allein sagt wenig darüber aus, wie gut die gesamte Rezeptur für Sie funktioniert.
 
-creme · de · 1.0.3
+creme · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 „Emulsion“ beschreibt eine Mischung aus Wasser- und Fettphase. Auch eine Creme kann eine Emulsion sein. Ein Gel beschreibt vor allem eine gelartige Konsistenz. Zwei Produkte mit demselben Namen können sich durch Bindemittel, Fette und feuchtigkeitsbindende Stoffe erheblich unterscheiden.
 
 Die AAD unterscheidet leichtere Lotionen und Gele von meist reichhaltigeren Cremes. Das hilft beim Einstieg. Es erlaubt keinen direkten Vergleich von zwei konkreten Produkten, solange Sie Rezeptur und Anwendung nicht kennen.
+
+[American Academy of Dermatology · Selecting a moisturizer](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer) (Quellsprache en)
+
+[Mary4Beauty · Feuchtigkeitspflege und Barriereschutz](https://mary4.beauty/blog/hautwissen-12/feuchtigkeitspflege-und-barriereschutz-1046) (Quellsprache de)
+
+Die Bezeichnung Creme, Emulsion oder Gel allein verrät nicht, wie sich das fertige Mittel auf Ihrer Haut anfühlt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Hautstelle und Jahreszeit
+
+- Verteilbarkeit der Textur
+
+- Komfort nach dem Auftragen
 
 [American Academy of Dermatology · Selecting a moisturizer](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer) (Quellsprache en)
 

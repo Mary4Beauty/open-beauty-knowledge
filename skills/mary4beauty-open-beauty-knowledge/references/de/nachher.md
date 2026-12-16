@@ -2,7 +2,7 @@
 
 Die richtige Anleitung richtet sich nach dem, was tatsächlich gemacht wurde. Prüfen Sie vor dem Gehen die behandelte Stelle, den Ablauf, die erste Pflege und die Anlaufstelle bei Beschwerden. Wenn es nur eine Beratung war, halten Sie die vereinbarten nächsten Schritte fest.
 
-nachher · de · 1.0.3
+nachher · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -19,6 +19,20 @@ Nach Microneedling hängt die Anleitung von der behandelten Stelle, dem Verfahre
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
 [Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Quellsprache en)
+
+Die Nachpflege richtet sich danach, was beim Termin tatsächlich gemacht wurde. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Tatsächliche Schritte notieren
+
+- Passende Hinweise einholen
+
+- Warnzeichen und Kontakt klären
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+[Chelsea and Westminster Hospital · Microneedling aftercare](https://www.chelwest.nhs.uk/your-visit/patient-leaflets/microneedling) (Quellsprache en)
+
+[American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
 
 <a id="instruction"></a>
 

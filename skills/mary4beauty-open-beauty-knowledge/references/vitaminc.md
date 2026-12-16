@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Vitamin C in Kosmetik: Form, Stabilität und Verpackung vergleichen](de/vitaminc.md)
 - [Vitamin C skincare: compare the form, stability and packaging](en/vitaminc.md)

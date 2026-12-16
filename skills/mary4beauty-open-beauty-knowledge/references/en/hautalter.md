@@ -2,7 +2,7 @@
 
 Choose one goal tied to a specific area and an observable change. Less tightness, less colour contrast and a change in how visible fine lines are represent three different goals. Each calls for a different observation.
 
-hautalter · en · 1.0.3
+hautalter · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -39,6 +39,18 @@ Name one area and one feature. For example, “I want to know whether the tight 
 Decide when to review the routine and what would make you ask for advice earlier. Record product changes or an acute reaction so that you can interpret later observations.
 
 [Mary4Beauty · Skin ageing and photoageing: what time and UV change](https://mary4.beauty/en/blog/hautwissen-12/hautalterung-und-photoaging-1024) (Source language en)
+
+One agreed feature is easier to assess than a general expectation of looking younger. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Choose one goal
+
+- Record a baseline
+
+- Compare under similar conditions
+
+[Mary4Beauty · Skin ageing and photoageing: what time and UV change](https://mary4.beauty/en/blog/hautwissen-12/hautalterung-und-photoaging-1024) (Source language en)
+
+[Hughes et al. · Sunscreen and prevention of skin aging](https://pubmed.ncbi.nlm.nih.gov/23732711/) (Source language en)
 
 <a id="decision"></a>
 

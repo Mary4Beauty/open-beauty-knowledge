@@ -2,7 +2,7 @@
 
 Сравнивайте площадь обработки, способ контакта с кожей и цель. При ручной обработке отдельных участков и аппаратной работе по большей площади могут понадобиться разные рекомендации по уходу.
 
-reinigungsvergleich · ru · 1.0.3
+reinigungsvergleich · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -29,6 +29,16 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 [American Academy of Dermatology · Dermatological acne extraction](https://www.aad.org/public/diseases/acne/skin-care/popping) (Язык источника en)
+
+Сравнивайте площадь, характер контакта и уход по фактическим этапам. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Мануальное: прямой контакт на отдельных участках
+
+- Аппаратное: уточнить этапы и насадку
+
+[Ручная чистка лица в Фелльбахе | Mary4Beauty](https://mary4.beauty/ru/gesichtsbehandlungen-manuelle-ausreinigung) (Язык источника ru)
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
 <a id="evidence"></a>
 

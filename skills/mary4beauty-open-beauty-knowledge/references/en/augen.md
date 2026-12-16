@@ -2,7 +2,7 @@
 
 Eye protection needs to suit the light source, device and treatment area. Ask how it will stay in place throughout the procedure and what to do if you develop eye symptoms.
 
-augen · en · 1.0.3
+augen · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,20 @@ Ask, “Which eye protection do you use with this device and for this location o
 [Deutschland · Fachkunderichtlinie NiSV und Augenschutz](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm) (Source language de)
 
 [Case report of pupil damage after a periorbital laser procedure](https://jamanetwork.com/journals/jamadermatology/fullarticle/411555) (Source language en)
+
+Eye protection must match the specific light source and procedure. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Identify the light source and treatment area
+
+- Ask the provider to confirm suitable eye protection
+
+- Get eye symptoms assessed after exposure
+
+[Deutschland · Fachkunderichtlinie NiSV und Augenschutz](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm) (Source language de)
+
+[Case report of pupil damage after a periorbital laser procedure](https://jamanetwork.com/journals/jamadermatology/fullarticle/411555) (Source language en)
+
+[Ophthalmic case reports after facial IPL treatment](https://pubmed.ncbi.nlm.nih.gov/21346668/) (Source language en)
 
 <a id="plan"></a>
 

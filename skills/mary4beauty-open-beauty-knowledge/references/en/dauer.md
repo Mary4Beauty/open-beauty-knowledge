@@ -2,7 +2,7 @@
 
 Distinguish between the treatment period, the time of measurement and how long a result was observed after treatment ended. “After six months” can mean different things in different studies.
 
-dauer · en · 1.0.3
+dauer · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,20 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Write down when the baseline was measured, when the treatment or course ended and when the next measurement happened. “Twelve weeks” may describe a course in progress or the time since the last session. To judge how long an effect may last, focus on the interval between the last treatment and the later assessment.
 
 [CONSORT 2025 · Outcomes, timing and participant flow](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
+
+A result immediately after treatment and a later finding are not interchangeable. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Baseline measurement
+
+- Last treatment visit
+
+- Follow-up assessment
+
+[CONSORT 2025 · Outcomes, timing and participant flow](https://www.bmj.com/content/389/bmj-2024-081123.full) (Source language en)
+
+[Razi et al. · Imaging before, directly after and two weeks after hydradermabrasion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983707/) (Source language en)
+
+[Alam et al. · Needling course and scar follow-up](https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091) (Source language en)
 
 <a id="example"></a>
 

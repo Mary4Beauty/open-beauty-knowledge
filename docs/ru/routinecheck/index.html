@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Язык"><a href="../../de/routinecheck/" lang="de">Deutsch</a> <a href="../../en/routinecheck/" lang="en">English</a> <a href="../../ru/routinecheck/" lang="ru" aria-current="true">Русский</a></nav>
 <h1>Аудит полки: таблица повторяющихся компонентов ухода</h1>
 <p class="lead">Запишите, какими средствами и когда пользуетесь и какие активные компоненты или задачи повторяются. Сначала выясните, важно ли это совпадение для кожи и вашей цели.</p>
-<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.3</p>
+<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="На этой странице">
 <strong>На этой странице</strong><ul>
@@ -301,6 +353,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="example"><h2>Пример с двумя средствами для отшелушивания</h2>
 <p>Представьте, что в вечернем очищающем средстве есть салициловая кислота и вы также используете сыворотку с салициловой кислотой. Одинаковое название ингредиента не делает формулы равными. Одно средство смывают, другое оставляют на коже, а концентрация может различаться. Уточните, какую задачу решает каждое, и совпало ли появление стянутости или жжения с изменением ухода.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Перечислить средства для одной зоны. Отметить совпадающие ингредиенты или задачи. Указать различия в применении и реакции" class="diagram diagram-checks"><ul aria-hidden="true"><li>Перечислить средства для одной зоны</li><li>Отметить совпадающие ингредиенты или задачи</li><li>Указать различия в применении и реакции</li></ul></div><figcaption><p>Совпадающее название вещества не означает одинаковой концентрации или формулы.</p><p class="figure-credit">Схема редакции Mary4Beauty. Источники к иллюстрации. <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home" hreflang="en">American Academy of Dermatology · Exfoliation considerations · Язык источника English</a> · <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19" hreflang="en">EU Cosmetics Regulation · Ingredients list, Article 19 · Язык источника English</a> · <a href="https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en" hreflang="en">European Commission · Glossary of common ingredient names · Язык источника English</a></p></figcaption></figure>
 <aside aria-label="Источники">
 <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home" hreflang="en">American Academy of Dermatology · Exfoliation considerations · Язык источника English</a>
 <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R1223-20260518#page=19" hreflang="en">EU Cosmetics Regulation · Ingredients list, Article 19 · Язык источника English</a>
@@ -324,7 +377,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Оглавление</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.3</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.1.0</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

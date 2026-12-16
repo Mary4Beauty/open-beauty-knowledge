@@ -2,7 +2,7 @@
 
 A device bought for home use tells you little about the result to expect. Professional studies use defined procedures, participant selection, hygiene measures and follow-up.
 
-heim · en · 1.0.3
+heim · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -23,6 +23,18 @@ A product photo or collagen claim cannot tell you which skin layer a roller will
 ## Where does the risk come from at home?
 
 Penetrating needles break the protective skin barrier. Irritation, pigment changes and infection are possible outcomes. Familiar-sounding instructions for cleaning a product do not establish that the hygiene requirements for a professional procedure are met. Do not share needles or rollers or try to duplicate the deeper effects of a clinical protocol. When inflammation is active or a change is unexplained, first find out what the skin needs.
+
+[FDA · Microneedling devices, benefits and risks](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+[American Academy of Dermatology · Microneedling and home-use limitations](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Source language en)
+
+A study using professional equipment does not provide instructions for home use. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Is this product intended for home use?
+
+- What risks arise if skin is injured?
+
+- Which professional alternatives are available?
 
 [FDA · Microneedling devices, benefits and risks](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 

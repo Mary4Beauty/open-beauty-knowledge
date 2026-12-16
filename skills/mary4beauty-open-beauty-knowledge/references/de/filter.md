@@ -2,7 +2,7 @@
 
 Die Filterklasse beschreibt die verwendeten Stoffe. Für die Wahl sind der ausgewiesene UVA- und UVB-Schutz, die Verträglichkeit der fertigen Rezeptur und ein gleichmäßiger Auftrag entscheidend.
 
-filter · de · 1.0.3
+filter · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -45,6 +45,16 @@ Nehmen wir ein Fluid für den Arbeitsweg und eine Creme für einen Tag am See. F
 [European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
 
 [Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten](https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Quellsprache de)
+
+Aus der Filterklasse allein lässt sich der UVA- und UVB-Schutz der Formel nicht ablesen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Filterart: welche Stoffe enthalten sind
+
+- Fertigprodukt: Schutzangaben und Alltagstauglichkeit
+
+[Cole et al. · Optical measurements of zinc oxide and titanium dioxide](https://onlinelibrary.wiley.com/doi/10.1111/phpp.12214) (Quellsprache en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
 
 ## Weiterlesen
 

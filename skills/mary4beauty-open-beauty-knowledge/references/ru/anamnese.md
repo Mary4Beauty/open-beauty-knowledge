@@ -2,7 +2,7 @@
 
 В открытом чате удобно уточнять общие вопросы записи. Симптомы, лекарства, непереносимость и фотографии, по которым вас можно узнать, обсуждайте по согласованному конфиденциальному каналу.
 
-anamnese · ru · 1.0.3
+anamnese · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -35,6 +35,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [EU General Data Protection Regulation · Articles 5 and 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Язык источника en)
 
 [European Data Protection Board · Legal bases and special categories](https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en) (Язык источника en)
+
+Передавайте только сведения, нужные для этой консультации. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Общий вопрос: без идентифицирующих сведений о здоровье
+
+- Личный анамнез: конфиденциальный канал
+
+[EU General Data Protection Regulation · Articles 5 and 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Язык источника en)
+
+[European Data Protection Board · Legal bases and special categories](https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en) (Язык источника en)
+
+[American Academy of Dermatology · Consultation and safety questions](https://www.aad.org/public/cosmetic/safety/ask-questions) (Язык источника en)
 
 <a id="meds"></a>
 

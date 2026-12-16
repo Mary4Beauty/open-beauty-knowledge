@@ -2,7 +2,7 @@
 
 The filter class describes the substances used. For your choice, look at the stated UVA and UVB protection, how your skin tolerates the finished formula and whether you can apply it evenly.
 
-filter · en · 1.0.3
+filter · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -45,6 +45,16 @@ Consider a fluid for commuting and a cream for a day at the lake. For the commut
 [European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Source language en)
 
 [Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean](https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Source language en)
+
+Filter class alone cannot tell you the finished product’s UVA and UVB protection. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Filter type: ingredients used
+
+- Finished product: protection claims and usability
+
+[Cole et al. · Optical measurements of zinc oxide and titanium dioxide](https://onlinelibrary.wiley.com/doi/10.1111/phpp.12214) (Source language en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Source language en)
 
 ## Read next
 

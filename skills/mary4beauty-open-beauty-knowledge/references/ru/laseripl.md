@@ -2,7 +2,7 @@
 
 Лазер и источник IPL излучают свет с разными спектральными характеристиками. Выбор зависит от цели, аппарата, состояния кожи и квалификации специалиста.
 
-laseripl · ru · 1.0.3
+laseripl · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Лазер и IPL: как понять технику и сравнить методы | Mary4Beauty](https://mary4.beauty/ru/blog/hautwissen-12/laser-und-ipl-997) (Язык источника ru)
 
 [Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction](https://link.springer.com/article/10.1007/s10103-026-04904-6) (Язык источника en)
+
+До визита уточните технологию, цель и меры безопасности. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Лазер: выбранная длина волны
+
+- IPL: фильтрованный спектр импульсного света
+
+[Лазер и IPL: как понять технику и сравнить методы | Mary4Beauty](https://mary4.beauty/ru/blog/hautwissen-12/laser-und-ipl-997) (Язык источника ru)
+
+[Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction](https://link.springer.com/article/10.1007/s10103-026-04904-6) (Язык источника en)
+
+[Case reports of ocular injuries following facial IPL](https://pubmed.ncbi.nlm.nih.gov/21346668/) (Язык источника en)
 
 <a id="trial"></a>
 

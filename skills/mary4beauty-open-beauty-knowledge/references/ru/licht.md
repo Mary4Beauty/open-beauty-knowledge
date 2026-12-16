@@ -2,7 +2,7 @@
 
 Некоторые тонированные формулы с оксидами железа исследовали при мелазме. По оттенку и числу SPF нельзя узнать, как средство повлияет на изучавшиеся показатели пигментации.
 
-licht · ru · 1.0.3
+licht · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -31,6 +31,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Boukari et al. · Randomized comparison in melasma relapse prevention](https://pubmed.ncbi.nlm.nih.gov/25443629/) (Язык источника en)
 
 [Boukari et al. · Conference abstract on the randomized comparison](https://onlinelibrary.wiley.com/doi/10.1111/pcmr.12292) (Язык источника en)
+
+При мелазме изучали конкретные формулы. Один цвет средства не показывает его действия. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- SPF: защита от вызванного УФ ожога
+
+- Тонированная формула: возможное влияние на видимый свет
+
+[Castanedo-Cazares et al. · UV and visible-light photoprotection in melasma](https://pubmed.ncbi.nlm.nih.gov/24313385/) (Язык источника en)
+
+[Boukari et al. · Randomized comparison in melasma relapse prevention](https://pubmed.ncbi.nlm.nih.gov/25443629/) (Язык источника en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 <a id="tint"></a>
 

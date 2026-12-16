@@ -2,7 +2,7 @@
 
 A second step can help if make-up or an uncomfortable film remains after cleansing. First choose a product suited to loosening what you applied. If one gentle cleanser already removes the residue, there is no universal requirement to wash again.
 
-abschminken · en · 1.0.3
+abschminken · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -41,6 +41,16 @@ On similar evenings, compare whether removal gets easier with less rubbing and h
 [American Academy of Dermatology · How to remove makeup](https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup) (Source language en)
 
 [Mary4Beauty · Cleansing and make-up removal](https://mary4.beauty/en/blog/hautwissen-12/gesicht-reinigen-und-abschminken-1047) (Source language en)
+
+How much residue remains depends on the formula you wore. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- No residue after gentle cleansing: keep it simple
+
+- Visible residue: consider a suitable second step
+
+[American Academy of Dermatology · How to remove makeup](https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup) (Source language en)
+
+[Chen et al. · The optimal cleansing method for the removal of sunscreen](https://pubmed.ncbi.nlm.nih.gov/31157512/) (Source language en)
 
 <a id="eyes"></a>
 

@@ -2,7 +2,7 @@
 
 Eine Vergleichsgruppe zeigt, wie sich das Ergebnis ohne den geprüften Zusatz oder unter einer anderen Anwendung entwickelt. Für ein Peptid in einem Serum wäre eine möglichst gleiche Grundlage ein sinnvoller Vergleich.
 
-kontrolle · de · 1.0.3
+kontrolle · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -21,6 +21,16 @@ Haut kann sich durch Wetter, den weiteren Pflegeablauf und den Feuchtigkeitsfilm
 ## Wie sieht ein Vergleich mit gleicher Grundlage aus?
 
 Robinson und Kollegen prüften in zwölf Wochen eine Feuchtigkeitspflege und dieselbe Grundlage mit Palmitoyl-Pentapeptid. Die jeweilige Formulierung wurde einer Gesichtshälfte zufällig zugewiesen. So lässt sich fragen, ob die Formel mit Zusatz unter diesen Bedingungen einen Unterschied gegenüber der Basis zeigte. Sie können dieses Prinzip auf die Frage nach einem Serum übertragen, sofern Sie auch dort eine passend vergleichbare Grundlage finden.
+
+[Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Quellsprache en)
+
+Eine geeignete Vergleichsformel hilft, den Beitrag der untersuchten Änderung von anderen Effekten zu trennen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Versuchsgruppe: Basis mit Prüfbestandteil
+
+- Vergleichsgruppe: gleiche Basis ohne Prüfbestandteil
+
+[CONSORT 2025 · Explanation and elaboration](https://www.bmj.com/content/389/bmj-2024-081124.full) (Quellsprache en)
 
 [Robinson et al. · Palmitoyl pentapeptide versus the same moisturiser base](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Quellsprache en)
 

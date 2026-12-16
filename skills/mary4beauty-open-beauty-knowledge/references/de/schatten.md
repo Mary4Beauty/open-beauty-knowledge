@@ -2,7 +2,7 @@
 
 Schatten verringert direkte Sonne, Kleidung deckt Haut ab und eine breite Krempe beschattet Gesicht, Ohren und Nacken. Sonnenschutzmittel ergänzt die offenen Stellen.
 
-schatten · de · 1.0.3
+schatten · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -47,6 +47,18 @@ Schauen Sie vor dem Ausflug auf den örtlichen UV-Index und die Zeit der höchst
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
 [Bundesinstitut für Risikobewertung · Fragen zu Sonnencreme](https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/) (Quellsprache de)
+
+Mehrere Schutzmaßnahmen lassen sich passend zum Ort und zur Aktivität verbinden. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Schatten dämpft direkte Strahlung
+
+- Kleidung und Hut bedecken Haut
+
+- Sonnenschutzmittel ergänzt freie Stellen
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+
+[Gambichler et al. · Wetness and textile ultraviolet protection factor](https://pubmed.ncbi.nlm.nih.gov/11982919/) (Quellsprache en)
 
 ## Weiterlesen
 

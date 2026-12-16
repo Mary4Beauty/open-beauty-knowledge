@@ -2,7 +2,7 @@
 
 “Vitamin C” on the front does not identify a precise substance or formula. Check the form named in the ingredient list, the recommended storage conditions and whether there is evidence for the specific product.
 
-vitaminc · en · 1.0.3
+vitaminc · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -47,6 +47,20 @@ Ask, “Which form is present, how was the finished mixture tested and what visi
 [Hautwissen · Vitamin C in Skincare](https://mary4.beauty/en/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066) (Source language en)
 
 [Stability, transdermal penetration and cutaneous effects of ascorbic acid](https://pubmed.ncbi.nlm.nih.gov/23174055/) (Source language en)
+
+The words vitamin C alone cannot establish the finished formula’s stability or effect. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- What chemical form is used?
+
+- How is the formula stored?
+
+- What product evidence is available?
+
+[Hautwissen · Vitamin C in Skincare](https://mary4.beauty/en/blog/hautwissen-12/vitamin-c-in-der-hautpflege-1066) (Source language en)
+
+[Stability, transdermal penetration and cutaneous effects of ascorbic acid](https://pubmed.ncbi.nlm.nih.gov/23174055/) (Source language en)
+
+[Pinnell et al. · Percutaneous absorption studies](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1524-4725.2001.00264.x) (Source language en)
 
 ## Read next
 

@@ -2,7 +2,7 @@
 
 Retinol on a cosmetic package and a prescribed retinoid are different products with their own rules. Read the exact ingredient name. For a prescribed medicine, discuss use with the prescribing clinician.
 
-retinol · en · 1.0.3
+retinol · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,18 @@ Retinol, Retinyl Acetate and Retinyl Palmitate are ingredient names used in cosm
 [Hautwissen · Retinol and Retinoids: Names, Formulas and Research](https://mary4.beauty/en/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034) (Source language en)
 
 [Commission Regulation (EU) 2024/996 · Annex III, entry 376](https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7) (Source language en)
+
+The product category determines which rules and advice apply. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Cosmetic retinol: check ingredient and label
+
+- Prescribed retinoid: check the clinician’s instructions
+
+[Commission Regulation (EU) 2024/996 · Annex III, entry 376](https://eur-lex.europa.eu/eli/reg/2024/996/oj/eng/pdf#page=7) (Source language en)
+
+[EMA · Retinoid-containing medicines](https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products) (Source language en)
+
+[Hautwissen · Retinol and Retinoids: Names, Formulas and Research](https://mary4.beauty/en/blog/hautwissen-12/retinol-und-kosmetische-retinoide-1034) (Source language en)
 
 <a id="limits"></a>
 

@@ -2,7 +2,7 @@
 
 Прохлада, меньшая стянутость и блеск от покрытия заметны вскоре после нанесения. Чтобы понять, что сохраняется, сравните состояние кожи позднее.
 
-masken · ru · 1.0.3
+masken · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -47,6 +47,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [American Academy of Dermatology · Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) (Язык источника en)
 
 [Half-face study of a cosmetic mask and moisturiser following medical mask use](https://pubmed.ncbi.nlm.nih.gov/38400600/) (Язык источника en)
+
+Замер сразу после маски не подтверждает длительного эффекта. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Сразу после: ощущения и увлажнённость
+
+- Позже: длительность наблюдаемого изменения
+
+[American Academy of Dermatology · Facial masks and skin care](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care) (Язык источника en)
+
+[Half-face study of a cosmetic mask and moisturiser following medical mask use](https://pubmed.ncbi.nlm.nih.gov/38400600/) (Язык источника en)
+
+[Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Язык источника en)
 
 ## Читайте также
 

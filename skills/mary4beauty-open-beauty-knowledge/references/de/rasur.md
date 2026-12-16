@@ -2,7 +2,7 @@
 
 Beschreiben Sie, wann und wo Sie sich zuletzt rasiert haben und ob die Haut dort brennt, verletzt ist oder Knötchen zeigt. Klären Sie den betreffenden Behandlungsschritt mit dem Studio.
 
-rasur · de · 1.0.3
+rasur · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -35,6 +35,20 @@ Die American Academy of Dermatology empfiehlt, Haut und Haare vor der Rasur anzu
 Ein Beispiel für die Nachricht an Mary4Beauty: „Die Halskontur brennt beim Waschen seit der Rasur. Dort ist ein kleiner Schnitt. Welcher Schritt wäre genau an dieser Stelle vorgesehen, und können wir ihn aussparen oder den Termin verschieben?“ Erwähnen Sie auch ein neues Aftershave und frühere Reaktionen, sofern sie für den vorgesehenen Schritt relevant sind. Die Bibliothek gibt keine allgemeine Stundenfrist zwischen Rasur und Behandlung vor. Entscheidend für die Rückfrage sind Hautzustand, Zone und Methode.
 
 [Kosmetikstudio in Fellbach bei Stuttgart | Mary4Beauty](https://mary4.beauty/) (Quellsprache de)
+
+Die Rückfrage an das Studio stützt sich auf Stelle, Hautzustand und geplante Anwendung. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Rasierte Stelle und Zeitpunkt nennen
+
+- Schnitte oder Brennen beschreiben
+
+- Konkreten Behandlungsschritt dort klären
+
+[Kosmetikstudio in Fellbach bei Stuttgart | Mary4Beauty](https://mary4.beauty/) (Quellsprache de)
+
+[American Academy of Dermatology · How to shave](https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-shave) (Quellsprache en)
+
+[American Academy of Dermatology · Folliculitis](https://www.aad.org/public/diseases/a-z/folliculitis) (Quellsprache en)
 
 <a id="limits"></a>
 

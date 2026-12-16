@@ -2,7 +2,7 @@
 
 В энзимном пилинге протеазы могут расщеплять некоторые белки. При механическом отшелушивании поверхностные клетки отделяются за счёт контакта. Реакция зависит также от средства, нанесения и исходного состояния кожи.
 
-enzym · ru · 1.0.3
+enzym · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,18 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Энзимный и механический пилинг: подробное сравнение](https://mary4.beauty/ru/blog/hautwissen-12/enzympeeling-und-mechanisches-peeling-1022) (Язык источника ru)
 
 [American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Язык источника en)
+
+Переносимость зависит от формулы, состояния кожи и способа применения. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Энзимный: формула способствует поверхностному отшелушиванию
+
+- Механический: отшелушивание трением
+
+[Энзимный и механический пилинг: подробное сравнение](https://mary4.beauty/ru/blog/hautwissen-12/enzympeeling-und-mechanisches-peeling-1022) (Язык источника ru)
+
+[American Academy of Dermatology · Exfoliation considerations](https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home) (Язык источника en)
+
+[Proteolytic activity of cosmetic enzyme peel products · Acta Biochimica Polonica](https://abp.ptbioch.edu.pl/index.php/abp/article/download/6485/5564?inline=1) (Язык источника en)
 
 <a id="label"></a>
 

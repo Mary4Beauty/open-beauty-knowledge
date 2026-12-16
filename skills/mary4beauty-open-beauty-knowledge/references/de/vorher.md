@@ -2,7 +2,7 @@
 
 Bringen Sie eine kurze Übersicht mit: welche Mittel Sie regelmäßig verwenden, welche Sie zuletzt geändert haben und was in der betreffenden Hautregion kürzlich gemacht wurde. Mit Datum und Zone ist eine Angabe leichter einzuordnen als ein Produktname allein.
 
-vorher · de · 1.0.3
+vorher · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -35,6 +35,16 @@ Die FDA nennt bei bestimmten Needling-Anwendungen unter anderem aktuelle Hautpro
 Wenn Medikamente für die geplante Behandlung relevant sein könnten, besprechen Sie Namen und Anwendung im vertraulichen Rahmen. Änderungen gehören in die Hand der verschreibenden Praxis. Ein pauschaler Vorbereitungszettel sollte keine eigenständige Änderung Ihres Behandlungsplans auslösen.
 
 Legen Sie zuletzt eine Frage fest, die Sie beantwortet haben möchten. Beispiel: „Welche Teile des Plans würden Sie ändern, wenn die Wangen heute noch gereizt sind?“ So wird aus Ihrer Liste eine Grundlage für eine Entscheidung.
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Ein privater Zeitstrahl hilft der Beratung. Änderungen verordneter Medikamente gehören zur behandelnden Praxis. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Für die eigene Liste: Produkte und Termine
+
+- Für das vertrauliche Gespräch: relevante Medikamente und Reaktionen
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 

@@ -2,7 +2,7 @@
 
 Vergleichen Sie, was jede Schicht in Ihrer Routine leisten soll. Wenn Serum und Creme jeweils nur für mehr Feuchtigkeit gewählt wurden und eine gut verträgliche Pflege dieses Ziel bereits erfüllt, lässt sich die zweite Schicht versuchsweise weglassen.
 
-schichten · de · 1.0.3
+schichten · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,16 @@ Die Aufgaben können sich ergänzen, etwa wenn eine Rezeptur vor allem Wasser bi
 Taucht ein ähnlicher Wirkstoff in mehreren Produkten auf, lässt sich die Gesamtmenge anhand der Zutatenlisten meist nicht berechnen. Achten Sie bei mehreren Produkten mit Peelingwirkung darauf, ob sich Reizung oder Trockenheit entwickelt. Die AAD weist darauf hin, dass mehrere zugleich eingesetzte Produkte für dieselbe Alterszeichen-Pflege die Haut reizen können.
 
 Wenn Sie auf eine nächste Schicht nur deshalb bestehen, weil sie dünner oder dicker ist, prüfen Sie zuerst ihren Zweck. Eine Schicht kann auch stören, wenn sie sich mit dem nächsten Produkt beim Verteilen ablöst.
+
+[Mary4Beauty · Feuchtigkeitspflege und Barriereschutz](https://mary4.beauty/blog/hautwissen-12/feuchtigkeitspflege-und-barriereschutz-1046) (Quellsprache de)
+
+[American Academy of Dermatology · Using skincare products](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/maximize-anti-aging-products) (Quellsprache en)
+
+Erfüllen beide Schichten denselben Zweck, prüfen Sie, ob eine genügt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Serum: welche Aufgabe?
+
+- Creme: welche Aufgabe?
 
 [Mary4Beauty · Feuchtigkeitspflege und Barriereschutz](https://mary4.beauty/blog/hautwissen-12/feuchtigkeitspflege-und-barriereschutz-1046) (Quellsprache de)
 

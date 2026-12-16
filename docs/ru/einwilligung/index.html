@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Язык"><a href="../../de/einwilligung/" lang="de">Deutsch</a> <a href="../../en/einwilligung/" lang="en">English</a> <a href="../../ru/einwilligung/" lang="ru" aria-current="true">Русский</a></nav>
 <h1>Информированное решение: согласие до процедуры и право остановить её</h1>
 <p class="lead">Обсудите этапы, риски, альтернативы и последующий уход до начала. Если план изменился, обсудите его снова. Заранее договоритесь, как попросить паузу во время процедуры.</p>
-<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.3</p>
+<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="На этой странице">
 <strong>На этой странице</strong><ul>
@@ -293,6 +345,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="changes"><h2>Что делать, если предлагают новый этап?</h2>
 <p>Если уже во время визита предлагают пилинг, световой этап или дополнительное средство, уточните цель, риски, цену и последующий уход. До начала решите, соответствует ли он согласованной задаче. По согласию на прежний план нельзя определить, хотите ли вы добавить новый этап.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Понять запланированные этапы → Заново обсудить изменения → При необходимости сделать паузу или остановиться" class="diagram diagram-sequence"><ol aria-hidden="true"><li>Понять запланированные этапы</li><li>Заново обсудить изменения</li><li>При необходимости сделать паузу или остановиться</li></ol></div><figcaption><p>Прежнее согласие не заменяет обсуждения изменённого плана.</p><p class="figure-credit">Схема редакции Mary4Beauty. Источники к иллюстрации. <a href="https://www.aad.org/public/cosmetic/safety/ask-questions" hreflang="en">American Academy of Dermatology · Questions before a cosmetic procedure · Язык источника English</a> · <a href="https://www.gesetze-im-internet.de/bgb/__630d.html" hreflang="de">Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen · Язык источника Deutsch</a> · <a href="https://www.gesetze-im-internet.de/bgb/__630e.html" hreflang="de">Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen · Язык источника Deutsch</a></p></figcaption></figure>
 <aside aria-label="Источники">
 <a href="https://www.aad.org/public/cosmetic/safety/ask-questions" hreflang="en">American Academy of Dermatology · Questions before a cosmetic procedure · Язык источника English</a>
 <a href="https://www.gesetze-im-internet.de/bgb/__630d.html" hreflang="de">Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen · Язык источника Deutsch</a>
@@ -323,7 +376,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Оглавление</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.3</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.1.0</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 Уточните, что соприкасается с кожей, какие материалы открывают для вашего визита и как обрабатывают многоразовые части. Для процедур с повреждением кожи действуют особые требования.
 
-studiohygiene · ru · 1.0.3
+studiohygiene · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -27,6 +27,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Baden-Württemberg · Hygiene-Verordnung](https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen) (Язык источника de)
 
 [Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene](https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene) (Язык источника de)
+
+Вопросы о конкретных материалах и подготовке дают больше, чем общее впечатление о чистоте. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Обработка контактных поверхностей
+
+- Разделение чистых и использованных материалов
+
+- Новый стерильный картридж, где требуется
+
+[Baden-Württemberg · Hygiene-Verordnung](https://www.landesrecht-bw.de/bsbw/document/jlr-HygVBWrahmen) (Язык источника de)
+
+[Sozialministerium Baden-Württemberg · Infektionsschutz und Hygiene](https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/gesundheitsschutz/infektionsschutz-hygiene) (Язык источника de)
+
+[FDA · Microneedling cartridge and device hygiene](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Язык источника en)
 
 <a id="cartridge"></a>
 

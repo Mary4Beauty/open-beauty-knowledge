@@ -2,7 +2,7 @@
 
 Beim Aquafacial werden Reinigung, ein Schritt mit Vakuum und anschließende Pflege kombiniert. Welche Produkte und Zusatzschritte dazugehören, hängt von der gebuchten Variante ab. Lassen Sie sich die Abfolge und die Nachpflege für Ihren Termin erklären.
 
-aqua · de · 1.0.3
+aqua · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

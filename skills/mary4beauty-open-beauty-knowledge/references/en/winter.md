@@ -2,7 +2,7 @@
 
 If skin feels tight or rough in winter, first track when it happens. Small changes to cleansing, protection from cold air or your current moisturiser may address different parts of the problem.
 
-winter · en · 1.0.3
+winter · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -31,6 +31,18 @@ One study found lower stratum corneum water content on the forearm in winter tha
 ## Which change can I try first?
 
 If skin feels tight right after washing, start there. A shorter, lukewarm wash with a mild cleanser may help. Apply a familiar moisturiser while skin is still slightly damp if it feels comfortable. If one exposed patch mainly feels rough after wind, think about gloves or a cover that avoids rubbing that area. Change one thing first and observe what happens.
+
+[American Academy of Dermatology · Dry skin overview](https://www.aad.org/public/diseases/a-z/dry-skin-overview) (Source language en)
+
+[American Academy of Dermatology · Winter skincare](https://www.aad.org/public/everyday-care/skin-care-basics/care/winter-skin-survival-kit) (Source language en)
+
+One change at a time makes it easier to see how the routine contributes. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Note cold or dry heated air
+
+- Change one skincare step
+
+- Recheck how the skin feels
 
 [American Academy of Dermatology · Dry skin overview](https://www.aad.org/public/diseases/a-z/dry-skin-overview) (Source language en)
 

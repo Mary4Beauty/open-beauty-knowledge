@@ -2,7 +2,7 @@
 
 Уточните, какую формулу предлагают, для какой цели, как оценят пригодность процедуры и каким будет дальнейший уход. Одни обозначения AHA и BHA не определяют глубину воздействия и индивидуальную реакцию.
 
-aha · ru · 1.0.3
+aha · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -37,6 +37,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Хорошая переносимость более мягкого средства в прошлом не отвечает на эти вопросы для другой формулы.
 
 [FDA · Safety advisory on chemical peels](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision) (Язык источника en)
+
+[Hautwissen · AHA, BHA и PHA: чем отличаются кислоты](https://mary4.beauty/ru/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048) (Язык источника ru)
+
+По буквам AHA или BHA нельзя определить глубину воздействия и индивидуальную реакцию. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Какая кислота и формула?
+
+- Для какой цели и состояния кожи?
+
+- Какой уход после процедуры?
+
+[FDA · Safety advisory on chemical peels](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision) (Язык источника en)
+
+[FDA · Alpha hydroxy acids](https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids) (Язык источника en)
 
 [Hautwissen · AHA, BHA и PHA: чем отличаются кислоты](https://mary4.beauty/ru/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048) (Язык источника ru)
 

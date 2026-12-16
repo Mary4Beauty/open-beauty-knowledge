@@ -2,7 +2,7 @@
 
 “Nano” in a service name tells you little about how the tip contacts the skin. Ask about the tip, intended effect and product used.
 
-nano · en · 1.0.3
+nano · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,20 @@ A tip that works at the surface contacts the outer skin differently from a needl
 [FDA · Microneedling devices and superficial cosmetic products](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
 [Microneedling or nanoneedling: a comparison | Mary4Beauty](https://mary4.beauty/en/blog/beauty-blog-3/microneedling-vs-nanoneedling-welche-intensitaet-160) (Source language en)
+
+Names such as nano or needling do not describe the surface that touches skin. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Identify the contact surface
+
+- Ask whether it penetrates skin
+
+- Look for evidence for that head
+
+[FDA · Microneedling devices and superficial cosmetic products](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+[Microneedling or nanoneedling: a comparison | Mary4Beauty](https://mary4.beauty/en/blog/beauty-blog-3/microneedling-vs-nanoneedling-welche-intensitaet-160) (Source language en)
+
+[Nanoneedling in Fellbach | Mary4Beauty](https://mary4.beauty/en/appointment/25) (Source language en)
 
 <a id="evidence"></a>
 

@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Kosmetische Gesichtsmassage: Komfort und Grenzen der Versprechen](de/massage.md)
 - [Cosmetic facial massage: comfort and the limits of claims](en/massage.md)

@@ -2,7 +2,7 @@
 
 Eine Bewertung kann beschreiben, wie ein Besuch verlief. Sie zeigt weder die Häufigkeit eines Ergebnisses noch die Qualifikation oder das Risiko eines Verfahrens. Nutzen Sie konkrete Beschreibungen als Fragen für die Beratung.
 
-bewertungen · de · 1.0.3
+bewertungen · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,18 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 „Die Fachperson hat mir erklärt, welcher Peelingschritt ausfällt“ enthält eine konkrete Beobachtung. „Wunderbare Ergebnisse“ sagt weder, was gemacht wurde, noch wann und woran die Person etwas bemerkt hat. Beziehen Sie eine Erfahrung auf die genannte Leistung, das Datum, den Standort und den Teil des Besuchs, der Sie interessiert.
 
 [American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Einzelne Rezensionen liefern Gesprächsfragen. Sie erlauben keine verlässliche Schätzung der Wirksamkeit. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Nützlich: Hinweise zu Kommunikation und Ablauf
+
+- Offen: Wirkung, Häufigkeit und Übertragbarkeit
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+[Your Europe · Consumer reviews and unfair commercial practices](https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-commercial-practices/index_en.htm) (Quellsprache en)
+
+[Deutschland · § 5b UWG, wesentliche Informationen zu Verbraucherbewertungen](https://www.gesetze-im-internet.de/uwg_2004/__5b.html) (Quellsprache de)
 
 <a id="selection"></a>
 

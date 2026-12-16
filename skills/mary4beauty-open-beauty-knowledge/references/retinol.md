@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Kosmetisches Retinol und verordnete Retinoide richtig unterscheiden](de/retinol.md)
 - [Cosmetic retinol and prescribed retinoids: how to tell them apart](en/retinol.md)

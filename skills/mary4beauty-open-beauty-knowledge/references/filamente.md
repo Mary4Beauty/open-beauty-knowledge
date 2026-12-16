@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Talgfilamente und Mitesser: Welche Punkte müssen Sie überhaupt behandeln?](de/filamente.md)
 - [Sebaceous filaments or blackheads: which spots need attention?](en/filamente.md)

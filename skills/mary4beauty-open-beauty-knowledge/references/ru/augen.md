@@ -2,7 +2,7 @@
 
 Защита глаз должна соответствовать источнику света, аппарату и зоне. До начала спросите, как её сохраняют в течение всей процедуры и что делать при симптомах со стороны глаз.
 
-augen · ru · 1.0.3
+augen · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -29,6 +29,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Deutschland · Fachkunderichtlinie NiSV und Augenschutz](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm) (Язык источника de)
 
 [Case report of pupil damage after a periorbital laser procedure](https://jamanetwork.com/journals/jamadermatology/fullarticle/411555) (Язык источника en)
+
+Защиту глаз подбирают под конкретный источник света и процедуру. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Уточнить источник света и зону
+
+- Подтвердить подходящую защиту глаз
+
+- При симптомах обратиться за медицинской оценкой
+
+[Deutschland · Fachkunderichtlinie NiSV und Augenschutz](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16032020_SII61598102.htm) (Язык источника de)
+
+[Case report of pupil damage after a periorbital laser procedure](https://jamanetwork.com/journals/jamadermatology/fullarticle/411555) (Язык источника en)
+
+[Ophthalmic case reports after facial IPL treatment](https://pubmed.ncbi.nlm.nih.gov/21346668/) (Язык источника en)
 
 <a id="plan"></a>
 

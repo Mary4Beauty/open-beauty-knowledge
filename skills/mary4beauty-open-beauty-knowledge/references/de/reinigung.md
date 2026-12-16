@@ -2,7 +2,7 @@
 
 Wählen Sie so wenige Reinigungsschritte wie nötig, um Rückstände zu entfernen, und beobachten Sie die Verträglichkeit. Prüfen Sie neben dem Waschprodukt auch Wassertemperatur, Reibung und die Zahl der Schritte, bevor Sie einen weiteren Reiniger kaufen.
 
-reinigung · de · 1.0.3
+reinigung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,16 @@ Ordnen Sie jedem Schritt eine Aufgabe zu. Ein Reinigungsprodukt kann Rückständ
 Die American Academy of Dermatology empfiehlt sanftes Waschen mit lauwarmem Wasser und den Fingerspitzen sowie vorsichtiges Trockentupfen. Der Leitfaden betrifft allgemeine Gesichtsreinigung. Wie gut ein bestimmtes Produkt sichtbare Rückstände löst, ist eine zusätzliche Frage.
 
 Wenn die Haut nach dem Reinigen spannt, prüfen Sie, ob Sie länger waschen oder stärker reiben als sonst. Ein raues Reinigungstuch neben einem mechanischen Peeling summiert zwei Formen von Reibung. Als Beobachtung können Sie das Hautgefühl vor und nach dem Waschen bei ansonsten ähnlichen Bedingungen festhalten.
+
+[American Academy of Dermatology · Face washing 101](https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101) (Quellsprache en)
+
+Mehr Druck oder längeres Waschen erschwert es, die Ursache für Spannungsgefühl einzugrenzen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Rückstände prüfen
+
+- Sanft reinigen
+
+- Hautgefühl danach beobachten
 
 [American Academy of Dermatology · Face washing 101](https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101) (Quellsprache en)
 

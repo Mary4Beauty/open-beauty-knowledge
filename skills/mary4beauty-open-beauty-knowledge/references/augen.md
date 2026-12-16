@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Augenschutz bei Lichtbehandlungen: Was vor Beginn geklärt sein sollte](de/augen.md)
 - [Eye protection in light procedures: what to establish before starting](en/augen.md)

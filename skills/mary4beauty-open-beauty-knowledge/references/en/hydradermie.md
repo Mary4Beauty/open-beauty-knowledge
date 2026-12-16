@@ -2,7 +2,7 @@
 
 Guinot describes Hydradermie Lift as a cosmetic session that includes electrical muscle stimulation. Claims about a visible and lasting change need evidence for the version offered and a suitable time of measurement.
 
-hydradermie · en · 1.0.3
+hydradermie · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,18 @@ A feeling of firmness right after the session, a change in standardised images a
 [Guinot · Manufacturer description of Hydradermie Lift](https://backend.guinot.com/en_gb/face-treatments/instant-lift-treatment/salon-treatment/hydradermie-lift-treatment) (Source language en)
 
 [Kavanagh et al. · Randomized trial of a facial NMES device](https://pubmed.ncbi.nlm.nih.gov/23174048/) (Source language en)
+
+A brand name or device description does not establish the result you want. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Manufacturer: description of the system
+
+- Study: outcome measured under specified conditions
+
+[Guinot · Manufacturer description of Hydradermie Lift](https://backend.guinot.com/en_gb/face-treatments/instant-lift-treatment/salon-treatment/hydradermie-lift-treatment) (Source language en)
+
+[Kavanagh et al. · Randomized trial of a facial NMES device](https://pubmed.ncbi.nlm.nih.gov/23174048/) (Source language en)
+
+[Guinot Hydradermie Lift in Fellbach | Mary4Beauty](https://mary4.beauty/en/appointment/30) (Source language en)
 
 <a id="evidence"></a>
 

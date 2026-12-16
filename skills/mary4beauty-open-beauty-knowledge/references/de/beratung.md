@@ -2,7 +2,7 @@
 
 Eine hilfreiche Beratung macht die Empfehlung prüfbar. Sie können erklären, welches Anliegen besprochen wurde, warum ein Schritt infrage kommt, welches Risiko besteht und ob Abwarten sinnvoll ist. Prüfen Sie das an einem konkreten Vorschlag.
 
-beratung · de · 1.0.3
+beratung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Wenn Sie sagen, dass die Wangen nach der Reinigung spannen, sollte die Rückfrage dieses Beispiel aufgreifen. Seit wann tritt es auf, ist ein neues Mittel dazugekommen, und was soll sich für Sie ändern? Erst dann lässt sich beurteilen, ob die vorgeschlagene Behandlung überhaupt dieselbe Frage beantwortet.
 
 Bitten Sie um eine kurze Erklärung für jeden angebotenen Schritt. Welche Beobachtung spricht dafür? Was lässt sich realistischerweise erwarten? Welche Alternativen bestehen? Die Fragen der American Academy of Dermatology betreffen kosmetische Behandlungen in einem dermatologischen Rahmen. Das Gesprächsprinzip ist auch bei der Wahl kosmetischer Pflege nützlich.
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+Eine begründete Empfehlung verbindet das Ziel mit einem nachvollziehbaren Ablauf. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Warum dieser Schritt?
+
+- Welche Alternative besteht?
+
+- Welche Risiken und Kosten sind zu erwarten?
 
 [American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 

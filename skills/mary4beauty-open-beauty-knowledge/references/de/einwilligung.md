@@ -2,7 +2,7 @@
 
 Klären Sie Ablauf, Risiken, Alternativen und Nachpflege, bevor ein Schritt beginnt. Eine Änderung des Angebots verdient eine neue Besprechung. Vereinbaren Sie, wie Sie während der Behandlung eine Pause verlangen können.
 
-einwilligung · de · 1.0.3
+einwilligung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -27,6 +27,20 @@ Wenn während des Termins ein Peeling, Licht oder ein weiterer Wirkstoff vorgesc
 [American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
 
 [Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630d.html) (Quellsprache de)
+
+Eine frühere Zustimmung ersetzt die Klärung eines geänderten Ablaufs nicht. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Geplanten Ablauf verstehen
+
+- Änderungen erneut besprechen
+
+- Bei Bedarf pausieren oder stoppen
+
+[American Academy of Dermatology · Questions before a cosmetic procedure](https://www.aad.org/public/cosmetic/safety/ask-questions) (Quellsprache en)
+
+[Deutschland · § 630d BGB, Einwilligung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630d.html) (Quellsprache de)
+
+[Deutschland · § 630e BGB, Aufklärung bei medizinischen Maßnahmen](https://www.gesetze-im-internet.de/bgb/__630e.html) (Quellsprache de)
 
 <a id="stop"></a>
 

@@ -2,7 +2,7 @@
 
 Before booking, ask what you might see or feel after the specific procedure and how much uncertainty you can accept. If the event leaves little flexibility, consider a consultation or a later appointment.
 
-termin · en · 1.0.3
+termin · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,18 @@ If you will be photographed the next morning and a visible reaction would be a p
 If your schedule is flexible, mention how your skin has reacted before and discuss the steps planned for this session. A previous appointment that went well can inform the discussion. Ask whether the products, extra steps or your skin's condition have changed.
 
 [FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+A fixed event date does not make recovery predictable. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Check your event date and skin condition
+
+- Ask about reactions and uncertainty
+
+- Defer if visible changes would be a problem
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+[American Academy of Dermatology · Questions to ask](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 
 <a id="plan"></a>
 

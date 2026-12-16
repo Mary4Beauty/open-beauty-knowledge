@@ -2,7 +2,7 @@
 
 “Ultrasound” may refer to imaging, research on transport through skin or focused delivery of energy. Ask which purpose, device and outcome apply.
 
-ultraschall · en · 1.0.3
+ultraschall · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -13,6 +13,20 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 ## What is the ultrasound intended to do?
 
 Imaging uses returning sound signals to produce an image. Sonophoresis research asks whether ultrasound affects transport of particular substances through the skin. Focused energy delivery aims to affect a particular tissue region. All use sound, but that does not make the devices or their expected outcomes interchangeable.
+
+[FDA · Ultrasound imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging) (Source language en)
+
+[Mitragotri et al. · Experimental sonophoresis and transport through skin](https://pubmed.ncbi.nlm.nih.gov/8692734/) (Source language en)
+
+[HIFU and MFU Compared | Focused Ultrasound](https://mary4.beauty/en/blog/hautwissen-12/fokussierter-ultraschall-hifu-mfu-1079) (Source language en)
+
+The word ultrasound alone cannot identify the purpose or the risks. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Imaging: visualise structures
+
+- Cosmetic use: a specified purpose
+
+- Focused devices: a distinct mechanism
 
 [FDA · Ultrasound imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging) (Source language en)
 

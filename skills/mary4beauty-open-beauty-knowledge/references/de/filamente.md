@@ -2,7 +2,7 @@
 
 Talgfilamente gehören zur normalen Haut und helfen, Talg an die Oberfläche zu leiten. Mitesser sind verstopfte Haarfollikel. Weil beide als Punkte auffallen können, lohnt es sich, vor einer intensiveren Reinigung das Hautbild und das eigene Ziel genauer zu beschreiben.
 
-filamente · de · 1.0.3
+filamente · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,16 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Gleichmäßig verteilte, flache, grau-gelbliche Punkte auf der Nase können Talgfilamente sein. Offene Komedonen können größer und dunkler wirken. Ein verstopfter Haarfollikel kann auch als geschlossener, eher heller oder hautfarbener Komedo auffallen. Ein dunkler Punkt bedeutet nicht, dass die Haut ungewaschen ist.
 
 Farbe und Lage sind nur Hinweise. Einen einzelnen Punkt anhand eines Handybildes sicher zuzuordnen ist schwierig. Achten Sie darauf, ob sich das Muster wiederholt, ob einzelne Stellen erhaben sind und ob Schmerzen, Rötung oder neue Entzündungen dazukommen.
+
+[Cleveland Clinic · Sebaceous filaments](https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments) (Quellsprache en)
+
+[NHS · Acne](https://www.nhs.uk/Conditions/Acne/) (Quellsprache en)
+
+Das Verteilungsmuster hilft beim Beschreiben. Anhaltende oder entzündete Veränderungen können medizinisch abgeklärt werden. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Talgfilamente: oft gleichmäßig verteilt
+
+- Mitesser: einzelne verstopfte Poren
 
 [Cleveland Clinic · Sebaceous filaments](https://my.clevelandclinic.org/health/diseases/24571-sebaceous-filaments) (Quellsprache en)
 

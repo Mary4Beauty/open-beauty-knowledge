@@ -2,7 +2,7 @@
 
 Consider planned sun, swimming and exercise before booking. The procedure and whether you can follow its aftercare while travelling should guide the timing.
 
-sommer · en · 1.0.3
+sommer · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,22 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 Write down the first day you expect to spend a long time outdoors. It often matters more than the date you travel. Include boat trips, hiking, swimming and time without dependable shade. Check the destination’s UV index close to departure. Breaks and routines that are easy at home may be hard to keep on a trip.
 
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+[Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean](https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Source language en)
+
+Work backwards from the trip and allow for uncertain recovery. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Check travel date and UV exposure
+
+- Discuss the procedure and aftercare
+
+- Defer if the window is tight
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+[FDA · Microneedling devices and suitability considerations](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices) (Source language en)
+
+[American Academy of Dermatology · Chemical peel recovery by depth](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs) (Source language en)
 
 [Hautwissen · Sunscreen labels: what SPF, UVA and water resistance mean](https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Source language en)
 

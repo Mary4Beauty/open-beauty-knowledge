@@ -2,7 +2,7 @@
 
 Fragen Sie, welche Säureformulierung für welchen Zweck vorgesehen ist, wie Ihre Eignung beurteilt wird und welche Nachpflege Sie erhalten. Die Begriffe AHA und BHA allein bestimmen weder die Wirkungstiefe noch Ihre individuelle Reaktion.
 
-aha · de · 1.0.3
+aha · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -37,6 +37,20 @@ Sagen Sie, ob Ihre Haut aktuell brennt, entzündet ist oder vor Kurzem behandelt
 Auch die bisherige Verträglichkeit einer milderen Kosmetik beantwortet diese Fragen nicht für eine andere Formulierung.
 
 [FDA · Safety advisory on chemical peels](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision) (Quellsprache en)
+
+[Hautwissen · AHA, BHA und PHA: Unterschiede in Kosmetik](https://mary4.beauty/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048) (Quellsprache de)
+
+Die Kürzel AHA und BHA allein bestimmen weder die Wirkungstiefe noch Ihre Reaktion. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Welche Säure und welche Formel?
+
+- Für welches Ziel und welche Haut?
+
+- Welche Nachpflege ist vorgesehen?
+
+[FDA · Safety advisory on chemical peels](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision) (Quellsprache en)
+
+[FDA · Alpha hydroxy acids](https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids) (Quellsprache en)
 
 [Hautwissen · AHA, BHA und PHA: Unterschiede in Kosmetik](https://mary4.beauty/blog/hautwissen-12/aha-bha-pha-kosmetische-saeuren-1048) (Quellsprache de)
 

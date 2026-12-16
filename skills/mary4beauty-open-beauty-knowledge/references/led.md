@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [LED und Photobiomodulation: Wellenlänge und Studienziel richtig lesen](de/led.md)
 - [LED and photobiomodulation: reading wavelengths and study goals](en/led.md)

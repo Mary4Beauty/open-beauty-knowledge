@@ -2,7 +2,7 @@
 
 A classic facial combines cleansing with selected skincare. Exfoliation, massage and a mask can serve different purposes. Agree on which steps fit your current goal.
 
-klassisch · en · 1.0.3
+klassisch · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -23,6 +23,16 @@ Mention a specific observation, such as tightness after washing, a wish to relax
 ## How do the steps fit together?
 
 In the published Mary4Beauty classic facial, cleansing is followed by gentle exfoliation, with massage, a mask and finishing skincare. Cleansing prepares the skin. Exfoliation works at the surface. Massage and the mask can affect comfort and how the skin feels. The finishing step is an opportunity to explain what stays on the skin. Also ask whether manual extraction needs to be booked separately.
+
+[Classic Facial in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-klassische-behandlung) (Source language en)
+
+This sequence describes the studio’s offering. Individual steps can be adapted to the skin’s condition. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Clarify the goal and skin condition
+
+- Discuss cleansing and suitable steps
+
+- Agree on finishing skincare
 
 [Classic Facial in Fellbach | Mary4Beauty](https://mary4.beauty/en/gesichtsbehandlungen-klassische-behandlung) (Source language en)
 

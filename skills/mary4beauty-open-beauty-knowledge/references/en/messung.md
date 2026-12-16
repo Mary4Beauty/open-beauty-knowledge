@@ -2,7 +2,7 @@
 
 An instrument can detect a change you cannot immediately see. Photos and how your skin feels answer other questions. A clear finding states what was measured and when.
 
-messung · en · 1.0.3
+messung · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ After a mask, someone may report less tightness, a photo may show more shine and
 [CONSORT 2025 · Outcomes and measurement](https://www.bmj.com/content/389/bmj-2024-081124.full) (Source language en)
 
 [Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Source language en)
+
+Read each outcome separately. It describes a different part of the question. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Instrument: defined measurement
+
+- Photograph: visible appearance
+
+- Self-report: personal perception
+
+[CONSORT 2025 · Outcomes and measurement](https://www.bmj.com/content/389/bmj-2024-081124.full) (Source language en)
+
+[Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Source language en)
+
+[Alam et al. · Standardised photographic assessment of scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
 
 <a id="measure"></a>
 

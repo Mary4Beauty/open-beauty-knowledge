@@ -2,7 +2,7 @@
 
 Print the worksheet and record your goal, the proposed steps and the decision you reach. Keep personal details with you or use a confidential route with your practitioner.
 
-fragen · en · 1.0.3
+fragen · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -44,6 +44,18 @@ My consultation
 ## Record your decision
 
 Choose what you want to do: go ahead with the specified steps, resolve an open question, finish with advice alone, or postpone. Record when you will revisit the decision and whom you should contact about an unexpected reaction.
+
+[Introductory Facial | Mary4Beauty](https://mary4.beauty/en/kennenlernbehandlung) (Source language en)
+
+[American Academy of Dermatology · Questions before cosmetic procedures](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
+
+The worksheet separates open questions from a decision you have made. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Write down the goal before the visit
+
+- Record answers and open questions
+
+- Note your decision and check-in date
 
 [Introductory Facial | Mary4Beauty](https://mary4.beauty/en/kennenlernbehandlung) (Source language en)
 

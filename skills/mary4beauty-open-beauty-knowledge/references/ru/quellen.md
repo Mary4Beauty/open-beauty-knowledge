@@ -2,7 +2,7 @@
 
 Откройте конкретную ссылку и найдите фрагмент, который отвечает на ваш вопрос. Если расходятся процедура, продукт, участники, показатель или сроки, сузьте формулировку по имеющимся данным.
 
-quellen · ru · 1.0.3
+quellen · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -47,6 +47,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [Pavicic et al. · Topical hyaluronic acid formulas around the eyes](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Язык источника en)
 
 [Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Язык источника en)
+
+Источник должен подтверждать конкретную фразу, а не просто касаться той же темы. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Уточнить утверждение
+
+- Проверить первоисточник и показатель
+
+- Переформулировать в пределах доказательств
+
+[Commission Regulation (EU) No 655/2013 · Common criteria for cosmetic claims](https://eur-lex.europa.eu/eli/reg/2013/655/oj/eng/pdf) (Язык источника en)
+
+[Pavicic et al. · Topical hyaluronic acid formulas around the eyes](https://pubmed.ncbi.nlm.nih.gov/22052267/) (Язык источника en)
+
+[CONSORT 2025 · Reporting of randomised trials](https://www.bmj.com/content/389/bmj-2024-081123.full) (Язык источника en)
 
 ## Читайте также
 

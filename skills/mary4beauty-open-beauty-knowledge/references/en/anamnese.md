@@ -2,7 +2,7 @@
 
 Use public messages for general appointment questions. Discuss symptoms, medications, intolerances and identifiable photos through an agreed confidential channel.
 
-anamnese · en · 1.0.3
+anamnese · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -35,6 +35,18 @@ Ask why the information is needed, who can access it and how it is stored or del
 [EU General Data Protection Regulation · Articles 5 and 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Source language en)
 
 [European Data Protection Board · Legal bases and special categories](https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en) (Source language en)
+
+Share only the information needed for the specific consultation. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- General question: no identifying health details
+
+- Personal history: private channel
+
+[EU General Data Protection Regulation · Articles 5 and 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (Source language en)
+
+[European Data Protection Board · Legal bases and special categories](https://www.edpb.europa.eu/topics/key-gdpr-concepts/legal-basis_en) (Source language en)
+
+[American Academy of Dermatology · Consultation and safety questions](https://www.aad.org/public/cosmetic/safety/ask-questions) (Source language en)
 
 <a id="meds"></a>
 

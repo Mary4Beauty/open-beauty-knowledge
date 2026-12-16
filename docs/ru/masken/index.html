@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Язык"><a href="../../de/masken/" lang="de">Deutsch</a> <a href="../../en/masken/" lang="en">English</a> <a href="../../ru/masken/" lang="ru" aria-current="true">Русский</a></nav>
 <h1>Маски и завершающий уход: как оценить кратковременный эффект</h1>
 <p class="lead">Прохлада, меньшая стянутость и блеск от покрытия заметны вскоре после нанесения. Чтобы понять, что сохраняется, сравните состояние кожи позднее.</p>
-<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.3</p>
+<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="На этой странице">
 <strong>На этой странице</strong><ul>
@@ -307,6 +359,7 @@ article tr { break-inside: avoid; }
 </section>
 <section id="record"><h2>Какие наблюдения можно записать самостоятельно?</h2>
 <p>Сравните ощущения и внешний вид сразу, позднее в тот же день и после обычного умывания при похожем освещении. Заметьте, с какой скоростью меняются комфорт, блеск и покраснение. Если появились жжение или стойкий дискомфорт, запишите название средства и при необходимости обратитесь за консультацией. Хорошим результатом может быть просто комфорт после ухода, без дополнительного этапа в повседневной рутине.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Сразу после: ощущения и увлажнённость. Позже: длительность наблюдаемого изменения" class="diagram diagram-compare"><ul aria-hidden="true"><li>Сразу после: ощущения и увлажнённость</li><li>Позже: длительность наблюдаемого изменения</li></ul></div><figcaption><p>Замер сразу после маски не подтверждает длительного эффекта.</p><p class="figure-credit">Схема редакции Mary4Beauty. Источники к иллюстрации. <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care" hreflang="en">American Academy of Dermatology · Facial masks and skin care · Язык источника English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38400600/" hreflang="en">Half-face study of a cosmetic mask and moisturiser following medical mask use · Язык источника English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38951050/" hreflang="en">Short-term skin reactions and stratum corneum after sheet masks · Язык источника English</a></p></figcaption></figure>
 <aside aria-label="Источники">
 <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/facial-masks-and-skin-care" hreflang="en">American Academy of Dermatology · Facial masks and skin care · Язык источника English</a>
 <a href="https://pubmed.ncbi.nlm.nih.gov/38400600/" hreflang="en">Half-face study of a cosmetic mask and moisturiser following medical mask use · Язык источника English</a>
@@ -324,7 +377,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Оглавление</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.3</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.1.0</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

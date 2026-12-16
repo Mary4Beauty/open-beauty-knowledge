@@ -2,7 +2,7 @@
 
 Der Lichtschutzfaktor beschreibt den unter Testbedingungen gemessenen Schutz vor sonnenbrandwirksamer UV-Strahlung. Lesen Sie zusätzlich die Angabe zum UVA-Schutz und berücksichtigen Sie, für welchen Markt die Packung beschriftet ist.
 
-uv · de · 1.0.3
+uv · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

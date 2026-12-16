@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Gerätemessung, Foto und Hautgefühl: Welche Frage beantwortet der Befund?](de/messung.md)
 - [Instrument readings, photos and skin feel: what does each show?](en/messung.md)

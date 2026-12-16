@@ -79,7 +79,7 @@ def release_outputs(data, read):
         section["figure"]["asset"]
         for entry in entries.values()
         for section in entry["locales"]["de"]["sections"]
-        if "figure" in section
+        if "asset" in section.get("figure", {})
     }
     assets = {asset: read(Path("illustrations") / asset) for asset in sorted(figures)}
     for asset, blob in assets.items():

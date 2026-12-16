@@ -264,6 +264,58 @@ article tr { break-inside: avoid; }
 @media print {
     .knowledge-figure { break-inside: avoid; max-width: 24rem; }
 }
+.diagram { padding: .8rem; background: var(--wash); }
+.diagram ol, .diagram ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.diagram li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 3.2rem;
+    padding: .6rem .45rem;
+    border: 1px solid var(--line);
+    border-radius: .3rem;
+    background: var(--white);
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.diagram-sequence ol { gap: 1.3rem; }
+.diagram-sequence li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: -.83rem;
+    width: .44rem;
+    height: .44rem;
+    border-top: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+    transform: rotate(45deg);
+}
+.diagram-compare li { border-top: .2rem solid var(--accent); }
+.diagram-checks ul { grid-template-columns: 1fr; gap: .4rem; }
+.diagram-checks li {
+    min-height: 0;
+    place-items: start;
+    border-inline-start: .2rem solid var(--accent);
+    padding: .5rem .65rem;
+    text-align: start;
+}
+@media (max-width: 40rem) {
+    .diagram-sequence ol { grid-template-columns: 1fr; }
+    .diagram-sequence li:not(:last-child)::after {
+        inset: auto auto -.9rem;
+        transform: rotate(135deg);
+    }
+}
+@media print {
+    .diagram, .diagram li { background: white; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -275,7 +327,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/aknespuren/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/aknespuren/" lang="en">English</a> <a href="../../ru/aknespuren/" lang="ru">Русский</a></nav>
 <h1>Aknespuren: Warum Farbe und Hautrelief verschiedene Ziele sind</h1>
 <p class="lead">Ein flacher Fleck nach abgeheilter Akne kann sich vor allem durch seine Farbe vom Umfeld unterscheiden. Eine eingesunkene oder erhabene Narbe verändert das Relief. Beides kann zugleich vorkommen. Für eine Beratung ist wichtig, welche Veränderung Sie zuerst besprechen möchten.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.3</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.1.0</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="Abschnitte">
 <strong>Abschnitte</strong><ul>
@@ -287,6 +339,7 @@ article tr { break-inside: avoid; }
 <section id="colour"><h2>Beobachten Sie die Farbe bei gleichmäßigem Licht</h2>
 <p>Notieren Sie, welche Spuren nur als Farbunterschied auffallen. Das können je nach Hautton rötliche, braune oder dunklere Bereiche sein. Ein flacher Fleck kann mit der Zeit heller werden. Wie schnell sich der Eindruck ändert, lässt sich an einem einzelnen Foto nicht zuverlässig vorhersagen.</p>
 <p>Beschreiben Sie, ob immer neue entzündete Stellen hinzukommen. Noch aktive Beschwerden ändern die Ausgangslage. Wenn Sie sich nicht sicher sind, ob Sie eine alte Spur oder eine neue Veränderung sehen, ist eine ärztliche Einordnung sinnvoll.</p>
+<figure class="knowledge-figure"><div role="img" aria-label="Flache Spur: vor allem Farbe. Eingesunkene Narbe: Veränderung des Reliefs" class="diagram diagram-compare"><ul aria-hidden="true"><li>Flache Spur: vor allem Farbe</li><li>Eingesunkene Narbe: Veränderung des Reliefs</li></ul></div><figcaption><p>Studien zu eingesunkenen Aknenarben belegen keine entsprechende Wirkung bei flachen Verfärbungen.</p><p class="figure-credit">Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung. <a href="https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms" hreflang="en">American Academy of Dermatology · Acne scars signs and symptoms · Quellsprache English</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24919799/" hreflang="en">Alam et al. · Trial on acne scars · Quellsprache English</a></p></figcaption></figure>
 <aside aria-label="Quellen">
 <a href="https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms" hreflang="en">American Academy of Dermatology · Acne scars signs and symptoms · Quellsprache English</a>
 <a href="https://mary4.beauty/blog/hautwissen-12/aknenarben-und-andere-narben-1054" hreflang="de">Mary4Beauty · Aknenarben und andere Narben: Formen und Flecken · Quellsprache Deutsch</a>
@@ -326,7 +379,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Inhalt</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.3</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.1.0</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

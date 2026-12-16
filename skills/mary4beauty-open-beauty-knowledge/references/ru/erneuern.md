@@ -2,7 +2,7 @@
 
 Защитный слой требует внимания после долгого пребывания на улице, купания, сильного потоотделения или вытирания. Выбирайте время повторного нанесения по инструкции и условиям занятия.
 
-erneuern · ru · 1.0.3
+erneuern · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -35,6 +35,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 [World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
 [FDA · OTC sunscreen labelling and water resistance](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Язык источника en)
+
+Вода, пот и полотенце могут нарушить защитный слой. Учитывайте инструкцию средства. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- После купания
+
+- После сильного потоотделения
+
+- После вытирания
+
+[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+
+[FDA · OTC sunscreen labelling and water resistance](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Язык источника en)
+
+[European Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 <a id="routine"></a>
 

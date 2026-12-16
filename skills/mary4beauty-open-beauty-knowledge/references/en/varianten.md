@@ -2,7 +2,7 @@
 
 The published Mary4Beauty Premium description adds an enzyme peel, further skincare products, cooling and massage. Choose based on which step serves your goal and how your skin tolerates it.
 
-varianten · en · 1.0.3
+varianten · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -13,6 +13,14 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 ## What is in the published description?
 
 For Aquafacial in Fellbach, Mary4Beauty lists skin preparation, vacuum cleansing, tailored skincare and a finishing step. The studio describes additional products and steps for Premium. Before booking, ask which are planned for your visit. “Premium” is not an industry-wide standard for comparing treatment intensity between studios.
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+The word Premium alone does not establish suitability or tolerance. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Basic: confirm the offered steps
+
+- Premium: discuss each added step
 
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 

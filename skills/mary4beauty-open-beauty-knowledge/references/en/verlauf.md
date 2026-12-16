@@ -2,7 +2,7 @@
 
 Record one concrete observation at the start and choose a later point to compare. Use consistent conditions and act sooner if new symptoms appear.
 
-verlauf · en · 1.0.3
+verlauf · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -29,6 +29,20 @@ If you compare photos, use similar lighting, distance and angle, at a similar po
 Decide when you will ask the baseline question again. For an everyday routine change, you could set aside a few minutes on Sunday instead of searching the mirror for changes each day. This is a practical reminder. It says nothing about when a product should work. A small randomized trial of microneedling for acne scars used scheduled follow-up assessments for its own research question. Those dates give no general timetable for routine cosmetics.
 
 [Alam et al. · Randomized trial and scheduled assessments](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
+
+A check-in date organises observation. It is not a deadline for a result. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Record one baseline observation
+
+- Choose comparable conditions and a check-in date
+
+- Act sooner if significant symptoms appear
+
+[Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Source language en)
+
+[Alam et al. · Randomized trial and scheduled assessments](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
+
+[American Academy of Dermatology · Reacting to skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Source language en)
 
 <a id="act"></a>
 

@@ -2,7 +2,7 @@
 
 Compare the same area with similar distance, angle, lighting and expression. Check when the pictures were taken, whether they were edited and whether the examples are selected cases.
 
-fotos · en · 1.0.3
+fotos · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,20 @@ Start by checking where the eyes, tip of the nose and chin sit in the frame. A c
 [Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Source language en)
 
 [JAMA Dermatology · Digital photography guidance](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862) (Source language en)
+
+Comparable photographs keep shooting conditions as consistent as possible. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Distance and camera angle
+
+- Lighting and editing
+
+- Timing relative to treatment
+
+[Quantifying facial distortion in modern digital photography](https://pubmed.ncbi.nlm.nih.gov/37543968/) (Source language en)
+
+[JAMA Dermatology · Digital photography guidance](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832862) (Source language en)
+
+[Alam et al. · Standardised photographs and blinded rating of acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
 
 <a id="lighting"></a>
 

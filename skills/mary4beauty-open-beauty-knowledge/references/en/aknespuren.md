@@ -2,7 +2,7 @@
 
 A flat mark after acne heals can differ mainly in colour from the surrounding skin. An indented or raised scar changes the surface shape. Both can occur together. Before a consultation, decide which change you want to discuss first.
 
-aknespuren · en · 1.0.3
+aknespuren · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -19,6 +19,16 @@ Mention whether new inflamed areas are still appearing. Active inflammation chan
 [American Academy of Dermatology · Acne scars signs and symptoms](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) (Source language en)
 
 [Mary4Beauty · Acne scars and other scars: types and marks](https://mary4.beauty/en/blog/hautwissen-12/aknenarben-und-andere-narben-1054) (Source language en)
+
+Studies of depressed acne scars do not establish the same effect for flat discolouration. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Flat mark: mainly colour
+
+- Depressed scar: change in contour
+
+[American Academy of Dermatology · Acne scars signs and symptoms](https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms) (Source language en)
+
+[Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
 
 <a id="relief"></a>
 

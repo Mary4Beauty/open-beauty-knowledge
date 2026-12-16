@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Vorher-Nachher-Fotos prüfen: Sind die Bilder wirklich vergleichbar?](de/fotos.md)
 - [Before-and-after photos: are the images comparable?](en/fotos.md)

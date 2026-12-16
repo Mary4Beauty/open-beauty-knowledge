@@ -2,7 +2,7 @@
 
 Seek medical advice if symptoms after a cosmetic treatment get worse, spread or are much stronger than you were told to expect. For breathing difficulties or another life-threatening sign in Germany, call 112 immediately.
 
-reaktion · en · 1.0.3
+reaktion · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -27,6 +27,20 @@ If you only have a skincare question and your skin is settling as expected, the 
 Painful, hot and swollen skin can indicate an infection. Get prompt medical assessment if symptoms are getting worse or spreading, or if you develop fever or feel markedly unwell. Colour alone is an unreliable guide. Redness may be less apparent on darker skin.
 
 In Germany, call 116117 for the out-of-hours medical service if you need prompt assessment and there is no apparent threat to life. For breathing difficulties, impaired consciousness or another life-threatening emergency, call 112. In that situation, do not wait for the studio to respond.
+
+[NHS · Cellulitis](https://www.nhs.uk/conditions/cellulitis/) (Source language en)
+
+[gesund.bund.de · Nummern für den Notfall](https://gesund.bund.de/notfallnummern) (Source language de)
+
+Severity and progression determine how urgently you need help. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Watch how symptoms change
+
+- Get medical advice if they worsen
+
+- Seek emergency help for severe acute symptoms
+
+[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
 [NHS · Cellulitis](https://www.nhs.uk/conditions/cellulitis/) (Source language en)
 

@@ -2,7 +2,7 @@
 
 LED bezeichnet die Lichtquelle. Photobiomodulation beschreibt einen Einsatz von Licht zur Beeinflussung biologischer Vorgänge. Für ein Ergebnis braucht man Angaben zum Gerät, zur Anwendung und zur untersuchten Frage.
 
-led · de · 1.0.3
+led · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -33,6 +33,20 @@ Lee und Kollegen untersuchten rotes Licht bei 633 nm und nahinfrarotes Licht bei
 ## Wie prüfe ich die Übertragung auf ein Angebot?
 
 Wenn für einen LED-Schritt „glattere Haut“ versprochen wird, fragen Sie nach der gemessenen Veränderung, der Kontrollbedingung und dem Zeitpunkt der Auswertung. Klären Sie außerdem, ob Licht allein oder zusammen mit Maske, Peeling oder anderen Schritten untersucht wurde. Bei einem Kombinationsangebot können mehrere Schritte zum unmittelbaren Hautgefühl beitragen.
+
+[LED-Licht für die Haut verstehen | Mary4Beauty](https://mary4.beauty/blog/hautwissen-12/led-und-photobiomodulation-995) (Quellsprache de)
+
+[Lee et al. · Randomized split-face LED study on signs of skin ageing](https://pubmed.ncbi.nlm.nih.gov/17566756/) (Quellsprache en)
+
+[Kwon et al. · Randomized trial of blue and red LED light in mild-to-moderate acne](https://pubmed.ncbi.nlm.nih.gov/23278295/) (Quellsprache en)
+
+Die Farbe des Lichts allein reicht nicht aus, um den Nutzen eines LED-Verfahrens einzuschätzen. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Lichtparameter der Studie finden
+
+- Untersuchte Zielgruppe vergleichen
+
+- Ergebnis und Zeitraum prüfen
 
 [LED-Licht für die Haut verstehen | Mary4Beauty](https://mary4.beauty/blog/hautwissen-12/led-und-photobiomodulation-995) (Quellsprache de)
 

@@ -2,7 +2,7 @@
 
 Laser and IPL sources emit light with different spectral properties. The choice depends on the goal, the device, the skin and the practitioner’s qualifications.
 
-laseripl · en · 1.0.3
+laseripl · en · 1.1.0
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -17,6 +17,18 @@ An individual laser uses one or more defined wavelengths. IPL delivers intense p
 [Laser vs. IPL: How the Technologies Differ](https://mary4.beauty/en/blog/hautwissen-12/laser-und-ipl-997) (Source language en)
 
 [Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction](https://link.springer.com/article/10.1007/s10103-026-04904-6) (Source language en)
+
+Identify the technology, goal and safety measures before an appointment. Diagram by the Mary4Beauty editorial team. Sources for the illustration.
+
+- Laser: selected wavelength
+
+- IPL: filtered range of pulsed light
+
+[Laser vs. IPL: How the Technologies Differ](https://mary4.beauty/en/blog/hautwissen-12/laser-und-ipl-997) (Source language en)
+
+[Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction](https://link.springer.com/article/10.1007/s10103-026-04904-6) (Source language en)
+
+[Case reports of ocular injuries following facial IPL](https://pubmed.ncbi.nlm.nih.gov/21346668/) (Source language en)
 
 <a id="trial"></a>
 

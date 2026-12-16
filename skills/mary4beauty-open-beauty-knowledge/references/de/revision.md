@@ -2,7 +2,7 @@
 
 Vergleichen Sie Ziel, beobachtete Verträglichkeit und Aufwand. Wählen Sie eine nächste Handlung und schreiben Sie auf, wann und unter welchen Bedingungen Sie neu entscheiden.
 
-revision · de · 1.0.3
+revision · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -19,6 +19,18 @@ Halten Sie neben das ursprüngliche Ziel die wichtigste Beobachtung. Ein Produkt
 ## Eine Handlung mit einem Grund wählen
 
 Beibehalten passt, wenn die Routine praktikabel ist und Sie das Ergebnis oder Hautgefühl als hilfreich empfinden. Wenn eine Frage offenbleibt und keine Warnzeichen vorliegen, können Sie eine einzige entbehrliche Kosmetik-Anwendung verändern und das Übrige beibehalten. Bei wiederholter Reizung können Sie das verdächtige Kosmetikprodukt weglassen und sich beraten lassen. Wenn unklar ist, ob es sich um eine behandlungsbedürftige Veränderung handelt, fragen Sie eine ärztliche Fachperson. Das IQWiG beschreibt für Gesundheitsentscheidungen, wie Informationen über Optionen, Nutzen und Schaden einbezogen werden können.
+
+[IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Quellsprache de)
+
+[American Academy of Dermatology · How to test skin care products](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) (Quellsprache en)
+
+Vergleichen Sie Ziel, Verträglichkeit und Aufwand und vereinbaren Sie einen nächsten Prüfpunkt. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Weiterführen: praktikabel und hilfreich
+
+- Eine Änderung: eine offene Frage gezielt prüfen
+
+- Pausieren oder nachfragen: Beschwerden oder Unsicherheit
 
 [IQWiG · Sich informieren und entscheiden](https://www.gesundheitsinformation.de/sich-informieren-und-entscheiden.html) (Quellsprache de)
 

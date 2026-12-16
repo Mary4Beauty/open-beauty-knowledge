@@ -2,7 +2,7 @@
 
 Ein Messgerät kann eine Änderung erfassen, die man nicht sofort sieht. Fotos und das persönliche Hautgefühl beantworten jeweils andere Fragen. Ein gutes Ergebnis benennt Messgröße und Zeitpunkt.
 
-messung · de · 1.0.3
+messung · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,20 @@ Nach einer Maske kann jemand weniger Spannungsgefühl berichten, ein Foto kann m
 [CONSORT 2025 · Outcomes and measurement](https://www.bmj.com/content/389/bmj-2024-081124.full) (Quellsprache en)
 
 [Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Quellsprache en)
+
+Lesen Sie jeden Endpunkt getrennt. Er beschreibt einen anderen Teil der Frage. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Gerät: definierter Messwert
+
+- Foto: sichtbares Erscheinungsbild
+
+- Bericht: persönliche Wahrnehmung
+
+[CONSORT 2025 · Outcomes and measurement](https://www.bmj.com/content/389/bmj-2024-081124.full) (Quellsprache en)
+
+[Short-term skin reactions and stratum corneum after sheet masks](https://pubmed.ncbi.nlm.nih.gov/38951050/) (Quellsprache en)
+
+[Alam et al. · Standardised photographic assessment of scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
 
 <a id="measure"></a>
 

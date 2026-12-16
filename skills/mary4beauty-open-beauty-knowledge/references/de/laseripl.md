@@ -2,7 +2,7 @@
 
 Ein Laser und eine IPL-Lichtquelle geben Licht mit unterschiedlichen spektralen Eigenschaften ab. Die Wahl hängt vom Ziel, vom Gerät, von der Haut und von der Qualifikation der behandelnden Person ab.
 
-laseripl · de · 1.0.3
+laseripl · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -17,6 +17,18 @@ Ein bestimmter Laser arbeitet mit einer oder mehreren definierten Wellenlängen.
 [Laser und IPL: Technik und Unterschiede im Vergleich](https://mary4.beauty/blog/hautwissen-12/laser-und-ipl-997) (Quellsprache de)
 
 [Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction](https://link.springer.com/article/10.1007/s10103-026-04904-6) (Quellsprache en)
+
+Technologie, Ziel und Sicherheitsmaßnahmen müssen vor einem Termin eindeutig benannt sein. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Laser: gezielt gewählte Wellenlänge
+
+- IPL: gefiltertes Spektrum gepulsten Lichts
+
+[Laser und IPL: Technik und Unterschiede im Vergleich](https://mary4.beauty/blog/hautwissen-12/laser-und-ipl-997) (Quellsprache de)
+
+[Barros et al. · Randomized split-body trial of diode laser and IPL for axillary hair reduction](https://link.springer.com/article/10.1007/s10103-026-04904-6) (Quellsprache en)
+
+[Case reports of ocular injuries following facial IPL](https://pubmed.ncbi.nlm.nih.gov/21346668/) (Quellsprache en)
 
 <a id="trial"></a>
 

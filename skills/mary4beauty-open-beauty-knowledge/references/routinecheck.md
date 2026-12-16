@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.3
+# Mary4Beauty · 1.1.0
 
 - [Pflegeschrank prüfen: Wiederholte Inhaltsstoffe in einer Tabelle sehen](de/routinecheck.md)
 - [Audit your skincare shelf: spot repeated ingredients in a table](en/routinecheck.md)

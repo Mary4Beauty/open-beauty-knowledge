@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**1.1.0 · 16.12.2026**
+
+- Alle 100 Kapitel enthalten jetzt eine Illustration oder ein Schaubild mit Bildunterschrift, Alternativtext und Quellen. Es gibt sechs Illustrationen und 94 Schaubilder zu Abläufen, Vergleichen oder Prüffragen. Alle Darstellungen sind im Offline-HTML enthalten.
+
 **1.0.3 · 16.12.2026**
 
 - Neue Illustrationen erklären Sonnenschutz und LSF, die drei Aufgaben der täglichen Basispflege und den Unterschied zwischen Aquafacial und mechanischem Microneedling. Die Bildtexte stehen in allen drei Sprachen bereit. Sechs Kapitel sind jetzt illustriert.
@@ -63,6 +67,10 @@
 
 ## English
 
+**1.1.0 · 16.12.2026**
+
+- All 100 chapters now have an illustration or a diagram with a caption, alternative text and sources. Six illustrations and 94 diagrams cover sequences, comparisons and practical checks. They are all available in the offline HTML.
+
 **1.0.3 · 16.12.2026**
 
 - New illustrations explain sun protection and SPF, the three needs addressed by a basic skincare routine, and the difference between Aquafacial and mechanical microneedling. Captions and sources are available in all three languages. Six chapters now have illustrations.
@@ -121,6 +129,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**1.1.0 · 16.12.2026**
+
+- Во всех 100 главах есть иллюстрация или схема с подписью, альтернативным текстом и источниками. В выпуск вошли шесть иллюстраций и 94 схемы с последовательностями, сравнениями и вопросами для проверки. Все материалы доступны в автономном HTML.
 
 **1.0.3 · 16.12.2026**
 

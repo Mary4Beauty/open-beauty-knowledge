@@ -2,7 +2,7 @@
 
 Собирайте косметичку по условиям поездки и задачам привычного ухода. Возьмите переносимое средство для очищения, при необходимости увлажняющее средство и подходящую солнцезащиту. Подумайте, что изменят жара, сухой воздух или плавание.
 
-reise · ru · 1.0.3
+reise · ru · 1.1.0
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -17,6 +17,20 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 Дополните солнцезащиту одеждой, головным убором и тенью. Для занятий у воды выбирайте средство с подходящей маркировкой и соблюдайте указания по повторному нанесению.
 
 [CDC Yellow Book · Sun exposure in travelers](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/sun-exposure-in-travelers.html) (Язык источника en)
+
+Собирайте средства по задачам и условиям поездки, чтобы уход оставался удобным. Схема редакции Mary4Beauty. Источники к иллюстрации.
+
+- Климат и планы поездки
+
+- Привычные переносимые средства
+
+- Подходящая защита от солнца
+
+[CDC Yellow Book · Sun exposure in travelers](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/sun-exposure-in-travelers.html) (Язык источника en)
+
+[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
+
+[FDA · Shelf life and expiration dating](https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics) (Язык источника en)
 
 <a id="pack"></a>
 

@@ -2,7 +2,7 @@
 
 „Peptide“ bezeichnet eine Gruppe kurzer Aminosäureketten. Ob ein Produkt sichtbare Veränderungen bewirkt, hängt vom konkreten Peptid, der Formulierung und der untersuchten Zielgröße ab.
 
-peptide · de · 1.0.3
+peptide · de · 1.1.0
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -23,6 +23,18 @@ Die Reihenfolge der Aminosäuren unterscheidet Peptide voneinander. Auch Zusätz
 In einer doppelblinden Untersuchung von Robinson und Kollegen nutzten 93 weiße Frauen im Alter von 35 bis 55 Jahren zwei Formeln 12 Wochen lang. Auf eine zufällig zugewiesene Gesichtshälfte kam eine Feuchtigkeitscreme, auf die andere dieselbe Grundlage mit 3 ppm Pal-KTTKS. Die Autoren berichteten Verbesserungen im Erscheinungsbild von feinen Linien und Falten mit der peptidhaltigen Formulierung. Der Vergleich bezieht sich auf diese Rezeptur und diese Gruppe. Die Forschungsgruppe arbeitete bei Procter & Gamble.
 
 [Robinson et al. · Palmitoyl pentapeptide in a split-face study](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Quellsprache en)
+
+Befunde zu einem bestimmten Peptid oder Produkt gelten nicht für die gesamte Stoffgruppe. Schaubild der Mary4Beauty-Redaktion. Quellen zur Abbildung.
+
+- Peptid bestimmen
+
+- Geprüfte Formel suchen
+
+- Gemessenen Endpunkt prüfen
+
+[Robinson et al. · Palmitoyl pentapeptide in a split-face study](https://pubmed.ncbi.nlm.nih.gov/18492182/) (Quellsprache en)
+
+[Hautwissen · Peptide in der Hautpflege](https://mary4.beauty/blog/hautwissen-12/peptide-in-der-hautpflege-1068) (Quellsprache de)
 
 <a id="application"></a>
 
