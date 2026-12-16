@@ -2,7 +2,7 @@
 
 „Empfindlich“ kann ein wiederkehrendes Muster unangenehmer Empfindungen beschreiben. „Gereizt“ bezieht sich im Alltag oft auf eine aktuelle Reaktion. Beschreiben Sie lieber, was wann und wo passiert, bevor Sie daraus einen Hauttyp oder eine Allergie ableiten.
 
-sensibel · de · 1.0.1
+sensibel · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

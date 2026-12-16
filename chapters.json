@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "date": "2026-12-16",
   "categories": {
     "consultation": {
@@ -339,7 +339,18 @@
               ],
               "citations": [
                 "bund"
-              ]
+              ],
+              "figure": {
+                "asset": "skin-barrier.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Flache Hornzellen in versetzten Reihen, Lipide dazwischen und ein Pfeil zur Hautoberfläche.",
+                "caption": "Die Hornzellen der äußersten Hautschicht sind von Lipiden umgeben. Der Pfeil zeigt, in welche Richtung Wasser langsam durch die intakte Hornschicht entweicht. Die Zeichnung ist nicht maßstabsgetreu.",
+                "citations": [
+                  "klotz",
+                  "bund"
+                ]
+              }
             },
             {
               "id": "measurement",
@@ -374,7 +385,7 @@
             "klotz": {
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/",
               "language": "en",
-              "label": "Klotz et al. · Devices measuring transepidermal water loss"
+              "label": "Klotz et al. · Messgeräte für den transepidermalen Wasserverlust"
             },
             "studio": {
               "url": "https://mary4.beauty/blog/hautwissen-12/hautbarriere-996",
@@ -402,7 +413,18 @@
               ],
               "citations": [
                 "bund"
-              ]
+              ],
+              "figure": {
+                "asset": "skin-barrier.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Staggered rows of flattened corneocytes with lipids between them and an arrow pointing out through the skin surface.",
+                "caption": "Lipids surround the corneocytes in the outermost skin layer. The arrow shows the direction of gradual water loss through the intact stratum corneum. The diagram is not to scale.",
+                "citations": [
+                  "klotz",
+                  "bund"
+                ]
+              }
             },
             {
               "id": "measurement",
@@ -430,9 +452,9 @@
           ],
           "sources": {
             "bund": {
-              "url": "https://gesund.bund.de/trockene-haut",
-              "language": "de",
-              "label": "gesund.bund.de · Trockene Haut"
+              "url": "https://gesund.bund.de/en/trockene-haut",
+              "language": "en",
+              "label": "gesund.bund.de · Dry skin"
             },
             "klotz": {
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/",
@@ -465,7 +487,18 @@
               ],
               "citations": [
                 "bund"
-              ]
+              ],
+              "figure": {
+                "asset": "skin-barrier.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Плоские клетки рогового слоя расположены рядами, между ними липиды. Стрелка направлена наружу.",
+                "caption": "Липиды окружают клетки рогового слоя. Стрелка показывает направление постепенной потери воды через неповреждённую кожу. Схема условная, без масштаба.",
+                "citations": [
+                  "klotz",
+                  "bund"
+                ]
+              }
             },
             {
               "id": "measurement",
@@ -493,14 +526,14 @@
           ],
           "sources": {
             "bund": {
-              "url": "https://gesund.bund.de/trockene-haut",
-              "language": "de",
-              "label": "gesund.bund.de · Trockene Haut"
+              "url": "https://gesund.bund.de/ru/trockene-haut",
+              "language": "ru",
+              "label": "gesund.bund.de · Сухая кожа"
             },
             "klotz": {
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/",
               "language": "en",
-              "label": "Klotz et al. · Devices measuring transepidermal water loss"
+              "label": "Клотц и соавторы · Приборы для измерения трансэпидермальной потери воды"
             },
             "studio": {
               "url": "https://mary4.beauty/blog/hautwissen-12/hautbarriere-996",
@@ -556,7 +589,17 @@
               ],
               "citations": [
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "aquafacial-stages.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Drei Bilder von links nach rechts: Reinigung mit einem Pad, Vakuumreinigung mit einem Handstück, Abschlusspflege mit Sonnenschutz.",
+                "caption": "Beispielhafter Ablauf nach der Leistungsbeschreibung von Mary4Beauty: sanfte Reinigung und Vorbereitung, Vakuumreinigung, danach abgestimmte Pflege und Sonnenschutz. Das Handstück ist schematisch dargestellt. Die gebuchten Schritte können je nach Variante abweichen.",
+                "citations": [
+                  "studio"
+                ]
+              }
             },
             {
               "id": "evidence",
@@ -625,7 +668,17 @@
               ],
               "citations": [
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "aquafacial-stages.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Three panels show cleansing with a pad, a vacuum handpiece and finishing skincare with sun protection.",
+                "caption": "Example sequence based on Mary4Beauty’s service description: gentle cleansing and preparation, vacuum cleansing, then tailored skincare and sun protection. The handpiece is schematic. Steps can vary by treatment option.",
+                "citations": [
+                  "studio"
+                ]
+              }
             },
             {
               "id": "evidence",
@@ -694,7 +747,17 @@
               ],
               "citations": [
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "aquafacial-stages.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Три кадра показывают очищение салфеткой, вакуумную обработку и завершающий уход с защитой от солнца.",
+                "caption": "Пример последовательности по описанию Mary4Beauty: мягкое очищение и подготовка, вакуумное очищение, затем подобранный уход и защита от солнца. Насадка показана условно. Этапы зависят от выбранного варианта.",
+                "citations": [
+                  "studio"
+                ]
+              }
             },
             {
               "id": "evidence",
@@ -796,7 +859,17 @@
               "citations": [
                 "fda",
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "mechanical-microneedling.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Schematischer Nadelaufsatz über einem Hautquerschnitt mit kurzen Markierungen für Einstiche an der Oberfläche.",
+                "caption": "Die Markierungen stehen für kleine Einstiche beim mechanischen Microneedling. Die Zeichnung ist nicht maßstabsgetreu und zeigt keine Einstichtiefe. RF-Microneedling gibt zusätzlich Radiofrequenzenergie ab.",
+                "citations": [
+                  "fda"
+                ]
+              }
             },
             {
               "id": "scar-evidence",
@@ -837,7 +910,7 @@
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
               "language": "en",
-              "label": "FDA · Microneedling devices"
+              "label": "FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten"
             },
             "studio": {
               "url": "https://mary4.beauty/apparative-kosmetologie-microneedling",
@@ -876,7 +949,17 @@
               "citations": [
                 "fda",
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "mechanical-microneedling.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Simplified needle cartridge above a skin cross-section with short marks representing punctures at the surface.",
+                "caption": "The marks represent small punctures made by mechanical microneedling. The diagram is not to scale and shows no needle depth. RF microneedling also delivers radiofrequency energy.",
+                "citations": [
+                  "fda"
+                ]
+              }
             },
             {
               "id": "scar-evidence",
@@ -917,7 +1000,7 @@
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
               "language": "en",
-              "label": "FDA · Microneedling devices"
+              "label": "FDA · How microneedling devices work, their benefits and risks"
             },
             "studio": {
               "url": "https://mary4.beauty/apparative-kosmetologie-microneedling",
@@ -956,7 +1039,17 @@
               "citations": [
                 "fda",
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "mechanical-microneedling.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Условный картридж с иглами над разрезом кожи. Короткие отметки обозначают места проколов.",
+                "caption": "Отметки обозначают небольшие проколы при механическом микронидлинге. Схема выполнена без масштаба и не показывает глубину прокола. При RF-микронидлинге дополнительно подаётся радиочастотная энергия.",
+                "citations": [
+                  "fda"
+                ]
+              }
             },
             {
               "id": "scar-evidence",
@@ -997,7 +1090,7 @@
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
               "language": "en",
-              "label": "FDA · Microneedling devices"
+              "label": "FDA · Принцип действия, польза и риски устройств для микронидлинга"
             },
             "studio": {
               "url": "https://mary4.beauty/apparative-kosmetologie-microneedling",

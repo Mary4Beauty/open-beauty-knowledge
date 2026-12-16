@@ -2,7 +2,7 @@
 
 Beim mechanischen Microneedling setzen feine Nadeln kleine Verletzungen in der Haut. Für bestimmte eingesunkene Aknenarben gibt es Studien. Ob die Methode für Ihr Ziel infrage kommt, hängt unter anderem von der Art der Veränderung, dem Gerät und Ihrem Risiko für unerwünschte Reaktionen ab.
 
-micro · de · 1.0.1
+micro · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -16,9 +16,13 @@ Die gezielten Einstiche lösen eine Reaktion der Haut auf die Verletzung aus. Ge
 
 Mary4Beauty beschreibt auf der eigenen Leistungsseite für Fellbach eine vorbereitende Reinigung, die Anwendung eines Needling-Geräts und einen Abschluss mit Maske und Pflege. Die Seite beschreibt das eigene Angebot der Anbieterin. Fragen Sie im Gespräch nach dem Gerät und den konkreten Produkten, besonders wenn ein zusätzlicher Behandlungsschritt angeboten wird.
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+[FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 [Mary4Beauty · Microneedling in Fellbach](https://mary4.beauty/apparative-kosmetologie-microneedling) (Quellsprache de)
+
+Die Markierungen stehen für kleine Einstiche beim mechanischen Microneedling. Die Zeichnung ist nicht maßstabsgetreu und zeigt keine Einstichtiefe. RF-Microneedling gibt zusätzlich Radiofrequenzenergie ab. KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung.
+
+[FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 <a id="scar-evidence"></a>
 
@@ -36,7 +40,7 @@ Beschreiben Sie, was Sie verändert sehen möchten. Bei aktiver Entzündung, off
 
 Fragen Sie, wer behandelt, wie Ihre Eignung geprüft wird und ob für die Sitzung ein neuer steriler Nadelaufsatz verwendet wird. Klären Sie, wie Sie Unbehagen melden und den Schritt unterbrechen können. Wenn Ihr Ziel zunächst unklar ist, können Sie eine Beratung zur Einordnung wählen und die Entscheidung verschieben.
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+[FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 [American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
 
@@ -48,7 +52,7 @@ Vorübergehende Rötung, empfindliche Haut, Schwellung oder punktuelle Blutungen
 
 Bitten Sie um eine konkrete Anleitung zu erster Reinigung, Pflege, Sonnenschutz und Wiederaufnahme Ihrer üblichen Produkte. Die Angaben aus einer Studie zur Narbenbehandlung ersetzen keine auf den tatsächlichen Ablauf abgestimmte Anleitung.
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+[FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 [American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Quellsprache en)
 

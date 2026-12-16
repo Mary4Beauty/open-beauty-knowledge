@@ -2,7 +2,7 @@
 
 Planen Sie nach Aufgaben: Rückstände sanft entfernen, trockene Stellen bei Bedarf pflegen und die Haut vor Sonne schützen. Wenn Ihr vorhandenes Produkt eine Aufgabe gut erfüllt, rechnen Sie dafür keinen Neukauf ein.
 
-minimal · de · 1.0.1
+minimal · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 A device bought for home use tells you little about the result to expect. Professional studies use defined procedures, participant selection, hygiene measures and follow-up.
 
-heim · en · 1.0.1
+heim · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

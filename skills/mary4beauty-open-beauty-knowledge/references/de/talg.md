@@ -2,7 +2,7 @@
 
 Glanz zeigt, wie die Oberfläche Licht reflektiert. Spannungsgefühl beschreibt Ihr Empfinden. Talg auf der Oberfläche, Wasser in der Hornschicht und vorübergehende Reizung sind verschiedene Aspekte. Deshalb kann sich die Haut selbst an einer glänzenden Stelle straff anfühlen.
 
-talg · de · 1.0.1
+talg · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

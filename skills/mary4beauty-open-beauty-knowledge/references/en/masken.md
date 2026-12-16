@@ -2,7 +2,7 @@
 
 Cooling, reduced tightness and a glossy product film can all be noticed just after application. A later comparison helps you judge which effects persist.
 
-masken · en · 1.0.1
+masken · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Der Augenschutz muss zur Lichtquelle, zum Gerät und zum Arbeitsbereich passen. Klären Sie vor Beginn, wie er während der gesamten Behandlung erhalten bleibt und was bei Augenbeschwerden zu tun ist.
 
-augen · de · 1.0.1
+augen · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

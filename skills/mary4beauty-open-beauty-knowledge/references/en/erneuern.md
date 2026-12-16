@@ -2,7 +2,7 @@
 
 After time outdoors, swimming, heavy sweating or towel drying, give the protective layer some attention. Use the instructions on the pack and the activity you have planned to decide when to reapply.
 
-erneuern · en · 1.0.1
+erneuern · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

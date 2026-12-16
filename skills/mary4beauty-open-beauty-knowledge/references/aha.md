@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [AHA und BHA: Welche Fragen vor einer Säurebehandlung wichtig sind](de/aha.md)
 - [AHA and BHA: what to ask before an acid treatment](en/aha.md)

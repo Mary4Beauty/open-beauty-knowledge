@@ -2,7 +2,7 @@
 
 При механическом микронидлинге тонкие иглы создают небольшие повреждения кожи. Для некоторых видов впалых рубцов постакне есть исследования. Подходит ли метод вашей цели, зависит в том числе от характера изменений кожи, аппарата и риска нежелательных реакций.
 
-micro · ru · 1.0.1
+micro · ru · 1.0.2
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -16,9 +16,13 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 На странице услуги в Фелльбахе Mary4Beauty описывает подготовительное очищение, применение аппарата и завершение процедуры маской и уходом. Страница рассказывает об услуге со стороны самой студии. На консультации спросите, какой аппарат и какие средства будут использоваться, особенно если предлагают дополнительный этап.
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+[FDA · Принцип действия, польза и риски устройств для микронидлинга](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
 [Mary4Beauty · Microneedling in Fellbach](https://mary4.beauty/apparative-kosmetologie-microneedling) (Язык источника de)
+
+Отметки обозначают небольшие проколы при механическом микронидлинге. Схема выполнена без масштаба и не показывает глубину прокола. При RF-микронидлинге дополнительно подаётся радиочастотная энергия. Иллюстрация Mary4Beauty с помощью ИИ. Источники к иллюстрации.
+
+[FDA · Принцип действия, польза и риски устройств для микронидлинга](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
 <a id="scar-evidence"></a>
 
@@ -36,7 +40,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Уточните, кто проводит процедуру, как проверяют её пригодность и будет ли использован новый стерильный картридж. Договоритесь, как сообщить о дискомфорте и попросить остановиться. Если цель ещё неясна, можно ограничиться консультацией и вернуться к решению позже.
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+[FDA · Принцип действия, польза и риски устройств для микронидлинга](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
 [American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Язык источника en)
 
@@ -48,7 +52,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Попросите конкретные указания для первого умывания, ухода, солнцезащиты и возвращения к привычным средствам. Схема из исследования рубцов не заменяет памятку с учётом того, что фактически сделали.
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+[FDA · Принцип действия, польза и риски устройств для микронидлинга](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
 [American Academy of Dermatology · Microneedling](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars) (Язык источника en)
 

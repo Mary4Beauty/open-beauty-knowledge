@@ -2,7 +2,7 @@
 
 Use as few cleansing steps as you need to remove residue, and pay attention to how your skin feels. Check water temperature, rubbing and how many steps you already use before buying another cleanser.
 
-reinigung · en · 1.0.1
+reinigung · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

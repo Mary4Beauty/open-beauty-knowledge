@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Creme, Emulsion oder Gel: Welche Textur passt zu Ihrer Routine?](de/creme.md)
 - [Cream, emulsion or gel: choosing a texture for your routine](en/creme.md)

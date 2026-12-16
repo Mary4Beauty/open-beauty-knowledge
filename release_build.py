@@ -1,4 +1,5 @@
 """Deterministic exports for the multilingual library."""
+from base64 import b64encode
 from io import BytesIO
 import json
 from pathlib import Path
@@ -74,7 +75,21 @@ def release_outputs(data, read):
     corpus = validate(data)
     entries = {item["id"]: item for item in corpus["chapters"]} | corpus["support"]
     styles = read("reader.css")
-    files = {Path(path): body for path, body in html_files(corpus, entries, styles, read("reader-bloom.svg").strip()).items()}
+    figures = {
+        section["figure"]["asset"]
+        for entry in entries.values()
+        for section in entry["locales"]["de"]["sections"]
+        if "figure" in section
+    }
+    assets = {asset: read(Path("illustrations") / asset) for asset in sorted(figures)}
+    for asset, blob in assets.items():
+        if not isinstance(blob, bytes) or blob[:4] != b"RIFF" or blob[8:12] != b"WEBP":
+            raise ValueError(f"Invalid WebP: {asset}")
+    embedded = {asset: f"data:image/webp;base64,{b64encode(blob).decode('ascii')}" for asset, blob in assets.items()}
+    files = {
+        Path(path): body
+        for path, body in html_files(corpus, entries, styles, read("reader-bloom.svg").strip(), embedded).items()
+    }
     references = reference_files(corpus, entries)
     files.update(references)
     files[Path("docs/catalog.json")] = json.dumps(corpus, ensure_ascii=False, indent=2) + "\n"
@@ -85,5 +100,6 @@ def release_outputs(data, read):
         value = body.decode("utf-8") if isinstance(body, bytes) else body
         if PRIVATE_PATTERN.search(value):
             raise ValueError(f"Private marker in {path}")
+    files.update({Path("docs/illustrations") / asset: blob for asset, blob in assets.items()})
     files[Path("docs/skill.zip")] = portable_archive(package)
     return files

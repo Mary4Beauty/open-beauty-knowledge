@@ -20,7 +20,7 @@ def read(path):
     file = ROOT / path
     if file.resolve() != file:
         raise ValueError(f'Symlink: {path}')
-    return file.read_text(encoding='utf-8')
+    return file.read_bytes() if file.suffix == '.webp' else file.read_text(encoding='utf-8')
 
 
 def build():

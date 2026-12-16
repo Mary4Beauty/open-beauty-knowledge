@@ -2,7 +2,7 @@
 
 An Aquafacial combines cleansing, a vacuum step and finishing skincare. Products and add-ons vary with the service booked. Ask what will happen at your appointment and which aftercare instructions apply to it.
 
-aqua · en · 1.0.1
+aqua · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -15,6 +15,10 @@ Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 On its service page, Mary4Beauty in Fellbach describes gentle cleansing and preparation, followed by vacuum-assisted cleansing. Selected skincare products are applied afterwards, with soothing finishing care and sun protection. This gives you a way to distinguish the cleansing stage from the finishing care.
 
 The studio lists additional steps for Premium, including an enzyme exfoliant, cooling and massage. Ask which ones are planned for your visit and which can be adjusted for sensitive skin. The name Aquafacial alone does not identify the device or the solutions used.
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+Example sequence based on Mary4Beauty’s service description: gentle cleansing and preparation, vacuum cleansing, then tailored skincare and sun protection. The handpiece is schematic. Steps can vary by treatment option. AI-assisted illustration by Mary4Beauty. Sources for the illustration.
 
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 

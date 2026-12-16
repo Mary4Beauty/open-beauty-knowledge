@@ -2,7 +2,7 @@
 
 Schreiben Sie auf, welches Produkt Sie wann verwenden und welche aktiven Bestandteile oder Aufgaben sich wiederholen. Prüfen Sie zuerst, ob eine Doppelung für Ihre Haut oder Ihr Ziel eine Rolle spielt.
 
-routinecheck · de · 1.0.1
+routinecheck · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Ask which acid formula is proposed for which purpose, how suitability will be assessed and what aftercare applies. The labels AHA and BHA alone cannot determine treatment depth or your individual response.
 
-aha · en · 1.0.1
+aha · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

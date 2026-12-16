@@ -2,7 +2,7 @@
 
 Tell the practitioner which activity you have planned. Heat, water, sweat and friction affect skin in different ways. Ask about restrictions for the exact treatment steps proposed.
 
-sport · en · 1.0.1
+sport · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

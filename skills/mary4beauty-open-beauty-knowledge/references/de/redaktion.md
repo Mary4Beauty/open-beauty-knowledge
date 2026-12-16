@@ -2,7 +2,7 @@
 
 Die Bibliothek kennzeichnet öffentliches Studiomaterial, Fachinformationen und Forschungsveröffentlichungen nach ihrem Zweck.
 
-redaktion · de · 1.0.1
+redaktion · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

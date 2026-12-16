@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Einzeltermin oder Paket: entscheiden, ob weitere Sitzungen sinnvoll sind](de/paket.md)
 - [One appointment or a package: deciding whether to continue](en/paket.md)

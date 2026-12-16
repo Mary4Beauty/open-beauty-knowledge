@@ -2,7 +2,7 @@
 
 Beim Aquafacial werden Reinigung, ein Schritt mit Vakuum und anschließende Pflege kombiniert. Welche Produkte und Zusatzschritte dazugehören, hängt von der gebuchten Variante ab. Lassen Sie sich die Abfolge und die Nachpflege für Ihren Termin erklären.
 
-aqua · de · 1.0.1
+aqua · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -15,6 +15,10 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 Auf der Leistungsseite beschreibt Mary4Beauty in Fellbach eine sanfte Reinigung und Vorbereitung. Danach kommt Vakuum zur Reinigung zum Einsatz. Es folgen ausgewählte Pflegeprodukte sowie ein beruhigender Abschluss mit Sonnenschutz. Damit können Sie einordnen, welcher Teil der Sitzung der Reinigung dient und welcher der Pflege.
 
 Für Premium nennt die Studioseite zusätzliche Schritte, etwa ein Enzympeeling, Kühlung und Massage. Lassen Sie sich sagen, welche Bestandteile für Ihren Termin vorgesehen sind und welche bei empfindlicher Haut angepasst werden können. Der Name Aquafacial allein identifiziert das eingesetzte Gerät und die verwendeten Lösungen nicht.
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+Beispielhafter Ablauf nach der Leistungsbeschreibung von Mary4Beauty: sanfte Reinigung und Vorbereitung, Vakuumreinigung, danach abgestimmte Pflege und Sonnenschutz. Das Handstück ist schematisch dargestellt. Die gebuchten Schritte können je nach Variante abweichen. KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung.
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 

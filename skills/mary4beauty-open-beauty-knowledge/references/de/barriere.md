@@ -2,7 +2,7 @@
 
 Der Wassergehalt beschreibt, wie viel Wasser die oberste Hautschicht enthält. Der transepidermale Wasserverlust, kurz TEWL, beschreibt, wie viel Wasser pro Fläche und Zeit durch die Haut nach außen gelangt. Ein Wert beantwortet die Frage des anderen nicht.
 
-barriere · de · 1.0.1
+barriere · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -18,6 +18,12 @@ Für den Alltag lohnt es sich, drei Dinge auseinanderzuhalten: das Gefühl auf d
 
 [gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
 
+Die Hornzellen der äußersten Hautschicht sind von Lipiden umgeben. Der Pfeil zeigt, in welche Richtung Wasser langsam durch die intakte Hornschicht entweicht. Die Zeichnung ist nicht maßstabsgetreu. KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung.
+
+[Klotz et al. · Messgeräte für den transepidermalen Wasserverlust](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Quellsprache en)
+
+[gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Quellsprache de)
+
 <a id="measurement"></a>
 
 ## Was eine Messung beantwortet
@@ -26,7 +32,7 @@ Stellen Sie sich vor, eine Gesichtscreme wird mit dem Satz „verbessert die Bar
 
 Der systematische Review von Klotz und Kollegen untersucht die Zuverlässigkeit und den Messfehler von TEWL-Geräten. Messort, Raumklima und verwendetes Gerät sind für Vergleiche wichtig. Die Arbeit belegt keinen Nutzen für die Creme aus dem Beispiel. Dafür bräuchte man eine Untersuchung des konkreten Produkts.
 
-[Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Quellsprache en)
+[Klotz et al. · Messgeräte für den transepidermalen Wasserverlust](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Quellsprache en)
 
 [Mary4Beauty · Hautbarriere](https://mary4.beauty/blog/hautwissen-12/hautbarriere-996) (Quellsprache de)
 

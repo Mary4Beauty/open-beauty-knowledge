@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**1.0.2 · 2026-12-16**
+
+- Drei Kapitel enthalten neue Originalillustrationen mit Bildunterschriften, Alternativtexten und Quellen auf Deutsch, Englisch und Russisch: Hautbarriere, Aquafacial und mechanisches Microneedling. Die Bilder sind in die Offline-HTML eingebettet.
+
 **1.0.1 · 2026-12-16**
 
 - Die Bibliothek hat eine vollständige Startseite mit der botanischen Illustration aus der ersten Ausgabe. Themenübersicht, Suche und Lesepfade sind direkt erreichbar. Jede Kapitelseite hat einen sichtbaren Rückweg zur Bibliothek und ein eigenes Inhaltsverzeichnis.
@@ -55,6 +59,10 @@
 
 ## English
 
+**1.0.2 · 2026-12-16**
+
+- Three chapters now include original illustrations with captions, alternative text and sources in German, English and Russian: the skin barrier, Aquafacial and mechanical microneedling. The images are embedded in the offline HTML.
+
 **1.0.1 · 2026-12-16**
 
 - The library now has a full homepage with the original botanical illustration. Topic navigation, search and reading paths are easy to reach. Every chapter page has a clear route back to the library and its own table of contents.
@@ -105,6 +113,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**1.0.2 · 2026-12-16**
+
+- В трёх главах появились оригинальные схемы с подписями, альтернативным текстом и источниками на немецком, английском и русском: кожный барьер, Aquafacial и механический микронидлинг. Изображения встроены в автономный HTML.
 
 **1.0.1 · 2026-12-16**
 

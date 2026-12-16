@@ -2,7 +2,7 @@
 
 An instrument can detect a change you cannot immediately see. Photos and how your skin feels answer other questions. A clear finding states what was measured and when.
 
-messung · en · 1.0.1
+messung · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

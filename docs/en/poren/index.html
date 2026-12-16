@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/poren/" lang="de">Deutsch</a> <a href="../../en/poren/" lang="en" aria-current="true">English</a> <a href="../../ru/poren/" lang="ru">Русский</a></nav>
 <h1>Visible pores: how lighting changes a comparison</h1>
 <p class="lead">Side lighting casts shadows around shallow depressions and raised areas. More even light may make the same skin look smoother. For a useful comparison, keep the lighting, distance and area of skin consistent.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.1</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -312,7 +327,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.1</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.2</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

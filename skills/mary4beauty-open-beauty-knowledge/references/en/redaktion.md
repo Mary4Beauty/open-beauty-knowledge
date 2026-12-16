@@ -2,7 +2,7 @@
 
 The library identifies studio material, professional guidance and research according to what each can support.
 
-redaktion · en · 1.0.1
+redaktion · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

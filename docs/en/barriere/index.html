@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/barriere/" lang="de">Deutsch</a> <a href="../../en/barriere/" lang="en" aria-current="true">English</a> <a href="../../ru/barriere/" lang="ru">Русский</a></nav>
 <h1>The skin barrier and the difference between water content and water loss</h1>
 <p class="lead">Water content tells you how much water is in the outermost layer of skin. Transepidermal water loss, or TEWL, describes how much water moves out through the skin per unit of area and time. The two measurements answer different questions.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.1</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -271,8 +286,9 @@ article tr { break-inside: avoid; }
 <section id="structure"><h2>Where the outer barrier comes from</h2>
 <p>The stratum corneum is the outermost part of the epidermis. Water-binding substances in its cells help hold water, while lipids between the cells help limit outward loss. Some water still escapes through healthy skin.</p>
 <p>In everyday care, it helps to distinguish three things: how your skin feels, how much water is in the stratum corneum and how much is moving out through it. If your skin feels more comfortable after applying moisturiser, that is an observation. It gives you neither of the two measurements.</p>
+<figure class="knowledge-figure"><img src="../../illustrations/skin-barrier.webp" width="960" height="640" alt="Staggered rows of flattened corneocytes with lipids between them and an arrow pointing out through the skin surface."><figcaption><p>Lipids surround the corneocytes in the outermost skin layer. The arrow shows the direction of gradual water loss through the intact stratum corneum. The diagram is not to scale.</p><p class="figure-credit">AI-assisted illustration by Mary4Beauty. Sources for the illustration. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Klotz et al. · Devices measuring transepidermal water loss · Source language English</a> · <a href="https://gesund.bund.de/en/trockene-haut" hreflang="en">gesund.bund.de · Dry skin · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
-<a href="https://gesund.bund.de/trockene-haut" hreflang="de">gesund.bund.de · Trockene Haut · Source language Deutsch</a>
+<a href="https://gesund.bund.de/en/trockene-haut" hreflang="en">gesund.bund.de · Dry skin · Source language English</a>
 </aside>
 </section>
 <section id="measurement"><h2>What a measurement can tell you</h2>
@@ -287,7 +303,7 @@ article tr { break-inside: avoid; }
 <p>Note whether it happens again with the same cleanser and under similar conditions. Record whether you washed for longer, used warmer water or had been out in cold air. That gives you more to discuss than a guess that your barrier is damaged. You can also take the names of the products you use to your appointment.</p>
 <p>If discomfort persists, or an area looks markedly inflamed or is weeping, seek medical assessment. For a cosmetic consultation, ask whether it makes sense to discuss your routine first and what benefit a more involved treatment step could realistically offer in your situation.</p>
 <aside aria-label="Sources">
-<a href="https://gesund.bund.de/trockene-haut" hreflang="de">gesund.bund.de · Trockene Haut · Source language Deutsch</a>
+<a href="https://gesund.bund.de/en/trockene-haut" hreflang="en">gesund.bund.de · Dry skin · Source language English</a>
 </aside>
 </section>
 <nav class="related" aria-label="Read next"><strong>Read next</strong><ul>
@@ -306,7 +322,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.1</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.2</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

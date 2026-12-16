@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/aqua/" lang="de">Deutsch</a> <a href="../../en/aqua/" lang="en" aria-current="true">English</a> <a href="../../ru/aqua/" lang="ru">Русский</a></nav>
 <h1>Aquafacial step by step: what should you clarify before your appointment?</h1>
 <p class="lead">An Aquafacial combines cleansing, a vacuum step and finishing skincare. Products and add-ons vary with the service booked. Ask what will happen at your appointment and which aftercare instructions apply to it.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.1</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -272,6 +287,7 @@ article tr { break-inside: avoid; }
 <section id="studio-steps"><h2>The steps published by Mary4Beauty</h2>
 <p>On its service page, Mary4Beauty in Fellbach describes gentle cleansing and preparation, followed by vacuum-assisted cleansing. Selected skincare products are applied afterwards, with soothing finishing care and sun protection. This gives you a way to distinguish the cleansing stage from the finishing care.</p>
 <p>The studio lists additional steps for Premium, including an enzyme exfoliant, cooling and massage. Ask which ones are planned for your visit and which can be adjusted for sensitive skin. The name Aquafacial alone does not identify the device or the solutions used.</p>
+<figure class="knowledge-figure"><img src="../../illustrations/aquafacial-stages.webp" width="960" height="640" alt="Three panels show cleansing with a pad, a vacuum handpiece and finishing skincare with sun protection."><figcaption><p>Example sequence based on Mary4Beauty’s service description: gentle cleansing and preparation, vacuum cleansing, then tailored skincare and sun protection. The handpiece is schematic. Steps can vary by treatment option.</p><p class="figure-credit">AI-assisted illustration by Mary4Beauty. Sources for the illustration. <a href="https://mary4.beauty/en/apparative-kosmetologie-aquafacial" hreflang="en">Aquafacial Fellbach – Deep Cleansing &amp; a Fresh Glow · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
 <a href="https://mary4.beauty/en/apparative-kosmetologie-aquafacial" hreflang="en">Aquafacial Fellbach – Deep Cleansing &amp; a Fresh Glow · Source language English</a>
 </aside>
@@ -315,7 +331,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.1</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.2</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

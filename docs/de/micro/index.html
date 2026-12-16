@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/micro/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/micro/" lang="en">English</a> <a href="../../ru/micro/" lang="ru">Русский</a></nav>
 <h1>Mechanisches Microneedling: Ziele, Grenzen und Fragen vorab</h1>
 <p class="lead">Beim mechanischen Microneedling setzen feine Nadeln kleine Verletzungen in der Haut. Für bestimmte eingesunkene Aknenarben gibt es Studien. Ob die Methode für Ihr Ziel infrage kommt, hängt unter anderem von der Art der Veränderung, dem Gerät und Ihrem Risiko für unerwünschte Reaktionen ab.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.1</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="Abschnitte">
 <strong>Abschnitte</strong><ul>
@@ -272,8 +287,9 @@ article tr { break-inside: avoid; }
 <section id="mechanism"><h2>Was bei der mechanischen Methode geschieht</h2>
 <p>Die gezielten Einstiche lösen eine Reaktion der Haut auf die Verletzung aus. Geräte für Radiofrequenz-Microneedling geben zusätzlich Energie in das Gewebe ab. Wenn Studien oder Warnhinweise eine der beiden Methoden betreffen, prüfen Sie vor einem Vergleich, welcher Gerätetyp gemeint ist.</p>
 <p>Mary4Beauty beschreibt auf der eigenen Leistungsseite für Fellbach eine vorbereitende Reinigung, die Anwendung eines Needling-Geräts und einen Abschluss mit Maske und Pflege. Die Seite beschreibt das eigene Angebot der Anbieterin. Fragen Sie im Gespräch nach dem Gerät und den konkreten Produkten, besonders wenn ein zusätzlicher Behandlungsschritt angeboten wird.</p>
+<figure class="knowledge-figure"><img src="../../illustrations/mechanical-microneedling.webp" width="960" height="640" alt="Schematischer Nadelaufsatz über einem Hautquerschnitt mit kurzen Markierungen für Einstiche an der Oberfläche."><figcaption><p>Die Markierungen stehen für kleine Einstiche beim mechanischen Microneedling. Die Zeichnung ist nicht maßstabsgetreu und zeigt keine Einstichtiefe. RF-Microneedling gibt zusätzlich Radiofrequenzenergie ab.</p><p class="figure-credit">KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung. <a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten · Quellsprache English</a></p></figcaption></figure>
 <aside aria-label="Quellen">
-<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Microneedling devices · Quellsprache English</a>
+<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten · Quellsprache English</a>
 <a href="https://mary4.beauty/apparative-kosmetologie-microneedling" hreflang="de">Mary4Beauty · Microneedling in Fellbach · Quellsprache Deutsch</a>
 </aside>
 </section>
@@ -287,7 +303,7 @@ article tr { break-inside: avoid; }
 <p>Beschreiben Sie, was Sie verändert sehen möchten. Bei aktiver Entzündung, offenen Stellen, ungewöhnlicher Narbenbildung oder vorausgegangenen Pigmentreaktionen sollten Sie vor einer Entscheidung fachlichen Rat zur Eignung einholen. Teilen Sie relevante Medikamente im vertraulichen Gespräch mit und stimmen Sie Änderungen mit der verschreibenden Praxis ab.</p>
 <p>Fragen Sie, wer behandelt, wie Ihre Eignung geprüft wird und ob für die Sitzung ein neuer steriler Nadelaufsatz verwendet wird. Klären Sie, wie Sie Unbehagen melden und den Schritt unterbrechen können. Wenn Ihr Ziel zunächst unklar ist, können Sie eine Beratung zur Einordnung wählen und die Entscheidung verschieben.</p>
 <aside aria-label="Quellen">
-<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Microneedling devices · Quellsprache English</a>
+<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten · Quellsprache English</a>
 <a href="https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars" hreflang="en">American Academy of Dermatology · Microneedling · Quellsprache English</a>
 </aside>
 </section>
@@ -295,7 +311,7 @@ article tr { break-inside: avoid; }
 <p>Vorübergehende Rötung, empfindliche Haut, Schwellung oder punktuelle Blutungen sind möglich. Infektionen und länger anhaltende Farbveränderungen gehören ebenfalls zu den beschriebenen Risiken. Lassen Sie sich vorab erklären, welche Beschwerden bei Ihrem Ablauf zu erwarten sind, und fragen Sie nach der Erreichbarkeit bei einer stärkeren oder sich verschlechternden Reaktion.</p>
 <p>Bitten Sie um eine konkrete Anleitung zu erster Reinigung, Pflege, Sonnenschutz und Wiederaufnahme Ihrer üblichen Produkte. Die Angaben aus einer Studie zur Narbenbehandlung ersetzen keine auf den tatsächlichen Ablauf abgestimmte Anleitung.</p>
 <aside aria-label="Quellen">
-<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Microneedling devices · Quellsprache English</a>
+<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Wirkweise, Nutzen und Risiken von Microneedling-Geräten · Quellsprache English</a>
 <a href="https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars" hreflang="en">American Academy of Dermatology · Microneedling · Quellsprache English</a>
 </aside>
 </section>
@@ -320,7 +336,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Inhalt</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.1</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.2</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

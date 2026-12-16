@@ -2,7 +2,7 @@
 
 Record the product, where and when it was used, what changed and what else happened around the same time. The worksheet needs no name or public photos.
 
-protokoll · en · 1.0.1
+protokoll · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

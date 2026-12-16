@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Rasur vor einem Gesichtstermin](de/rasur.md)
 - [Shaving before a facial appointment](en/rasur.md)

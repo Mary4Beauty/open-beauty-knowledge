@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Язык"><a href="../../de/barriere/" lang="de">Deutsch</a> <a href="../../en/barriere/" lang="en">English</a> <a href="../../ru/barriere/" lang="ru" aria-current="true">Русский</a></nav>
 <h1>Кожный барьер: чем содержание воды отличается от её потери</h1>
 <p class="lead">Содержание воды показывает, сколько воды находится в самом наружном слое кожи. Трансэпидермальная потеря воды, или TEWL, описывает, сколько воды проходит через кожу наружу за единицу времени с единицы площади. Эти показатели отвечают на разные вопросы.</p>
-<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.1</p>
+<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="На этой странице">
 <strong>На этой странице</strong><ul>
@@ -271,15 +286,16 @@ article tr { break-inside: avoid; }
 <section id="structure"><h2>Как устроен наружный барьер</h2>
 <p>Роговой слой — самая наружная часть эпидермиса. Вещества внутри его клеток помогают удерживать воду, а липиды между клетками ограничивают её потерю. Через здоровую кожу тоже проходит некоторое количество воды.</p>
 <p>В повседневном уходе полезно различать три вещи: ощущения на коже, количество воды в роговом слое и её движение наружу. Если после нанесения крема стало комфортнее, это наблюдение. По нему нельзя определить ни количество воды, ни скорость её потери.</p>
+<figure class="knowledge-figure"><img src="../../illustrations/skin-barrier.webp" width="960" height="640" alt="Плоские клетки рогового слоя расположены рядами, между ними липиды. Стрелка направлена наружу."><figcaption><p>Липиды окружают клетки рогового слоя. Стрелка показывает направление постепенной потери воды через неповреждённую кожу. Схема условная, без масштаба.</p><p class="figure-credit">Иллюстрация Mary4Beauty с помощью ИИ. Источники к иллюстрации. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Клотц и соавторы · Приборы для измерения трансэпидермальной потери воды · Язык источника English</a> · <a href="https://gesund.bund.de/ru/trockene-haut" hreflang="ru">gesund.bund.de · Сухая кожа · Язык источника Русский</a></p></figcaption></figure>
 <aside aria-label="Источники">
-<a href="https://gesund.bund.de/trockene-haut" hreflang="de">gesund.bund.de · Trockene Haut · Язык источника Deutsch</a>
+<a href="https://gesund.bund.de/ru/trockene-haut" hreflang="ru">gesund.bund.de · Сухая кожа · Язык источника Русский</a>
 </aside>
 </section>
 <section id="measurement"><h2>На какой вопрос отвечает измерение</h2>
 <p>Представьте, что производитель крема обещает «улучшить барьер». Спросите, какой показатель измеряли. Прибор, который регистрирует водяной пар у поверхности кожи, отвечает на один вопрос. Прибор, который оценивает содержание воды по электрическим свойствам наружного слоя, — на другой.</p>
 <p>В систематическом обзоре Клотц и коллеги изучили надёжность приборов для измерения TEWL и погрешности их показаний. При сравнении результатов важно учитывать участок кожи, условия в помещении и сам прибор. Обзор не доказывает пользу крема из примера. Для этого понадобилось бы исследование конкретного продукта.</p>
 <aside aria-label="Источники">
-<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Klotz et al. · Devices measuring transepidermal water loss · Язык источника English</a>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Клотц и соавторы · Приборы для измерения трансэпидермальной потери воды · Язык источника English</a>
 <a href="https://mary4.beauty/blog/hautwissen-12/hautbarriere-996" hreflang="de">Mary4Beauty · Hautbarriere · Язык источника Deutsch</a>
 </aside>
 </section>
@@ -287,7 +303,7 @@ article tr { break-inside: avoid; }
 <p>Отметьте, повторяется ли это при том же очищении и в похожих условиях. Запишите, не умывались ли вы дольше, не была ли вода теплее обычного и не были ли вы перед этим на холоде. Для разговора со специалистом такие детали полезнее догадки о том, что кожный барьер повреждён. На встречу можно взять список используемых средств.</p>
 <p>Если дискомфорт сохраняется, кожа заметно воспалена или появились мокнущие участки, обратитесь за медицинской оценкой. На косметической консультации можно спросить, есть ли смысл сначала обсудить домашний уход и какой результат в вашей ситуации можно ожидать от более трудоёмкого этапа процедуры.</p>
 <aside aria-label="Источники">
-<a href="https://gesund.bund.de/trockene-haut" hreflang="de">gesund.bund.de · Trockene Haut · Язык источника Deutsch</a>
+<a href="https://gesund.bund.de/ru/trockene-haut" hreflang="ru">gesund.bund.de · Сухая кожа · Язык источника Русский</a>
 </aside>
 </section>
 <nav class="related" aria-label="Читайте также"><strong>Читайте также</strong><ul>
@@ -306,7 +322,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Оглавление</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.1</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.2</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

@@ -93,6 +93,19 @@ def validate_table(table, label):
     return len(headers), empty_cells, number_counts(labels)
 
 
+
+def validate_figure(figure, label, sources):
+    keys(figure, label, ("asset", "width", "height", "alt", "caption", "citations"))
+    for name in ("asset", "alt", "caption"):
+        text(figure[name], f"{label}/{name}")
+    require(re.fullmatch(r"[a-z0-9][a-z0-9-]*\.webp", figure["asset"]), f"{label}: expected a WebP filename")
+    size = tuple(figure[axis] for axis in ("width", "height"))
+    require(all(type(value) is int and value > 0 for value in size), f"{label}: invalid dimensions")
+    cited = id_list(figure["citations"], f"{label}/citations")
+    require(cited and cited <= sources, f"{label}: expected known figure sources")
+    return figure["asset"], size, cited, number_counts((figure["alt"], figure["caption"]))
+
+
 def validate_locale(content, label, sections, base, sources, minimum_sections, fingerprints):
     keys(content, label, ("title", "summary", "synonyms", "sections", "sources"))
     for name in ("title", "summary"):
@@ -110,7 +123,7 @@ def validate_locale(content, label, sections, base, sources, minimum_sections, f
     require(len(content["sections"]) == len(sections), f"{label}: section parity")
     for expected, section, base_section in zip(sections, content["sections"], base["sections"]):
         required = {"id", "heading", "paragraphs", "citations"}
-        require(isinstance(section, dict) and required <= section.keys() <= required | {"read_next", "table"},
+        require(isinstance(section, dict) and required <= section.keys() <= required | {"read_next", "table", "figure"},
                 f"{label}/{expected}: unexpected section fields")
         require(section.get("read_next") == base_section.get("read_next"),
                 f"{label}/{expected}: related article parity")
@@ -126,6 +139,12 @@ def validate_locale(content, label, sections, base, sources, minimum_sections, f
             shape = validate_table(section["table"], table_label)
             base_shape = validate_table(base_section["table"], table_label)
             require(shape == base_shape, f"{table_label}: row count or empty cells differ")
+        figure_label = f"{label}/{expected}/figure"
+        require(("figure" in section) == ("figure" in base_section), f"{figure_label}: figure parity")
+        if "figure" in section:
+            properties = validate_figure(section["figure"], figure_label, sources)
+            base_properties = validate_figure(base_section["figure"], figure_label, sources)
+            require(properties == base_properties, f"{figure_label}: asset, dimensions or source parity")
         cited = id_list(section["citations"], f"{label}/{expected}/citations")
         require(cited <= sources, f"{label}/{expected}: unknown source ID")
         require(cited == set(base_section["citations"]), f"{label}/{expected}: source parity")

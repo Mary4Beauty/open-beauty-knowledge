@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Pinsel, Schwämmchen und Handtücher im Alltag sauber halten](de/hygiene.md)
 - [Keeping brushes, sponges and towels clean in everyday use](en/hygiene.md)

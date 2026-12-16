@@ -2,7 +2,7 @@
 
 Vergleichen Sie Ziel, beobachtete Verträglichkeit und Aufwand. Wählen Sie eine nächste Handlung und schreiben Sie auf, wann und unter welchen Bedingungen Sie neu entscheiden.
 
-revision · de · 1.0.1
+revision · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

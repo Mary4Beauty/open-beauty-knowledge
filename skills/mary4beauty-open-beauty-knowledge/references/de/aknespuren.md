@@ -2,7 +2,7 @@
 
 Ein flacher Fleck nach abgeheilter Akne kann sich vor allem durch seine Farbe vom Umfeld unterscheiden. Eine eingesunkene oder erhabene Narbe verändert das Relief. Beides kann zugleich vorkommen. Für eine Beratung ist wichtig, welche Veränderung Sie zuerst besprechen möchten.
 
-aknespuren · de · 1.0.1
+aknespuren · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

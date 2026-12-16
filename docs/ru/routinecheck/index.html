@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Язык"><a href="../../de/routinecheck/" lang="de">Deutsch</a> <a href="../../en/routinecheck/" lang="en">English</a> <a href="../../ru/routinecheck/" lang="ru" aria-current="true">Русский</a></nav>
 <h1>Аудит полки: таблица повторяющихся компонентов ухода</h1>
 <p class="lead">Запишите, какими средствами и когда пользуетесь и какие активные компоненты или задачи повторяются. Сначала выясните, важно ли это совпадение для кожи и вашей цели.</p>
-<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.1</p>
+<p class="metadata">Mary4Beauty · редакция с помощью ИИ · Источники проверены <time datetime="2026-12-15">2026-12-15</time> · Выпуск 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="На этой странице">
 <strong>На этой странице</strong><ul>
@@ -309,7 +324,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Оглавление</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.1</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Выпуск 1.0.2</span><a href="../redaktion/">О библиотеке</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

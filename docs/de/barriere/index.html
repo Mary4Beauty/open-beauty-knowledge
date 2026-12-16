@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Sprache"><a href="../../de/barriere/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/barriere/" lang="en">English</a> <a href="../../ru/barriere/" lang="ru">Русский</a></nav>
 <h1>Hautbarriere verstehen: Wassergehalt und Wasserverlust</h1>
 <p class="lead">Der Wassergehalt beschreibt, wie viel Wasser die oberste Hautschicht enthält. Der transepidermale Wasserverlust, kurz TEWL, beschreibt, wie viel Wasser pro Fläche und Zeit durch die Haut nach außen gelangt. Ein Wert beantwortet die Frage des anderen nicht.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.1</p>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="Abschnitte">
 <strong>Abschnitte</strong><ul>
@@ -271,6 +286,7 @@ article tr { break-inside: avoid; }
 <section id="structure"><h2>Aufbau</h2>
 <p>Die Hornschicht ist der äußerste Teil der Oberhaut. Feuchtigkeitsbindende Stoffe in ihren Zellen helfen, Wasser zu halten. Fette zwischen den Zellen tragen dazu bei, den Verlust nach außen zu begrenzen. Auch durch gesunde Haut gelangt etwas Wasser nach außen.</p>
 <p>Für den Alltag lohnt es sich, drei Dinge auseinanderzuhalten: das Gefühl auf der Haut, den Wassergehalt der Hornschicht und den Fluss von Wasser nach außen. Ein angenehmes Gefühl nach dem Eincremen ist eine Beobachtung, aus der sich weder der Wassergehalt noch der Wasserfluss ablesen lässt.</p>
+<figure class="knowledge-figure"><img src="../../illustrations/skin-barrier.webp" width="960" height="640" alt="Flache Hornzellen in versetzten Reihen, Lipide dazwischen und ein Pfeil zur Hautoberfläche."><figcaption><p>Die Hornzellen der äußersten Hautschicht sind von Lipiden umgeben. Der Pfeil zeigt, in welche Richtung Wasser langsam durch die intakte Hornschicht entweicht. Die Zeichnung ist nicht maßstabsgetreu.</p><p class="figure-credit">KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Klotz et al. · Messgeräte für den transepidermalen Wasserverlust · Quellsprache English</a> · <a href="https://gesund.bund.de/trockene-haut" hreflang="de">gesund.bund.de · Trockene Haut · Quellsprache Deutsch</a></p></figcaption></figure>
 <aside aria-label="Quellen">
 <a href="https://gesund.bund.de/trockene-haut" hreflang="de">gesund.bund.de · Trockene Haut · Quellsprache Deutsch</a>
 </aside>
@@ -279,7 +295,7 @@ article tr { break-inside: avoid; }
 <p>Stellen Sie sich vor, eine Gesichtscreme wird mit dem Satz „verbessert die Barriere“ beworben. Fragen Sie zunächst, welcher Wert gemessen wurde. Ein Gerät, das Wasserdampf an der Hautoberfläche erfasst, geht einer anderen Frage nach als ein Gerät, das über elektrische Eigenschaften den Wassergehalt der oberen Schicht abschätzt.</p>
 <p>Der systematische Review von Klotz und Kollegen untersucht die Zuverlässigkeit und den Messfehler von TEWL-Geräten. Messort, Raumklima und verwendetes Gerät sind für Vergleiche wichtig. Die Arbeit belegt keinen Nutzen für die Creme aus dem Beispiel. Dafür bräuchte man eine Untersuchung des konkreten Produkts.</p>
 <aside aria-label="Quellen">
-<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Klotz et al. · Devices measuring transepidermal water loss · Quellsprache English</a>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/" hreflang="en">Klotz et al. · Messgeräte für den transepidermalen Wasserverlust · Quellsprache English</a>
 <a href="https://mary4.beauty/blog/hautwissen-12/hautbarriere-996" hreflang="de">Mary4Beauty · Hautbarriere · Quellsprache Deutsch</a>
 </aside>
 </section>
@@ -306,7 +322,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Inhalt</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.1</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.2</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

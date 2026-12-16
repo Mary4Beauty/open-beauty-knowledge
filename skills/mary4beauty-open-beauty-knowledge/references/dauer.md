@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Ein Termin oder eine Serie: Wie man Studienzeiten richtig liest](de/dauer.md)
 - [One session or a course: how to read follow-up times](en/dauer.md)

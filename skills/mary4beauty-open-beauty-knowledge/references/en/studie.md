@@ -2,7 +2,7 @@
 
 Start with who took part, what was tested, what it was compared with and when the researchers measured the outcome. Use those details to interpret the conclusion.
 
-studie · en · 1.0.1
+studie · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

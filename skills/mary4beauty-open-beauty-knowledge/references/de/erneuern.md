@@ -2,7 +2,7 @@
 
 Bei längerer Zeit draußen, nach Schwimmen, starkem Schwitzen oder Abtrocknen braucht die Schutzschicht Aufmerksamkeit. Planen Sie den erneuten Auftrag anhand der Anleitung und der konkreten Aktivität.
 
-erneuern · de · 1.0.1
+erneuern · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

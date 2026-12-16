@@ -249,6 +249,21 @@ article tr { break-inside: avoid; }
 }
 @media print { .breadcrumb { display: none; } }
 .article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
+.knowledge-figure {
+    width: min(100%, 36rem);
+    margin: 1.1rem 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    background: var(--white);
+}
+.knowledge-figure img { display: block; width: 100%; height: auto; }
+.knowledge-figure figcaption { padding: .65rem .85rem; font-size: .92rem; }
+.knowledge-figure figcaption p { margin: 0; }
+.knowledge-figure figcaption .figure-credit { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
+@media print {
+    .knowledge-figure { break-inside: avoid; max-width: 24rem; }
+}
 </style>
 </head>
 <body class="site article-page">
@@ -260,7 +275,7 @@ article tr { break-inside: avoid; }
 <nav class="languages" aria-label="Language"><a href="../../de/micro/" lang="de">Deutsch</a> <a href="../../en/micro/" lang="en" aria-current="true">English</a> <a href="../../ru/micro/" lang="ru">Русский</a></nav>
 <h1>Mechanical microneedling: aims, limits and questions to ask</h1>
 <p class="lead">Mechanical microneedling uses fine needles to make small injuries in the skin. Studies have looked at some types of depressed acne scars. Whether the method fits your goal depends in part on the kind of skin change, the device and your risk of unwanted reactions.</p>
-<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.1</p>
+<p class="metadata">Mary4Beauty · AI-assisted editorial work · Sources checked on <time datetime="2026-12-15">2026-12-15</time> · Edition 1.0.2</p>
 <div class="article-layout">
 <nav class="chapter-toc" aria-label="On this page">
 <strong>On this page</strong><ul>
@@ -272,8 +287,9 @@ article tr { break-inside: avoid; }
 <section id="mechanism"><h2>What happens during mechanical microneedling</h2>
 <p>The controlled punctures prompt the skin to respond to injury. Radiofrequency microneedling devices also deliver energy into the tissue. When you read a study or safety warning, check which kind of device it describes before drawing a comparison.</p>
 <p>On its service page for Fellbach, Mary4Beauty describes cleansing first, using a needling device and finishing with a mask and skincare. This is the provider&#x27;s description of its own service. Ask which device and products are planned, especially if an additional step is proposed.</p>
+<figure class="knowledge-figure"><img src="../../illustrations/mechanical-microneedling.webp" width="960" height="640" alt="Simplified needle cartridge above a skin cross-section with short marks representing punctures at the surface."><figcaption><p>The marks represent small punctures made by mechanical microneedling. The diagram is not to scale and shows no needle depth. RF microneedling also delivers radiofrequency energy.</p><p class="figure-credit">AI-assisted illustration by Mary4Beauty. Sources for the illustration. <a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · How microneedling devices work, their benefits and risks · Source language English</a></p></figcaption></figure>
 <aside aria-label="Sources">
-<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Microneedling devices · Source language English</a>
+<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · How microneedling devices work, their benefits and risks · Source language English</a>
 <a href="https://mary4.beauty/apparative-kosmetologie-microneedling" hreflang="de">Mary4Beauty · Microneedling in Fellbach · Source language Deutsch</a>
 </aside>
 </section>
@@ -287,7 +303,7 @@ article tr { break-inside: avoid; }
 <p>Explain what change you want to see. If you have active inflammation, broken skin, a history of unusual scarring or previous pigment changes, ask a qualified professional about suitability before deciding. Discuss relevant medicines in private and speak with the prescribing clinician about any changes.</p>
 <p>Ask who will perform the procedure, how they check suitability and whether they will use a new sterile needle cartridge for the session. Agree how you can report discomfort and ask to stop. If your goal is still unclear, you can have a consultation and leave the treatment decision until later.</p>
 <aside aria-label="Sources">
-<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Microneedling devices · Source language English</a>
+<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · How microneedling devices work, their benefits and risks · Source language English</a>
 <a href="https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars" hreflang="en">American Academy of Dermatology · Microneedling · Source language English</a>
 </aside>
 </section>
@@ -295,7 +311,7 @@ article tr { break-inside: avoid; }
 <p>Temporary redness, sensitivity, swelling or pinpoint bleeding can occur. Infection and longer-lasting changes in skin colour are also reported risks. Ask about the reactions expected for your particular procedure and how to get advice if your reaction is stronger or getting worse.</p>
 <p>Ask for clear instructions on the first cleanse, skincare, sun protection and when to resume your usual products. A protocol used in a scar study cannot substitute for instructions that match what was actually done.</p>
 <aside aria-label="Sources">
-<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · Microneedling devices · Source language English</a>
+<a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety" hreflang="en">FDA · How microneedling devices work, their benefits and risks · Source language English</a>
 <a href="https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars" hreflang="en">American Academy of Dermatology · Microneedling · Source language English</a>
 </aside>
 </section>
@@ -320,7 +336,7 @@ article tr { break-inside: avoid; }
 <a href="../">↑ Contents</a>
 </div></div></article>
 </main>
-<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.1</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Edition 1.0.2</span><a href="../redaktion/">About the library</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

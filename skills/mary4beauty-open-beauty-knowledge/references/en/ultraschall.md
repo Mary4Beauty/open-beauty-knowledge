@@ -2,7 +2,7 @@
 
 “Ultrasound” may refer to imaging, research on transport through skin or focused delivery of energy. Ask which purpose, device and outcome apply.
 
-ultraschall · en · 1.0.1
+ultraschall · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

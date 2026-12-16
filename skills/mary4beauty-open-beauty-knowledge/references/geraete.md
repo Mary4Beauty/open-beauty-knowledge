@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Pen, Roller und Stamp beim Microneedling: Was lässt sich vergleichen?](de/geraete.md)
 - [Microneedling pens, rollers and stamps: what can be compared?](en/geraete.md)

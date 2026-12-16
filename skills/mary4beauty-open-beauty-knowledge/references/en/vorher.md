@@ -2,7 +2,7 @@
 
 Bring a short overview of what you use regularly, what you recently changed and which procedures you had on the area in question. A date and location make the information easier to use than a product name on its own.
 
-vorher · en · 1.0.1
+vorher · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

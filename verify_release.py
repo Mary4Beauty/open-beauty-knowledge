@@ -1,4 +1,5 @@
 """Verify the assembled corpus, public HTML, sitemap and Skill package."""
+from base64 import b64decode
 from html import unescape
 from html.parser import HTMLParser
 import json
@@ -9,7 +10,7 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 from corpus import LOCALES, PRIVATE_PATTERN, validate
-from reader_io import BASE
+from reader_io import BASE, FIGURE_LABELS
 from release_build import SKILL
 
 ROOT = Path(__file__).resolve().parent
@@ -76,6 +77,49 @@ def verify_links(pages):
                 assert target.fragment in pages[resolved].ids, (path, href)
 
 
+def verify_figure(body, asset, figure, locale, sources, offline):
+    parser = Figure()
+    parser.feed(body)
+    assert len(parser.images) == 1, asset
+    image = parser.images[0]
+    assert image["alt"] == figure["alt"], asset
+    assert (int(image["width"]), int(image["height"])) == (figure["width"], figure["height"]), asset
+    if offline:
+        assert image["src"].startswith("data:image/webp;base64,"), asset
+        assert b64decode(image["src"].split(",", 1)[1], validate=True) == asset.read_bytes(), asset
+    else:
+        assert image["src"] == f"../../illustrations/{asset.name}" and asset.is_file(), asset
+    assert figure["caption"] in parser.caption, asset
+    assert all(label in parser.caption for label in FIGURE_LABELS[locale]), asset
+    assert parser.citations == [sources[key]["url"] for key in figure["citations"]], asset
+
+
+class Figure(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.images = []
+        self.citations = []
+        self.caption = ""
+        self.in_caption = False
+
+    def handle_starttag(self, name, attrs):
+        values = dict(attrs)
+        if name == "img":
+            self.images.append(values)
+        if name == "figcaption":
+            self.in_caption = True
+        if name == "a" and self.in_caption:
+            self.citations.append(values["href"])
+
+    def handle_endtag(self, name):
+        if name == "figcaption":
+            self.in_caption = False
+
+    def handle_data(self, data):
+        if self.in_caption:
+            self.caption += data
+
+
 def verify_site(entries):
     pages = {path: Page(path) for path in (ROOT / "docs").rglob("*.html")}
     verify_links(pages)
@@ -117,6 +161,13 @@ def verify_site(entries):
                     assert f">{text}</p>" in body, (actual, text)
                     assert f">{text}</p>" in offline_body, (offline.path, locale, entry)
                 for section in value["sections"]:
+                    if figure := section.get("figure"):
+                        section_id = section["id"]
+                        offline_id = f"{entry}-{section_id}" if locale == "de" else f"{locale}-{entry}-{section_id}"
+                        asset = ROOT / "docs" / "illustrations" / figure["asset"]
+                        for markup, anchor, embedded in [(page.body, section_id, False), (offline.body, offline_id, True)]:
+                            section_body = markup.split(f'<section id="{anchor}">', 1)[1].split("</section>", 1)[0]
+                            verify_figure(section_body, asset, figure, locale, value["sources"], embedded)
                     if table := section.get("table"):
                         block = body.split(f'<section id="{section["id"]}">', 1)[1].split("</section>", 1)[0]
                         offline_id = f"{entry}-{section['id']}" if locale == "de" else f"{locale}-{entry}-{section['id']}"
@@ -176,6 +227,9 @@ def verify_skill(data, entries):
                 for section in localized["sections"]:
                     assert all(p in text for p in section["paragraphs"])
                     assert f'id="{section["id"]}"' in text
+                    if figure := section.get("figure"):
+                        assert figure["caption"] in text
+                        assert all(localized["sources"][key]["url"] in text for key in figure["citations"])
                     if table := section.get("table"):
                         assert table["caption"] in text
                         for row in (table["headers"], *table["rows"]):

@@ -2,7 +2,7 @@
 
 A single appointment can help you assess tolerability and how the provider works. A package needs a reasoned goal, a point to review progress and clear terms for changes.
 
-paket · en · 1.0.1
+paket · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

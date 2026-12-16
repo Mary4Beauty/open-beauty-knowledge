@@ -2,7 +2,7 @@
 
 Describe what you notice about your skin, when it began and when it happens. A specific goal gives you a way to decide together whether a consultation is enough or whether you want to discuss a treatment.
 
-start · en · 1.0.1
+start · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

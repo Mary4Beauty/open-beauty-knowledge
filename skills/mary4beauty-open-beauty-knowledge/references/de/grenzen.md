@@ -2,7 +2,7 @@
 
 Neue, sich verändernde oder anhaltend entzündliche Hautstellen gehören vor einer kosmetischen Behandlung beurteilt. Bei einer einfachen Frage zur Pflege ohne solche Hinweise kann eine kosmetische Beratung helfen.
 
-grenzen · de · 1.0.1
+grenzen · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

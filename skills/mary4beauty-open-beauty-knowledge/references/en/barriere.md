@@ -2,7 +2,7 @@
 
 Water content tells you how much water is in the outermost layer of skin. Transepidermal water loss, or TEWL, describes how much water moves out through the skin per unit of area and time. The two measurements answer different questions.
 
-barriere · en · 1.0.1
+barriere · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -16,7 +16,13 @@ The stratum corneum is the outermost part of the epidermis. Water-binding substa
 
 In everyday care, it helps to distinguish three things: how your skin feels, how much water is in the stratum corneum and how much is moving out through it. If your skin feels more comfortable after applying moisturiser, that is an observation. It gives you neither of the two measurements.
 
-[gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
+[gesund.bund.de · Dry skin](https://gesund.bund.de/en/trockene-haut) (Source language en)
+
+Lipids surround the corneocytes in the outermost skin layer. The arrow shows the direction of gradual water loss through the intact stratum corneum. The diagram is not to scale. AI-assisted illustration by Mary4Beauty. Sources for the illustration.
+
+[Klotz et al. · Devices measuring transepidermal water loss](https://pmc.ncbi.nlm.nih.gov/articles/PMC9907714/) (Source language en)
+
+[gesund.bund.de · Dry skin](https://gesund.bund.de/en/trockene-haut) (Source language en)
 
 <a id="measurement"></a>
 
@@ -38,7 +44,7 @@ Note whether it happens again with the same cleanser and under similar condition
 
 If discomfort persists, or an area looks markedly inflamed or is weeping, seek medical assessment. For a cosmetic consultation, ask whether it makes sense to discuss your routine first and what benefit a more involved treatment step could realistically offer in your situation.
 
-[gesund.bund.de · Trockene Haut](https://gesund.bund.de/trockene-haut) (Source language de)
+[gesund.bund.de · Dry skin](https://gesund.bund.de/en/trockene-haut) (Source language en)
 
 ## Read next
 

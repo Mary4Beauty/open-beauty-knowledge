@@ -2,7 +2,7 @@
 
 Trennen Sie den Zeitraum der Behandlung, den Messzeitpunkt und die Zeit, in der ein Ergebnis nach dem Ende der Behandlung beobachtet wurde. „Nach sechs Monaten“ kann in verschiedenen Studien Verschiedenes meinen.
 
-dauer · de · 1.0.1
+dauer · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

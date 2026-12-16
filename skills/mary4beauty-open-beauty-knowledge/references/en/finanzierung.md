@@ -2,7 +2,7 @@
 
 Funding, equipment or other in-kind support, and researchers’ relationships are distinct disclosures. Check who provided what and which decisions the supporter could influence.
 
-finanzierung · en · 1.0.1
+finanzierung · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

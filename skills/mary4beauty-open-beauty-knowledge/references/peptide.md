@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Peptide in der Hautpflege: wie weit reicht das Versprechen?](de/peptide.md)
 - [Peptides in skincare: what does the evidence support?](en/peptide.md)

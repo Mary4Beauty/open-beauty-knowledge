@@ -2,7 +2,7 @@
 
 Planen Sie Hals und Dekolleté bewusst ein. Prüfen Sie Auslöser wie Kragen, Parfüm und Sonne je nach Zone. Klären Sie vor dem Termin, welche Hautstellen und Schritte vorgesehen sind.
 
-hals · de · 1.0.1
+hals · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

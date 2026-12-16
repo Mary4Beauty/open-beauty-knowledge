@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.1
+# Mary4Beauty · 1.0.2
 
 - [Sonnencreme auftragen: Menge und gleichmäßige Verteilung](de/menge.md)
 - [Applying sunscreen: amount and even coverage](en/menge.md)

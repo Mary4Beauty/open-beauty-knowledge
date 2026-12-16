@@ -2,7 +2,7 @@
 
 „Vitamin C“ auf der Vorderseite benennt noch keine genaue Substanz oder Rezeptur. Prüfen Sie die in der Zutatenliste angegebene Form, die empfohlenen Lagerbedingungen und ob es Daten für das konkrete Produkt gibt.
 
-vitaminc · de · 1.0.1
+vitaminc · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

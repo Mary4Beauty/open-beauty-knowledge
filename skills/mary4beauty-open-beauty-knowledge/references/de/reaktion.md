@@ -2,7 +2,7 @@
 
 Wenn Beschwerden nach einer kosmetischen Behandlung zunehmen, sich ausbreiten oder deutlich stärker sind als angekündigt, holen Sie medizinischen Rat ein. Bei Atemnot oder anderen lebensbedrohlichen Anzeichen wählen Sie in Deutschland sofort 112.
 
-reaktion · de · 1.0.1
+reaktion · de · 1.0.2
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

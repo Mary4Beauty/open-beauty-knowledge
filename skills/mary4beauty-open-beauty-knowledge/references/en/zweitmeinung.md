@@ -2,7 +2,7 @@
 
 Compare the reasons for recommendations about the same goal. If two practitioners suggest different approaches, check whether they see the same change, mean the same procedure and consider similar risks.
 
-zweitmeinung · en · 1.0.1
+zweitmeinung · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

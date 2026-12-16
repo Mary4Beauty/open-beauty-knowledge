@@ -2,7 +2,7 @@
 
 Laser and IPL sources emit light with different spectral properties. The choice depends on the goal, the device, the skin and the practitioner’s qualifications.
 
-laseripl · en · 1.0.1
+laseripl · en · 1.0.2
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

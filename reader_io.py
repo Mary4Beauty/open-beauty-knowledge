@@ -42,6 +42,12 @@ SITE_NAV = {
 FEATURED = ("start", "vergleich", "fragen")
 SUPPORT_NAV = ("wege", "faq", "glossar", "profil", "redaktion")
 REPOSITORY = "https://github.com/Mary4Beauty/open-beauty-knowledge"
+FIGURE_LABELS = {
+    "de": ("KI-gestützte Illustration von Mary4Beauty", "Quellen zur Abbildung"),
+    "en": ("AI-assisted illustration by Mary4Beauty", "Sources for the illustration"),
+    "ru": ("Иллюстрация Mary4Beauty с помощью ИИ", "Источники к иллюстрации"),
+}
+
 
 SEARCH = """
 for (const form of document.querySelectorAll('form[data-search]')) {
@@ -137,7 +143,21 @@ def markdown_table(table):
                       row(["---"] * len(table["headers"])), *(row(cells) for cells in table["rows"])])
 
 
-def chapter(entry, entries, locale, version, offline=False, category_name=None):
+def html_figure(figure, sources, locale, embedded):
+    file = figure["asset"]
+    src = embedded[file] if embedded is not None else f"../../illustrations/{file}"
+    credit, references = FIGURE_LABELS[locale]
+    citations = " · ".join(source_link(sources[key], locale) for key in figure["citations"])
+    return (
+        '<figure class="knowledge-figure">'
+        f'<img src="{e(src)}" width="{figure["width"]}" height="{figure["height"]}" alt="{e(figure["alt"])}">'
+        f'<figcaption><p>{e(figure["caption"])}</p>'
+        f'<p class="figure-credit">{e(credit)}. {e(references)}. {citations}</p></figcaption>'
+        '</figure>'
+    )
+
+
+def chapter(entry, entries, locale, version, offline=False, category_name=None, embedded=None):
     data = entry["locales"][locale]
     labels = LABELS[locale]
     anchor = entry["id"] if offline and locale == "de" else (
@@ -172,6 +192,8 @@ def chapter(entry, entries, locale, version, offline=False, category_name=None):
                      *(f'<p>{e(p)}</p>' for p in section["paragraphs"])])
         if table := section.get("table"):
             body.append(html_table(table))
+        if figure := section.get("figure"):
+            body.append(html_figure(figure, data["sources"], locale, embedded))
         if section["citations"]:
             body.extend([f'<aside aria-label="{e(labels["sources"])}">',
                          *(source_link(data["sources"][s], locale) for s in section["citations"]),
@@ -192,6 +214,8 @@ def chapter(entry, entries, locale, version, offline=False, category_name=None):
 def section_search_text(section):
     yield section["heading"]
     yield from section["paragraphs"]
+    if figure := section.get("figure"):
+        yield figure["caption"]
     if table := section.get("table"):
         yield table["caption"]
         yield from table["headers"]
@@ -337,7 +361,7 @@ def home_content(corpus, entries, locale, art, chapter_base, downloads_base):
 
 
 
-def html_files(corpus, entries, styles, art):
+def html_files(corpus, entries, styles, art, embedded):
     version = corpus["version"]
     files = {}
     offline = [nav_links("de", lambda lang: f"#{lang}-contents")]
@@ -361,7 +385,7 @@ def html_files(corpus, entries, styles, art):
                 header=site_header(locale, "../", "../"),
                 footer=site_footer(locale, "../redaktion/", version), kind="site article-page",
             )
-            offline.append(chapter(entry, entries, locale, version, True))
+            offline.append(chapter(entry, entries, locale, version, True, embedded=embedded))
 
     labels = LABELS["de"]
     offline.insert(0, f'<h1>Mary4Beauty · Open Beauty Knowledge</h1><p>{e(version)}</p>')
@@ -401,6 +425,12 @@ def markdown(entry, entries, locale, version):
               f' ({labels["source-language"]} {data["sources"][sid]["language"]})'
               for sid in section["citations"]),
         ])
+        if figure := section.get("figure"):
+            credit, references = FIGURE_LABELS[locale]
+            output.append(f'{figure["caption"]} {credit}. {references}.')
+            for key in figure["citations"]:
+                source = data["sources"][key]
+                output.append(f'[{source["label"]}]({source["url"]}) ({labels["source-language"]} {source["language"]})')
         if next_id := section.get("read_next"):
             output.append(f'[{entries[next_id]["locales"][locale]["title"]}]({next_id}.md)')
     output.append(f'## {labels["related"]}')
