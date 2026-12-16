@@ -2,7 +2,7 @@
 
 Nennen Sie die geplante Aktivität vor dem Termin. Hitze, Wasser, Schweiß und Reibung belasten die Haut auf unterschiedliche Weise. Fragen Sie nach Vorgaben für die tatsächlich vorgesehenen Behandlungsschritte.
 
-sport · de · 1.0.0
+sport · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

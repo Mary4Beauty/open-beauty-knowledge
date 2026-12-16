@@ -2,7 +2,7 @@
 
 Eine Bewertung kann beschreiben, wie ein Besuch verlief. Sie zeigt weder die Häufigkeit eines Ergebnisses noch die Qualifikation oder das Risiko eines Verfahrens. Nutzen Sie konkrete Beschreibungen als Fragen für die Beratung.
 
-bewertungen · de · 1.0.0
+bewertungen · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

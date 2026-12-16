@@ -1,6 +1,6 @@
 # Skin knowledge for everyday care
 
-1.0.0
+1.0.1
 
 - [Start your first skincare consultation with an observation](start.md)
 

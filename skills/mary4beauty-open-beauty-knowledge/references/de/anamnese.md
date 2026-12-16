@@ -2,7 +2,7 @@
 
 Öffentliche Nachrichten eignen sich für allgemeine Terminfragen. Beschwerden, Medikamente, Unverträglichkeiten und Fotos mit persönlichem Bezug gehören in ein vereinbartes vertrauliches Gespräch.
 
-anamnese · de · 1.0.0
+anamnese · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

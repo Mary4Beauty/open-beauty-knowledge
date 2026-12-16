@@ -2,7 +2,7 @@
 
 Seitliches Licht hebt kleine Vertiefungen und Erhebungen durch Schatten hervor. Gleichmäßigeres Licht kann dieselbe Haut glatter erscheinen lassen. Für einen brauchbaren Vergleich sollten Beleuchtung, Abstand und Hautregion gleich bleiben.
 
-poren · de · 1.0.0
+poren · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

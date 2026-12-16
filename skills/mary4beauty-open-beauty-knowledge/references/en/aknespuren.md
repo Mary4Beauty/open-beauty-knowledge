@@ -2,7 +2,7 @@
 
 A flat mark after acne heals can differ mainly in colour from the surrounding skin. An indented or raised scar changes the surface shape. Both can occur together. Before a consultation, decide which change you want to discuss first.
 
-aknespuren · en · 1.0.0
+aknespuren · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

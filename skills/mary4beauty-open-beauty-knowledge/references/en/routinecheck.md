@@ -2,7 +2,7 @@
 
 Record which products you use, when you use them and which active ingredients or jobs repeat. First check whether an overlap matters for your skin or goal.
 
-routinecheck · en · 1.0.0
+routinecheck · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

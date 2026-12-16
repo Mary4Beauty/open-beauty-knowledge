@@ -2,7 +2,7 @@
 
 Die Filterklasse beschreibt die verwendeten Stoffe. Für die Wahl sind der ausgewiesene UVA- und UVB-Schutz, die Verträglichkeit der fertigen Rezeptur und ein gleichmäßiger Auftrag entscheidend.
 
-filter · de · 1.0.0
+filter · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

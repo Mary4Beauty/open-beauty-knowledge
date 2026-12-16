@@ -2,7 +2,7 @@
 
 Cosmetic manual cleansing can target selected areas. Before the session, ask which areas are suitable, how hygiene is handled and when the practitioner would skip this step.
 
-manuell · en · 1.0.0
+manuell · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

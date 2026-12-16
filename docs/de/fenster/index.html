@@ -8,98 +8,267 @@
 <link rel="canonical" href="https://mary4beauty.github.io/open-beauty-knowledge/de/fenster/"><link rel="alternate" hreflang="de" href="https://mary4beauty.github.io/open-beauty-knowledge/de/fenster/">
 <link rel="alternate" hreflang="en" href="https://mary4beauty.github.io/open-beauty-knowledge/en/fenster/">
 <link rel="alternate" hreflang="ru" href="https://mary4beauty.github.io/open-beauty-knowledge/ru/fenster/"><link rel="alternate" hreflang="x-default" href="https://mary4beauty.github.io/open-beauty-knowledge/de/fenster/">
-<style>
-*{box-sizing:border-box}
-body{margin:0 auto;width:min(1120px,90%);background:#fffcf8;color:#352230;font:17px/1.6 system-ui,sans-serif}
-header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-header{padding:21px 0} header a,footer a,nav a{margin-right:14px}
-a{color:#7b304b;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
-header strong{font: bold 24px Georgia,serif;letter-spacing:-1px}
-header nav,footer,aside,article nav{font-size:15px}
-.hero{background:#f6e5e2;position:relative;overflow:hidden;padding:clamp(24px,5vw,60px);border-radius:24px}
-.hero div{position:relative;max-width:62%}
-.hero svg{width:43%;position:absolute;right:-3%;top:50%;transform:translateY(-50%)}
-h1,h2,.cards span{font:normal clamp(38px,6.6vw,82px)/1.01 Georgia,serif;letter-spacing:-.045em;margin:19px 0}
-em{color:#893e56}small{font:bold 12px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#7e3a51}
-.hero p{max-width:48ch;margin-bottom:0}
-h2{font-size:clamp(31px,4vw,47px);line-height:1.13;scroll-margin-top:28px}
-.row{margin-top:30px}
-input,button{font:inherit;font-size:16px;padding:11px 16px;border:1px solid #bb9c9e;border-radius:12px;background:white;color:inherit;min-width:0}
-button,.download{background:#713249;color:white;border:0;cursor:pointer;padding:12px 18px;border-radius:12px;display:inline-block}
-form{display:flex;gap:8px;max-width:100%} [hidden]{display:none!important}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:60px}
-.cards a{position:relative;text-decoration:none;background:#fff;border:1px solid #e6d6d4;border-radius:16px;padding:19px 23px 26px;color:inherit}
-.cards a:hover,.cards a:focus-visible{background:#f9edeb;border-color:#873f58}
-.cards span{display:block;font-size:26px;letter-spacing:-.025em;line-height:1.17;margin:16px 0 0}
-.cards b{position:absolute;right:18px;top:17px;color:#884259;font-weight:400}
-article,#projekt{max-width:720px;margin:auto;padding:45px 0;border-top:1px solid #dcc9c7}
-h3{font-size:20px;margin:26px 0 7px}p{margin:6px 0 16px}.lead{font:23px/1.45 Georgia,serif}
-aside{background:#f8efeb;padding:18px;border-radius:14px;margin:25px 0}
-aside a,article nav a{display:block;margin:5px 0}
-article nav{margin-bottom:20px}li{margin:8px 0}
-footer{padding:25px 0;border-top:1px solid #dcc9c7}
-:focus-visible{outline:3px solid #80335a;outline-offset:3px}
-@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.hero svg{width:50%;right:-10%}}
-@media(max-width:620px){.cards{grid-template-columns:1fr}.hero div{max-width:100%}.hero svg{width:145px;right:-32px;top:56px;opacity:.38}.hero small{display:block;max-width:70%}header{gap:4px}.row{display:block;margin-bottom:17px}form{display:grid;grid-template-columns:minmax(0,1fr) auto}input{width:100%}button{padding:10px;font-size:14px}body{overflow-wrap:anywhere}small{hyphens:none}.cards a{padding:14px 18px}.cards span{font-size:23px;margin-top:8px}article{padding:32px 0}}
-@media print{svg,form,header nav,article nav,.download,article>a{display:none}article{break-before:page}.cards a[hidden]{display:block!important}h2,h3{break-after:avoid}}
-/* Shared styles for the localized site and the downloadable reader. */
-.skip { position: absolute; left: 1.25rem; top: .75rem; transform: translateY(-200%); background: white; z-index: 1; }
-.skip:focus { transform: none; }
-header { padding: 1rem 0; }
-.hero h1 { max-width: 20ch; }
-.hero p { max-width: 55ch; }
-nav.languages { display: flex; flex-wrap: wrap; gap: .75rem; }
-nav.languages a[aria-current] { color: inherit; font-weight: bold; }
-main { padding-bottom: 2rem; }
-form[data-search] { align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
-form[data-search] input { flex: 1 1 12rem; }
-.cards a { font: 1.26rem/1.26 Georgia, serif; }
-.cards { margin-bottom: 2rem; }
-article h1 { font-size: clamp(2.4rem, 5vw, 4.65rem); line-height: 1.05; }
-article h4 { font-size: 1.15rem; }
-article section { scroll-margin-block-start: 1rem; }
-article nav ul { padding-inline-start: 1.5rem; }
-article time { white-space: nowrap; }
-.downloads { display: flex; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
-@media print {
-    body { width: auto; font-size: 11pt; background: white; color: black; }
-    a { color: inherit; }
-    .languages, .downloads, .skip { display: none; }
-    article { break-before: auto; }
+<style>:root {
+    color-scheme: light;
+    --paper: #fffcf8;
+    --white: #fff;
+    --ink: #322630;
+    --muted: #685764;
+    --accent: #77344e;
+    --line: #e8dad8;
+    --wash: #f9f0ee;
+    --serif: Georgia, "Times New Roman", serif;
 }
-article table {
-    width: 100%;
-    border-collapse: collapse;
-    table-layout: fixed;
-    margin: 1.25rem 0;
-    font-size: .95em;
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--paper); }
+body {
+    width: min(94%, 84rem);
+    margin: 0 auto;
+    color: var(--ink);
+    font: 1rem/1.6 system-ui, sans-serif;
+    overflow-wrap: anywhere;
 }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: .16rem solid var(--accent); outline-offset: .2rem; }
+.skip { position: absolute; inset: .5rem auto auto 1rem; padding: .5rem 1rem; background: var(--white); z-index: 3; }
+.skip:not(:focus) { clip-path: inset(50%); }
+main { min-height: 65vh; }
+h1, h2, h3, h4 {
+    margin: 0 0 .65rem;
+    color: var(--ink);
+    line-height: 1.18;
+}
+h1, h2 { font-family: var(--serif); font-weight: normal; }
+h1 { font-size: clamp(2.45rem, 5vw, 4.65rem); letter-spacing: -.042em; }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.45rem); letter-spacing: -.025em; }
+h3 { font-size: 1.12rem; }
+p { margin: 0 0 1rem; }
+section[id] { scroll-margin-block-start: 1rem; }
+.site-header, .site-footer {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: clamp(1.1rem, 4vw, 3.2rem);
+    row-gap: .5rem;
+    padding: 1rem 0;
+}
+.site-header { border-bottom: 1px solid var(--line); margin-bottom: clamp(1rem, 3vw, 2rem); }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; margin-top: 2rem; }
+.site-brand { display: grid; line-height: 1.28; }
+.site-brand a { font: bold 1.45rem var(--serif); color: var(--ink); text-decoration: none; }
+.site-brand span { color: var(--muted); font-size: .82rem; }
+.primary, .languages { display: flex; flex-wrap: wrap; gap: .25rem 1.05rem; font-size: .9rem; }
+.site-header .languages { margin-inline-start: auto; }
+.languages a[aria-current] { color: var(--ink); font-weight: 650; }
+.home-layout {
+    display: grid;
+    grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr);
+    gap: clamp(1.25rem, 4vw, 3.75rem);
+    align-items: start;
+}
+.topic-rail, .chapter-toc {
+    border-inline-end: 1px solid var(--line);
+    padding: .35rem 1rem .35rem 0;
+    font-size: .92rem;
+    position: sticky;
+    top: 1rem;
+    max-height: calc(100vh - 2rem);
+    overflow: auto;
+}
+.topic-rail ul, .chapter-toc ul, .featured ul, .reference-shelves ul, .related ul {
+    list-style: none;
+    padding: 0;
+    margin: .65rem 0 0;
+}
+.topic-rail li, .chapter-toc li { margin-bottom: .48rem; }
+.topic-rail a, .chapter-toc a { text-decoration: none; }
+.topic-rail a:hover, .chapter-toc a:hover { text-decoration: underline; }
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid var(--line);
+    border-radius: .65rem;
+    background: linear-gradient(118deg, #f8ece5 35%, #f5e1e3 100%);
+    padding: clamp(1.2rem, 4vw, 3.15rem);
+    min-height: clamp(12rem, 22vw, 19.5rem);
+    margin-bottom: 1.7rem;
+}
+.hero h1 { max-width: 13ch; }
+.hero p { max-width: 39ch; color: var(--muted); margin: .8rem 0 0; }
+.hero-art {
+    position: absolute;
+    z-index: -1;
+    width: clamp(15rem, 38vw, 33rem);
+    right: -3%;
+    top: 50%;
+    transform: translateY(-50%) rotate(-9deg);
+    opacity: .8;
+    pointer-events: none;
+}
+.library > h2 { margin-bottom: .5rem; }
+form[data-search] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    align-items: center;
+    margin-bottom: 1.2rem;
+}
+form[data-search] label { font-size: .92rem; color: var(--muted); }
+input[type=search], button {
+    border: 1px solid #bba7af;
+    background: var(--white);
+    color: var(--ink);
+    min-height: 2.75rem;
+    border-radius: .3rem;
+    padding: .5rem .75rem;
+    font: inherit;
+}
+input[type=search] { flex: 1 1 12rem; min-width: 0; }
+button { color: var(--accent); cursor: pointer; }
+button:hover { background: var(--wash); }
+.featured ul, .reference-shelves {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .75rem;
+}
+.featured li, .reference-shelves nav {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: .4rem;
+    padding: .9rem;
+}
+.featured { margin: 1.65rem 0 1rem; }
+.featured li p { color: var(--muted); font-size: .92rem; margin: 0; }
+.reference-shelves { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 1.8rem; }
+.reference-shelves h2 { font-size: 1.4rem; margin: 0; }
+.reference-shelves ul { columns: 2 9rem; }
+.reference-shelves li { margin-bottom: .25rem; break-inside: avoid; }
+.library section[data-category] { margin: 1.4rem 0; }
+.library section[data-category] h3 {
+    padding-bottom: .45rem;
+    border-bottom: 1px solid var(--line);
+    font: normal 1.46rem var(--serif);
+}
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .2rem 1.5rem; }
+.cards a { padding-block: .2rem; }
+.legacy { margin: 1.25rem 0 0; padding-inline-start: 1.25rem; font-size: .88rem; }
+.legacy li:not(:target) { display: none; }
+.article-page article, .offline { max-width: 75rem; }
+article { padding-block: .5rem 1.5rem; }
+article > .languages { justify-content: flex-end; margin-bottom: .75rem; }
+article > h1 { max-width: 25ch; }
+.lead { font: clamp(1.18rem, 2vw, 1.48rem)/1.44 var(--serif); max-width: 63ch; }
+.metadata { color: var(--muted); font-size: .88rem; margin-bottom: 1.4rem; }
+.article-layout {
+    display: grid;
+    grid-template-columns: minmax(10rem, 13rem) minmax(0, 47rem);
+    align-items: start;
+    gap: clamp(1.1rem, 4vw, 3.5rem);
+    border-top: 1px solid var(--line);
+    padding-top: 1.5rem;
+}
+.article-text section { margin-bottom: 1.8rem; }
+.article-text section h2, .article-text section h4 { border-bottom: 1px solid var(--line); padding-bottom: .45rem; }
+.article-text aside {
+    display: grid;
+    gap: .28rem;
+    border-inline-start: .2rem solid #dbc1ca;
+    padding: .4rem .8rem;
+    background: var(--wash);
+    font-size: .9rem;
+    margin: .6rem 0 1rem;
+}
+.related { background: var(--wash); padding: 1rem; margin: 1.25rem 0; }
+.related ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem 1rem; }
+article table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 1.1rem 0; font-size: .95em; }
 article caption { padding: .5rem 0; text-align: left; font-weight: 700; }
-article th, article td { padding: .55rem; border: 1px solid #bb9c9e; text-align: left; vertical-align: top; }
-article thead { background: #f8efeb; }
+article th, article td { padding: .5rem; border: 1px solid #bba7af; text-align: left; vertical-align: top; }
+article thead { background: var(--wash); }
 article td:empty { height: 2.4rem; }
 article tr { break-inside: avoid; }
+.offline main > .languages { margin: .7rem 0 1.4rem; }
+.offline article { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.offline article > h3 { font: normal 1.8rem/1.2 var(--serif); }
+@media (max-width: 52rem) {
+    .site-header .languages { margin-inline-start: 0; }
+    .home-layout, .article-layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .topic-rail { grid-row: 2; }
+    .topic-rail, .chapter-toc { position: static; max-height: none; border: 1px solid var(--line); padding: .75rem; }
+    .topic-rail ul { columns: 2 9rem; }
+    .topic-rail li { break-inside: avoid; }
+    .chapter-toc { margin-bottom: .5rem; background: var(--wash); }
+    article > .languages { justify-content: flex-start; }
+}
+@media (max-width: 35rem) {
+    .hero { display: block; min-height: 12rem; }
+    .hero-art { right: -5.3rem; top: 47%; width: 17rem; opacity: .26; }
+    .hero h1 { max-width: 13ch; }
+    .featured ul, .reference-shelves, .cards, .related ul { grid-template-columns: 1fr; }
+    form[data-search] label { width: 100%; }
+}
 @media print {
+    html, body { background: white; color: black; }
+    body { width: auto; font-size: 11pt; }
+    a { color: inherit; }
+    .site-header, .site-footer, .skip, .languages, form, .topic-rail, .chapter-toc, .related, .hero-art { display: none; }
+    .home-layout, .article-layout { display: block; border: 0; padding: 0; }
+    h2, h3 { break-after: avoid; }
     article section:has(table) { break-inside: avoid; }
     article thead { background: white; }
     article td:empty { height: 2.1rem; }
 }
+.topic-menu { display: none; }
+@media screen and (max-width: 52rem) {
+    .topic-rail { display: none; }
+    .topic-menu {
+        display: block;
+        border: 1px solid var(--line);
+        background: var(--white);
+        border-radius: .35rem;
+        padding: .65rem .8rem;
+        margin: 0 0 1.1rem;
+    }
+    .topic-menu summary { color: var(--accent); cursor: pointer; font-weight: 600; }
+    .topic-menu ul { columns: 2 9rem; margin: .55rem 0 0; padding-inline-start: 1.2rem; }
+    .topic-menu li { break-inside: avoid; margin-block: .2rem; }
+}
+.breadcrumb {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: .15rem .5rem;
+    color: var(--muted);
+    font-size: .9rem;
+    margin-bottom: .35rem;
+}
+@media print { .breadcrumb { display: none; } }
+.article-page article > h1 { font-size: clamp(2.2rem, 4vw, 3.7rem); max-width: 29ch; }
 </style>
 </head>
-<body>
+<body class="site article-page">
 <a class="skip" href="#main">Zum Inhalt</a>
+<header class="site-header"><div class="site-brand"><a href="../">Mary4Beauty</a><span>Open Beauty Knowledge</span></div><nav class="primary" aria-label="Bibliothek"><a href="../#contents">Themen entdecken</a><a href="../redaktion/">Über die Bibliothek</a></nav></header>
 <main id="main" tabindex="-1">
 <article id="chapter" lang="de">
+<div class="breadcrumb"><a href="../">Bibliothek</a><span aria-hidden="true">›</span><a href="../#topic-sun">Sonne und Jahreszeiten</a></div>
 <nav class="languages" aria-label="Sprache"><a href="../../de/fenster/" lang="de" aria-current="true">Deutsch</a> <a href="../../en/fenster/" lang="en">English</a> <a href="../../ru/fenster/" lang="ru">Русский</a></nav>
 <h1>UV-Schutz am Fenster und im Auto: Was Glas verändert</h1>
 <p class="lead">Glas kann UVB stark abschwächen, während je nach Verglasung weiterhin UVA hindurchkommt. Entscheidend für den Alltag sind die konkrete Scheibe, der Platz und die Zeit in direkter Sonne.</p>
-<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.0</p>
-<nav aria-label="Abschnitte"><ul>
+<p class="metadata">Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am <time datetime="2026-12-15">2026-12-15</time> · Ausgabe 1.0.1</p>
+<div class="article-layout">
+<nav class="chapter-toc" aria-label="Abschnitte">
+<strong>Abschnitte</strong><ul>
 <li><a href="#glass">Welche Strahlung kann durch die Scheibe gelangen?</a></li>
 <li><a href="#vehicles">Was zeigen Messungen im Auto?</a></li>
 <li><a href="#desk">Ist ein Fensterplatz mit jedem Innenraum vergleichbar?</a></li>
 <li><a href="#choices">Was lässt sich ohne Messgerät entscheiden?</a></li>
-</ul></nav>
+</ul></nav><div class="article-text">
 <section id="glass"><h2>Welche Strahlung kann durch die Scheibe gelangen?</h2>
 <p>Duarte und Kollegen verglichen experimentell die Durchlässigkeit unterschiedlicher Glassorten für UVA und UVB. In ihrem Aufbau hielten die geprüften Scheiben UVB zurück, während die UVA-Messung Unterschiede zeigte. Glattes gewöhnliches Glas ließ in dieser Auswahl am meisten UVA durch. Die Werte hängen vom Aufbau, vom Glas und von den gemessenen Wellenlängen ab. Die Helligkeit im Raum verrät deshalb wenig darüber, wie viel UVA gerade ankommt.</p>
 <aside aria-label="Quellen">
@@ -135,8 +304,9 @@ article tr { break-inside: avoid; }
 <li><a href="../pigment/">Ungleichmäßiger Hautton: Was Sie vor einer aufhellenden Pflege klären sollten</a></li>
 </ul></nav>
 <a href="../">↑ Inhalt</a>
-</article>
+</div></div></article>
 </main>
+<footer class="site-footer"><span>Mary4Beauty · Fellbach · Ausgabe 1.0.1</span><a href="../redaktion/">Über die Bibliothek</a><a href="https://github.com/Mary4Beauty/open-beauty-knowledge">GitHub</a></footer>
 
 </body>
 </html>

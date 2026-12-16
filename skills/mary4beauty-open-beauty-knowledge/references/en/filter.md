@@ -2,7 +2,7 @@
 
 The filter class describes the substances used. For your choice, look at the stated UVA and UVB protection, how your skin tolerates the finished formula and whether you can apply it evenly.
 
-filter · en · 1.0.0
+filter · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

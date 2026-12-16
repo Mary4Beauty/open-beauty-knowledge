@@ -2,7 +2,7 @@
 
 The phrase alone does not tell you what was observed. Check the product, participants, comparison, outcome and follow-up. In the EU, evidence for cosmetic claims must fit the specific claim.
 
-klinisch · en · 1.0.0
+klinisch · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

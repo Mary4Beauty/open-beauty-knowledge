@@ -2,7 +2,7 @@
 
 Match discomfort to the actual contact point and note when it starts and settles. Have the fit of your glasses checked and preserve any required seal on protective masks.
 
-brille · en · 1.0.0
+brille · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Klären Sie vor dem Heimweg, wer bei normalen Fragen erreichbar ist, welchen Kanal Sie nutzen und wann Beschwerden medizinisch abgeklärt werden sollten.
 
-kontakt · de · 1.0.0
+kontakt · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

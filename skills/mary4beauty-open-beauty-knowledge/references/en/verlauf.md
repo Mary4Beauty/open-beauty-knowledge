@@ -2,7 +2,7 @@
 
 Record one concrete observation at the start and choose a later point to compare. Use consistent conditions and act sooner if new symptoms appear.
 
-verlauf · en · 1.0.0
+verlauf · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

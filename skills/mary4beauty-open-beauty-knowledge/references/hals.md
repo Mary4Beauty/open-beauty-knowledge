@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Pflege für Gesicht, Hals und Dekolleté](de/hals.md)
 - [Care for the face, neck and upper chest](en/hals.md)

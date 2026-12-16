@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Reisekosmetik bei Klimawechsel: Was wirklich in die Tasche gehört](de/reise.md)
 - [Packing skincare for a change of climate](en/reise.md)

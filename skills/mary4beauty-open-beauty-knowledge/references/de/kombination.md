@@ -2,7 +2,7 @@
 
 Zwei Schritte verändern das Risiko und die Nachpflege. Fragen Sie, ob beide für dasselbe Ziel nötig sind, wie sie zeitlich zusammenhängen und welche Untersuchungen zum tatsächlichen Ablauf passen.
 
-kombination · de · 1.0.0
+kombination · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

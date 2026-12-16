@@ -85,6 +85,11 @@ def verify_site(entries):
     titles, descriptions = {root.title}, {root.description}
     offline = pages[ROOT / "docs/offline.html"]
     offline_body = unescape(offline.body)
+    for home in [root, *(pages[ROOT / f"docs/{lang}/index.html"] for lang in LOCALES)]:
+        assert '<svg class="hero-art"' in home.body, home.path
+        assert 'class="topic-rail"' in home.body and 'class="topic-menu"' in home.body, home.path
+        assert sum("data-card data-search-text=" in line for line in home.body.splitlines()) == len(entries), home.path
+        assert {"contents", "downloads", "library-info"} <= home.ids, home.path
     for locale in LOCALES:
         for entry in ("", *entries):
             suffix = f"{entry}/" if entry else ""
@@ -103,6 +108,7 @@ def verify_site(entries):
             titles.add(page.title)
             descriptions.add(page.description)
             if entry:
+                assert 'class="chapter-toc"' in page.body and 'class="breadcrumb"' in page.body, actual
                 assert set(entries[entry]["sections"]) <= page.ids, actual
                 value = entries[entry]["locales"][locale]
                 body = unescape(page.body)

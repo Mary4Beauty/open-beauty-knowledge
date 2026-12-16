@@ -2,7 +2,7 @@
 
 A review can describe a visit. It cannot establish how common an outcome is, verify a qualification or measure risk. Use specific observations to prepare questions for a consultation.
 
-bewertungen · en · 1.0.0
+bewertungen · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

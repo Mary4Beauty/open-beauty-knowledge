@@ -2,7 +2,7 @@
 
 Ein Abschluss belegt einen Bildungsweg, ein Kurs eine bestimmte Fortbildung und eine Approbation eine staatliche Berufszulassung. Fragen Sie, welchen konkreten Nachweis die vorgeschlagene Behandlung erfordert.
 
-qualifikation · de · 1.0.0
+qualifikation · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

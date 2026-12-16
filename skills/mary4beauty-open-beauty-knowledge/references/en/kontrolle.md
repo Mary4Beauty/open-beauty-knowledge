@@ -2,7 +2,7 @@
 
 A comparison group shows how results develop without the tested ingredient or under a different routine. When testing a peptide in a serum, a closely matched base is a useful comparison.
 
-kontrolle · en · 1.0.0
+kontrolle · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

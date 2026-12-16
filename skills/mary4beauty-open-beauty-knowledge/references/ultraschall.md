@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Ultraschall in der Kosmetik: Wie sich die Anwendungen unterscheiden](de/ultraschall.md)
 - [Ultrasound in aesthetics: how to distinguish different uses](en/ultraschall.md)

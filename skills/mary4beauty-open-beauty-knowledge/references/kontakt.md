@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Nach dem Kosmetiktermin: Kontakt und Rückfragen zur Nachpflege vereinbaren](de/kontakt.md)
 - [After a facial: agreeing whom to contact about aftercare](en/kontakt.md)

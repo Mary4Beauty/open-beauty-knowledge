@@ -2,7 +2,7 @@
 
 Ein nachvollziehbarer Vorschlag verbindet Ihre Beobachtung mit einem Ziel, einer Begründung und einem Plan für Alternativen. Beobachten Sie, ob das Gespräch diese Schritte erkennbar macht.
 
-praxis · de · 1.0.0
+praxis · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

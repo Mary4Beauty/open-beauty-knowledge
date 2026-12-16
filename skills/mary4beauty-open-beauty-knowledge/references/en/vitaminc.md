@@ -2,7 +2,7 @@
 
 “Vitamin C” on the front does not identify a precise substance or formula. Check the form named in the ingredient list, the recommended storage conditions and whether there is evidence for the specific product.
 
-vitaminc · en · 1.0.0
+vitaminc · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

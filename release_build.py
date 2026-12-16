@@ -74,7 +74,7 @@ def release_outputs(data, read):
     corpus = validate(data)
     entries = {item["id"]: item for item in corpus["chapters"]} | corpus["support"]
     styles = read("reader.css")
-    files = {Path(path): body for path, body in html_files(corpus, entries, styles).items()}
+    files = {Path(path): body for path, body in html_files(corpus, entries, styles, read("reader-bloom.svg").strip()).items()}
     references = reference_files(corpus, entries)
     files.update(references)
     files[Path("docs/catalog.json")] = json.dumps(corpus, ensure_ascii=False, indent=2) + "\n"

@@ -2,7 +2,7 @@
 
 Ordnen Sie Beschwerden der tatsächlichen Auflagefläche zu und beobachten Sie, wann sie beginnen und abklingen. Lassen Sie den Brillensitz prüfen und bewahren Sie bei Schutzmasken den vorgeschriebenen Dichtsitz.
 
-brille · de · 1.0.0
+brille · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Plan explicitly for the neck and upper chest. Check exposures such as collars, fragrance and sunlight by area, and confirm which areas and steps are included before an appointment.
 
-hals · en · 1.0.0
+hals · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

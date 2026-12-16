@@ -2,7 +2,7 @@
 
 Compare your goal, tolerability and effort. Choose one next action and record when you will revisit it and what would make you act sooner.
 
-revision · en · 1.0.0
+revision · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

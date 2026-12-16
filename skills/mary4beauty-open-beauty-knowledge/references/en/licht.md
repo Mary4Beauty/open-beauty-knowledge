@@ -2,7 +2,7 @@
 
 Some tinted formulas containing iron oxides have been studied in melasma. The shade or SPF number alone cannot tell you what they do for the pigmentation measured in those studies.
 
-licht · en · 1.0.0
+licht · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

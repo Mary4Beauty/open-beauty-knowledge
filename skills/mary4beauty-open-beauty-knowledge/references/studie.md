@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Eine Studienzusammenfassung lesen: Was wurde wirklich untersucht?](de/studie.md)
 - [Reading a study abstract: what was actually tested?](en/studie.md)

@@ -2,7 +2,7 @@
 
 Pen, roller and stamp describe device formats or types of motion. Studies also need to be read with the exact tip, treatment site, number of sessions and outcomes in mind.
 
-geraete · en · 1.0.0
+geraete · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

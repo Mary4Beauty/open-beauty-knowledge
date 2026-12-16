@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Pflegeplan überprüfen und neu entscheiden](de/revision.md)
 - [Reviewing a skin care plan and making a new decision](en/revision.md)

@@ -2,7 +2,7 @@
 
 Schreiben Sie auf, welches Mittel Sie wo und wann verwendet haben, wie sich die Haut verändert hat und was gleichzeitig anders war. Das Blatt braucht keinen Namen und keine öffentlichen Fotos.
 
-protokoll · de · 1.0.0
+protokoll · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

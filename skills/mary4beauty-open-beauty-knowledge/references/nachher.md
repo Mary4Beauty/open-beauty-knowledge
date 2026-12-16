@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.0
+# Mary4Beauty · 1.0.1
 
 - [Nach dem Besuch: Passt die Pflegeanleitung zu Ihrer Behandlung?](de/nachher.md)
 - [After your visit: do the instructions match the procedure you had?](en/nachher.md)

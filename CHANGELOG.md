@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**1.0.1 · 2026-12-16**
+
+- Die Bibliothek hat eine vollständige Startseite mit der botanischen Illustration aus der ersten Ausgabe. Themenübersicht, Suche und Lesepfade sind direkt erreichbar. Jede Kapitelseite hat einen sichtbaren Rückweg zur Bibliothek und ein eigenes Inhaltsverzeichnis.
+
 **1.0.0 · 15.12.2026**
 
 - Zehn Kapitel zu Alltag und Pflegeentscheidungen. Die Themen sind Beratung, Produktinventar, Reaktionsprotokoll, Sport und Sauna, Make-up, Rasur, Brillen und Masken, Hals und Dekolleté, Verlaufskontrolle und erneute Entscheidung. Vier Kapitel enthalten Tabellen zum Ausdrucken. Die Bibliothek umfasst 100 Kapitel auf Deutsch, Englisch und Russisch, insgesamt 300 Sprachfassungen.
@@ -51,6 +55,10 @@
 
 ## English
 
+**1.0.1 · 2026-12-16**
+
+- The library now has a full homepage with the original botanical illustration. Topic navigation, search and reading paths are easy to reach. Every chapter page has a clear route back to the library and its own table of contents.
+
 **1.0.0 · 15.12.2026**
 
 - Ten chapters on everyday situations and skin care decisions cover consultations, product inventories, reaction logs, exercise and saunas, makeup, shaving, glasses and masks, neck and upper chest care, tracking changes and revisiting a plan. Four chapters include printable tables. The library contains 100 chapters in German, English and Russian, for 300 language editions.
@@ -97,6 +105,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**1.0.1 · 2026-12-16**
+
+- У библиотеки полноценная главная страница с ботанической иллюстрацией из первого выпуска. Темы, поиск и маршруты чтения доступны с главной. На каждой странице главы есть видимый переход в библиотеку и отдельное оглавление.
 
 **1.0.0 · 15.12.2026**
 

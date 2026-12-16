@@ -1,0 +1,11 @@
+<svg class="hero-art" viewBox="0 0 460 460" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="petal" x2="0.8" y2="1"><stop stop-color="#fff6ec"/><stop offset="1" stop-color="#cb7382"/></linearGradient>
+<g id="leaf" stroke="#903b5566" stroke-width=".85"><path d="M230 240C173 219 101 59 203 32S309 167 230 240" fill="url(#petal)"/>
+<path d="M230 240Q171 130 206 42M230 240Q222 143 206 42M230 240Q256 134 206 42M230 240Q145 81 206 42M230 240Q290 116 206 42" fill="none"/></g>
+<g id="bloom"><use href="#leaf" transform="rotate(0 230 240)"/><use href="#leaf" transform="rotate(45 230 240)"/><use href="#leaf" transform="rotate(90 230 240)"/><use href="#leaf" transform="rotate(135 230 240)"/><use href="#leaf" transform="rotate(180 230 240)"/><use href="#leaf" transform="rotate(225 230 240)"/><use href="#leaf" transform="rotate(270 230 240)"/><use href="#leaf" transform="rotate(315 230 240)"/></g>
+</defs>
+<use href="#bloom"/><use href="#bloom" transform="translate(78.2 81.6) scale(.66) rotate(23 230 240)"/>
+<use href="#bloom" transform="translate(149.5 156) scale(.35) rotate(5 230 240)"/>
+<circle cx="230" cy="240" r="13" fill="#793750"/>
+</svg>

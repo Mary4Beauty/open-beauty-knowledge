@@ -2,7 +2,7 @@
 
 Klären Sie zuerst, welche Stelle Sie meinen, seit wann sie sichtbar ist und ob sie sich verändert. Ein neuer, auffälliger oder sich verändernder Fleck gehört ärztlich beurteilt, bevor Sie versuchen, ihn aufzuhellen.
 
-pigment · de · 1.0.0
+pigment · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

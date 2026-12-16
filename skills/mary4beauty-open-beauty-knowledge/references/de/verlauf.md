@@ -2,7 +2,7 @@
 
 Halten Sie am Anfang eine konkrete Beobachtung fest und vereinbaren Sie einen späteren Vergleich. Verwenden Sie dieselben Bedingungen und gehen Sie bei neuen Beschwerden früher der Ursache nach.
 
-verlauf · de · 1.0.0
+verlauf · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

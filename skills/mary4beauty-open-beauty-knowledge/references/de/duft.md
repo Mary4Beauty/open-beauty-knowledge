@@ -2,7 +2,7 @@
 
 „Parfum“ kann eine Duftmischung bezeichnen. Bestimmte Duftallergene stehen unter den EU-Regeln zusätzlich mit ihrem eigenen Namen in der Zutatenliste.
 
-duft · de · 1.0.0
+duft · de · 1.0.1
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

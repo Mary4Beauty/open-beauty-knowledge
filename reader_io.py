@@ -34,6 +34,15 @@ LABELS = {
     },
 }
 
+SITE_NAV = {
+    "de": ("Bibliothek", "Themen entdecken", "Schnelleinstiege", "Über die Bibliothek", "Materialien herunterladen"),
+    "en": ("Library", "Browse by topic", "Start here", "About the library", "Downloads"),
+    "ru": ("Библиотека", "Темы библиотеки", "С чего начать", "О библиотеке", "Скачать материалы"),
+}
+FEATURED = ("start", "vergleich", "fragen")
+SUPPORT_NAV = ("wege", "faq", "glossar", "profil", "redaktion")
+REPOSITORY = "https://github.com/Mary4Beauty/open-beauty-knowledge"
+
 SEARCH = """
 for (const form of document.querySelectorAll('form[data-search]')) {
   const panel = form.closest('.library');
@@ -41,6 +50,7 @@ for (const form of document.querySelectorAll('form[data-search]')) {
   const cards = panel.querySelectorAll('[data-card]');
   const groups = panel.querySelectorAll('[data-category]');
   const empty = panel.querySelector('[data-empty]');
+  const browse = panel.querySelector('.discovery');
   const normalize = value => value.normalize('NFKD').toLowerCase().replace(/ё/g, 'е')
     .replace(/ß/g, 'ss').replace(/\\p{M}/gu, '');
   const filter = () => {
@@ -53,18 +63,27 @@ for (const form of document.querySelectorAll('form[data-search]')) {
     }
     for (const group of groups) group.hidden = !group.querySelector('[data-card]:not([hidden])');
     empty.hidden = matches > 0;
+    if (browse) browse.hidden = terms.some(Boolean);
   };
   form.addEventListener('submit', event => { event.preventDefault(); filter(); });
   form.addEventListener('reset', () => requestAnimationFrame(filter));
   input.addEventListener('input', filter);
+  const categoryLinks = panel.closest('.home-layout')?.querySelectorAll('.topic-rail a, .topic-menu a');
+  for (const anchor of categoryLinks ?? []) {
+    anchor.addEventListener('click', () => { input.value = ''; filter(); });
+  }
   form.hidden = false;
 }
 """
 
 LEGACY_REDIRECT = """
 const legacy = new Set(@legacy);
-const target = location.hash.slice(1);
-if (legacy.has(target)) location.replace('de/' + target + '/');
+const redirectLegacy = () => {
+  const target = location.hash.slice(1);
+  if (legacy.has(target)) location.replace('de/' + target + '/');
+};
+window.addEventListener('hashchange', redirectLegacy);
+redirectLegacy();
 """
 
 
@@ -118,7 +137,7 @@ def markdown_table(table):
                       row(["---"] * len(table["headers"])), *(row(cells) for cells in table["rows"])])
 
 
-def chapter(entry, entries, locale, version, offline=False):
+def chapter(entry, entries, locale, version, offline=False, category_name=None):
     data = entry["locales"][locale]
     labels = LABELS[locale]
     anchor = entry["id"] if offline and locale == "de" else (
@@ -126,20 +145,26 @@ def chapter(entry, entries, locale, version, offline=False):
     )
     title_tag = "h3" if offline else "h1"
     section_tag = "h4" if offline else "h2"
-    body = [
-        f'<article id="{anchor}" lang="{locale}">',
+    body = [f'<article id="{anchor}" lang="{locale}">']
+    if category_name:
+        library = link("../", SITE_NAV[locale][0])
+        category = link(f'../#topic-{entry["category"]}', category_name)
+        body.append(f'<div class="breadcrumb">{library}<span aria-hidden="true">›</span>{category}</div>')
+    body.extend([
         nav_links(locale, lambda lang: chapter_href(lang, entry["id"], True) if offline else f'../../{lang}/{entry["id"]}/'),
         f'<{title_tag}>{e(data["title"])}</{title_tag}>',
         f'<p class="lead">{e(data["summary"])}</p>',
         f'<p class="metadata">{e(labels["role"])} · {e(labels["review"])} '
         f'<time datetime="{entry["reviewed"]}">{entry["reviewed"]}</time> · {e(labels["edition"])} {e(version)}</p>',
-    ]
+    ])
     sections = data["sections"]
     section_anchor = lambda section_id: f"{anchor}-{section_id}" if offline else section_id
     body.extend([
-        f'<nav aria-label="{e(labels["section"])}"><ul>',
+        '<div class="article-layout">',
+        f'<nav class="chapter-toc" aria-label="{e(labels["section"])}">',
+        f'<strong>{e(labels["section"])}</strong><ul>',
         *(f'<li>{link("#" + section_anchor(s["id"]), s["heading"])}</li>' for s in sections),
-        "</ul></nav>",
+        '</ul></nav><div class="article-text">',
     ])
     for section in sections:
         sid = section_anchor(section["id"])
@@ -160,7 +185,7 @@ def chapter(entry, entries, locale, version, offline=False):
                    for target in entry["related"]),
                  "</ul></nav>"])
     body.append(link(f"#{locale}-contents" if offline else "../", "↑ " + labels["contents"]))
-    body.append("</article>")
+    body.append("</div></div></article>")
     return "\n".join(body)
 
 
@@ -174,7 +199,7 @@ def section_search_text(section):
             yield from row
 
 
-def landing(corpus, entries, locale, offline=False):
+def landing(corpus, entries, locale, offline=False, base="", discovery=""):
     labels = LABELS[locale]
     prefix = f"{locale}-" if offline else ""
     contents = f"{prefix}contents"
@@ -185,19 +210,20 @@ def landing(corpus, entries, locale, offline=False):
         f'<input id="{prefix}query" type="search" autocomplete="off">',
         f'<button type="reset">{e(labels["clear"])}</button></form>',
         f'<p role="status" data-empty hidden>{e(labels["empty"])}</p>',
+        discovery,
     ]
     for cid, names in corpus["categories"].items():
         group = [entry for entry in entries.values() if entry["category"] == cid]
         if not group:
             continue
-        library.append(f'<section data-category><h3>{e(names[locale])}</h3><div class="cards">')
+        library.append(f'<section data-category id="{prefix}topic-{e(cid)}"><h3>{e(names[locale])}</h3><div class="cards">')
         for entry in group:
             data = entry["locales"][locale]
             search = " ".join([
                 data["title"], data["summary"], *data["synonyms"],
                 *(text for section in data["sections"] for text in section_search_text(section)),
             ])
-            url = chapter_href(locale, entry["id"], True) if offline else f'{entry["id"]}/'
+            url = chapter_href(locale, entry["id"], True) if offline else f'{base}{entry["id"]}/'
             attrs = f' data-card data-search-text="{e(search)}"'
             library.append(link(url, data["title"], attrs))
         library.append("</div></section>")
@@ -205,7 +231,7 @@ def landing(corpus, entries, locale, offline=False):
     return "\n".join(library)
 
 
-def document(locale, title, description, body, styles, canonical=None, entry_id=None, script=""):
+def document(locale, title, description, body, styles, canonical=None, entry_id=None, script="", *, header="", footer="", kind=""):
     labels = LABELS[locale]
     seo = ""
     if canonical:
@@ -223,65 +249,136 @@ def document(locale, title, description, body, styles, canonical=None, entry_id=
 {seo}
 <style>{styles}</style>
 </head>
-<body>
+<body class="{e(kind)}">
 <a class="skip" href="#main">{e(labels["skip"])}</a>
+{header}
 <main id="main" tabindex="-1">
 {body}
 </main>
+{footer}
 {f'<script>{script}</script>' if script else ''}
 </body>
 </html>
 """
 
 
-def download_links(locale):
+def site_header(locale, home, library, languages=None, about_page=None):
     labels = LABELS[locale]
-    return '<nav class="downloads">' + " ".join([
-        link("../offline.html", labels["download"], " download"),
-        link("../skill.zip", labels["skill"], " download"),
-        link("../catalog.json", labels["catalog"], " download"),
-    ]) + "</nav>"
+    name, topics, _, about, _ = SITE_NAV[locale]
+    return (
+        '<header class="site-header">'
+        f'<div class="site-brand">{link(home, "Mary4Beauty")}'
+        '<span>Open Beauty Knowledge</span></div>'
+        f'<nav class="primary" aria-label="{e(name)}">'
+        f'{link(library + "#contents", topics)}'
+        f'{link(about_page or library + "redaktion/", about)}</nav>'
+        + (nav_links(locale, languages) if languages else "")
+        + '</header>'
+    )
 
 
-def html_files(corpus, entries, styles):
+def site_footer(locale, about, version):
+    labels = LABELS[locale]
+    return (
+        '<footer class="site-footer">'
+        f'<span>Mary4Beauty · Fellbach · {e(labels["edition"])} {e(version)}</span>'
+        f'{link(about, SITE_NAV[locale][3])}{link(REPOSITORY, "GitHub")}'
+        '</footer>'
+    )
+
+
+def home_content(corpus, entries, locale, art, chapter_base, downloads_base):
+    labels = LABELS[locale]
+    _, topics, start, about, downloads = SITE_NAV[locale]
+
+    def card(key):
+        chapter = entries[key]["locales"][locale]
+        return (
+            f'<li><h3>{link(chapter_base + key + "/", chapter["title"])}</h3>'
+            f'<p>{e(chapter["summary"])}</p></li>'
+        )
+
+    def nav_item(path, title):
+        return f'<li>{link(path, title)}</li>'
+
+    categories = "".join(
+        nav_item(f"#topic-{key}", texts[locale])
+        for key, texts in corpus["categories"].items()
+    )
+    support = "".join(
+        nav_item(chapter_base + key + "/", entries[key]["locales"][locale]["title"])
+        for key in SUPPORT_NAV
+    )
+    assets = "".join(
+        f'<li>{link(downloads_base + file, labels[key], " download")}</li>'
+        for file, key in [("offline.html", "download"), ("skill.zip", "skill"), ("catalog.json", "catalog")]
+    )
+    featured = "".join(card(key) for key in FEATURED if key in entries)
+    discovery = (
+        '<div class="discovery">'
+        f'<section class="featured"><h2>{e(start)}</h2><ul>{featured}</ul></section>'
+        '<div class="reference-shelves">'
+        f'<nav id="library-info" aria-label="{e(about)}"><h2>{e(about)}</h2><ul>{support}</ul></nav>'
+        f'<nav id="downloads" aria-label="{e(downloads)}"><h2>{e(downloads)}</h2><ul>{assets}</ul></nav>'
+        '</div></div>'
+    )
+    return (
+        '<div class="home-layout">'
+        f'<nav class="topic-rail" aria-label="{e(topics)}"><strong>{e(topics)}</strong>'
+        f'<ul>{categories}</ul></nav>'
+        '<div class="home-content">'
+        '<section class="hero">'
+        f'<div><h1>{e(labels["title"])}</h1><p>{e(labels["summary"])}</p></div>'
+        f'{art}</section>'
+        f'<details class="topic-menu"><summary>{e(topics)}</summary><ul>{categories}</ul></details>'
+        + landing(corpus, entries, locale, base=chapter_base, discovery=discovery)
+        + '</div></div>'
+    )
+
+
+
+def html_files(corpus, entries, styles, art):
     version = corpus["version"]
     files = {}
     offline = [nav_links("de", lambda lang: f"#{lang}-contents")]
     for locale, labels in LABELS.items():
-        heading = f'<header><strong>Mary4Beauty · Fellbach</strong>{nav_links(locale, lambda lang: f"../{lang}/")}</header>'
-        hero = f'<div class="hero"><h1>{e(labels["title"])}</h1><p>{e(labels["summary"])}</p></div>'
-        index = landing(corpus, entries, locale)
+        chapter_base = ""
         files[f"docs/{locale}/index.html"] = document(
             locale, labels["title"], labels["summary"],
-            heading + hero + download_links(locale) + index, styles, page_url(locale), script=SEARCH,
+            home_content(corpus, entries, locale, art, chapter_base, "../"), styles,
+            page_url(locale), script=SEARCH, kind="site home",
+            header=site_header(locale, "./", "./", lambda lang: f"../{lang}/"),
+            footer=site_footer(locale, "redaktion/", version),
         )
         offline.append(f'<div lang="{locale}"><h2>{e(labels["title"])}</h2><p>{e(labels["summary"])}</p></div>')
         offline.append(landing(corpus, entries, locale, True))
         for key, entry in entries.items():
-            body = chapter(entry, entries, locale, version)
+            category_name = corpus["categories"][entry["category"]][locale]
+            body = chapter(entry, entries, locale, version, category_name=category_name)
             data = entry["locales"][locale]
             files[f"docs/{locale}/{key}/index.html"] = document(
-                locale, data["title"], data["summary"], body, styles, page_url(locale, key), key,
+                locale, data["title"], data["summary"], body, styles, canonical=page_url(locale, key), entry_id=key,
+                header=site_header(locale, "../", "../"),
+                footer=site_footer(locale, "../redaktion/", version), kind="site article-page",
             )
             offline.append(chapter(entry, entries, locale, version, True))
 
     labels = LABELS["de"]
     offline.insert(0, f'<h1>Mary4Beauty · Open Beauty Knowledge</h1><p>{e(version)}</p>')
     files["docs/offline.html"] = document("de", labels["offline"], labels["summary"],
-                                           "\n".join(offline), styles, script=SEARCH)
-    legacy = ("[" + ",".join(f'"{key}"' for key in sorted(LEGACY_CHAPTERS)) + "]")
-    root = (
-        '<h1>Mary4Beauty · Open Beauty Knowledge</h1>' +
-        nav_links("de", lambda lang: f"{lang}/") +
-        '<ul>' +
-        "".join(f'<li id="{key}">{link("de/" + key + "/", entries[key]["locales"]["de"]["title"])}</li>'
-                for key in sorted(LEGACY_CHAPTERS)) +
-        '</ul>'
+                                           "\n".join(offline), styles, script=SEARCH, kind="offline")
+    legacy = "[" + ",".join(f'"{key}"' for key in sorted(LEGACY_CHAPTERS)) + "]"
+    legacy_links = "".join(
+        f'<li id="{key}">{link("de/" + key + "/", entries[key]["locales"]["de"]["title"])}</li>'
+        for key in sorted(LEGACY_CHAPTERS)
     )
+    root = home_content(corpus, entries, "de", art, "de/", "./")
+    root += f'<ul class="legacy">{legacy_links}</ul>'
     files["docs/index.html"] = document(
         "de", "Open Beauty Knowledge", "Offene Bibliothek zur kosmetischen Hautpflege auf Deutsch, Englisch und Russisch.",
-        root, styles, BASE,
-        script=LEGACY_REDIRECT.replace("@legacy", legacy),
+        root, styles, BASE, script=LEGACY_REDIRECT.replace("@legacy", legacy) + SEARCH,
+        header=site_header("de", "./", "./", lambda lang: f"{lang}/", "de/redaktion/"),
+        footer=site_footer("de", "de/redaktion/", version), kind="site home",
     )
     return files
 

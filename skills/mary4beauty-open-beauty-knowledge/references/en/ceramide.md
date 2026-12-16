@@ -2,7 +2,7 @@
 
 Ceramides are part of the lipid mixture in the stratum corneum. In a skincare product they are part of a formula. A barrier claim is easier to assess when you know which formula was tested and what changed.
 
-ceramide · en · 1.0.0
+ceramide · en · 1.0.1
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
