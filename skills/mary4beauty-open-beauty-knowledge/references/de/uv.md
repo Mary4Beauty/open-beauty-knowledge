@@ -2,7 +2,7 @@
 
 Der Lichtschutzfaktor beschreibt den unter Testbedingungen gemessenen Schutz vor sonnenbrandwirksamer UV-Strahlung. Lesen Sie zusätzlich die Angabe zum UVA-Schutz und berücksichtigen Sie, für welchen Markt die Packung beschriftet ist.
 
-uv · de · 1.0.2
+uv · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -14,7 +14,7 @@ Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
 Der Lichtschutzfaktor vergleicht im Test, welche UV-Dosis eine bestimmte Hautrötung mit und ohne Produkt auslöst. UVB trägt zu dieser Rötung besonders stark bei. UVA wird mit anderen Messgrößen beurteilt. Beide Strahlungsbereiche spielen bei UV-bedingten Hautschäden eine Rolle. Eine LSF-Zahl lässt sich weder in persönliche Sonnenminuten umrechnen noch als vollständige Aussage zum UVA-Schutz lesen.
 
-[European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
+[EU-Kommission · Empfehlung zum Schutz durch Sonnenschutzmittel](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32006H0647) (Quellsprache de)
 
 [Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten](https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Quellsprache de)
 
@@ -24,7 +24,7 @@ Der Lichtschutzfaktor vergleicht im Test, welche UV-Dosis eine bestimmte Hautrö
 
 Die Europäische Kommission empfiehlt einen UVA-Schutzfaktor von mindestens einem Drittel des auf der Packung angegebenen LSF und eine kritische Wellenlänge von mindestens 370 nm. Das Drittel beschreibt das Verhältnis zweier Schutzfaktoren. Die kritische Wellenlänge gibt Auskunft darüber, wie weit das gemessene Absorptionsspektrum in den UVA-Bereich reicht. Die beiden Werte beantworten verschiedene Fragen.
 
-[European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
+[EU-Kommission · Empfehlung zum Schutz durch Sonnenschutzmittel](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32006H0647) (Quellsprache de)
 
 <a id="packages"></a>
 
@@ -34,7 +34,7 @@ Bei einem europäischen Produkt können Sie nach einer ausdrücklichen UVA-Angab
 
 [FDA · OTC sunscreen labelling questions and answers](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Quellsprache en)
 
-[European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Quellsprache en)
+[EU-Kommission · Empfehlung zum Schutz durch Sonnenschutzmittel](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32006H0647) (Quellsprache de)
 
 <a id="context"></a>
 
@@ -42,9 +42,15 @@ Bei einem europäischen Produkt können Sie nach einer ausdrücklichen UVA-Angab
 
 Die im Test aufgetragene Schicht, die Menge im Alltag und die Verteilung sind drei Punkte, die beim Vergleich leicht durcheinandergeraten. Stellen Sie sich eine Mittagspause im Freien vor. Eine Formel, die sich gleichmäßig auf die freien Stellen verteilen lässt, ist praktisch, wenn Sie zusätzlich Schatten und Kleidung nutzen. Für eine lange Aktivität am Wasser kommt die Frage hinzu, wann Sie die Schicht erneuern können. Der LSF ist eines dieser Auswahlmerkmale.
 
-[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
+[WHO · Schutz vor UV-Strahlung](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
 [Hautwissen · Sonnenschutz-Etikett: Was LSF, UVA und wasserfest bedeuten](https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Quellsprache de)
+
+LSF und UVA-Schutz beantworten verschiedene Fragen. Lesen Sie beide Angaben auf der Packung. Schatten, bedeckende Kleidung und Hut ergänzen Sonnenschutzmittel. Die Strahlen in der Mitte sind Symbole. KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung.
+
+[EU-Kommission · Empfehlung zum Schutz durch Sonnenschutzmittel](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32006H0647) (Quellsprache de)
+
+[WHO · Schutz vor UV-Strahlung](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Quellsprache en)
 
 ## Weiterlesen
 

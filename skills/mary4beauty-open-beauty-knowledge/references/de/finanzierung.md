@@ -2,7 +2,7 @@
 
 Finanzierung, Sachleistungen und Verbindungen der Forschenden sind verschiedene Angaben. Lesen Sie, wer was beigetragen hat und welche Entscheidungen der Geld- oder Sachgeber beeinflussen konnte.
 
-finanzierung · de · 1.0.2
+finanzierung · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

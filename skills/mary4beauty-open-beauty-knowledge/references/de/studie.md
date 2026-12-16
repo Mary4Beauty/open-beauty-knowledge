@@ -2,7 +2,7 @@
 
 Lesen Sie zuerst, wer teilgenommen hat, welches Verfahren geprüft wurde, womit es verglichen wurde und wann die Forschenden das Ergebnis gemessen haben. Erst danach lässt sich die Schlussfolgerung einordnen.
 
-studie · de · 1.0.2
+studie · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 SPF описывает измеренную в тесте защиту от ультрафиолета, вызывающего солнечный ожог. Проверьте также указание на защиту от UVA и учтите, для какого рынка выпущена упаковка.
 
-uv · ru · 1.0.2
+uv · ru · 1.0.3
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -14,7 +14,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 В тесте сравнивают дозы ультрафиолета, необходимые для заданного покраснения кожи со средством и без него. В это покраснение особенно большой вклад вносит UVB. Для оценки UVA используют другие показатели. Оба диапазона участвуют в повреждении кожи ультрафиолетом. По числу SPF нельзя рассчитать, сколько минут вам можно провести на солнце, или исчерпывающе судить о защите от UVA.
 
-[European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
+[Еврокомиссия · Рекомендация об эффективности солнцезащитных средств](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 [Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость](https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Язык источника ru)
 
@@ -24,7 +24,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Еврокомиссия рекомендует фактор защиты от UVA не ниже одной трети указанного на упаковке SPF и критическую длину волны не меньше 370 нм. Первый показатель описывает соотношение двух факторов защиты. Критическая длина волны показывает, насколько далеко измеренный спектр поглощения простирается в область UVA. Это ответы на разные вопросы.
 
-[European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
+[Еврокомиссия · Рекомендация об эффективности солнцезащитных средств](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 <a id="packages"></a>
 
@@ -34,7 +34,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [FDA · OTC sunscreen labelling questions and answers](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us) (Язык источника en)
 
-[European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
+[Еврокомиссия · Рекомендация об эффективности солнцезащитных средств](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
 
 <a id="context"></a>
 
@@ -42,9 +42,15 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Слой, который наносят в испытании, количество средства в обычной жизни и равномерность распределения — три отдельных вопроса. Представьте обеденный перерыв на улице. Формулу, которую удобно распределить по открытой коже, проще использовать вместе с тенью и одеждой. Если предстоит долгое занятие на воде, важно ещё понимать, когда получится обновить слой. SPF остаётся одним из нескольких критериев выбора.
 
-[World Health Organization · Protecting against skin cancer](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+[ВОЗ · Защита от ультрафиолета](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
 [Hautwissen · Солнцезащита: что означают SPF, UVA и водостойкость](https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032) (Язык источника ru)
+
+SPF и защита от UVA отвечают на разные вопросы. Проверьте оба обозначения на упаковке. Тень, закрывающая кожу одежда и шляпа дополняют солнцезащитное средство. Лучи в центре показаны условно. Иллюстрация Mary4Beauty с помощью ИИ. Источники к иллюстрации.
+
+[Еврокомиссия · Рекомендация об эффективности солнцезащитных средств](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647) (Язык источника en)
+
+[ВОЗ · Защита от ультрафиолета](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
 ## Читайте также
 

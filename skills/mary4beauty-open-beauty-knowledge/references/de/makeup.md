@@ -2,7 +2,7 @@
 
 Das hängt vom Eingriff und der Haut ab. Fragen Sie nach der Regel für die behandelte Stelle und dem Vorgehen, wenn Rötung, Schälen oder offene Haut zur geplanten Zeit noch bestehen.
 
-makeup · de · 1.0.2
+makeup · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

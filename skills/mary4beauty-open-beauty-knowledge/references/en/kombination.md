@@ -2,7 +2,7 @@
 
 Two steps can change the risk and aftercare. Ask whether both address your goal, when each is planned and which research matches the procedure being offered.
 
-kombination · en · 1.0.2
+kombination · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

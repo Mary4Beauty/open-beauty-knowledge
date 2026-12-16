@@ -2,7 +2,7 @@
 
 Compare services that serve the same goal. Write down what is included, which extras may cost more and the total price for the option you choose.
 
-kosten · en · 1.0.2
+kosten · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

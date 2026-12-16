@@ -2,7 +2,7 @@
 
 The published Mary4Beauty Premium description adds an enzyme peel, further skincare products, cooling and massage. Choose based on which step serves your goal and how your skin tolerates it.
 
-varianten · en · 1.0.2
+varianten · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

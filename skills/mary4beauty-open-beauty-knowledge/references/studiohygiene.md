@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [Hygiene im Kosmetikstudio: Fragen zu Arbeitsplatz und Verbrauchsmaterial](de/studiohygiene.md)
 - [Studio hygiene: questions about the workspace and consumables](en/studiohygiene.md)

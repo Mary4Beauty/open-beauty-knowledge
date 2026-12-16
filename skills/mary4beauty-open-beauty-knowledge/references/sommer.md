@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [Kosmetiktermin vor dem Sonnenurlaub: von der Reise rückwärts planen](de/sommer.md)
 - [Professional skincare before a sunny holiday: plan backwards from the trip](en/sommer.md)

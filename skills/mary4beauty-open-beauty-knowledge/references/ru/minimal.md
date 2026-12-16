@@ -2,7 +2,7 @@
 
 Планируйте уход по задачам: мягко удалить остатки средств, при необходимости ухаживать за сухими зонами и защищать кожу от солнца. Если имеющееся средство хорошо выполняет задачу, не включайте его замену в список покупок.
 
-minimal · ru · 1.0.2
+minimal · ru · 1.0.3
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -16,7 +16,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Начните с задачи, которую пока нечем решить. У человека, которому подходит крем, но приходится часто работать на улице, будет другой приоритет, чем у того, кого после умывания беспокоит стянутость.
 
-[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
+[Американская академия дерматологии · Базовый уход при ограниченном бюджете](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
 
 <a id="roles"></a>
 
@@ -26,9 +26,15 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 При сокращении расходов на косметику сохраняйте назначенное лечение. Если стоимость мешает применять его по назначению, обсудите возможные альтернативы со специалистом, который его назначил.
 
-[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
+[Американская академия дерматологии · Базовый уход при ограниченном бюджете](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
 
-[WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+[ВОЗ · Защита от ультрафиолета](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
+
+У базового ухода три задачи: мягкое очищение, увлажнение сухих участков и защита от солнца. Проверьте, какие задачи уже решены и чего действительно не хватает в вашем уходе. Иллюстрация Mary4Beauty с помощью ИИ. Источники к иллюстрации.
+
+[Американская академия дерматологии · Базовый уход при ограниченном бюджете](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
+
+[ВОЗ · Защита от ультрафиолета](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Язык источника en)
 
 <a id="buying"></a>
 
@@ -38,7 +44,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 Отложите покупки, которые повторяют уже закрытую задачу. После обычной недели проверьте, получается ли удалять остатки средств, ухаживать за сухими зонами и защищаться от солнца. Если остаётся пробел, сформулируйте его перед покупкой.
 
-[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
+[Американская академия дерматологии · Базовый уход при ограниченном бюджете](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Язык источника en)
 
 ## Читайте также
 

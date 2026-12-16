@@ -2,7 +2,7 @@
 
 Fragen Sie, welche Säureformulierung für welchen Zweck vorgesehen ist, wie Ihre Eignung beurteilt wird und welche Nachpflege Sie erhalten. Die Begriffe AHA und BHA allein bestimmen weder die Wirkungstiefe noch Ihre individuelle Reaktion.
 
-aha · de · 1.0.2
+aha · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

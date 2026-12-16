@@ -2,7 +2,7 @@
 
 Im veröffentlichten Premium-Ablauf von Mary4Beauty kommen Enzympeeling, weitere Wirkstoffpflege, Kühlung und Massage hinzu. Entscheidend für die Wahl ist, welchen Schritt Sie für Ihr Anliegen brauchen und wie Sie ihn vertragen.
 
-varianten · de · 1.0.2
+varianten · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

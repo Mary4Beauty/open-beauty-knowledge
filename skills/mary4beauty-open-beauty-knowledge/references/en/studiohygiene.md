@@ -2,7 +2,7 @@
 
 Ask what will touch your skin, which items are new for your appointment and how reusable parts are processed. Procedures that breach the skin carry specific hygiene requirements.
 
-studiohygiene · en · 1.0.2
+studiohygiene · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Before you leave, establish who handles routine questions, which channel to use and when symptoms should be assessed medically.
 
-kontakt · en · 1.0.2
+kontakt · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

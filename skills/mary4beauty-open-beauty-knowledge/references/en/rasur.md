@@ -2,7 +2,7 @@
 
 Tell the studio when and where you last shaved and whether the area stings, has a cut or shows bumps. Ask how the planned treatment step would affect that particular area.
 
-rasur · en · 1.0.2
+rasur · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

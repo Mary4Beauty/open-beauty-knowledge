@@ -2,7 +2,7 @@
 
 „Trocken“ kann Schuppung, Rauheit oder Spannungsgefühl beschreiben. „Feuchtigkeitsarm“ lenkt den Blick auf Wasser. Die Begriffe geben noch keine Diagnose oder eindeutige Ursache vor. Entscheidend für die nächste Pflegefrage sind Ort, Dauer und Begleitsymptome.
 
-feuchte · de · 1.0.2
+feuchte · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

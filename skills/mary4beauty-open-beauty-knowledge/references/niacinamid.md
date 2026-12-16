@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [Niacinamid: Was Prozentzahl und Verträglichkeit tatsächlich sagen](de/niacinamid.md)
 - [Niacinamide: what the concentration and tolerance can tell you](en/niacinamid.md)

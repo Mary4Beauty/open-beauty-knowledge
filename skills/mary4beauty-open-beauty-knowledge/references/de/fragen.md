@@ -2,7 +2,7 @@
 
 Drucken Sie das Blatt und schreiben Sie Ihr Ziel, die geplanten Schritte und die vereinbarte Entscheidung auf. Behalten Sie persönliche Angaben bei sich oder nutzen Sie einen vertraulichen Weg zur Fachperson.
 
-fragen · de · 1.0.2
+fragen · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

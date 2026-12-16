@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [Hautpflege im Winter: was sich bei Frost und Heizungsluft lohnt](de/winter.md)
 - [Winter skincare: what to review in freezing weather and heated rooms](en/winter.md)

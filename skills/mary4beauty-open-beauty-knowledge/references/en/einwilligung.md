@@ -2,7 +2,7 @@
 
 Clarify the procedure, risks, alternatives and aftercare before it starts. Discuss any proposed change. Agree on a way to ask for a pause during treatment.
 
-einwilligung · en · 1.0.2
+einwilligung · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

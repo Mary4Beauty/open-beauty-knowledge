@@ -2,7 +2,7 @@
 
 „Ultraschall“ kann für Bildgebung, eine untersuchte Unterstützung des Stofftransports oder eine gezielte Energieabgabe stehen. Fragen Sie nach Zweck, Gerät und der konkret untersuchten Wirkung.
 
-ultraschall · de · 1.0.2
+ultraschall · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

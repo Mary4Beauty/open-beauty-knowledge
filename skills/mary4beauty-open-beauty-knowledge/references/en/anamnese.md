@@ -2,7 +2,7 @@
 
 Use public messages for general appointment questions. Discuss symptoms, medications, intolerances and identifiable photos through an agreed confidential channel.
 
-anamnese · en · 1.0.2
+anamnese · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

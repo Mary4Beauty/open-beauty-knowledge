@@ -2,7 +2,7 @@
 
 “Nano” in a service name tells you little about how the tip contacts the skin. Ask about the tip, intended effect and product used.
 
-nano · en · 1.0.2
+nano · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

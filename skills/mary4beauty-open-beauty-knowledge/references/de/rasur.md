@@ -2,7 +2,7 @@
 
 Beschreiben Sie, wann und wo Sie sich zuletzt rasiert haben und ob die Haut dort brennt, verletzt ist oder Knötchen zeigt. Klären Sie den betreffenden Behandlungsschritt mit dem Studio.
 
-rasur · de · 1.0.2
+rasur · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

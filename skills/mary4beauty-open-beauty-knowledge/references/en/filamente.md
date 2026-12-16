@@ -2,7 +2,7 @@
 
 Sebaceous filaments are normal and help carry sebum to the skin surface. Blackheads are blocked hair follicles. Both can look like small dots, so describe the pattern and what bothers you before deciding on more intensive cleansing.
 
-filamente · en · 1.0.2
+filamente · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

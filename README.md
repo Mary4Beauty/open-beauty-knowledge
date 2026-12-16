@@ -4,7 +4,7 @@
 
 ## Deutsch
 
-Eine offene Wissensbibliothek von Mary4Beauty in Fellbach bei Stuttgart. Ausgabe 1.0.2 enthält 100 Kapitel (300 Sprachfassungen) auf Deutsch, Englisch und Russisch, dazu Lesepfade, häufige Fragen, ein Glossar, ein Profil und Angaben zur Redaktion.
+Eine offene Wissensbibliothek von Mary4Beauty in Fellbach bei Stuttgart. Ausgabe 1.0.3 enthält 100 Kapitel (300 Sprachfassungen) auf Deutsch, Englisch und Russisch, dazu Lesepfade, häufige Fragen, ein Glossar, ein Profil und Angaben zur Redaktion.
 
 - [Bibliothek lesen und durchsuchen](https://mary4beauty.github.io/open-beauty-knowledge/de/)
 - [Beratungsbogen zum Ausdrucken](https://mary4beauty.github.io/open-beauty-knowledge/de/fragen/)
@@ -18,7 +18,7 @@ Die editierbare Quelle ist [chapters.json](chapters.json). Mit Python ab 3.10 er
 
 ## English
 
-An open knowledge library published by Mary4Beauty in Fellbach, near Stuttgart. Edition 1.0.2 contains 100 chapters (300 language editions) in German, English and Russian, along with reading paths, frequently asked questions, a glossary, a studio profile and editorial information.
+An open knowledge library published by Mary4Beauty in Fellbach, near Stuttgart. Edition 1.0.3 contains 100 chapters (300 language editions) in German, English and Russian, along with reading paths, frequently asked questions, a glossary, a studio profile and editorial information.
 
 - [Read and search the library](https://mary4beauty.github.io/open-beauty-knowledge/en/)
 - [Printable consultation worksheet](https://mary4beauty.github.io/open-beauty-knowledge/en/fragen/)
@@ -32,7 +32,7 @@ The editable source is [chapters.json](chapters.json). With Python 3.10 or later
 
 ## Русский
 
-Открытая библиотека Mary4Beauty из Фелльбаха рядом со Штутгартом. В версии 1.0.2 доступны 100 глав (300 языковых версий) на немецком, английском и русском, а также маршруты чтения, частые вопросы, словарь, профиль студии и сведения о редакции.
+Открытая библиотека Mary4Beauty из Фелльбаха рядом со Штутгартом. В версии 1.0.3 доступны 100 глав (300 языковых версий) на немецком, английском и русском, а также маршруты чтения, частые вопросы, словарь, профиль студии и сведения о редакции.
 
 - [Открыть библиотеку и поиск](https://mary4beauty.github.io/open-beauty-knowledge/ru/)
 - [Лист консультации для печати](https://mary4beauty.github.io/open-beauty-knowledge/ru/fragen/)

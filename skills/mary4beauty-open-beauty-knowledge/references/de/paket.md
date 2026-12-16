@@ -2,7 +2,7 @@
 
 Ein einzelner Termin kann helfen, Verträglichkeit und Zusammenarbeit einzuschätzen. Für ein Paket brauchen Sie ein begründetes Ziel, überprüfbare Zwischenziele und verständliche Bedingungen für Änderungen.
 
-paket · de · 1.0.2
+paket · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Wählen Sie ein Ziel, das sich einer bestimmten Stelle und einer beobachtbaren Veränderung zuordnen lässt. Weniger Spannungsgefühl, geringerer Farbkontrast und eine andere Sichtbarkeit feiner Linien sind drei verschiedene Ziele. Sie erfordern unterschiedliche Beobachtungen.
 
-hautalter · de · 1.0.2
+hautalter · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

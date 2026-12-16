@@ -2,7 +2,7 @@
 
 A small group with no observed side effects cannot establish that an event never occurs. The number of people observed, length of follow-up and method for collecting that event all matter.
 
-stichprobe · en · 1.0.2
+stichprobe · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

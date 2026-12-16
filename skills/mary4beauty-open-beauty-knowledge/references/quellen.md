@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [Eine Quelle prüfen: Passt der Link wirklich zur Behauptung?](de/quellen.md)
 - [Checking a source: does the link actually support the claim?](en/quellen.md)

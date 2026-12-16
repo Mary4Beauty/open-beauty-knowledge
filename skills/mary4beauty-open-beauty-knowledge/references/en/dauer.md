@@ -2,7 +2,7 @@
 
 Distinguish between the treatment period, the time of measurement and how long a result was observed after treatment ended. “After six months” can mean different things in different studies.
 
-dauer · en · 1.0.2
+dauer · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

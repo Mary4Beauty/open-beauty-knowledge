@@ -2,7 +2,7 @@
 
 Aquafacial is offered for surface cleansing and skincare. Mechanical microneedling makes tiny punctures and has been studied for concerns including depressed acne scars. Start with your goal and consider whether a procedure makes sense at all.
 
-vergleich · en · 1.0.2
+vergleich · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -20,6 +20,14 @@ Depressed acne scars raise a different question. Alam and colleagues evaluated t
 
 [Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
 
+On the left, Aquafacial vacuum cleansing is one step in surface care. On the right, mechanical microneedling makes small punctures. One trial studied the method for depressed acne scars. The drawing compares how the methods work without showing outcomes. AI-assisted illustration by Mary4Beauty. Sources for the illustration.
+
+[Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
+
+[FDA · How microneedling devices work and their risks](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+
+[Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Source language en)
+
 <a id="recovery"></a>
 
 ## Ask both providers the same recovery questions
@@ -30,7 +38,7 @@ A studio's service page helps identify the option. It cannot give you a personal
 
 [Aquafacial Fellbach – Deep Cleansing & a Fresh Glow](https://mary4.beauty/en/apparative-kosmetologie-aquafacial) (Source language en)
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
+[FDA · How microneedling devices work and their risks](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Source language en)
 
 <a id="decision"></a>
 

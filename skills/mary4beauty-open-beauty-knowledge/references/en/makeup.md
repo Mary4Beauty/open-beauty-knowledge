@@ -2,7 +2,7 @@
 
 It depends on the procedure and the skin. Ask about the treated area and what to do if redness, peeling or broken skin remains when you planned to wear make-up.
 
-makeup · en · 1.0.2
+makeup · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

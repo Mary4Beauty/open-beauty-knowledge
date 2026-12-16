@@ -2,7 +2,7 @@
 
 Aquafacial предлагают для поверхностного очищения и ухода. При механическом микронидлинге делают мелкие проколы. Метод изучали, в частности, при впалых рубцах постакне. Начните со своей цели и выясните, нужна ли для неё процедура.
 
-vergleich · ru · 1.0.2
+vergleich · ru · 1.0.3
 
 Mary4Beauty · редакция с помощью ИИ · Источники проверены 2026-12-15
 
@@ -18,7 +18,15 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Mary4Beauty · Microneedling](https://mary4.beauty/apparative-kosmetologie-microneedling) (Язык источника de)
 
-[Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Язык источника en)
+[Алам и соавторы · Исследование рубцов постакне](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Язык источника en)
+
+Слева вакуумное очищение как этап поверхностного ухода Aquafacial. Справа мелкие проколы при механическом микронидлинге. В одном исследовании метод применяли при впалых рубцах постакне. На рисунке показаны принципы процедур, без сравнения результатов. Иллюстрация Mary4Beauty с помощью ИИ. Источники к иллюстрации.
+
+[Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
+
+[FDA · Как работают устройства для микронидлинга и каковы риски](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+
+[Алам и соавторы · Исследование рубцов постакне](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Язык источника en)
 
 <a id="recovery"></a>
 
@@ -30,7 +38,7 @@ Mary4Beauty · редакция с помощью ИИ · Источники п�
 
 [Аквафейшл в Фелльбахе — глубокое очищение и свежее сияние](https://mary4.beauty/ru/apparative-kosmetologie-aquafacial) (Язык источника ru)
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
+[FDA · Как работают устройства для микронидлинга и каковы риски](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Язык источника en)
 
 <a id="decision"></a>
 

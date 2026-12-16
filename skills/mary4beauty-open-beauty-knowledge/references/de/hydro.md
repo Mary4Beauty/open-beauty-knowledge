@@ -2,7 +2,7 @@
 
 Hydradermabrasion beschreibt eine Verfahrensfamilie. Aquafacial kann ein konkretes Pflegeangebot bezeichnen. Hinter HydraFacial steht ein benanntes Herstellersystem. Für den Vergleich brauchen Sie den tatsächlichen Ablauf.
 
-hydro · de · 1.0.2
+hydro · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

@@ -2,7 +2,7 @@
 
 Packen Sie nach den Bedingungen vor Ort und nach den Aufgaben Ihrer gewohnten Pflege. Nehmen Sie gut verträgliche Reinigung, bei Bedarf Feuchtigkeitspflege und geeigneten Sonnenschutz mit. Überlegen Sie, was Hitze, trockene Luft oder Schwimmen am tatsächlichen Ablauf ändern.
 
-reise · de · 1.0.2
+reise · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

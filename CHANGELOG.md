@@ -4,6 +4,10 @@
 
 ## Deutsch
 
+**1.0.3 · 16.12.2026**
+
+- Neue Illustrationen erklären Sonnenschutz und LSF, die drei Aufgaben der täglichen Basispflege und den Unterschied zwischen Aquafacial und mechanischem Microneedling. Die Bildtexte stehen in allen drei Sprachen bereit. Sechs Kapitel sind jetzt illustriert.
+
 **1.0.2 · 2026-12-16**
 
 - Drei Kapitel enthalten neue Originalillustrationen mit Bildunterschriften, Alternativtexten und Quellen auf Deutsch, Englisch und Russisch: Hautbarriere, Aquafacial und mechanisches Microneedling. Die Bilder sind in die Offline-HTML eingebettet.
@@ -59,6 +63,10 @@
 
 ## English
 
+**1.0.3 · 16.12.2026**
+
+- New illustrations explain sun protection and SPF, the three needs addressed by a basic skincare routine, and the difference between Aquafacial and mechanical microneedling. Captions and sources are available in all three languages. Six chapters now have illustrations.
+
 **1.0.2 · 2026-12-16**
 
 - Three chapters now include original illustrations with captions, alternative text and sources in German, English and Russian: the skin barrier, Aquafacial and mechanical microneedling. The images are embedded in the offline HTML.
@@ -113,6 +121,10 @@
 - First published edition with six German chapters and a portable Skill.
 
 ## Русский
+
+**1.0.3 · 16.12.2026**
+
+- Новые схемы объясняют солнцезащиту и SPF, три задачи базового ухода и разницу между Aquafacial и механическим микронидлингом. Подписи и источники доступны на всех трёх языках. Всего проиллюстрировано шесть глав.
 
 **1.0.2 · 2026-12-16**
 

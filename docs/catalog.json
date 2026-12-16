@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "date": "2026-12-16",
   "categories": {
     "consultation": {
@@ -1150,7 +1150,19 @@
               "citations": [
                 "studio",
                 "study"
-              ]
+              ],
+              "figure": {
+                "asset": "aquafacial-microneedling-comparison.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Links ein stumpfer Vakuumaufsatz an der Hautoberfläche, rechts ein Nadelaufsatz über symbolischen Einstichen.",
+                "caption": "Links steht die Vakuumreinigung bei Aquafacial für einen Schritt der oberflächlichen Pflege. Rechts steht mechanisches Microneedling für feine Einstiche. Eine Studie untersuchte damit eingesunkene Aknenarben. Die Zeichnung vergleicht Anwendungsprinzipien, keine Ergebnisse.",
+                "citations": [
+                  "aqua",
+                  "fda",
+                  "study"
+                ]
+              }
             },
             {
               "id": "recovery",
@@ -1185,7 +1197,7 @@
             "study": {
               "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
               "language": "en",
-              "label": "Alam et al. · Trial on acne scars"
+              "label": "Alam et al. · Klinische Studie zu Aknenarben"
             },
             "aqua": {
               "url": "https://mary4.beauty/apparative-kosmetologie-aquafacial",
@@ -1195,7 +1207,7 @@
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
               "language": "en",
-              "label": "FDA · Microneedling devices"
+              "label": "FDA · Wirkweise und Risiken von Microneedling-Geräten"
             },
             "aad": {
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
@@ -1223,7 +1235,19 @@
               "citations": [
                 "studio",
                 "study"
-              ]
+              ],
+              "figure": {
+                "asset": "aquafacial-microneedling-comparison.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Left, a blunt vacuum tip at the skin surface. Right, a needle cartridge above marks representing punctures.",
+                "caption": "On the left, Aquafacial vacuum cleansing is one step in surface care. On the right, mechanical microneedling makes small punctures. One trial studied the method for depressed acne scars. The drawing compares how the methods work without showing outcomes.",
+                "citations": [
+                  "aqua",
+                  "fda",
+                  "study"
+                ]
+              }
             },
             {
               "id": "recovery",
@@ -1268,7 +1292,7 @@
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
               "language": "en",
-              "label": "FDA · Microneedling devices"
+              "label": "FDA · How microneedling devices work and their risks"
             },
             "aad": {
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
@@ -1296,7 +1320,19 @@
               "citations": [
                 "studio",
                 "study"
-              ]
+              ],
+              "figure": {
+                "asset": "aquafacial-microneedling-comparison.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Слева тупая вакуумная насадка у поверхности кожи. Справа картридж с иглами над условными отметками проколов.",
+                "caption": "Слева вакуумное очищение как этап поверхностного ухода Aquafacial. Справа мелкие проколы при механическом микронидлинге. В одном исследовании метод применяли при впалых рубцах постакне. На рисунке показаны принципы процедур, без сравнения результатов.",
+                "citations": [
+                  "aqua",
+                  "fda",
+                  "study"
+                ]
+              }
             },
             {
               "id": "recovery",
@@ -1331,7 +1367,7 @@
             "study": {
               "url": "https://pubmed.ncbi.nlm.nih.gov/24919799/",
               "language": "en",
-              "label": "Alam et al. · Trial on acne scars"
+              "label": "Алам и соавторы · Исследование рубцов постакне"
             },
             "aqua": {
               "url": "https://mary4.beauty/ru/apparative-kosmetologie-aquafacial",
@@ -1341,7 +1377,7 @@
             "fda": {
               "url": "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety",
               "language": "en",
-              "label": "FDA · Microneedling devices"
+              "label": "FDA · Как работают устройства для микронидлинга и каковы риски"
             },
             "aad": {
               "url": "https://www.aad.org/public/cosmetic/safety/ask-questions",
@@ -5754,7 +5790,18 @@
               "citations": [
                 "aad",
                 "who"
-              ]
+              ],
+              "figure": {
+                "asset": "basic-daily-skincare.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Ein Gesicht wird gewaschen. Daneben stehen ein Cremetiegel, ein Hut und eine Sonnenschutz-Tube.",
+                "caption": "Eine einfache Routine kann drei Aufgaben abdecken: sanft reinigen, trockene Hautstellen pflegen und vor Sonne schützen. Entscheidend ist, welche Aufgabe schon erfüllt ist und welche im Alltag noch fehlt.",
+                "citations": [
+                  "aad",
+                  "who"
+                ]
+              }
             },
             {
               "id": "buying",
@@ -5772,12 +5819,12 @@
             "aad": {
               "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
               "language": "en",
-              "label": "American Academy of Dermatology · Skin care on a budget"
+              "label": "AAD · Günstige Basispflege"
             },
             "who": {
               "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
               "language": "en",
-              "label": "WHO · Sun protection"
+              "label": "WHO · Schutz vor UV-Strahlung"
             }
           }
         },
@@ -5812,7 +5859,18 @@
               "citations": [
                 "aad",
                 "who"
-              ]
+              ],
+              "figure": {
+                "asset": "basic-daily-skincare.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Face washing, a jar of moisturizer, and a sun hat beside a sunscreen tube.",
+                "caption": "A basic routine can cover gentle cleansing, moisturizing dry areas and sun protection. Check which of these needs your current routine already meets and which one is missing.",
+                "citations": [
+                  "aad",
+                  "who"
+                ]
+              }
             },
             {
               "id": "buying",
@@ -5830,7 +5888,7 @@
             "aad": {
               "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
               "language": "en",
-              "label": "American Academy of Dermatology · Skin care on a budget"
+              "label": "AAD · Skin care on a budget"
             },
             "who": {
               "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
@@ -5870,7 +5928,18 @@
               "citations": [
                 "aad",
                 "who"
-              ]
+              ],
+              "figure": {
+                "asset": "basic-daily-skincare.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Умывание лица, банка увлажняющего крема, шляпа и тюбик солнцезащитного средства.",
+                "caption": "У базового ухода три задачи: мягкое очищение, увлажнение сухих участков и защита от солнца. Проверьте, какие задачи уже решены и чего действительно не хватает в вашем уходе.",
+                "citations": [
+                  "aad",
+                  "who"
+                ]
+              }
             },
             {
               "id": "buying",
@@ -5888,12 +5957,12 @@
             "aad": {
               "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
               "language": "en",
-              "label": "American Academy of Dermatology · Skin care on a budget"
+              "label": "Американская академия дерматологии · Базовый уход при ограниченном бюджете"
             },
             "who": {
               "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
               "language": "en",
-              "label": "WHO · Sun protection"
+              "label": "ВОЗ · Защита от ультрафиолета"
             }
           }
         }
@@ -9425,14 +9494,25 @@
               "citations": [
                 "who",
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "sun-protection-spf.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Sonnenschutz-Tube, zwei Symbolgruppen für UV-Strahlung und Kleidung mit Hut im Schatten.",
+                "caption": "LSF und UVA-Schutz beantworten verschiedene Fragen. Lesen Sie beide Angaben auf der Packung. Schatten, bedeckende Kleidung und Hut ergänzen Sonnenschutzmittel. Die Strahlen in der Mitte sind Symbole.",
+                "citations": [
+                  "eu",
+                  "who"
+                ]
+              }
             }
           ],
           "sources": {
             "eu": {
-              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
-              "language": "en",
-              "label": "European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims"
+              "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32006H0647",
+              "language": "de",
+              "label": "EU-Kommission · Empfehlung zum Schutz durch Sonnenschutzmittel"
             },
             "fda": {
               "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
@@ -9442,7 +9522,7 @@
             "who": {
               "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
               "language": "en",
-              "label": "World Health Organization · Protecting against skin cancer"
+              "label": "WHO · Schutz vor UV-Strahlung"
             },
             "studio": {
               "url": "https://mary4.beauty/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
@@ -9505,14 +9585,25 @@
               "citations": [
                 "who",
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "sun-protection-spf.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "A sunscreen tube, two groups of symbols for UV radiation, and a hat and clothing in the shade.",
+                "caption": "SPF and UVA protection answer different questions. Check both on the label. Shade, covering clothing and a hat complement sunscreen. The rays in the centre are symbolic.",
+                "citations": [
+                  "eu",
+                  "who"
+                ]
+              }
             }
           ],
           "sources": {
             "eu": {
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
               "language": "en",
-              "label": "European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims"
+              "label": "European Commission · Recommendation on sunscreen efficacy"
             },
             "fda": {
               "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
@@ -9522,7 +9613,7 @@
             "who": {
               "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
               "language": "en",
-              "label": "World Health Organization · Protecting against skin cancer"
+              "label": "WHO · Sun protection"
             },
             "studio": {
               "url": "https://mary4.beauty/en/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",
@@ -9585,14 +9676,25 @@
               "citations": [
                 "who",
                 "studio"
-              ]
+              ],
+              "figure": {
+                "asset": "sun-protection-spf.webp",
+                "width": 960,
+                "height": 640,
+                "alt": "Тюбик солнцезащитного средства, два условных обозначения УФ-лучей, одежда и шляпа в тени.",
+                "caption": "SPF и защита от UVA отвечают на разные вопросы. Проверьте оба обозначения на упаковке. Тень, закрывающая кожу одежда и шляпа дополняют солнцезащитное средство. Лучи в центре показаны условно.",
+                "citations": [
+                  "eu",
+                  "who"
+                ]
+              }
             }
           ],
           "sources": {
             "eu": {
               "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006H0647",
               "language": "en",
-              "label": "European Commission Recommendation 2006/647/EC on sunscreen efficacy and claims"
+              "label": "Еврокомиссия · Рекомендация об эффективности солнцезащитных средств"
             },
             "fda": {
               "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-announces-new-requirements-over-counter-otc-sunscreen-products-marketed-us",
@@ -9602,7 +9704,7 @@
             "who": {
               "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
               "language": "en",
-              "label": "World Health Organization · Protecting against skin cancer"
+              "label": "ВОЗ · Защита от ультрафиолета"
             },
             "studio": {
               "url": "https://mary4.beauty/ru/blog/hautwissen-12/sonnenschutz-und-uv-schutz-1032",

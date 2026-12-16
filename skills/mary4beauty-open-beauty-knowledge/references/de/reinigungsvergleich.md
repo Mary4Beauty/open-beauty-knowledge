@@ -2,7 +2,7 @@
 
 Vergleichen Sie die behandelte Fläche, die Art des Kontakts und das Ziel. Bei manueller Auswahl einzelner Stellen und apparativer Flächenbehandlung können verschiedene Nachpflegefragen entstehen.
 
-reinigungsvergleich · de · 1.0.2
+reinigungsvergleich · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

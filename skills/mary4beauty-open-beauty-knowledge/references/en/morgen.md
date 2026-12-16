@@ -2,7 +2,7 @@
 
 Notice which application step produces little rolls or flakes. Pilling can depend on skin, formula and application technique. Start with one optional layer or how you apply it, while keeping sun protection in place.
 
-morgen · en · 1.0.2
+morgen · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

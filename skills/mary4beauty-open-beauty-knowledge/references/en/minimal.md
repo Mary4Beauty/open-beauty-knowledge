@@ -2,7 +2,7 @@
 
 Plan around jobs: remove residue gently, care for dry areas if needed and protect your skin from the sun. If something you already own does one of those jobs well, leave it off the shopping list.
 
-minimal · en · 1.0.2
+minimal · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
@@ -16,7 +16,7 @@ Set out what you own and give each product one job. A cleanser you tolerate may 
 
 Start with the job you cannot already do. Someone who has a suitable moisturiser but works outside regularly has a different priority from someone whose skin feels tight after cleansing.
 
-[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
+[AAD · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
 
 <a id="roles"></a>
 
@@ -26,7 +26,13 @@ The AAD describes cleansing, moisturising and protection as basic jobs. That doe
 
 Keep prescribed treatment in place while cutting down on cosmetic spending. If cost makes a prescription hard to use as directed, discuss alternatives with the prescribing clinician.
 
-[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
+[AAD · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
+
+[WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
+
+A basic routine can cover gentle cleansing, moisturizing dry areas and sun protection. Check which of these needs your current routine already meets and which one is missing. AI-assisted illustration by Mary4Beauty. Sources for the illustration.
+
+[AAD · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
 
 [WHO · Sun protection](https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer) (Source language en)
 
@@ -38,7 +44,7 @@ Compare price, package size and whether you are likely to use it up before the r
 
 Put off purchases that repeat an existing job. After a typical week, check whether you can comfortably remove residue, care for dry areas and manage sun exposure with your current routine. Name any remaining gap before you buy something.
 
-[American Academy of Dermatology · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
+[AAD · Skin care on a budget](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget) (Source language en)
 
 ## Read next
 

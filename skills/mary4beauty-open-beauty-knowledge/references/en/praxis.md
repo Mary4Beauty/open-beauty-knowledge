@@ -2,7 +2,7 @@
 
 A clear proposal links what you observe to a goal, a reason for the treatment and a plan for alternatives. Listen for those steps in the discussion.
 
-praxis · en · 1.0.2
+praxis · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

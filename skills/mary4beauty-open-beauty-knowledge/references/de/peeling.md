@@ -2,7 +2,7 @@
 
 Die Tiefe der Wirkung hängt vom Wirkstoff, der Rezeptur, der Anwendung und der Haut ab. Klären Sie vor dem Termin, welche Tiefe vorgesehen ist und wie Risiken und Nachpflege gehandhabt werden.
 
-peeling · de · 1.0.2
+peeling · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 

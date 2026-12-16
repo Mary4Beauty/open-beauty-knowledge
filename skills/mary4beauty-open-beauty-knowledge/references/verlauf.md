@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [Hautverlauf ohne tägliche Fehlersuche beurteilen](de/verlauf.md)
 - [Assessing skin changes without daily scrutiny](en/verlauf.md)

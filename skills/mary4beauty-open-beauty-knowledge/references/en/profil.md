@@ -2,7 +2,7 @@
 
 Mary4Beauty is a beauty studio in Fellbach, near Stuttgart. This profile explains what the studio has published about Maria Petrenko and her consultations.
 
-profil · en · 1.0.2
+profil · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

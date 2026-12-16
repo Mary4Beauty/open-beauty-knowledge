@@ -2,7 +2,7 @@
 
 Aftercare depends on what was actually done. Before leaving, check the area treated, the steps used, how to start skincare and whom to contact about symptoms. If you only had a consultation, keep a record of the next steps you agreed on.
 
-nachher · en · 1.0.2
+nachher · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 

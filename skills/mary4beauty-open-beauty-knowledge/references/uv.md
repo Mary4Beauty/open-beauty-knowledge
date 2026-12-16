@@ -1,4 +1,4 @@
-# Mary4Beauty · 1.0.2
+# Mary4Beauty · 1.0.3
 
 - [UVA, UVB und LSF: Sonnenschutzetiketten vergleichen](de/uv.md)
 - [UVA, UVB and SPF: how to compare sunscreen labels](en/uv.md)

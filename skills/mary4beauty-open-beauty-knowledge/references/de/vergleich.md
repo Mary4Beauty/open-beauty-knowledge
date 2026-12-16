@@ -2,7 +2,7 @@
 
 Aquafacial ist ein Angebot zur oberflächlichen Reinigung und Pflege. Mechanisches Microneedling setzt kleine Einstiche und wurde unter anderem für vertiefte Aknenarben untersucht. Beginnen Sie bei Ihrem Ziel und prüfen Sie, ob eine Behandlung dafür überhaupt sinnvoll ist.
 
-vergleich · de · 1.0.2
+vergleich · de · 1.0.3
 
 Mary4Beauty · Redaktion mit KI-Unterstützung · Quellen geprüft am 2026-12-15
 
@@ -18,7 +18,15 @@ Bei eingesunkenen Aknenarben steht eine andere Frage im Vordergrund. Die Studie 
 
 [Mary4Beauty · Microneedling](https://mary4.beauty/apparative-kosmetologie-microneedling) (Quellsprache de)
 
-[Alam et al. · Trial on acne scars](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
+[Alam et al. · Klinische Studie zu Aknenarben](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
+
+Links steht die Vakuumreinigung bei Aquafacial für einen Schritt der oberflächlichen Pflege. Rechts steht mechanisches Microneedling für feine Einstiche. Eine Studie untersuchte damit eingesunkene Aknenarben. Die Zeichnung vergleicht Anwendungsprinzipien, keine Ergebnisse. KI-gestützte Illustration von Mary4Beauty. Quellen zur Abbildung.
+
+[Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
+
+[FDA · Wirkweise und Risiken von Microneedling-Geräten](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+
+[Alam et al. · Klinische Studie zu Aknenarben](https://pubmed.ncbi.nlm.nih.gov/24919799/) (Quellsprache en)
 
 <a id="recovery"></a>
 
@@ -30,7 +38,7 @@ Eine Beschreibung auf der Studioseite hilft, die Variante zu identifizieren. Sie
 
 [Aquafacial Fellbach – Tiefenreinigung & frischer Glow](https://mary4.beauty/apparative-kosmetologie-aquafacial) (Quellsprache de)
 
-[FDA · Microneedling devices](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
+[FDA · Wirkweise und Risiken von Microneedling-Geräten](https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety) (Quellsprache en)
 
 <a id="decision"></a>
 

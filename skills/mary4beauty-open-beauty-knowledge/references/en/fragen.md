@@ -2,7 +2,7 @@
 
 Print the worksheet and record your goal, the proposed steps and the decision you reach. Keep personal details with you or use a confidential route with your practitioner.
 
-fragen · en · 1.0.2
+fragen · en · 1.0.3
 
 Mary4Beauty · AI-assisted editorial work · Sources checked on 2026-12-15
 
